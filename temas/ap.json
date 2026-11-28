@@ -1,0 +1,604 @@
+{
+ "id": "ap",
+ "diretriz": "WSES 2020",
+ "revisado": "2026-11",
+ "referencias": [
+  "wses2020",
+  "alvarado1986",
+  "andersson2008",
+  "appac2018",
+  "coda2020",
+  "sabiston21"
+ ],
+ "questoes": [
+  {
+   "id": "ap1",
+   "tema": "ap",
+   "sub": "Escores",
+   "enun": "Homem, 24 anos, com dor periumbilical há 18 horas que migrou para a fossa ilíaca direita, anorexia e náuseas. T 37,9 °C. Dor à palpação e descompressão dolorosa em fossa ilíaca direita. Leucócitos 14.800/mm³ com 82% de neutrófilos. Segundo as diretrizes da WSES (2020), a conduta mais adequada é:",
+   "ops": [
+    "Tomografia com contraste antes de qualquer decisão cirúrgica",
+    "Antibioticoterapia exclusiva, pois o quadro tem menos de 24 horas",
+    "Apendicectomia videolaparoscópica, podendo dispensar a tomografia pré-operatória",
+    "Ultrassonografia e observação por 12 horas antes de decidir"
+   ],
+   "certa": 2,
+   "exp": "Alvarado = 10 (M1 A1 N1 T2 R1 E1 L2 S1). Em pacientes com menos de 40 anos e alto risco, a WSES aceita ir direto para laparoscopia sem TC.",
+   "erradas": [
+    "A TC não é proibida, mas é dispensável no jovem de alto risco e atrasa a cirurgia.",
+    "Tratamento não operatório exige confirmação por imagem de forma não complicada e ausência de apendicolito.",
+    "",
+    "Com alta probabilidade, observar atrasa a cirurgia e aumenta o risco de perfuração."
+   ]
+  },
+  {
+   "id": "ap2",
+   "tema": "ap",
+   "sub": "Diagnóstico",
+   "enun": "Mulher, 22 anos, com dor em fossa ilíaca direita há 24 horas, náuseas e T 37,6 °C. Data da última menstruação há 7 semanas, sem uso de contracepção. Dor à palpação em FID, sem descompressão dolorosa. Leucócitos 11.200/mm³. Qual o próximo passo?",
+   "ops": [
+    "β-hCG e ultrassonografia",
+    "Apendicectomia videolaparoscópica imediata",
+    "Tomografia de abdome com contraste",
+    "Alta com analgesia e retorno se piorar"
+   ],
+   "certa": 0,
+   "exp": "Em mulher em idade fértil com atraso menstrual, gravidez ectópica precisa ser afastada antes. β-hCG e USG (pélvica/transvaginal e de apêndice) resolvem as duas hipóteses sem radiação.",
+   "erradas": [
+    "",
+    "O diagnóstico não está definido e há uma hipótese que mudaria toda a conduta.",
+    "Radiação antes de saber se há gestação é inadequada.",
+    "Dor localizada com febre e atraso menstrual não permite alta sem investigação."
+   ]
+  },
+  {
+   "id": "ap3",
+   "tema": "ap",
+   "sub": "Populações especiais",
+   "enun": "Gestante de 26 semanas com dor em flanco direito há 1 dia, náuseas e T 38,0 °C. Leucócitos 16.000/mm³ e PCR 92 mg/L. Ultrassonografia: apêndice não visualizado, sem líquido livre. Urina tipo 1 normal. Qual a conduta?",
+   "ops": [
+    "Tomografia com contraste, pois o benefício supera o risco",
+    "Observar 48 horas, pois a leucocitose é fisiológica na gestação",
+    "Antibioticoterapia exclusiva até o parto",
+    "Ressonância magnética sem gadolínio"
+   ],
+   "certa": 3,
+   "exp": "Na gestante, USG é o primeiro exame; se inconclusiva, a WSES recomenda RM sem contraste. A dor pode estar deslocada para cima pelo útero.",
+   "erradas": [
+    "A RM, quando disponível, evita radiação com boa acurácia.",
+    "PCR alta e febre não se explicam pela gestação; atrasar aumenta o risco de perfuração e perda fetal.",
+    "A WSES não recomenda tratamento não operatório na gestação.",
+    ""
+   ]
+  },
+  {
+   "id": "ap4",
+   "tema": "ap",
+   "sub": "Populações especiais",
+   "enun": "Gestante de 20 semanas, primigesta, com dor abdominal há 18 horas que se localizou no flanco direito, náuseas e T 37,8 °C. Leucócitos 15.500/mm³ e PCR 64 mg/L. A ultrassonografia não visualizou o apêndice, e a ressonância sem contraste confirmou apendicite aguda não complicada, sem coleções. Vitalidade fetal preservada. Qual a abordagem mais adequada?",
+   "ops": [
+    "Laparotomia, pois laparoscopia é contraindicada após o primeiro trimestre",
+    "Apendicectomia videolaparoscópica, se houver experiência",
+    "Antibioticoterapia exclusiva e cirurgia após o parto",
+    "Cesárea seguida de apendicectomia"
+   ],
+   "certa": 1,
+   "exp": "A WSES prefere a laparoscopia na gestante, em qualquer trimestre, quando há experiência da equipe.",
+   "erradas": [
+    "Não há contraindicação à laparoscopia por idade gestacional.",
+    "",
+    "Tratamento não operatório não é recomendado na gestação.",
+    "Não há indicação obstétrica de cesárea."
+   ]
+  },
+  {
+   "id": "ap5",
+   "tema": "ap",
+   "sub": "Complicações",
+   "enun": "Homem, 35 anos, com dor em fossa ilíaca direita há 7 dias, febre e massa palpável dolorosa em FID. Estável hemodinamicamente, sem sinais de peritonite difusa. Tomografia: abscesso periapendicular de 5 cm, bem delimitado. O serviço não dispõe de cirurgião com experiência em laparoscopia avançada. Qual a conduta?",
+   "ops": [
+    "Laparotomia exploradora com apendicectomia imediata",
+    "Antibioticoterapia oral ambulatorial",
+    "Antibioticoterapia EV e drenagem percutânea guiada por imagem",
+    "Hemicolectomia direita"
+   ],
+   "certa": 2,
+   "exp": "Abscesso bloqueado em paciente estável: antibiótico e drenagem percutânea. A WSES prefere laparoscopia quando há experiência avançada, o que não é o caso.",
+   "erradas": [
+    "Operar o plastrão por via aberta aumenta complicações e risco de ressecções ampliadas.",
+    "Abscesso de 5 cm com febre exige tratamento hospitalar e drenagem.",
+    "",
+    "Não há indicação oncológica."
+   ]
+  },
+  {
+   "id": "ap6",
+   "tema": "ap",
+   "sub": "Complicações",
+   "enun": "Mulher, 52 anos, tratada com antibiótico e drenagem percutânea de abscesso apendicular, com boa evolução. Assintomática na consulta de retorno. Qual a conduta mais adequada?",
+   "ops": [
+    "Colonoscopia e tomografia com contraste",
+    "Alta sem seguimento",
+    "Apendicectomia de intervalo obrigatória",
+    "Hemicolectomia direita profilática"
+   ],
+   "certa": 0,
+   "exp": "A partir de 40 anos, a WSES recomenda colonoscopia e TC com contraste no seguimento, porque neoplasias são encontradas em 3–17% desses casos.",
+   "erradas": [
+    "",
+    "A idade exige investigar neoplasia.",
+    "A apendicectomia de intervalo não é rotineira; indica-se em recorrência.",
+    "Não há diagnóstico que justifique ressecção."
+   ]
+  },
+  {
+   "id": "ap7",
+   "tema": "ap",
+   "sub": "Antibioticoterapia",
+   "enun": "Homem, 27 anos, submetido a apendicectomia videolaparoscópica. Achado: apêndice flegmonoso, sem perfuração ou coleção. Recebeu antibiótico profilático na indução. Qual a conduta antimicrobiana no pós-operatório?",
+   "ops": [
+    "Manter antibiótico até normalizar o leucograma",
+    "Ceftriaxona e metronidazol por 3–5 dias",
+    "Amoxicilina-clavulanato oral por 7 dias",
+    "Nenhum antibiótico adicional"
+   ],
+   "certa": 3,
+   "exp": "Apendicite não complicada (edematosa ou flegmonosa): a dose única pré-operatória basta. A WSES contraindica antibiótico pós-operatório.",
+   "erradas": [
+    "O leucograma não guia a duração.",
+    "3–5 dias é para apendicite complicada.",
+    "Não há benefício e aumenta resistência e efeitos adversos.",
+    ""
+   ]
+  },
+  {
+   "id": "ap8",
+   "tema": "ap",
+   "sub": "Antibioticoterapia",
+   "enun": "Homem, 31 anos, submetido a apendicectomia videolaparoscópica por apendicite perfurada com peritonite localizada em FID. A secreção foi aspirada e o coto fechado com segurança. Qual a duração do antibiótico no pós-operatório?",
+   "ops": [
+    "Dose única",
+    "3 a 5 dias",
+    "10 a 14 dias",
+    "Até a normalização da PCR"
+   ],
+   "certa": 1,
+   "exp": "Na apendicite complicada com controle adequado do foco, a WSES recomenda não ultrapassar 3–5 dias.",
+   "erradas": [
+    "Dose única é para a forma não complicada.",
+    "",
+    "Cursos longos não melhoram desfecho quando o foco está controlado.",
+    "Biomarcadores não definem a duração."
+   ]
+  },
+  {
+   "id": "ap9",
+   "tema": "ap",
+   "sub": "Conduta",
+   "enun": "Homem, 28 anos, com apendicite não complicada confirmada por tomografia, sem apendicolito. Prefere evitar cirurgia e pergunta sobre tratamento com antibiótico. A resposta correta é:",
+   "ops": [
+    "É contraindicado em qualquer adulto",
+    "É indicado mesmo na presença de apendicolito",
+    "É opção segura em casos selecionados, com risco de recorrência de até cerca de 39% em 5 anos",
+    "Dispensa seguimento, pois a recorrência é rara"
+   ],
+   "certa": 2,
+   "exp": "A WSES considera o tratamento antibiótico uma alternativa segura em adultos selecionados sem apendicolito, desde que o paciente seja informado do risco de falha e recorrência.",
+   "erradas": [
+    "É alternativa aceita em casos selecionados.",
+    "Apendicolito aumenta muito a falha; é critério de exclusão.",
+    "",
+    "A recorrência chega a quase 4 em cada 10 em 5 anos."
+   ]
+  },
+  {
+   "id": "ap10",
+   "tema": "ap",
+   "sub": "Complicações",
+   "enun": "Mulher, 30 anos, submetida a apendicectomia por apendicite aguda. O anatomopatológico mostra tumor neuroendócrino bem diferenciado de 0,8 cm na ponta do apêndice, com margens livres e sem invasão do mesoapêndice. Qual a conduta?",
+   "ops": [
+    "Seguimento clínico, sem cirurgia adicional",
+    "Hemicolectomia direita",
+    "Quimioterapia adjuvante",
+    "Colectomia total"
+   ],
+   "certa": 0,
+   "exp": "Tumor neuroendócrino ≤ 1 cm na ponta, margens livres: a apendicectomia é tratamento suficiente.",
+   "erradas": [
+    "",
+    "Hemicolectomia é para tumores > 2 cm, na base ou com fatores de risco.",
+    "Não há indicação de quimioterapia.",
+    "Não há indicação."
+   ]
+  },
+  {
+   "id": "ap11",
+   "tema": "ap",
+   "sub": "Quadro clínico",
+   "enun": "Paciente com suspeita de apendicite apresenta pouca dor à palpação anterior da fossa ilíaca direita, mas refere dor intensa quando, em decúbito lateral esquerdo, o examinador estende passivamente a coxa direita. Esse achado sugere apêndice em posição:",
+   "ops": [
+    "Pélvica",
+    "Subcecal",
+    "Pré-ileal",
+    "Retrocecal"
+   ],
+   "certa": 3,
+   "exp": "É o sinal do psoas: o apêndice inflamado retrocecal fica em contato com o músculo psoas, na parede posterior. Por isso a defesa anterior é pequena.",
+   "erradas": [
+    "Posição pélvica dá sinal do obturador, disúria e toque retal doloroso.",
+    "Subcecal costuma dar dor típica em FID.",
+    "Pré-ileal dá dor mais medial e periumbilical.",
+    ""
+   ]
+  },
+  {
+   "id": "ap12",
+   "tema": "ap",
+   "sub": "Populações especiais",
+   "enun": "Homem, 78 anos, diabético, com dor em fossa ilíaca direita há 4 dias, inapetência e confusão leve. Afebril. Leucócitos 9.800/mm³. Tomografia: apendicite perfurada com pequena coleção localizada de 2 cm. Hemodinamicamente estável. Qual a conduta mais adequada?",
+   "ops": [
+    "Antibioticoterapia exclusiva, pela idade",
+    "Apendicectomia, preferencialmente videolaparoscópica, com antibiótico por 3–5 dias após controle do foco",
+    "Observação, pois o leucograma normal afasta infecção grave",
+    "Colonoscopia antes de definir a conduta"
+   ],
+   "certa": 1,
+   "exp": "No idoso, febre e leucocitose podem faltar. Coleção pequena (não drenável por punção) com apendicite perfurada: cirurgia, de preferência laparoscópica, e antibiótico por 3–5 dias.",
+   "erradas": [
+    "A idade não contraindica a cirurgia; a WSES sugere laparoscopia em idosos.",
+    "",
+    "Leucograma normal não afasta apendicite complicada no idoso.",
+    "Colonoscopia é seguimento após tratamento clínico, não substitui o tratamento agora."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Você calcula os escores: Alvarado 10 e AIR 10 (vômito, dor em FID, irritação peritoneal moderada, neutrófilos ≥ 85%, leucócitos 15.200, PCR 68).",
+   "perg": "Como interpretar?",
+   "ops": [
+    "Baixa probabilidade: observar",
+    "Intermediária: pedir tomografia antes de decidir",
+    "Alta probabilidade: indicar cirurgia, com tomografia dispensável aos 19 anos"
+   ],
+   "certa": 2,
+   "fb": "Alto risco e menos de 40 anos: a WSES aceita laparoscopia sem TC pré-operatória.",
+   "errado": [
+    "Os dois escores estão na faixa alta.",
+    "Imagem é para risco intermediário; aqui ela só atrasaria.",
+    ""
+   ]
+  },
+  {
+   "texto": "Paciente em jejum, com hidratação venosa e analgesia. Cirurgia marcada para a próxima sala disponível.",
+   "perg": "E o antibiótico?",
+   "ops": [
+    "Nenhum antes da cirurgia, para não mascarar o achado",
+    "Dose única de amplo espectro antes da incisão (ex.: cefazolina + metronidazol)",
+    "Iniciar ceftriaxona por 7 dias e operar depois"
+   ],
+   "certa": 1,
+   "fb": "Toda apendicectomia recebe profilaxia em dose única. A extensão depende do achado intraoperatório.",
+   "errado": [
+    "A profilaxia reduz infecção de sítio cirúrgico e não atrapalha o diagnóstico.",
+    "",
+    "Atrasar a cirurgia não é recomendado: o prazo é de até 24 h."
+   ]
+  },
+  {
+   "texto": "Na sala, qual via escolher?",
+   "perg": "Via de acesso:",
+   "ops": [
+    "Videolaparoscopia",
+    "Laparotomia mediana",
+    "Incisão de McBurney obrigatoriamente"
+   ],
+   "certa": 0,
+   "fb": "A laparoscopia é a via preferida pela WSES, com menos infecção de ferida, menos dor e alta mais precoce.",
+   "errado": [
+    "",
+    "Laparotomia mediana fica para peritonite difusa extensa sem experiência laparoscópica.",
+    "A via aberta é aceitável sem laparoscopia disponível, mas não é a preferida."
+   ]
+  },
+  {
+   "texto": "Achado: apêndice gangrenoso com perfuração na ponta e secreção purulenta localizada na FID e na pelve. Base do apêndice viável.",
+   "perg": "Como conduzir?",
+   "ops": [
+    "Lavagem abundante da cavidade, dreno e antibiótico por 14 dias",
+    "Aspirar a secreção sem irrigação extensa, sem dreno, antibiótico por 3–5 dias",
+    "Converter para laparotomia e fazer ileocolectomia"
+   ],
+   "certa": 1,
+   "fb": "Apendicite complicada com foco controlado: aspirar em vez de irrigar, dreno não recomendado e antibiótico por 3–5 dias.",
+   "errado": [
+    "Irrigação extensa, dreno e curso longo de antibiótico não reduzem abscesso.",
+    "",
+    "Base viável permite apendicectomia simples."
+   ]
+  },
+  {
+   "texto": "No 5º dia pós-operatório: febre de 38,6 °C, dor pélvica e diarreia com muco. TC: coleção pélvica organizada de 5 cm.",
+   "perg": "Qual a conduta?",
+   "ops": [
+    "Reoperação imediata por laparotomia",
+    "Drenagem percutânea guiada por imagem e antibiótico",
+    "Alta com antibiótico oral"
+   ],
+   "certa": 1,
+   "fb": "Abscesso residual é a complicação típica da forma perfurada. Coleção drenável em paciente estável: drenagem percutânea e antibiótico.",
+   "errado": [
+    "Reoperação fica para falha da drenagem ou peritonite difusa.",
+    "",
+    "Coleção de 5 cm com febre precisa ser drenada."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "ap1",
+   "Sequência clínica típica (cronologia de Murphy)",
+   "Dor periumbilical → anorexia e náuseas → dor migra para FID → febre baixa"
+  ],
+  [
+   "ap2",
+   "Causa mais comum de obstrução em crianças e em adultos",
+   "Crianças e jovens: hiperplasia linfoide · adultos: fecalito"
+  ],
+  [
+   "ap3",
+   "Ponto de McBurney",
+   "1/3 da distância entre a EIAS direita e o umbigo"
+  ],
+  [
+   "ap4",
+   "Sinal do psoas e sinal do obturador",
+   "Psoas: retrocecal · Obturador: pélvico"
+  ],
+  [
+   "ap5",
+   "Mnemônico do Alvarado",
+   "MANTRELS: Migração, Anorexia, Náuseas, dor em FID (2), descompressão, temperatura, leucocitose (2), desvio"
+  ],
+  [
+   "ap6",
+   "Corte do Alvarado para afastar apendicite",
+   "< 5"
+  ],
+  [
+   "ap7",
+   "Faixas do escore AIR",
+   "0–4 baixa · 5–8 intermediária (imagem) · 9–12 alta"
+  ],
+  [
+   "ap8",
+   "Primeiro exame de imagem em criança e gestante",
+   "Ultrassonografia (gestante: depois RM sem contraste)"
+  ],
+  [
+   "ap9",
+   "Antibiótico pós-operatório na apendicite não complicada",
+   "Nenhum: só dose única pré-operatória"
+  ],
+  [
+   "ap10",
+   "Antibiótico pós-operatório na apendicite complicada",
+   "3–5 dias após controle do foco"
+  ],
+  [
+   "ap11",
+   "Conduta no abscesso apendicular",
+   "ATB + drenagem percutânea; laparoscopia se houver experiência"
+  ],
+  [
+   "ap12",
+   "Seguimento após tratamento clínico de abscesso, ≥ 40 anos",
+   "Colonoscopia e TC com contraste (neoplasia em 3–17%)"
+  ],
+  [
+   "ap13",
+   "Contraindicação ao tratamento só com antibiótico",
+   "Apendicolito e gestação"
+  ],
+  [
+   "ap14",
+   "Tumor neuroendócrino do apêndice: quando hemicolectomia",
+   "> 2 cm, base comprometida ou fatores de risco"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Alvarado afasta",
+    "< 5"
+   ],
+   [
+    "Alvarado alto",
+    "9–10"
+   ],
+   [
+    "AIR baixo / intermediário / alto",
+    "0–4 / 5–8 / 9–12"
+   ],
+   [
+    "Pode operar sem TC",
+    "< 40 anos e alto risco"
+   ],
+   [
+    "Diâmetro do apêndice na imagem",
+    "> 6 mm"
+   ],
+   [
+    "Prazo da apendicectomia",
+    "até 24 h"
+   ],
+   [
+    "Criança com forma complicada",
+    "até 8 h"
+   ],
+   [
+    "Recorrência do ATB exclusivo",
+    "até ~39% em 5 anos"
+   ],
+   [
+    "Neoplasia após abscesso (≥ 40 anos)",
+    "3–17%"
+   ],
+   [
+    "TNE: só apendicectomia",
+    "≤ 1 cm"
+   ],
+   [
+    "TNE: hemicolectomia",
+    "> 2 cm"
+   ],
+   [
+    "Lenander",
+    "retal − axilar > 1 °C"
+   ]
+  ],
+  "doses": [
+   [
+    "Profilaxia",
+    "dose única pré-incisão"
+   ],
+   [
+    "Ex.: profilaxia",
+    "cefazolina 2 g + metronidazol 500 mg EV"
+   ],
+   [
+    "Pós-op não complicada",
+    "nenhum antibiótico"
+   ],
+   [
+    "Pós-op complicada",
+    "3–5 dias"
+   ],
+   [
+    "Ex.: complicada",
+    "ceftriaxona 2 g/dia + metronidazol 500 mg 8/8 h"
+   ],
+   [
+    "Criança complicada",
+    "VO após 48 h; total < 7 dias"
+   ]
+  ]
+ },
+ "fixe": {
+  "ap-fisio": [
+   [
+    "A dor periumbilical do início da apendicite é de origem visceral.",
+    true,
+    "Fibras viscerais do intestino médio referem a dor ao dermátomo T10."
+   ],
+   [
+    "A posição mais comum do apêndice é a pélvica.",
+    false,
+    "A retrocecal é a mais comum (cerca de 65%)."
+   ]
+  ],
+  "ap-clinica": [
+   [
+    "Vômitos antes do início da dor reforçam o diagnóstico de apendicite.",
+    false,
+    "Na apendicite, a dor vem antes; vômito primeiro sugere gastroenterite."
+   ],
+   [
+    "O sinal do obturador sugere apêndice em posição pélvica.",
+    true,
+    "O músculo obturador interno fica na pelve."
+   ]
+  ],
+  "ap-escores": [
+   [
+    "Alvarado alto confirma apendicite em adulto com segurança.",
+    false,
+    "O Alvarado é melhor para afastar (< 5) do que para confirmar."
+   ],
+   [
+    "O escore AIR inclui a dosagem de PCR.",
+    true,
+    "Por isso discrimina melhor as formas complicadas."
+   ]
+  ],
+  "ap-imagem": [
+   [
+    "Na criança, a tomografia é o primeiro exame recomendado.",
+    false,
+    "Ultrassonografia primeiro; evitar TC de rotina."
+   ],
+   [
+    "Apêndice com mais de 6 mm e não compressível sugere apendicite.",
+    true,
+    "Achados clássicos na ultrassonografia."
+   ]
+  ],
+  "ap-conduta": [
+   [
+    "Antibiótico exclusivo é opção em adulto com apendicite não complicada e apendicolito.",
+    false,
+    "Apendicolito é critério de exclusão, pelo alto risco de falha."
+   ],
+   [
+    "A apendicectomia não deve ser postergada além de 24 horas da admissão.",
+    true,
+    "Recomendação da WSES 2020."
+   ]
+  ],
+  "ap-atb": [
+   [
+    "Apendicite flegmonosa operada exige 7 dias de antibiótico.",
+    false,
+    "Não complicada: só a dose profilática."
+   ],
+   [
+    "Na apendicite perfurada com foco controlado, o antibiótico pós-operatório dura 3 a 5 dias.",
+    true,
+    "Recomendação da WSES 2020."
+   ]
+  ],
+  "ap-especiais": [
+   [
+    "Na gestante, o tratamento só com antibiótico é a primeira escolha.",
+    false,
+    "A WSES desaconselha o tratamento não operatório na gestação."
+   ],
+   [
+    "No idoso, leucograma normal não afasta apendicite.",
+    true,
+    "A resposta inflamatória é menor e atípica."
+   ]
+  ],
+  "ap-complicacoes": [
+   [
+    "Plastrão apendicular em paciente estável deve ser operado de imediato.",
+    false,
+    "Tratamento inicial com antibiótico ± drenagem percutânea."
+   ],
+   [
+    "Toda peça de apendicectomia deve ir para anatomopatológico.",
+    true,
+    "Recomendação da WSES; tumores aparecem como achado."
+   ]
+  ]
+ },
+ "mapa": {
+  "Escores": "ap-escores",
+  "Diagnóstico": "ap-imagem",
+  "Populações especiais": "ap-especiais",
+  "Complicações": "ap-complicacoes",
+  "Antibioticoterapia": "ap-atb",
+  "Conduta": "ap-conduta",
+  "Quadro clínico": "ap-clinica"
+ },
+ "mudancas": [
+  "Os escores AIR e AAS passaram a ser os recomendados; o Alvarado ficou para afastar, não para confirmar.",
+  "Ultrassonografia como primeiro exame; tomografia de baixa dose em jovens.",
+  "Laparoscopia preferida também em gestantes, idosos e obesos.",
+  "Tratamento só com antibiótico aceito em adultos selecionados, sem apendicolito.",
+  "Antibiótico pós-operatório: nenhum na forma não complicada; 3–5 dias na complicada.",
+  "Dreno deixou de ser recomendado na apendicite complicada.",
+  "Depois de tratar abscesso sem cirurgia a partir dos 40 anos: colonoscopia e TC."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  APENDICITE AGUDA             │\n└───────────────────────────────┘\nDor umbigo → FID   (visceral → parietal)\n   │\n   ▼\nEscore AIR / Alvarado\n   │\n   ├─ BAIXO  → afasta        (Alvarado < 5)\n   ├─ MÉDIO  → USG → TC      (gestante: RM)\n   └─ ALTO   → cirurgia      (< 40 a: sem TC)\n   ▼\nConfirmada\n   │\n   ├─ simples   → vídeo < 24 h   (ATB: dose única)\n   ├─ abscesso  → ATB + drenagem (percutânea)\n   └─ peritonite→ cirurgia já    (ATB 3–5 dias)\n\nPsoas    (retrocecal)\nObturador(pélvico)\n≥ 40 a sem cirurgia → colono + TC   (afastar tumor)"
+}

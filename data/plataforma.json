@@ -1,0 +1,298 @@
+{
+ "AREAS": [
+  {
+   "id": "CM",
+   "nome": "Clínica Médica"
+  },
+  {
+   "id": "CIR",
+   "nome": "Cirurgia"
+  },
+  {
+   "id": "GO",
+   "nome": "Ginecologia e Obstetrícia"
+  },
+  {
+   "id": "PED",
+   "nome": "Pediatria"
+  },
+  {
+   "id": "PREV",
+   "nome": "Medicina Preventiva"
+  }
+ ],
+ "TEMAS": [
+  {
+   "id": "has",
+   "area": "CM",
+   "nome": "Hipertensão arterial",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "dm",
+   "area": "CM",
+   "nome": "Diabetes e complicações agudas",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "tb",
+   "area": "CM",
+   "nome": "Tuberculose",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "hiv",
+   "area": "CM",
+   "nome": "HIV e aids",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "hep",
+   "area": "CM",
+   "nome": "Hepatites virais",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "pneumo",
+   "area": "CM",
+   "nome": "Pneumonias e síndromes gripais",
+   "inc": "media"
+  },
+  {
+   "id": "arrit",
+   "area": "CM",
+   "nome": "Arritmias, síncope e PCR",
+   "inc": "media"
+  },
+  {
+   "id": "tireo",
+   "area": "CM",
+   "nome": "Tireoide",
+   "inc": "media"
+  },
+  {
+   "id": "humor",
+   "area": "CM",
+   "nome": "Transtornos de humor",
+   "inc": "media"
+  },
+  {
+   "id": "ap",
+   "area": "CIR",
+   "nome": "Apendicite aguda",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "bil",
+   "area": "CIR",
+   "nome": "Doenças biliares: colecistite e colangite",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "div",
+   "area": "CIR",
+   "nome": "Diverticulite aguda",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "pan",
+   "area": "CIR",
+   "nome": "Pancreatite aguda",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "trauma",
+   "area": "CIR",
+   "nome": "Trauma: atendimento inicial",
+   "inc": "alta"
+  },
+  {
+   "id": "periop",
+   "area": "CIR",
+   "nome": "Pré e pós-operatório e complicações",
+   "inc": "alta"
+  },
+  {
+   "id": "hernia",
+   "area": "CIR",
+   "nome": "Hérnias da parede abdominal",
+   "inc": "alta"
+  },
+  {
+   "id": "cirped",
+   "area": "CIR",
+   "nome": "Cirurgia pediátrica",
+   "inc": "alta"
+  },
+  {
+   "id": "uro",
+   "area": "CIR",
+   "nome": "Urologia",
+   "inc": "media"
+  },
+  {
+   "id": "pe",
+   "area": "GO",
+   "nome": "Pré-eclâmpsia",
+   "inc": "alta",
+   "pronto": true
+  },
+  {
+   "id": "prenatal",
+   "area": "GO",
+   "nome": "Pré-natal",
+   "inc": "alta"
+  },
+  {
+   "id": "parto",
+   "area": "GO",
+   "nome": "Assistência ao parto",
+   "inc": "alta"
+  },
+  {
+   "id": "colo",
+   "area": "GO",
+   "nome": "Rastreamento do câncer de colo",
+   "inc": "alta"
+  },
+  {
+   "id": "contra",
+   "area": "GO",
+   "nome": "Planejamento familiar e contracepção",
+   "inc": "alta"
+  },
+  {
+   "id": "sang",
+   "area": "GO",
+   "nome": "Sangramentos da gestação",
+   "inc": "alta"
+  },
+  {
+   "id": "infgest",
+   "area": "GO",
+   "nome": "Infecções na gestação (HIV, sífilis, hepatites)",
+   "inc": "media"
+  },
+  {
+   "id": "vacinas",
+   "area": "PED",
+   "nome": "Imunizações",
+   "inc": "alta"
+  },
+  {
+   "id": "puer",
+   "area": "PED",
+   "nome": "Puericultura",
+   "inc": "alta"
+  },
+  {
+   "id": "neo",
+   "area": "PED",
+   "nome": "Neonatologia",
+   "inc": "alta"
+  },
+  {
+   "id": "asma",
+   "area": "PED",
+   "nome": "Asma, sibilância e bronquiolite",
+   "inc": "alta"
+  },
+  {
+   "id": "diarreia",
+   "area": "PED",
+   "nome": "Diarreia aguda e desidratação",
+   "inc": "media"
+  },
+  {
+   "id": "exant",
+   "area": "PED",
+   "nome": "Doenças exantemáticas",
+   "inc": "media"
+  },
+  {
+   "id": "epi",
+   "area": "PREV",
+   "nome": "Epidemiologia e vigilância em saúde",
+   "inc": "alta"
+  },
+  {
+   "id": "sus",
+   "area": "PREV",
+   "nome": "SUS, atenção primária e políticas de saúde",
+   "inc": "alta"
+  },
+  {
+   "id": "etica",
+   "area": "PREV",
+   "nome": "Ética médica e documentos (declaração de óbito)",
+   "inc": "alta"
+  },
+  {
+   "id": "mfc",
+   "area": "PREV",
+   "nome": "Medicina de família e comunidade",
+   "inc": "media"
+  },
+  {
+   "id": "trab",
+   "area": "PREV",
+   "nome": "Saúde do trabalhador",
+   "inc": "baixa"
+  }
+ ],
+ "INC_LABEL": {
+  "alta": "Alta",
+  "media": "Média",
+  "baixa": "Baixa"
+ },
+ "INC_PESO": {
+  "alta": 3,
+  "media": 2,
+  "baixa": 1
+ },
+ "PESO_AREA": {
+  "CM": 0.4,
+  "GO": 0.2,
+  "PED": 0.15,
+  "CIR": 0.14,
+  "PREV": 0.11
+ },
+ "CORTE": {
+  "faixa": [
+   59,
+   61
+  ],
+  "fonte": "Notas de corte da 1ª etapa: 61 pontos (2025/2) e 59 pontos (2026/1), em 100."
+ },
+ "FRASES": [
+  "Ora et labora. (Lema beneditino)",
+  "Constância vence intensidade.",
+  "Um erro entendido vale mais que dez acertos no chute.",
+  "Não é preciso estudar tudo. É preciso estudar o que cai e revisar até ficar.",
+  "Antes de estudar, São Tomás de Aquino pedia clareza para entender e memória para reter.",
+  "\"Escuta, filho, os preceitos do mestre e inclina o ouvido do teu coração.\" (Regra de São Bento, Prólogo)",
+  "Hoje: menos páginas, mais questões.",
+  "Revisar não é voltar atrás; é não deixar escapar.",
+  "A prova mede o que você lembra no dia, não o que você leu uma vez.",
+  "Cada questão errada hoje é uma a menos na prova.",
+  "Faça a próxima coisa certa.",
+  "Durma bem: é no sono que a memória se consolida.",
+  "\"Fizeste-nos para Ti, e inquieto está o nosso coração enquanto não repousa em Ti.\" (Santo Agostinho, Confissões)",
+  "Primeiro o essencial, depois o detalhe.",
+  "O cansaço passa; a aprovação fica.",
+  "Uma hora focada vale mais que três distraídas.",
+  "Quem marca \"tinha certeza\" e erra aprendeu onde revisar.",
+  "Disciplina é lembrar o que você quer.",
+  "Cada dia de estudo é um tijolo; ninguém vê a casa até ela ficar pronta.",
+  "Estude como quem vai cuidar de alguém amanhã."
+ ]
+}

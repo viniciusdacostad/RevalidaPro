@@ -1,0 +1,534 @@
+{
+ "id": "div",
+ "diretriz": "WSES 2020",
+ "revisado": "2026-11",
+ "referencias": [
+  "wses2020div",
+  "sabiston21"
+ ],
+ "questoes": [
+  {
+   "id": "div1",
+   "tema": "div",
+   "sub": "Diagnóstico",
+   "enun": "Homem, 66 anos, com dor na fossa ilíaca esquerda há 2 dias, febre de 37,9 °C e leucócitos de 13.000/mm³. Abdome doloroso à palpação da fossa ilíaca esquerda, sem sinais de peritonite difusa. Qual o exame de primeira escolha segundo a WSES?",
+   "ops": [
+    "Colonoscopia",
+    "Radiografia simples de abdome",
+    "Tomografia de abdome com contraste",
+    "Enema opaco"
+   ],
+   "certa": 2,
+   "exp": "A TC com contraste é o exame de primeira escolha: confirma o diagnóstico, classifica a gravidade e mostra complicações. O ultrassom por operador experiente é alternativa inicial, com TC se inconclusivo.",
+   "erradas": [
+    "A colonoscopia é evitada na fase aguda pelo risco de perfuração.",
+    "A radiografia simples tem baixa acurácia; serve apenas para pneumoperitônio grosseiro.",
+    "",
+    "O enema com contraste é contraindicado na fase aguda."
+   ]
+  },
+  {
+   "id": "div2",
+   "tema": "div",
+   "sub": "Não complicada",
+   "enun": "Mulher, 55 anos, imunocompetente, sem comorbidades, com diverticulite do sigmoide estágio 0 da WSES na TC. Temperatura 37,6 °C, FC 84, tolera dieta líquida, dor controlada com analgésico comum. Segundo a WSES 2020, qual a conduta?",
+   "ops": [
+    "Tratamento ambulatorial sem antibiótico, com reavaliação em até 7 dias",
+    "Internação com ciprofloxacino e metronidazol EV",
+    "Colonoscopia na mesma internação",
+    "Sigmoidectomia laparoscópica de urgência"
+   ],
+   "certa": 0,
+   "exp": "Diverticulite não complicada em imunocompetente sem sinais de inflamação sistêmica: sem antibiótico (recomendação forte, evidência alta), tratamento ambulatorial e reavaliação em até 7 dias.",
+   "erradas": [
+    "",
+    "Internação e antibiótico EV não estão indicados nesse perfil.",
+    "Colonoscopia é evitada na fase aguda.",
+    "Não há indicação cirúrgica."
+   ]
+  },
+  {
+   "id": "div3",
+   "tema": "div",
+   "sub": "Complicada",
+   "enun": "Homem, 60 anos, com diverticulite do sigmoide. TC: abscesso pericólico de 7 cm, sem líquido livre difuso. Estável hemodinamicamente. Qual a conduta mais adequada?",
+   "ops": [
+    "Antibiótico oral ambulatorial",
+    "Drenagem percutânea guiada por imagem associada a antibiótico",
+    "Hartmann de urgência",
+    "Observação sem antibiótico"
+   ],
+   "certa": 1,
+   "exp": "Abscesso maior que 4–5 cm (WSES 2A, Hinchey I): drenagem percutânea guiada por imagem associada a antibiótico. Se a drenagem não for viável, antibiótico isolado (se o quadro permitir) ou cirurgia.",
+   "erradas": [
+    "Abscesso grande exige internação, drenagem e antibiótico.",
+    "",
+    "Paciente estável sem peritonite não precisa de cirurgia de urgência.",
+    "Abscesso é diverticulite complicada: antibiótico sempre."
+   ]
+  },
+  {
+   "id": "div4",
+   "tema": "div",
+   "sub": "Complicada",
+   "enun": "Mulher, 58 anos, com diverticulite e abscesso pericólico de 3 cm na TC, sem gás à distância ou líquido livre. Estável, febre de 38 °C. Qual a conduta inicial?",
+   "ops": [
+    "Drenagem percutânea obrigatória",
+    "Colectomia com anastomose primária",
+    "Observação sem antibiótico",
+    "Antibiótico isolado, com reavaliação clínica e de imagem se não melhorar"
+   ],
+   "certa": 3,
+   "exp": "Abscesso pequeno (menor que 4–5 cm, WSES 1B) é tratado com antibiótico isolado. Drenagem ou cirurgia ficam para falha do tratamento.",
+   "erradas": [
+    "Abscessos pequenos geralmente não são acessíveis nem precisam de drenagem.",
+    "Sem peritonite, não há indicação cirúrgica inicial.",
+    "Abscesso é complicação e exige antibiótico.",
+    ""
+   ]
+  },
+  {
+   "id": "div5",
+   "tema": "div",
+   "sub": "Complicada",
+   "enun": "Homem, 71 anos, com dor abdominal difusa há 24 horas, rigidez abdominal, PA 80/45 mmHg em uso de noradrenalina, lactato 5 mmol/L. TC: líquido livre difuso e pneumoperitônio, com espessamento do sigmoide e divertículos. Na laparotomia, peritonite fecal. Qual o procedimento mais adequado?",
+   "ops": [
+    "Lavagem laparoscópica sem ressecção",
+    "Ressecção do sigmoide com anastomose primária sem ostomia",
+    "Operação de Hartmann (ou controle de danos)",
+    "Drenagem percutânea"
+   ],
+   "certa": 2,
+   "exp": "Peritonite fecal (Hinchey IV, WSES 4) em paciente instável: operação de Hartmann (sigmoidectomia com colostomia terminal), ou laparotomia de controle de danos em instáveis selecionados.",
+   "erradas": [
+    "A lavagem laparoscópica não trata a peritonite fecal e é reservada a casos muito selecionados.",
+    "Anastomose primária em paciente em choque tem alto risco de deiscência.",
+    "",
+    "Peritonite difusa exige cirurgia."
+   ]
+  },
+  {
+   "id": "div6",
+   "tema": "div",
+   "sub": "Não complicada",
+   "enun": "Mulher, 49 anos, em uso de tacrolimo e prednisona após transplante renal, com diverticulite estágio 0 na TC, febre de 38,2 °C. Qual a conduta mais adequada?",
+   "ops": [
+    "Antibiótico e acompanhamento próximo, considerando internação, pelo alto risco de falha",
+    "Tratamento sem antibiótico, ambulatorial",
+    "Colonoscopia imediata",
+    "Sigmoidectomia de urgência"
+   ],
+   "certa": 0,
+   "exp": "Imunossuprimidos têm alto risco de falha do tratamento não operatório e não entram na recomendação de tratar sem antibiótico. Antibiótico e vigilância próxima; cirurgia eletiva pode ser considerada depois.",
+   "erradas": [
+    "",
+    "Tratar sem antibiótico vale para imunocompetentes sem sinais sistêmicos.",
+    "Colonoscopia é evitada na fase aguda.",
+    "Estágio 0 não tem indicação de cirurgia de urgência."
+   ]
+  },
+  {
+   "id": "div7",
+   "tema": "div",
+   "sub": "Seguimento",
+   "enun": "Homem, 59 anos, recebeu alta após diverticulite complicada com abscesso de 5 cm tratado com drenagem percutânea e antibiótico, sem cirurgia. Nunca fez colonoscopia. Qual a orientação correta?",
+   "ops": [
+    "Colonoscopia apenas se houver nova crise",
+    "Colonoscopia em 4 a 6 semanas",
+    "Colonoscopia somente aos 75 anos",
+    "Sigmoidectomia obrigatória após o primeiro episódio complicado, sem colonoscopia"
+   ],
+   "certa": 1,
+   "exp": "Após abscesso tratado sem cirurgia, a WSES recomenda avaliação colônica precoce, em 4–6 semanas, para afastar câncer e avaliar a extensão da doença.",
+   "erradas": [
+    "Esperar nova crise pode atrasar o diagnóstico de câncer.",
+    "",
+    "Há indicação específica de colonoscopia após episódio complicado.",
+    "A cirurgia eletiva é individualizada, e a colonoscopia é necessária antes."
+   ]
+  },
+  {
+   "id": "div8",
+   "tema": "div",
+   "sub": "Seguimento",
+   "enun": "Mulher, 64 anos, teve 3 episódios de diverticulite não complicada nos últimos 4 anos, todos tratados clinicamente com boa evolução. Assintomática entre as crises, sem comorbidades, colonoscopia normal há 1 ano. Ela pergunta se precisa operar. Qual a resposta mais adequada?",
+   "ops": [
+    "Sim, a colectomia é obrigatória após 2 episódios",
+    "Sim, porque o risco de perfuração aumenta a cada crise",
+    "Não há indicação de colonoscopia nem de acompanhamento",
+    "A cirurgia eletiva é decisão individualizada, considerando frequência e gravidade das crises, qualidade de vida e comorbidades, e não apenas o número de episódios"
+   ],
+   "certa": 3,
+   "exp": "As diretrizes abandonaram a regra de operar após 2 episódios. A sigmoidectomia eletiva é individualizada (recorrências, complicações, idade, gravidade, comorbidades e preferências), e episódios recorrentes não complicados raramente evoluem para perfuração.",
+   "erradas": [
+    "A regra dos 2 episódios foi abandonada.",
+    "O risco de complicação grave não aumenta de forma importante com as recorrências não complicadas.",
+    "O acompanhamento continua, e a decisão deve ser discutida.",
+    ""
+   ]
+  },
+  {
+   "id": "div9",
+   "tema": "div",
+   "sub": "Conceitos",
+   "enun": "Homem, 78 anos, com eliminação de grande quantidade de sangue vermelho vivo pelo ânus há 3 horas, sem dor abdominal. FC 98, PA 118/70. Tem diverticulose conhecida. Qual a hipótese mais provável?",
+   "ops": [
+    "Sangramento diverticular",
+    "Diverticulite complicada",
+    "Fístula colovesical",
+    "Abscesso pélvico"
+   ],
+   "certa": 0,
+   "exp": "Hemorragia digestiva baixa indolor e volumosa em idoso com diverticulose sugere sangramento diverticular, causado pela ruptura do vaso reto junto ao divertículo. É diferente da diverticulite, que dói e raramente sangra muito.",
+   "erradas": [
+    "",
+    "A diverticulite causa dor e febre, não hemorragia volumosa.",
+    "A fístula colovesical dá pneumatúria e fecalúria.",
+    "Abscesso causa dor e febre."
+   ]
+  },
+  {
+   "id": "div10",
+   "tema": "div",
+   "sub": "Complicada",
+   "enun": "Homem, 68 anos, com infecções urinárias de repetição nos últimos meses, refere urina com ar ('bolhas') e partículas. Tem história de crises de dor na fossa ilíaca esquerda. Qual o diagnóstico mais provável?",
+   "ops": [
+    "Cistite intersticial",
+    "Fístula colovesical por diverticulite",
+    "Câncer de próstata",
+    "Litíase vesical"
+   ],
+   "certa": 1,
+   "exp": "Pneumatúria, fecalúria e infecções urinárias de repetição em homem com história de diverticulite sugerem fístula colovesical, a fístula mais comum da doença. O tratamento definitivo é a ressecção do segmento com reparo da bexiga.",
+   "erradas": [
+    "Cistite intersticial não causa pneumatúria nem fecalúria.",
+    "",
+    "Câncer de próstata não causa ar na urina.",
+    "Litíase não explica pneumatúria e fecalúria."
+   ]
+  },
+  {
+   "id": "div11",
+   "tema": "div",
+   "sub": "Diagnóstico",
+   "enun": "Na TC de um paciente com diverticulite, observa-se coleção de 3 cm na pelve, distante do segmento inflamado do sigmoide, sem líquido livre difuso. Pela classificação de Hinchey, como se classifica?",
+   "ops": [
+    "Hinchey I",
+    "Hinchey III",
+    "Hinchey II",
+    "Hinchey IV"
+   ],
+   "certa": 2,
+   "exp": "Hinchey II é o abscesso pélvico, retroperitoneal ou à distância. I é abscesso pericólico; III, peritonite purulenta; IV, peritonite fecal.",
+   "erradas": [
+    "Hinchey I é abscesso pericólico, junto ao segmento.",
+    "III é peritonite purulenta generalizada.",
+    "",
+    "IV é peritonite fecal."
+   ]
+  },
+  {
+   "id": "div12",
+   "tema": "div",
+   "sub": "Complicada",
+   "enun": "Mulher, 52 anos, sem comorbidades, estável hemodinamicamente, com peritonite purulenta difusa por diverticulite perfurada (Hinchey III), sem uso de vasopressor. Hospital com equipe experiente. Segundo a WSES, qual o procedimento preferível?",
+   "ops": [
+    "Drenagem percutânea",
+    "Antibiótico isolado",
+    "Lavagem peritoneal sem ressecção como primeira linha",
+    "Ressecção do sigmoide com anastomose primária, com ou sem ileostomia de proteção"
+   ],
+   "certa": 3,
+   "exp": "Em pacientes estáveis e sem comorbidades com peritonite difusa, a WSES sugere ressecção com anastomose primária, com ou sem ostomia de proteção. O Hartmann fica para instáveis, críticos ou com muitas comorbidades.",
+   "erradas": [
+    "Peritonite difusa exige cirurgia.",
+    "Peritonite difusa não é tratada só com antibiótico.",
+    "A lavagem laparoscópica não é primeira linha.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Leucócitos 14.500, PCR 9 mg/dL. Função renal normal.",
+   "perg": "Qual exame pedir?",
+   "ops": [
+    "Colonoscopia",
+    "TC de abdome com contraste",
+    "Apenas tratar empiricamente"
+   ],
+   "certa": 1,
+   "fb": "TC com contraste é a primeira escolha: confirma, classifica e mostra complicações.",
+   "errado": [
+    "Colonoscopia é evitada na fase aguda.",
+    "",
+    "A diretriz não recomenda diagnóstico só clínico."
+   ]
+  },
+  {
+   "texto": "TC: diverticulite do sigmoide com abscesso pericólico de 6 cm, sem líquido livre difuso nem gás à distância.",
+   "perg": "Classificação?",
+   "ops": [
+    "WSES 0, não complicada",
+    "WSES 2A (Hinchey I), complicada",
+    "WSES 4 (Hinchey IV)"
+   ],
+   "certa": 1,
+   "fb": "Abscesso maior que 4 cm é WSES 2A; pericólico, Hinchey I.",
+   "errado": [
+    "Há abscesso: é complicada.",
+    "",
+    "Não há líquido difuso nem gás à distância."
+   ]
+  },
+  {
+   "texto": "Paciente estável, sem peritonite.",
+   "perg": "Qual a conduta?",
+   "ops": [
+    "Antibiótico oral ambulatorial",
+    "Internar, antibiótico EV e drenagem percutânea guiada por TC",
+    "Hartmann de urgência"
+   ],
+   "certa": 1,
+   "fb": "Abscesso grande: drenagem percutânea associada a antibiótico.",
+   "errado": [
+    "Abscesso grande exige internação e drenagem.",
+    "",
+    "Sem peritonite e estável, não há indicação de cirurgia de urgência."
+   ]
+  },
+  {
+   "texto": "Ele melhora e recebe alta 6 dias depois, sem cirurgia.",
+   "perg": "Qual exame programar?",
+   "ops": [
+    "Colonoscopia em 4–6 semanas",
+    "Nenhum exame",
+    "TC a cada 3 meses por 1 ano"
+   ],
+   "certa": 0,
+   "fb": "Após abscesso tratado sem cirurgia, avaliação colônica em 4–6 semanas, para afastar câncer.",
+   "errado": [
+    "",
+    "Há indicação específica após episódio complicado.",
+    "Não há indicação de TC seriada de rotina."
+   ]
+  },
+  {
+   "texto": "Colonoscopia: diverticulose do sigmoide, sem lesões. Ele pergunta se precisa operar.",
+   "perg": "O que responder?",
+   "ops": [
+    "Sim, toda diverticulite complicada exige sigmoidectomia",
+    "A decisão é individualizada: discutir riscos, recorrência, idade e comorbidades; pode-se considerar cirurgia eletiva",
+    "Nunca é indicada cirurgia"
+   ],
+   "certa": 1,
+   "fb": "A cirurgia eletiva após episódio complicado é discutida caso a caso; não é obrigatória nem proibida.",
+   "errado": [
+    "Não há regra de cirurgia obrigatória.",
+    "",
+    "Pode ser indicada em casos selecionados."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "div1",
+   "Exame de primeira escolha na diverticulite",
+   "TC de abdome com contraste (USG com operador experiente como alternativa)"
+  ],
+  [
+   "div2",
+   "Classificação WSES por TC",
+   "0 espessamento · 1A gás/líquido pericólico · 1B abscesso ≤ 4 cm · 2A > 4 cm · 2B gás à distância · 3 líquido difuso · 4 + gás à distância"
+  ],
+  [
+   "div3",
+   "Classificação de Hinchey",
+   "I pericólico · II pélvico/à distância · III peritonite purulenta · IV fecal"
+  ],
+  [
+   "div4",
+   "Não complicada sem antibiótico: quem",
+   "Imunocompetente sem sinais de inflamação sistêmica (estágios 0 e 1A)"
+  ],
+  [
+   "div5",
+   "Abscesso: antibiótico × drenagem",
+   "≤ 4–5 cm: antibiótico · > 4–5 cm: drenagem percutânea + antibiótico"
+  ],
+  [
+   "div6",
+   "Peritonite difusa: qual cirurgia",
+   "Instável/crítico/comorbidades: Hartmann · estável: anastomose ± ostomia"
+  ],
+  [
+   "div7",
+   "Antibiótico após controle do foco",
+   "4 dias"
+  ],
+  [
+   "div8",
+   "Colonoscopia após o episódio",
+   "Após abscesso tratado clinicamente: 4–6 semanas · não complicada confirmada na TC: não é rotina"
+  ],
+  [
+   "div9",
+   "Cirurgia eletiva",
+   "Individualizada; não pelo número de crises; considerar em imunossuprimidos"
+  ],
+  [
+   "div10",
+   "Fístula mais comum da diverticulite",
+   "Colovesical: pneumatúria, fecalúria, ITU de repetição"
+  ],
+  [
+   "div11",
+   "Diverticulite × sangramento diverticular",
+   "Diverticulite dói e dá febre · sangramento é indolor e volumoso"
+  ],
+  [
+   "div12",
+   "Reavaliação da não complicada ambulatorial",
+   "Em até 7 dias (antes se piorar)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Exame de escolha",
+    "TC com contraste"
+   ],
+   [
+    "Não complicada",
+    "WSES 0 e 1A"
+   ],
+   [
+    "Abscesso pequeno",
+    "≤ 4–5 cm → antibiótico"
+   ],
+   [
+    "Abscesso grande",
+    "> 4–5 cm → drenagem + ATB"
+   ],
+   [
+    "Gás à distância (2B)",
+    "> 5 cm do segmento"
+   ],
+   [
+    "Reavaliar ambulatorial",
+    "até 7 dias"
+   ],
+   [
+    "ATB após controle do foco",
+    "4 dias"
+   ],
+   [
+    "Colonoscopia pós-abscesso",
+    "4–6 semanas"
+   ],
+   [
+    "Hinchey",
+    "I pericólico · II pélvico · III pus · IV fezes"
+   ]
+  ],
+  "doses": [
+   [
+    "Não complicada imunocompetente",
+    "sem antibiótico, ambulatorial"
+   ],
+   [
+    "Antibiótico quando necessário",
+    "preferir via oral"
+   ],
+   [
+    "Peritonite instável",
+    "Hartmann"
+   ],
+   [
+    "Peritonite estável",
+    "ressecção + anastomose ± ostomia"
+   ],
+   [
+    "Fístula colovesical",
+    "ressecção eletiva + reparo vesical"
+   ]
+  ]
+ },
+ "fixe": {
+  "div-conc": [
+   [
+    "O sangramento diverticular costuma ser indolor.",
+    true,
+    "Ruptura do vaso reto; diferente da diverticulite."
+   ],
+   [
+    "Os divertículos do cólon são divertículos verdadeiros, com todas as camadas.",
+    false,
+    "São pseudodivertículos (mucosa e submucosa)."
+   ]
+  ],
+  "div-diag": [
+   [
+    "A TC com contraste é o exame de primeira escolha.",
+    true,
+    "WSES 2020."
+   ],
+   [
+    "Hinchey III corresponde à peritonite fecal.",
+    false,
+    "III é purulenta; IV é fecal."
+   ]
+  ],
+  "div-nc": [
+   [
+    "Na diverticulite não complicada em imunocompetente sem sinais sistêmicos, não se usa antibiótico.",
+    true,
+    "Recomendação forte, evidência alta."
+   ],
+   [
+    "Imunossuprimidos podem ser tratados sem antibiótico.",
+    false,
+    "Têm alto risco de falha."
+   ]
+  ],
+  "div-comp": [
+   [
+    "Abscesso de 3 cm deve ser drenado por via percutânea.",
+    false,
+    "Até 4–5 cm: antibiótico isolado."
+   ],
+   [
+    "Hartmann é indicado no paciente instável com peritonite.",
+    true,
+    "Estáveis: anastomose ± ostomia."
+   ]
+  ],
+  "div-seg": [
+   [
+    "A cirurgia eletiva é indicada após o segundo episódio.",
+    false,
+    "Decisão individualizada."
+   ],
+   [
+    "Após abscesso tratado sem cirurgia, faz-se colonoscopia em 4–6 semanas.",
+    true,
+    "Para afastar câncer."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "div-diag",
+  "Conceitos": "div-conc",
+  "Não complicada": "div-nc",
+  "Complicada": "div-comp",
+  "Seguimento": "div-seg"
+ },
+ "mudancas": [
+  "WSES 2020: não complicada em imunocompetente sem sinais sistêmicos tratada sem antibiótico (evidência alta).",
+  "Tratamento ambulatorial com reavaliação em até 7 dias.",
+  "Classificação WSES por TC (0 a 4) orienta a conduta.",
+  "Cirurgia eletiva individualizada; fim da regra de operar após 2 episódios.",
+  "Colonoscopia de rotina não recomendada após não complicada confirmada por TC; indicada após abscesso (4–6 semanas)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  DIVERTICULITE AGUDA          │\n└───────────────────────────────┘\nDor FIE + febre → TC com contraste\n   │\n   ├─ 0 / 1A  → casa, SEM antibiótico\n   │            (imunossuprimido: ATB)\n   ├─ abscesso ≤ 4–5 cm → ATB\n   ├─ abscesso > 4–5 cm → drenagem + ATB\n   └─ peritonite\n        instável → HARTMANN\n        estável  → anastomose ± ostomia\n\nDepois: abscesso → colono 4–6 sem\n        eletiva = individual"
+}

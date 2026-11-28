@@ -1,0 +1,706 @@
+{
+ "id": "pe",
+ "diretriz": "RBEHG 2023",
+ "revisado": "2026-11",
+ "referencias": [
+  "rbehg2023",
+  "febrasgo2020pe",
+  "isshp2021",
+  "acog222",
+  "msalto2022"
+ ],
+ "questoes": [
+  {
+   "id": "pe1",
+   "tema": "pe",
+   "sub": "Diagnóstico",
+   "enun": "Secundigesta, 31 semanas, comparece ao pré-natal assintomática. PA de 146/94 mmHg e, após 4 horas, 150/96 mmHg. Fita urinária negativa para proteínas; relação proteína/creatinina urinária de 0,18. Hemograma com Hb 11,2 g/dL e plaquetas de 128.000/mm³; TGO 35 UI/L; creatinina 0,8 mg/dL. Ultrassonografia: peso fetal estimado no percentil 8, com Doppler de artéria umbilical normal. De acordo com o protocolo da Rede Brasileira de Estudos sobre Hipertensão na Gravidez (2023), o diagnóstico é:",
+   "ops": [
+    "Hipertensão gestacional, pois não há proteinúria significativa",
+    "Pré-eclâmpsia com sinais de gravidade, pela restrição de crescimento fetal",
+    "Pré-eclâmpsia, pela plaquetopenia",
+    "Síndrome HELLP parcial"
+   ],
+   "certa": 2,
+   "exp": "Pela RBEHG 2023, plaquetas < 150.000/mm³ já são disfunção de órgão-alvo. Hipertensão após 20 semanas + órgão-alvo = pré-eclâmpsia, mesmo sem proteinúria.",
+   "erradas": [
+    "A proteinúria não é obrigatória quando há lesão de órgão-alvo.",
+    "Feto no percentil 8 com Doppler normal é pequeno para a idade gestacional, não restrição de crescimento. E disfunção placentária entra no diagnóstico, não como sinal de gravidade.",
+    "",
+    "HELLP exige plaquetas < 100.000/mm³ e, para ser completa, hemólise e TGO > 70."
+   ]
+  },
+  {
+   "id": "pe2",
+   "tema": "pe",
+   "sub": "Classificação",
+   "enun": "Gestante de 26 semanas, hipertensa crônica, em uso regular de metildopa 1,5 g/dia, com PA controlada até a 24ª semana. Retorna com PA de 158/104 mmHg em duas medidas, apesar de boa adesão, sem sintomas. Relação P/C urinária de 0,22 (era 0,20 na 12ª semana). Plaquetas 142.000/mm³, TGO 48 UI/L, creatinina 0,9 mg/dL. Qual o diagnóstico?",
+   "ops": [
+    "Pré-eclâmpsia sobreposta à hipertensão crônica",
+    "Hipertensão crônica descompensada, com indicação de aumentar a metildopa",
+    "Hipertensão gestacional sobreposta à hipertensão crônica",
+    "Hipertensão crônica grave, sem pré-eclâmpsia, pois a proteinúria não aumentou"
+   ],
+   "certa": 0,
+   "exp": "Na hipertensa crônica, a PE sobreposta é definida por proteinúria nova, piora súbita da PA ou disfunção de órgão-alvo após 20 semanas. Aqui há piora pressórica com plaquetas < 150 mil e TGO > 40.",
+   "erradas": [
+    "",
+    "Ajustar a droga é necessário, mas o diagnóstico ignora as alterações laboratoriais de órgão-alvo.",
+    "Essa entidade não existe: a hipertensa crônica não recebe diagnóstico de hipertensão gestacional.",
+    "A proteinúria não é o único critério; a disfunção de órgão-alvo basta."
+   ]
+  },
+  {
+   "id": "pe3",
+   "tema": "pe",
+   "sub": "Gravidade",
+   "enun": "Gestante de 34 semanas procura o pronto-socorro com dor epigástrica e náuseas há 12 horas, que melhoraram pouco com antiácido. PA 138/88 mmHg. Fita urinária negativa. Exames: Hb 10,5 g/dL, plaquetas 96.000/mm³, TGO 112 UI/L, TGP 98 UI/L, LDH 650 UI/L, bilirrubina indireta 1,2 mg/dL. Cardiotocografia categoria I. Qual a conduta?",
+   "ops": [
+    "Inibidor de bomba de prótons e reavaliação em 24 horas, pois a PA normal afasta pré-eclâmpsia",
+    "Dexametasona em altas doses para elevar as plaquetas e conduta expectante até 37 semanas",
+    "Transfusão de plaquetas e cesárea imediata sob raquianestesia",
+    "Sulfato de magnésio, estabilização materna e resolução da gestação"
+   ],
+   "certa": 3,
+   "exp": "Plaquetas < 100 mil, TGO > 70 e hemólise (LDH > 600, BI ≥ 1,0) = HELLP, que pode surgir com PA quase normal e sem proteinúria. É critério de resolução em qualquer idade gestacional, após MgSO₄ e estabilização.",
+   "erradas": [
+    "A HELLP pode ocorrer sem hipertensão grave; tratar como gastrite é o erro clássico.",
+    "Corticoide para elevar plaquetas não muda desfecho materno e não permite conduta expectante.",
+    "Com 96 mil plaquetas não há indicação de transfusão, e a via de parto segue indicação obstétrica.",
+    ""
+   ]
+  },
+  {
+   "id": "pe4",
+   "tema": "pe",
+   "sub": "Sulfato de magnésio",
+   "enun": "Puérpera, 8 horas após cesárea por pré-eclâmpsia com sinais de gravidade, em uso de MgSO₄ pelo esquema de Zuspan (1 g/h). Reflexos patelares presentes, FR 18 irpm, consciente. Diurese de 15 mL/h nas últimas 2 horas. Creatinina 1,5 mg/dL. Qual a conduta em relação ao MgSO₄?",
+   "ops": [
+    "Manter 1 g/h, pois reflexos e respiração estão normais",
+    "Suspender a infusão e reavaliar, com dosagem de magnésio sérico se disponível",
+    "Reduzir para 0,5 g/h e manter",
+    "Administrar gluconato de cálcio e manter a infusão"
+   ],
+   "certa": 1,
+   "exp": "O magnésio é eliminado pelo rim. A RBEHG reduz a manutenção pela metade com creatinina ≥ 1,0, mas manda suspender se a diurese cair abaixo de 25 mL/h, pelo risco de acúmulo.",
+   "erradas": [
+    "Oligúria é um dos 3 R; sozinha já exige ação.",
+    "",
+    "A redução vale para disfunção renal com diurese preservada; com diurese < 25 mL/h, suspende-se.",
+    "Gluconato de cálcio é para sinais de intoxicação (reflexo abolido, depressão respiratória), que ela não tem."
+   ]
+  },
+  {
+   "id": "pe5",
+   "tema": "pe",
+   "sub": "Sulfato de magnésio",
+   "enun": "Gestante de 36 semanas com pré-eclâmpsia com sinais de gravidade recebeu dose de ataque de 4 g de MgSO₄ EV. Exames: creatinina 1,4 mg/dL. Reflexo patelar presente, FR 18 irpm, diurese de 40 mL/h. Qual a manutenção adequada?",
+   "ops": [
+    "1 g/h EV",
+    "2 g/h EV",
+    "0,5 g/h EV",
+    "Suspender o MgSO₄ após a dose de ataque"
+   ],
+   "certa": 2,
+   "exp": "Com creatinina ≥ 1,0 mg/dL e diurese preservada (≥ 25 mL/h), a RBEHG recomenda metade da manutenção.",
+   "erradas": [
+    "A dose cheia acumula na disfunção renal.",
+    "2 g/h é para sintomas persistentes ou recorrência de convulsão.",
+    "",
+    "Com diurese preservada não há motivo para suspender, e a indicação de MgSO₄ persiste."
+   ]
+  },
+  {
+   "id": "pe6",
+   "tema": "pe",
+   "sub": "Anti-hipertensivos",
+   "enun": "Gestante de 33 semanas, com pré-eclâmpsia, em uso de MgSO₄. PA de 172/112 mmHg persistente após 15 minutos. Recebeu nifedipino de liberação rápida 10 mg VO a cada 20 minutos, totalizando 30 mg. PA atual: 166/110 mmHg. Qual o próximo passo?",
+   "ops": [
+    "Hidralazina 5 mg EV, repetindo a cada 20 minutos se necessário",
+    "Nova dose de nifedipino 10 mg VO",
+    "Nitroprussiato de sódio em infusão contínua",
+    "Furosemida 40 mg EV"
+   ],
+   "certa": 0,
+   "exp": "Atingida a dose máxima do nifedipino (30 mg) sem controle, troca-se para hidralazina EV: 5 mg a cada 20 min, até 30 mg.",
+   "erradas": [
+    "",
+    "30 mg é a dose máxima do nifedipino na crise.",
+    "Nitroprussiato fica para edema agudo de pulmão ou refratariedade às duas drogas de primeira linha.",
+    "Diurético não trata a crise e piora a hipovolemia relativa da PE."
+   ]
+  },
+  {
+   "id": "pe7",
+   "tema": "pe",
+   "sub": "Anti-hipertensivos",
+   "enun": "Gestante de 35 semanas com pré-eclâmpsia recebeu 15 mg de hidralazina EV por PA de 176/116 mmHg. Trinta minutos depois, PA de 124/76 mmHg, e a cardiotocografia mostra desacelerações tardias recorrentes, antes ausentes. Qual a conduta mais adequada?",
+   "ops": [
+    "Cesárea de emergência por sofrimento fetal",
+    "Aumentar a infusão de MgSO₄ para 2 g/h",
+    "Associar metildopa para manter a PA estável",
+    "Suspender o anti-hipertensivo, decúbito lateral esquerdo, hidratação cautelosa e reavaliar a cardiotocografia"
+   ],
+   "certa": 3,
+   "exp": "A meta é PAS 140–150 e PAD 90–100. A queda excessiva reduziu a perfusão placentária. Corrigir a causa (reanimação intrauterina) costuma reverter o padrão.",
+   "erradas": [
+    "A causa é corrigível; a cesárea fica para se o traçado não melhorar.",
+    "O MgSO₄ não tem relação com o problema.",
+    "Mais anti-hipertensivo agravaria a hipoperfusão.",
+    ""
+   ]
+  },
+  {
+   "id": "pe8",
+   "tema": "pe",
+   "sub": "Prevenção",
+   "enun": "Primigesta, 30 anos, IMC 32 kg/m², sem outras comorbidades, inicia o pré-natal com 18 semanas. Em relação à prevenção da pré-eclâmpsia, a conduta correta é:",
+   "ops": [
+    "Não iniciar AAS, pois a janela terminou com 16 semanas",
+    "AAS 100 mg à noite até 36 semanas, associado a suplementação de cálcio",
+    "AAS 100 mg ao dia até o parto",
+    "Apenas suplementação de cálcio, pois ela tem só um fator de risco"
+   ],
+   "certa": 1,
+   "exp": "Obesidade (IMC > 30) é fator de risco alto; um basta. A RBEHG permite iniciar o AAS entre 12 e 20 semanas (de preferência antes de 16) e manter até 36.",
+   "erradas": [
+    "Antes de 16 é o ideal, mas o início é aceito até 20 semanas.",
+    "",
+    "O AAS é suspenso com 36 semanas.",
+    "Um fator alto já indica AAS."
+   ]
+  },
+  {
+   "id": "pe9",
+   "tema": "pe",
+   "sub": "Conduta por IG",
+   "enun": "Gestante de 29 semanas internada por pré-eclâmpsia com sinais de gravidade, PA controlada com nifedipino retard e metildopa, assintomática. Exames seriados em 48 horas: plaquetas 180.000 → 110.000 → 85.000/mm³; TGO 60 → 95 UI/L; LDH 480 UI/L. Vitalidade fetal preservada. Qual a conduta?",
+   "ops": [
+    "Manter conduta expectante com corticoide e reavaliar com 34 semanas",
+    "Corticoide e aguardar obrigatoriamente 48 horas para a resolução, independentemente da evolução",
+    "MgSO₄, corticoide sem atrasar a resolução e interrupção da gestação",
+    "Transfusão de plaquetas e manutenção da conduta expectante"
+   ],
+   "certa": 2,
+   "exp": "Alterações laboratoriais progressivas são critério de resolução pela RBEHG, mesmo sem HELLP completa. Antes de 32 semanas, o MgSO₄ também faz neuroproteção fetal; o corticoide entra se não atrasar o parto.",
+   "erradas": [
+    "A piora laboratorial contraindica a expectante.",
+    "Não se impõe espera de 48 h a uma paciente em deterioração.",
+    "",
+    "Transfusão não trata a doença nem justifica manter a gestação."
+   ]
+  },
+  {
+   "id": "pe10",
+   "tema": "pe",
+   "sub": "Eclâmpsia",
+   "enun": "Gestante de 36 semanas em uso de MgSO₄ pelo esquema de Zuspan (1 g/h) há 3 horas apresenta nova crise convulsiva tônico-clônica, autolimitada. Reflexos presentes, FR 16 irpm, diurese de 50 mL/h. Qual a conduta?",
+   "ops": [
+    "Bolus de 2 g de MgSO₄ EV e aumento da manutenção para 2 g/h",
+    "Diazepam 10 mg EV",
+    "Fenitoína em dose de ataque",
+    "Repetir 4 g de ataque e manter 1 g/h"
+   ],
+   "certa": 0,
+   "exp": "Na recorrência em uso de MgSO₄, a RBEHG recomenda 2 g EV em bolus e manutenção de 2 g/h. Se falhar após 2 bolus, usar fenitoína e investigar hemorragia cerebral.",
+   "erradas": [
+    "",
+    "Diazepam não é primeira linha e soma depressão respiratória à do magnésio.",
+    "Fenitoína só entra após falha de 2 bolus de MgSO₄.",
+    "O bolus na recorrência é de 2 g, com aumento da manutenção para 2 g/h."
+   ]
+  },
+  {
+   "id": "pe11",
+   "tema": "pe",
+   "sub": "Via de parto",
+   "enun": "Gestante de 32 semanas com síndrome HELLP, estabilizada com MgSO₄ e hidralazina. Plaquetas 62.000/mm³. Feto cefálico, cardiotocografia categoria I, índice de Bishop 3. Qual a conduta mais adequada?",
+   "ops": [
+    "Cesárea sob raquianestesia após transfusão de plaquetas",
+    "Indução do parto com misoprostol",
+    "Corticoide, aguardar 48 horas e então induzir o parto",
+    "Cesárea com anestesia geral, plaquetas disponíveis no ato e hemostasia cuidadosa"
+   ],
+   "certa": 3,
+   "exp": "Deterioração (HELLP) com colo desfavorável: cesárea. Com plaquetas < 70 mil, a RBEHG recomenda anestesia geral, plaquetas disponíveis no ato, hemostasia cuidadosa e dreno se sangramento.",
+   "erradas": [
+    "Abaixo de 70 mil o neuroeixo é evitado pelo risco de hematoma espinhal.",
+    "Preparo de colo longo atrasa a resolução de paciente em deterioração.",
+    "HELLP não permite esperar 48 h.",
+    ""
+   ]
+  },
+  {
+   "id": "pe12",
+   "tema": "pe",
+   "sub": "Puerpério",
+   "enun": "Puérpera no 3º dia após parto prematuro de 33 semanas por pré-eclâmpsia, amamentando (RN na UTI neonatal). Em uso de nifedipino retard 20 mg de 12/12 h. PA de 162/108 mmHg confirmada após 15 minutos, assintomática. Qual a conduta?",
+   "ops": [
+    "Associar losartana à manutenção",
+    "Tratar como emergência hipertensiva, com droga de ação rápida, e associar enalapril à manutenção",
+    "Observar, pois a PA normaliza espontaneamente até 12 semanas pós-parto",
+    "Associar clonidina à manutenção"
+   ],
+   "certa": 1,
+   "exp": "PA ≥ 160/110 no puerpério continua sendo emergência. IECA são liberados na amamentação. A RBEHG recomenda evitar BRA e clonidina, sobretudo com RN prematuro.",
+   "erradas": [
+    "BRA deve ser evitado na amamentação.",
+    "",
+    "PA nesse nível tem risco de AVC e exige tratamento.",
+    "Clonidina deve ser evitada na amamentação."
+   ]
+  },
+  {
+   "id": "pe13",
+   "tema": "pe",
+   "sub": "Diagnóstico",
+   "enun": "Gestante de 35 semanas, PA de 144/92 mmHg, cefaleia leve, relação P/C urinária de 0,2 e exames laboratoriais normais. A relação sFlt-1/PlGF é de 128. Qual a interpretação e conduta?",
+   "ops": [
+    "Afasta pré-eclâmpsia na próxima semana",
+    "Confirma pré-eclâmpsia e indica resolução imediata",
+    "Alta probabilidade de pré-eclâmpsia: conduzir como tal, com vigilância mais frequente, sem usar o exame isolado para indicar o parto",
+    "Resultado inconclusivo, que deve ser repetido em 24 horas"
+   ],
+   "certa": 2,
+   "exp": "A partir de 34 semanas, razão > 110 indica forte suspeita de PE. O exame orienta a vigilância, mas não define o momento do parto.",
+   "erradas": [
+    "Só valores < 38 afastam PE.",
+    "O exame não define o momento do parto.",
+    "",
+    "O valor está acima do corte; não é zona cinzenta."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Você confirma a PA após 15 minutos: 170/112 mmHg. A paciente continua com cefaleia e escotomas.",
+   "perg": "Qual a primeira medida?",
+   "ops": [
+    "Sulfato de magnésio: ataque de 4 g EV",
+    "Cesárea de emergência",
+    "Coletar exames e aguardar resultado para decidir"
+   ],
+   "certa": 0,
+   "fb": "Crise com sintomas de iminência de eclâmpsia é emergência hipertensiva: MgSO₄ primeiro.",
+   "errado": [
+    "",
+    "Operar sem estabilizar aumenta o risco de AVC e eclâmpsia.",
+    "Os exames são coletados, mas não atrasam o MgSO₄."
+   ]
+  },
+  {
+   "texto": "MgSO₄ em curso (Zuspan, 1 g/h). Após 20 minutos, PA 168/110 mmHg.",
+   "perg": "E agora?",
+   "ops": [
+    "Esperar o magnésio reduzir a pressão",
+    "Hidralazina 5 mg EV ou nifedipino 10 mg VO",
+    "Enalapril 10 mg VO"
+   ],
+   "certa": 1,
+   "fb": "O magnésio não é anti-hipertensivo. A crise precisa de droga de ação rápida.",
+   "errado": [
+    "MgSO₄ não trata hipertensão.",
+    "",
+    "IECA é proibido na gestação."
+   ]
+  },
+  {
+   "texto": "Após 2 doses de hidralazina, PA 150/98. Exames: plaquetas 88.000/mm³, TGO 146 UI/L, LDH 720 UI/L, bilirrubina indireta 1,3 mg/dL, creatinina 0,9 mg/dL.",
+   "perg": "Como você interpreta?",
+   "ops": [
+    "Pré-eclâmpsia sem complicação",
+    "Síndrome HELLP",
+    "Esteatose hepática aguda da gestação"
+   ],
+   "certa": 1,
+   "fb": "Plaquetas < 100 mil, TGO > 70 e hemólise: HELLP completa. Critério de resolução.",
+   "errado": [
+    "Os exames mostram lesão hematológica e hepática.",
+    "",
+    "Esteatose cursa com hipoglicemia, insuficiência hepática e coagulopatia mais intensa."
+   ]
+  },
+  {
+   "texto": "Toque vaginal: colo posterior, grosso, pérvio para 1 cm, <button class='vb' data-v='bishop'>Bishop</button> 3. <button class='vb' data-v='ctg'>Cardiotocografia</button> categoria I.",
+   "perg": "Qual a via de parto?",
+   "ops": [
+    "Cesárea",
+    "Preparo do colo com misoprostol e indução",
+    "Conduta expectante até 37 semanas"
+   ],
+   "certa": 0,
+   "fb": "PE com deterioração (HELLP) e colo desfavorável: a RBEHG indica cesárea. Plaquetas acima de 70 mil permitem anestesia de neuroeixo, a critério do anestesista.",
+   "errado": [
+    "",
+    "Com HELLP, um preparo de colo longo atrasa a resolução.",
+    "HELLP é critério de resolução."
+   ]
+  },
+  {
+   "texto": "Cesárea sem intercorrências. Recém-nascido com <button class='vb' data-v='apgar'>Apgar</button> 8/9.",
+   "perg": "Qual a conduta no pós-operatório imediato?",
+   "ops": [
+    "Suspender o MgSO₄ logo após o parto",
+    "Manter MgSO₄ por 24 h, PA a cada 4 h e repetir exames em 24–48 h",
+    "Alta em 24 h se PA controlada"
+   ],
+   "certa": 1,
+   "fb": "Cerca de 30% das eclâmpsias são puerperais. Internação mínima de 3 dias; IECA pode ser associado.",
+   "errado": [
+    "O risco de convulsão persiste no puerpério.",
+    "",
+    "A internação mínima é de 3 dias."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "fc1",
+   "Critério pressórico da pré-eclâmpsia",
+   "PA ≥ 140 e/ou ≥ 90 mmHg após 20 semanas, em gestante antes normotensa"
+  ],
+  [
+   "fc2",
+   "Três formas de definir proteinúria",
+   "P/C ≥ 0,3 · urina 24 h ≥ 300 mg · fita ≥ 2+"
+  ],
+  [
+   "fc3",
+   "Lesão de órgão-alvo (RBEHG 2023)",
+   "Plaquetas < 150 mil · TGO/TGP > 40 · creatinina > 1,0 · edema pulmonar · iminência de eclâmpsia · RCF/Doppler alterado"
+  ],
+  [
+   "fc4",
+   "Definição de crise hipertensiva",
+   "PA ≥ 160 e/ou ≥ 110 mmHg persistente após 15 minutos"
+  ],
+  [
+   "fc5",
+   "Sintomas de iminência de eclâmpsia",
+   "Cefaleia, escotomas, fotofobia, turvação visual, dor epigástrica/HD, náuseas, hiperreflexia"
+  ],
+  [
+   "fc6",
+   "Esquema de Zuspan",
+   "4 g EV em 15–20 min + 1 g/h EV em bomba, por 24 h"
+  ],
+  [
+   "fc7",
+   "Esquema de Pritchard",
+   "4 g EV + 10 g IM (5 g cada glúteo); manutenção 5 g IM a cada 4 h"
+  ],
+  [
+   "fc8",
+   "Os 3 R do magnésio",
+   "Reflexo patelar presente · Respiração ≥ 16 · Rim: diurese ≥ 25 mL/h"
+  ],
+  [
+   "fc9",
+   "Antídoto do MgSO₄",
+   "Gluconato de cálcio 10%, 10 mL (1 g) EV lento"
+  ],
+  [
+   "fc10",
+   "Hidralazina na crise",
+   "5 mg EV a cada 20 min, máximo 30 mg"
+  ],
+  [
+   "fc11",
+   "Critérios de HELLP",
+   "Plaquetas < 100 mil · TGO/TGP > 70 · hemólise (LDH > 600, BI ≥ 1,0, esquizócitos)"
+  ],
+  [
+   "fc12",
+   "Quando resolver PE sem gravidade",
+   "Com 37 semanas"
+  ],
+  [
+   "fc13",
+   "Profilaxia com AAS",
+   "100 mg à noite, início entre 12 e 16 semanas, até 36 semanas"
+  ],
+  [
+   "fc14",
+   "Anti-hipertensivo proibido na gestação e liberado no puerpério",
+   "IECA (enalapril, captopril)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "PA diagnóstica",
+    "≥ 140/90 após 20 sem"
+   ],
+   [
+    "Relação P/C urinária",
+    "≥ 0,3"
+   ],
+   [
+    "Urina de 24 h",
+    "≥ 300 mg"
+   ],
+   [
+    "Fita reagente",
+    "≥ 2+"
+   ],
+   [
+    "Plaquetas (órgão-alvo)",
+    "< 150 mil"
+   ],
+   [
+    "TGO/TGP (órgão-alvo)",
+    "> 40"
+   ],
+   [
+    "Creatinina (órgão-alvo)",
+    "> 1,0"
+   ],
+   [
+    "Crise hipertensiva",
+    "≥ 160/110 por 15 min"
+   ],
+   [
+    "Oligúria",
+    "< 500 mL/24 h"
+   ],
+   [
+    "HELLP: plaquetas",
+    "< 100 mil"
+   ],
+   [
+    "HELLP: TGO/TGP",
+    "> 70"
+   ],
+   [
+    "HELLP: LDH",
+    "> 600"
+   ],
+   [
+    "MgSO₄: diurese mínima",
+    "≥ 25 mL/h"
+   ],
+   [
+    "MgSO₄: FR mínima",
+    "≥ 16 irpm"
+   ],
+   [
+    "sFlt-1/PlGF afasta",
+    "< 38"
+   ],
+   [
+    "sFlt-1/PlGF sugere",
+    "> 85 (< 34 sem) · > 110 (≥ 34 sem)"
+   ],
+   [
+    "Cesárea com anestesia geral",
+    "plaquetas < 70 mil"
+   ],
+   [
+    "Resolução sem gravidade",
+    "37 semanas"
+   ],
+   [
+    "Corticoide",
+    "23 a < 34 sem"
+   ],
+   [
+    "MgSO₄ neuroproteção",
+    "parto < 32 sem"
+   ]
+  ],
+  "doses": [
+   [
+    "Zuspan",
+    "4 g EV + 1 g/h"
+   ],
+   [
+    "Pritchard",
+    "4 g EV + 10 g IM; 5 g IM 4/4 h"
+   ],
+   [
+    "Recorrência da convulsão",
+    "2 g EV + 2 g/h"
+   ],
+   [
+    "MgSO₄ com Cr ≥ 1,0",
+    "0,5 g/h"
+   ],
+   [
+    "Gluconato de cálcio",
+    "10%, 10 mL EV lento"
+   ],
+   [
+    "Hidralazina",
+    "5 mg EV 20/20 min, máx. 30 mg"
+   ],
+   [
+    "Nifedipino",
+    "10 mg VO 20/20 min, máx. 30 mg"
+   ],
+   [
+    "Meta na crise",
+    "140–150 / 90–100"
+   ],
+   [
+    "Metildopa",
+    "750–2.000 mg/dia"
+   ],
+   [
+    "Betametasona",
+    "12 mg IM 24/24 h, 2 doses"
+   ],
+   [
+    "AAS",
+    "100 mg à noite, 12–16 → 36 sem"
+   ],
+   [
+    "Carbonato de cálcio",
+    "1–2 g/dia"
+   ]
+  ]
+ },
+ "fixe": {
+  "classificacao": [
+   [
+    "Hipertensão diagnosticada pela primeira vez com 16 semanas é hipertensão gestacional.",
+    false,
+    "Antes de 20 semanas é hipertensão crônica, mesmo que não tivesse sido diagnosticada antes."
+   ],
+   [
+    "A síndrome HELLP é uma forma grave de pré-eclâmpsia.",
+    true,
+    "Eclâmpsia e HELLP são manifestações graves da mesma doença."
+   ]
+  ],
+  "fisiopatologia": [
+   [
+    "Na pré-eclâmpsia, as artérias espiraladas ficam mais largas que o normal.",
+    false,
+    "Ficam estreitas e musculares, porque a invasão trofoblástica falha."
+   ],
+   [
+    "Mesmo com edema, a gestante com PE costuma ter volume intravascular reduzido.",
+    true,
+    "O líquido extravasa para o interstício; por isso diurético não trata PE."
+   ]
+  ],
+  "risco": [
+   [
+    "Nuliparidade isolada já indica AAS.",
+    false,
+    "É fator moderado; precisa de dois moderados ou um alto."
+   ],
+   [
+    "O AAS para prevenção deve ser mantido até 36 semanas.",
+    true,
+    "Início entre 12 e 20 semanas, de preferência antes de 16, até 36 semanas."
+   ]
+  ],
+  "diagnostico": [
+   [
+    "Gestante de 30 semanas com PA 150/95, sem proteinúria e com plaquetas de 120 mil tem pré-eclâmpsia.",
+    true,
+    "Plaquetopenia é disfunção de órgão-alvo; a proteinúria não é obrigatória."
+   ],
+   [
+    "A fita urinária é o método preferido para avaliar proteinúria.",
+    false,
+    "O preferido é a relação P/C; a fita tem muitos falso-negativos e exige ≥ 2+."
+   ]
+  ],
+  "gravidade": [
+   [
+    "Proteinúria de 6 g/24 h é, por si só, sinal de gravidade.",
+    false,
+    "O volume de proteinúria não define gravidade nem indica parto."
+   ],
+   [
+    "Dor epigástrica em gestante com PE pode indicar iminência de eclâmpsia ou HELLP.",
+    true,
+    "Reflete distensão da cápsula hepática; não tratar como gastrite."
+   ]
+  ],
+  "conduta": [
+   [
+    "Na PE sem sinais de gravidade, a resolução é indicada com 37 semanas.",
+    true,
+    "Conduta expectante até 37 semanas, com vigilância."
+   ],
+   [
+    "HELLP com 28 semanas permite conduta expectante prolongada.",
+    false,
+    "HELLP é critério de resolução após estabilização materna."
+   ]
+  ],
+  "magnesio": [
+   [
+    "O sulfato de magnésio também controla a crise hipertensiva.",
+    false,
+    "Não é anti-hipertensivo; a crise exige hidralazina ou nifedipino."
+   ],
+   [
+    "O primeiro sinal de intoxicação pelo magnésio costuma ser a perda do reflexo patelar.",
+    true,
+    "Ocorre com 8–10 mEq/L, antes da parada respiratória."
+   ]
+  ],
+  "antihipertensivos": [
+   [
+    "Na crise, a meta é normalizar a PA abaixo de 120/80.",
+    false,
+    "A meta é 140–150 / 90–100, com redução gradual."
+   ],
+   [
+    "A hidralazina na crise é feita em 5 mg EV a cada 20 minutos, até 30 mg.",
+    true,
+    "Esquema da RBEHG 2023."
+   ]
+  ],
+  "hellp": [
+   [
+    "A HELLP só ocorre com PA ≥ 160/110.",
+    false,
+    "Pode surgir com PA pouco elevada e até sem proteinúria."
+   ],
+   [
+    "Uma parcela importante das eclâmpsias ocorre no puerpério.",
+    true,
+    "Cerca de 30%; por isso o MgSO₄ continua por 24 h após o parto."
+   ]
+  ],
+  "parto": [
+   [
+    "PE com sinais de gravidade é indicação absoluta de cesárea.",
+    false,
+    "A via segue a indicação obstétrica; parto vaginal é preferível."
+   ],
+   [
+    "Enalapril pode ser usado no puerpério de mulher que amamenta.",
+    true,
+    "IECA são liberados no puerpério; evitar BRA e clonidina na amamentação."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "diagnostico",
+  "Classificação": "classificacao",
+  "Gravidade": "gravidade",
+  "Sulfato de magnésio": "magnesio",
+  "Anti-hipertensivos": "antihipertensivos",
+  "Prevenção": "risco",
+  "Conduta por IG": "conduta",
+  "Eclâmpsia": "hellp",
+  "Via de parto": "parto",
+  "Puerpério": "parto"
+ },
+ "mudancas": [
+  "\"Leve\" e \"grave\" deram lugar a \"com ou sem sinais de gravidade\".",
+  "A proteinúria deixou de ser obrigatória: lesão de órgão-alvo ou disfunção placentária fecham o diagnóstico.",
+  "Edema e ganho de peso saíram dos critérios diagnósticos.",
+  "A relação proteína/creatinina ≥ 0,3 passou a ser preferida à urina de 24 h; a fita só vale com ≥ 2+.",
+  "AAS 100 mg à noite, de 12–20 semanas (ideal antes de 16) até 36, e cálcio para gestantes brasileiras.",
+  "A relação sFlt-1/PlGF entrou para afastar pré-eclâmpsia em casos suspeitos.",
+  "Entre 34 e 37 semanas, a conduta expectante passou a ser aceita na PE com gravidade estável."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PRÉ-ECLÂMPSIA                │\n└───────────────────────────────┘\nPA ≥ 140/90 após 20 sem\n   │\n   ├─ + proteinúria   (P/C ≥ 0,3)\n   └─ ou órgão-alvo   (plaq < 150 mil · TGO > 40 · Cr > 1,0)\n   ▼\nSinal de gravidade?   (PA ≥ 160/110 · sintomas · HELLP)\n   │\n   ├─ SIM → MgSO₄ 4 g + 1 g/h      (evita convulsão)\n   │        + hidralazina 5 mg EV  (baixa a PA)\n   │        → resolver             (após estabilizar)\n   │\n   └─ NÃO → expectante → parto 37 sem\n\n3 R do MgSO₄   (reflexo · FR ≥ 16 · diurese ≥ 25)\nAntídoto       (gluconato de Ca 10% 10 mL)\nHELLP          (plaq < 100 mil · TGO > 70 · LDH > 600)\nPrevenção      (AAS 100 mg 12–16 → 36 sem + cálcio)"
+}

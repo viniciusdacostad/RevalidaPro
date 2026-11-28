@@ -1,0 +1,455 @@
+[
+ {
+  "id": "pe-grave",
+  "tema": "pe",
+  "sec": "magnesio",
+  "titulo": "Pré-eclâmpsia com sinais de gravidade",
+  "cenario": "Hospitalar",
+  "quando": "PA ≥ 160/110, sintomas ou exames de gravidade, eclâmpsia, HELLP",
+  "blocos": [
+   {
+    "titulo": "Prevenção e tratamento da convulsão",
+    "escolha": true,
+    "itens": [
+     "<button class=\"vb\" data-v=\"mgso4\">Sulfato de magnésio</button> — Zuspan: 4 g EV em 15–20 min + 1 g/h EV em bomba",
+     "<button class=\"vb\" data-v=\"mgso4\">Sulfato de magnésio</button> — Pritchard: 4 g EV + 10 g IM (5 g em cada glúteo); depois 5 g IM a cada 4 h"
+    ]
+   },
+   {
+    "titulo": "Crise hipertensiva (PA ≥ 160/110)",
+    "escolha": true,
+    "itens": [
+     "<button class=\"vb\" data-v=\"hidralazina\">Hidralazina</button> 5 mg EV a cada 20 min (máx. 30 mg)",
+     "<button class=\"vb\" data-v=\"nifedipino\">Nifedipino</button> 10 mg VO a cada 20 min (máx. 30 mg) — nunca sublingual"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Sulfato: manter por 24 h após o parto ou a última crise",
+   "Monitorar reflexo patelar, FR ≥ 16 e diurese ≥ 25 mL/h",
+   "Creatinina ≥ 1,0: metade da manutenção",
+   "Gluconato de cálcio 10% (10 mL EV lento) à beira do leito"
+  ]
+ },
+ {
+  "id": "has-sem-loa",
+  "tema": "has",
+  "sec": "has-crise",
+  "titulo": "Elevação da PA sem lesão aguda de órgão-alvo",
+  "cenario": "Pronto-socorro / ambulatorial",
+  "quando": "PA ≥ 180/110 sem LOA aguda (antiga urgência hipertensiva)",
+  "blocos": [
+   {
+    "titulo": "Medidas iniciais",
+    "escolha": false,
+    "itens": [
+     "Repouso em ambiente calmo; tratar dor e ansiedade",
+     "Retomar ou ajustar a medicação de uso contínuo"
+    ]
+   },
+   {
+    "titulo": "Se a PA persistir elevada",
+    "escolha": true,
+    "itens": [
+     "Captopril 25 mg VO",
+     "<button class=\"vb\" data-v=\"clonidina\">Clonidina</button> 0,1–0,2 mg VO, podendo repetir"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Não reduzir rápido; meta inicial < 160/100",
+   "Reavaliar no ambulatório em 1–7 dias",
+   "Nifedipino de ação rápida é proscrito"
+  ]
+ },
+ {
+  "id": "has-emerg",
+  "tema": "has",
+  "sec": "has-crise",
+  "titulo": "Emergência hipertensiva",
+  "cenario": "Hospitalar (UTI)",
+  "quando": "PA ≥ 180/110 com lesão aguda de órgão-alvo",
+  "blocos": [
+   {
+    "titulo": "Regra geral",
+    "escolha": false,
+    "itens": [
+     "<button class=\"vb\" data-v=\"nitroprussiato\">Nitroprussiato de sódio</button> 0,25–10 µg/kg/min EV em bomba, protegido da luz",
+     "Meta: ↓ até 25% na 1ª hora; 160/100–110 em 2–6 h; normal em 24–48 h"
+    ]
+   },
+   {
+    "titulo": "Exceções",
+    "escolha": false,
+    "itens": [
+     "Dissecção de aorta: betabloqueador EV primeiro (FC < 60), depois nitroprussiato; PAS < 120 na 1ª hora",
+     "Edema agudo de pulmão: nitroglicerina EV + furosemida EV; PAS < 140 na 1ª hora",
+     "AVC isquêmico com trombólise: < 185/110 antes e < 180/105 nas 24 h"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Monitorização contínua da PA",
+   "Nitroprussiato: risco de cianeto em uso prolongado, dose alta ou insuficiência renal"
+  ]
+ },
+ {
+  "id": "has-inicio",
+  "tema": "has",
+  "sec": "has-farmaco",
+  "titulo": "Início do tratamento da hipertensão (estágio 1+)",
+  "cenario": "Ambulatorial",
+  "quando": "Hipertensão confirmada; maioria dos pacientes",
+  "blocos": [
+   {
+    "titulo": "Combinação dupla inicial",
+    "escolha": true,
+    "itens": [
+     "<button class=\"vb\" data-v=\"bra\">Losartana</button> 50 mg + <button class=\"vb\" data-v=\"anlodipino\">anlodipino</button> 5 mg, 1×/dia",
+     "<button class=\"vb\" data-v=\"ieca\">Enalapril</button> 10 mg 12/12 h + <button class=\"vb\" data-v=\"tiazidico\">clortalidona</button> 12,5 mg 1×/dia"
+    ]
+   },
+   {
+    "titulo": "Junto",
+    "escolha": false,
+    "itens": [
+     "Mudanças de estilo de vida: sódio < 2 g/dia, DASH, ≥ 150 min/semana de atividade"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Meta < 130/80",
+   "Potássio e creatinina em 1–2 semanas com IECA/BRA",
+   "Nunca IECA + BRA; ambos contraindicados na gestação"
+  ]
+ },
+ {
+  "id": "dm-cad",
+  "tema": "dm",
+  "sec": "dm-cad",
+  "titulo": "Cetoacidose diabética",
+  "cenario": "Hospitalar",
+  "quando": "Glicemia > 200, cetonemia ≥ 3 mmol/L, pH < 7,3",
+  "blocos": [
+   {
+    "titulo": "1º Volume",
+    "escolha": false,
+    "itens": [
+     "SF 0,9% ou Ringer lactato 15–20 mL/kg na 1ª hora; depois conforme sódio corrigido e diurese"
+    ]
+   },
+   {
+    "titulo": "2º Potássio",
+    "escolha": false,
+    "itens": [
+     "K < 3,3: repor e adiar a insulina",
+     "K 3,3–5,2: KCl 10–30 mEq/h junto com a insulina",
+     "K > 5,2: não repor; dosar a cada 2 h"
+    ]
+   },
+   {
+    "titulo": "3º Insulina",
+    "escolha": false,
+    "itens": [
+     "Insulina regular EV 0,1 U/kg/h (queda de 50–70 mg/dL/h)",
+     "Glicemia 200–250: SG 5% e insulina 0,02–0,05 U/kg/h até resolver a acidose"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Bicarbonato só se pH < 6,9",
+   "Resolução: pH ≥ 7,3, HCO₃ ≥ 18, cetonemia < 0,6",
+   "Transição: insulina basal SC e desligar a bomba 1–2 h depois"
+  ]
+ },
+ {
+  "id": "dm-ehh",
+  "tema": "dm",
+  "sec": "dm-ehh",
+  "titulo": "Estado hiperglicêmico hiperosmolar",
+  "cenario": "Hospitalar",
+  "quando": "Glicemia > 600, osmolalidade efetiva > 320, sem acidose",
+  "blocos": [
+   {
+    "titulo": "Conduta",
+    "escolha": false,
+    "itens": [
+     "SF 0,9% 15–20 mL/kg na 1ª hora (cautela em idosos, cardiopatas e renais)",
+     "Potássio: mesmas regras da CAD",
+     "Insulina regular EV 0,05 U/kg/h após a hidratação inicial",
+     "Glicemia 250–300: acrescentar SG 5%"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Osmolalidade deve cair 3–8 mOsm/kg/h",
+   "Tratar o desencadeante (infecção, AVC)"
+  ]
+ },
+ {
+  "id": "dm-hipo",
+  "tema": "dm",
+  "sec": "dm-hipo",
+  "titulo": "Hipoglicemia",
+  "cenario": "Qualquer local",
+  "quando": "Glicemia < 70 mg/dL",
+  "blocos": [
+   {
+    "titulo": "Conforme o nível",
+    "escolha": false,
+    "itens": [
+     "Nível 1 (54–69), consciente: 15 g de carboidrato rápido; reavaliar em 15 min",
+     "Nível 2 (< 54), consciente: 30 g de carboidrato rápido",
+     "Nível 3 (rebaixado): <button class=\"vb\" data-v=\"glucagon\">glucagon</button> 1 mg IM/SC (ou 3 mg nasal) ou glicose 50% 20–50 mL EV"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Alimentar após recuperar",
+   "Hipoglicemia por sulfonilureia: observar com glicose EV (pode voltar)"
+  ]
+ },
+ {
+  "id": "dm-nph",
+  "tema": "dm",
+  "sec": "dm-insulina",
+  "titulo": "Início de insulina no DM2",
+  "cenario": "Ambulatorial",
+  "quando": "Fora da meta com orais, ou HbA1c > 9% / jejum ≥ 300 / sintomas",
+  "blocos": [
+   {
+    "titulo": "Insulina basal",
+    "escolha": false,
+    "itens": [
+     "<button class=\"vb\" data-v=\"nph\">Insulina NPH</button> 10 U (ou 0,1–0,2 U/kg) SC às 22 h, mantendo a <button class=\"vb\" data-v=\"metformina\">metformina</button>",
+     "Aumentar 2 U a cada 3 dias até jejum 80–130 mg/dL",
+     "Jejum < 70 ou hipoglicemia noturna: reduzir 2–4 U"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Ensinar aplicação, rodízio e reconhecimento de hipoglicemia",
+   "Considerar reduzir a sulfonilureia ao avançar a insulina"
+  ]
+ },
+ {
+  "id": "tb-basico",
+  "tema": "tb",
+  "sec": "tb-tbtrat",
+  "titulo": "Tuberculose sensível (esquema básico)",
+  "cenario": "Ambulatorial (TDO)",
+  "quando": "Adulto/adolescente ≥ 10 anos, TB pulmonar sensível",
+  "blocos": [
+   {
+    "titulo": "Fase intensiva (2 meses)",
+    "escolha": false,
+    "itens": [
+     "<button class=\"vb\" data-v=\"rhze\">RHZE</button> 150/75/400/275 mg: 20–35 kg 2 comp · 36–50 kg 3 · 51–70 kg 4 · > 70 kg 5"
+    ]
+   },
+   {
+    "titulo": "Manutenção (4 meses)",
+    "escolha": false,
+    "itens": [
+     "RH 300/150: 20–35 kg 1 comp · 36–50 kg 1 + 1 de 150/75 · 51–70 kg 2 · > 70 kg 2 + 1 de 150/75"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Meníngea e osteoarticular: manutenção de 10 meses",
+   "Notificar, testar HIV, baciloscopia mensal",
+   "Piridoxina em PVHIV, diabéticos, gestantes, desnutridos",
+   "Hepatotoxicidade: suspender se ≥ 5× LSN, ou ≥ 3× com sintomas"
+  ]
+ },
+ {
+  "id": "tb-iltb",
+  "tema": "tb",
+  "sec": "tb-iltb",
+  "titulo": "Infecção latente da tuberculose",
+  "cenario": "Ambulatorial",
+  "quando": "Contato com PT ≥ 5 mm ou IGRA positivo, TB ativa afastada",
+  "blocos": [
+   {
+    "titulo": "Esquemas",
+    "escolha": true,
+    "itens": [
+     "<button class=\"vb\" data-v=\"hp3\">3HP</button>: rifapentina + isoniazida 1×/semana, 12 doses (≥ 14 anos; não em gestantes)",
+     "4R: rifampicina 10 mg/kg/dia (máx. 600 mg), 4 meses (> 50 anos, hepatopatas, RN)",
+     "6H ou 9H: isoniazida diária"
+    ]
+   }
+  ],
+  "cuidados": [
+   "RX de tórax antes, sempre",
+   "Contato de TB multirresistente: não tratar; acompanhar 2 anos"
+  ]
+ },
+ {
+  "id": "hiv-tarv",
+  "tema": "hiv",
+  "sec": "hiv-tarv",
+  "titulo": "TARV inicial",
+  "cenario": "Ambulatorial",
+  "quando": "Toda pessoa vivendo com HIV, até 7 dias do diagnóstico",
+  "blocos": [
+   {
+    "titulo": "Esquema preferencial",
+    "escolha": false,
+    "itens": [
+     "<button class=\"vb\" data-v=\"tarv\">TDF/3TC</button> 300/300 mg 1 comp 1×/dia + dolutegravir 50 mg 1×/dia"
+    ]
+   },
+   {
+    "titulo": "Ajustes",
+    "escolha": false,
+    "itens": [
+     "Com rifampicina: dolutegravir 50 mg 12/12 h",
+     "Metformina: máximo 1 g/dia com dolutegravir",
+     "Separar o dolutegravir de cálcio, ferro e antiácidos"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Carga viral em 8 semanas",
+   "TFG < 60: evitar iniciar com tenofovir"
+  ]
+ },
+ {
+  "id": "hiv-pep",
+  "tema": "hiv",
+  "sec": "hiv-prev",
+  "titulo": "Profilaxia pós-exposição ao HIV (PEP)",
+  "cenario": "Pronto-socorro",
+  "quando": "Exposição de risco há no máximo 72 h, teste do exposto não reagente",
+  "blocos": [
+   {
+    "titulo": "Esquema",
+    "escolha": false,
+    "itens": [
+     "TDF/3TC 300/300 mg + dolutegravir 50 mg, 1×/dia, por 28 dias"
+    ]
+   },
+   {
+    "titulo": "Na mesma consulta",
+    "escolha": false,
+    "itens": [
+     "Avaliar hepatite B (vacina ± imunoglobulina) e hepatite C",
+     "Exposição sexual/violência: profilaxia de IST e anticoncepção de emergência (até 5 dias)"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Teste de HIV em 30 dias",
+   "Não atrasar a PEP esperando o teste da fonte"
+  ]
+ },
+ {
+  "id": "hiv-pcp",
+  "tema": "hiv",
+  "sec": "hiv-io",
+  "titulo": "Profilaxia de pneumocistose e toxoplasmose",
+  "cenario": "Ambulatorial",
+  "quando": "CD4 < 200 (ou < 14%), candidíase oral, febre > 2 sem ou doença definidora",
+  "blocos": [
+   {
+    "titulo": "Conforme o CD4",
+    "escolha": false,
+    "itens": [
+     "CD4 < 200: <button class=\"vb\" data-v=\"smxtmp\">SMX-TMP</button> 800/160 mg 3×/semana",
+     "CD4 < 100 (IgG toxo +): SMX-TMP 800/160 mg 1×/dia"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Suspender com CD4 > 200 por mais de 3 meses em TARV",
+   "Alternativa: dapsona 100 mg/dia (dosar G6PD)"
+  ]
+ },
+ {
+  "id": "pan-inicial",
+  "tema": "pan",
+  "sec": "pan-trat",
+  "titulo": "Pancreatite aguda: primeiras 48 h",
+  "cenario": "Hospitalar",
+  "quando": "Dor típica + lipase > 3×",
+  "blocos": [
+   {
+    "titulo": "Hidratação",
+    "escolha": false,
+    "itens": [
+     "Ringer lactato até 1,5 mL/kg/h (sem hipovolemia)",
+     "Hipovolemia: bolus de 10 mL/kg",
+     "Reavaliar em 6–8 h (ureia, hematócrito, diurese)"
+    ]
+   },
+   {
+    "titulo": "Demais medidas",
+    "escolha": false,
+    "itens": [
+     "Analgesia (opioide se necessário)",
+     "Dieta oral em 24–48 h conforme tolerância (sólida pobre em gordura)",
+     "USG de abdome na admissão"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Sem antibiótico profilático",
+   "TC só se dúvida ou sem melhora em 48–72 h",
+   "Biliar leve: colecistectomia na mesma internação; CPRE só com colangite/obstrução"
+  ]
+ },
+ {
+  "id": "hep-tto",
+  "tema": "hep",
+  "sec": "hep-c",
+  "titulo": "Tratamento das hepatites B e C",
+  "cenario": "Ambulatorial",
+  "quando": "Hepatite B com critério de tratamento; hepatite C com HCV-RNA detectável",
+  "blocos": [
+   {
+    "titulo": "Hepatite B",
+    "escolha": false,
+    "itens": [
+     "Tenofovir (TDF) 300 mg/dia (seguro na gestação)"
+    ]
+   },
+   {
+    "titulo": "Hepatite C (12 semanas)",
+    "escolha": true,
+    "itens": [
+     "APRI < 1, sem cirrose: sofosbuvir 400 mg + daclatasvir 60 mg (pode ser na APS)",
+     "APRI ≥ 1 ou cirrose compensada: sofosbuvir/velpatasvir 400/100 mg"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Cirrose descompensada: sofosbuvir/velpatasvir por 24 semanas",
+   "Cura: HCV-RNA indetectável 12 semanas após o fim",
+   "Amiodarona: encaminhar (bradicardia com sofosbuvir)"
+  ]
+ },
+ {
+  "id": "div-nc",
+  "tema": "div",
+  "sec": "div-nc",
+  "titulo": "Diverticulite não complicada",
+  "cenario": "Ambulatorial",
+  "quando": "WSES 0/1A, imunocompetente, sem sinais sistêmicos",
+  "blocos": [
+   {
+    "titulo": "Conduta",
+    "escolha": false,
+    "itens": [
+     "Sem antibiótico",
+     "Analgesia e dieta conforme tolerância",
+     "Reavaliar em até 7 dias (antes se piorar)"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Imunossuprimido, sinais sistêmicos ou comorbidade: antibiótico (preferir VO)",
+   "Abscesso > 4–5 cm: drenagem percutânea + antibiótico"
+  ]
+ }
+]

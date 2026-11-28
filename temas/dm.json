@@ -1,0 +1,691 @@
+{
+ "id": "dm",
+ "diretriz": "SBD e PCDT DM2 2026",
+ "revisado": "2026-11",
+ "referencias": [
+  "pcdtdm2_2026",
+  "sbdtrat2026",
+  "sbdmetas2023",
+  "sbdcad2023",
+  "sbdehh2025",
+  "ada2024crises"
+ ],
+ "questoes": [
+  {
+   "id": "dm1",
+   "tema": "dm",
+   "sub": "Diagnóstico",
+   "enun": "Homem, 45 anos, assintomático, IMC 29 kg/m², pai com diabetes. Em exames de rotina colhidos na mesma amostra: glicemia de jejum de 132 mg/dL e hemoglobina glicada de 6,7%. Função renal e hemograma normais. Segundo o PCDT do DM2 (2026), qual a interpretação correta?",
+   "ops": [
+    "É necessário repetir a glicemia de jejum em outro dia antes de qualquer diagnóstico",
+    "Deve-se realizar TOTG de 2 horas para confirmar",
+    "O diagnóstico de diabetes está confirmado",
+    "Trata-se de pré-diabetes, pois o paciente é assintomático"
+   ],
+   "certa": 2,
+   "exp": "Em assintomáticos, o diagnóstico exige dois resultados alterados, que podem ser dois exames diferentes na mesma amostra. Glicemia de jejum ≥ 126 e HbA1c ≥ 6,5% na mesma coleta confirmam o diabetes, sem necessidade de repetir.",
+   "erradas": [
+    "A repetição só é necessária quando apenas um exame está alterado.",
+    "O TOTG é útil quando há dúvida; aqui, dois critérios já foram preenchidos.",
+    "",
+    "Os dois valores estão na faixa de diabetes, não de pré-diabetes."
+   ]
+  },
+  {
+   "id": "dm2",
+   "tema": "dm",
+   "sub": "Diagnóstico",
+   "enun": "Mulher, 38 anos, com sobrepeso e síndrome dos ovários policísticos. Glicemia de jejum de 98 mg/dL. Realizou teste oral de tolerância à glicose com 75 g, com glicemia de 1 hora de 186 mg/dL. A classificação correta, segundo os critérios atuais da SBD e do PCDT, é:",
+   "ops": [
+    "Pré-diabetes",
+    "Normal, pois a glicemia de jejum é menor que 100 mg/dL",
+    "Diabetes mellitus",
+    "Inconclusivo, pois só a glicemia de 2 horas tem valor diagnóstico"
+   ],
+   "certa": 0,
+   "exp": "Desde 2024, a glicemia 1 hora após 75 g de glicose entrou nos critérios: < 155 normal, 155–208 pré-diabetes, ≥ 209 diabetes. Com 186 mg/dL, a paciente tem pré-diabetes, mesmo com jejum normal.",
+   "erradas": [
+    "",
+    "Basta um exame na faixa de pré-diabetes para classificar; o jejum normal não anula o TOTG alterado.",
+    "Diabetes pelo TOTG de 1 hora exige ≥ 209 mg/dL.",
+    "O TOTG de 1 hora passou a ter valor diagnóstico e é até preferido quando o TOTG é necessário."
+   ]
+  },
+  {
+   "id": "dm3",
+   "tema": "dm",
+   "sub": "Rastreamento",
+   "enun": "Mulher, 29 anos, procura a UBS para consulta de rotina. IMC 31 kg/m², sedentária, mãe com diabetes tipo 2. Nega sintomas. PA 124/80 mmHg. Nunca fez exames de glicemia. Qual a conduta mais adequada quanto ao rastreamento de diabetes?",
+   "ops": [
+    "Não rastrear, pois o rastreamento só está indicado a partir dos 45 anos",
+    "Rastrear apenas se surgirem poliúria ou polidipsia",
+    "Aguardar os 35 anos, idade de início do rastreamento universal",
+    "Rastrear agora, com glicemia de jejum (ou HbA1c), por ter obesidade e fatores de risco"
+   ],
+   "certa": 3,
+   "exp": "O rastreamento é universal a partir dos 35 anos e, em qualquer idade, indicado para quem tem sobrepeso ou obesidade com pelo menos um fator de risco (aqui: parente de 1º grau com DM e sedentarismo). Se normal, repete-se a cada 3 anos.",
+   "erradas": [
+    "45 anos era o corte antigo; hoje é 35, e antes disso com obesidade e fator de risco.",
+    "Rastreamento é justamente para assintomáticos.",
+    "Com obesidade e fatores de risco, não se espera a idade do rastreamento universal.",
+    ""
+   ]
+  },
+  {
+   "id": "dm4",
+   "tema": "dm",
+   "sub": "Tratamento",
+   "enun": "Homem, 50 anos, recebe diagnóstico de diabetes tipo 2. Assintomático. IMC 28 kg/m², sem doença cardiovascular, renal ou insuficiência cardíaca. HbA1c 8,2%, glicemia de jejum 176 mg/dL, TFG 88 mL/min/1,73 m². Qual a conduta inicial mais adequada?",
+   "ops": [
+    "Metformina em monoterapia e reavaliação em 3 meses",
+    "Mudanças de estilo de vida associadas a terapia dupla, com metformina e um segundo antidiabético",
+    "Iniciar insulina NPH ao deitar",
+    "Somente mudanças de estilo de vida por 3 meses antes de qualquer medicamento"
+   ],
+   "certa": 1,
+   "exp": "Com HbA1c > 7,5% no diagnóstico, a diretriz recomenda iniciar já com terapia dupla, independentemente de peso e risco cardiorrenal, junto com as mudanças de estilo de vida. Não há sintomas nem HbA1c > 9% que justifiquem insulina.",
+   "erradas": [
+    "A monoterapia é suficiente quando a HbA1c está abaixo de 7,5%.",
+    "",
+    "Insulina no início fica para sintomas de insulinopenia, HbA1c > 9% ou jejum ≥ 300.",
+    "Adiar o remédio prolonga a hiperglicemia; MEV isolada não é a recomendação no DM2 com HbA1c de 8,2%."
+   ]
+  },
+  {
+   "id": "dm5",
+   "tema": "dm",
+   "sub": "Tratamento",
+   "enun": "Homem, 63 anos, diabético tipo 2 há 8 anos, teve infarto há 2 anos e tem insuficiência cardíaca com fração de ejeção de 35%. Usa metformina 2 g/dia. HbA1c 7,3%. TFG 62 mL/min/1,73 m². Qual a melhor conduta em relação ao tratamento do diabetes?",
+   "ops": [
+    "Manter o esquema, pois a HbA1c está próxima da meta",
+    "Acrescentar glibenclamida",
+    "Acrescentar inibidor de SGLT2, como dapagliflozina",
+    "Acrescentar pioglitazona"
+   ],
+   "certa": 2,
+   "exp": "Doença cardiovascular e insuficiência cardíaca são indicações de iSGLT2 independentemente da HbA1c, pela redução de internações por IC e de eventos cardiovasculares e renais. No SUS, a dapagliflozina está disponível para esse perfil (≥ 40 anos com DCV).",
+   "erradas": [
+    "A indicação do iSGLT2 aqui é cardiorrenal, não glicêmica; manter perde o benefício.",
+    "A sulfonilureia não traz benefício cardiovascular e aumenta o risco de hipoglicemia.",
+    "",
+    "A pioglitazona causa retenção hídrica e é contraindicada na insuficiência cardíaca."
+   ]
+  },
+  {
+   "id": "dm6",
+   "tema": "dm",
+   "sub": "Insulina",
+   "enun": "Mulher, 58 anos, DM2 há 12 anos, em uso de metformina 850 mg três vezes ao dia e gliclazida MR 120 mg/dia, com boa adesão. HbA1c 9,6%, glicemia de jejum média de 214 mg/dL. Peso 80 kg. Sem sintomas de descompensação. Segundo o PCDT do DM2, qual a conduta mais adequada?",
+   "ops": [
+    "Iniciar insulina NPH 10 U ao deitar, mantendo os comprimidos, e aumentar 2 U a cada 3 dias até a glicemia de jejum ficar entre 80 e 130 mg/dL",
+    "Suspender os comprimidos e iniciar NPH 0,5 U/kg/dia dividida em duas doses",
+    "Iniciar insulina regular antes das três refeições",
+    "Dobrar a dose de gliclazida"
+   ],
+   "certa": 0,
+   "exp": "O início da insulinização no DM2 é feito com insulina basal à noite (NPH às 22 h, 10 U ou 0,1–0,2 U/kg), mantendo os orais, com titulação de 2 U a cada 3 dias até glicemia de jejum de 80–130 mg/dL. Com o avanço da insulina, a sulfonilureia pode ser reduzida para evitar hipoglicemia.",
+   "erradas": [
+    "",
+    "Suspender os orais e começar com dose plena aumenta hipoglicemia e piora o controle; a metformina deve ser mantida.",
+    "Insulina rápida entra depois, quando o jejum está no alvo e a HbA1c continua alta.",
+    "A gliclazida MR já está na dose máxima (120 mg/dia)."
+   ]
+  },
+  {
+   "id": "dm7",
+   "tema": "dm",
+   "sub": "Insulina",
+   "enun": "Homem, 47 anos, procura a UBS com sede intensa, urina muito e perda de 7 kg em 2 meses. Glicemia capilar de 384 mg/dL e HbA1c de 11,8%. Consciente, hidratado, sem vômitos. Cetonúria negativa, gasometria venosa com pH 7,38. IMC 27 kg/m². Qual a conduta mais adequada?",
+   "ops": [
+    "Metformina em monoterapia e retorno em 3 meses",
+    "Terapia dupla com metformina e sulfonilureia",
+    "Encaminhar ao pronto-socorro para tratamento de cetoacidose",
+    "Iniciar insulina, associada a mudanças de estilo de vida, e reavaliar orais após estabilização"
+   ],
+   "certa": 3,
+   "exp": "Sintomas de insulinopenia (poliúria, polidipsia, perda de peso) com HbA1c > 9% e glicemia ≥ 300 indicam insulina já no início, independentemente do IMC. Após melhora da glicotoxicidade, pode-se voltar a esquemas orais duplos ou triplos.",
+   "erradas": [
+    "A metformina isolada não controla esse grau de hiperglicemia sintomática.",
+    "Com sintomas catabólicos, a diretriz prioriza a insulina; comprimidos podem vir depois.",
+    "Não há critérios de cetoacidose: pH normal e cetonúria negativa.",
+    ""
+   ]
+  },
+  {
+   "id": "dm8",
+   "tema": "dm",
+   "sub": "Hipoglicemia",
+   "enun": "Homem, 74 anos, DM2, em uso de glibenclamida 10 mg/dia e metformina. Chega à UBS com sudorese, tremor e fome. Está consciente, conversando e capaz de engolir. Glicemia capilar de 62 mg/dL. Qual a conduta imediata mais adequada?",
+   "ops": [
+    "Glicose 50% EV imediatamente e alta após normalização",
+    "Oferecer 15 g de carboidrato de absorção rápida, repetir a glicemia em 15 minutos e repetir a oferta se ainda < 70 mg/dL; depois, rever a sulfonilureia",
+    "Oferecer uma barra de chocolate e liberar",
+    "Glucagon 1 mg IM"
+   ],
+   "certa": 1,
+   "exp": "Hipoglicemia nível 1 (54–69 mg/dL) em paciente consciente: regra dos 15 (15 g de carboidrato rápido, reavaliar em 15 minutos, repetir se necessário). Como foi causada por glibenclamida em idoso, pode recorrer: observar e trocar por gliclazida MR ou outra classe.",
+   "erradas": [
+    "Glicose EV fica para quem não pode engolir; e a hipoglicemia por sulfonilureia não deve ter alta imediata.",
+    "",
+    "A gordura do chocolate atrasa a absorção da glicose.",
+    "Glucagon é para hipoglicemia grave sem possibilidade de via oral ou venosa."
+   ]
+  },
+  {
+   "id": "dm9",
+   "tema": "dm",
+   "sub": "Hipoglicemia",
+   "enun": "A mãe de um rapaz de 16 anos com diabetes tipo 1 liga para o SAMU: o filho foi encontrado em casa com rebaixamento do nível de consciência, sudoreico, sem conseguir engolir. A glicemia capilar no glicosímetro de casa é de 38 mg/dL. A equipe ainda não chegou. Qual a orientação correta por telefone?",
+   "ops": [
+    "Colocar açúcar ou suco na boca do paciente",
+    "Aplicar uma dose extra de insulina rápida",
+    "Aplicar glucagon 1 mg intramuscular ou subcutâneo, se houver em casa, e deixar o paciente de lado",
+    "Aguardar a equipe sem nenhuma intervenção"
+   ],
+   "certa": 2,
+   "exp": "Hipoglicemia nível 3 (rebaixamento, incapaz de engolir): nada pela boca. Fora do hospital, sem acesso venoso, o tratamento é glucagon 1 mg IM ou SC (ou 3 mg intranasal), com o paciente em decúbito lateral pelo risco de vômito. A equipe fará glicose 50% EV, e ele deve se alimentar assim que acordar.",
+   "erradas": [
+    "Líquido ou açúcar na boca de paciente rebaixado causa aspiração.",
+    "Insulina pioraria a hipoglicemia, possivelmente de forma fatal.",
+    "",
+    "Se houver glucagon disponível, aplicá-lo pode reverter o quadro antes da chegada da equipe."
+   ]
+  },
+  {
+   "id": "dm10",
+   "tema": "dm",
+   "sub": "Cetoacidose",
+   "enun": "Mulher, 22 anos, com DM1, chega ao pronto-socorro com vômitos, dor abdominal e respiração de Kussmaul. Glicemia 512 mg/dL, pH 7,12, bicarbonato 8 mEq/L, cetonemia 5,4 mmol/L, sódio 134 mEq/L, potássio 3,0 mEq/L, creatinina 1,3 mg/dL. Já recebeu 1 litro de SF 0,9%. Qual o próximo passo?",
+   "ops": [
+    "Repor potássio e adiar o início da insulina até K ≥ 3,3 mEq/L, mantendo a hidratação",
+    "Iniciar insulina regular EV 0,1 U/kg/h imediatamente, com reposição de potássio",
+    "Administrar bicarbonato de sódio, pela acidose grave",
+    "Iniciar soro glicosado a 5% para evitar hipoglicemia"
+   ],
+   "certa": 0,
+   "exp": "Com potássio < 3,3 mEq/L, a insulina deve ser adiada: ela desloca potássio para dentro das células e pode causar hipocalemia grave, com arritmia e parada. Repõe-se potássio (com a hidratação) e a insulina começa quando o K chegar a ≥ 3,3.",
+   "erradas": [
+    "",
+    "Iniciar insulina com K de 3,0 arrisca arritmia fatal, mesmo repondo junto.",
+    "Bicarbonato só se considera com pH < 6,9.",
+    "Soro glicosado entra quando a glicemia chega a 200–250 mg/dL."
+   ]
+  },
+  {
+   "id": "dm11",
+   "tema": "dm",
+   "sub": "Cetoacidose",
+   "enun": "Homem, 25 anos, em tratamento de cetoacidose diabética grave. Após 5 horas de insulina regular EV a 0,1 U/kg/h e hidratação, a glicemia está em 228 mg/dL, o pH em 7,21, o bicarbonato em 12 mEq/L e a cetonemia em 2,8 mmol/L. Potássio 4,2 mEq/L. Qual a conduta mais adequada?",
+   "ops": [
+    "Suspender a infusão de insulina, pois a glicemia está abaixo de 250 mg/dL",
+    "Iniciar insulina subcutânea e desligar a bomba",
+    "Manter a insulina na mesma dose e apenas SF 0,9%",
+    "Acrescentar soro glicosado a 5% e reduzir a infusão de insulina para 0,02–0,05 U/kg/h, mantendo-a até a resolução da acidose"
+   ],
+   "certa": 3,
+   "exp": "Quando a glicemia chega a 200–250 mg/dL, acrescenta-se soro glicosado e reduz-se a insulina, sem desligá-la, porque o objetivo é eliminar a cetose e a acidose (pH ≥ 7,3, HCO₃ ≥ 18, cetonemia < 0,6). A glicose melhora antes da acidose.",
+   "erradas": [
+    "Desligar a insulina com acidose persistente faz a cetoacidose voltar.",
+    "A transição para SC só ocorre após a resolução da CAD e com o paciente se alimentando, com sobreposição de 1–2 h.",
+    "Manter a dose plena sem glicose levaria à hipoglicemia.",
+    ""
+   ]
+  },
+  {
+   "id": "dm12",
+   "tema": "dm",
+   "sub": "Cetoacidose",
+   "enun": "Rapaz, 18 anos, com estreia de DM1 em cetoacidose. Gasometria venosa: pH 6,84, bicarbonato 4 mEq/L. Glicemia 620 mg/dL, potássio 4,8 mEq/L. Já iniciados hidratação e insulina EV. Em relação ao bicarbonato de sódio, segundo a diretriz da SBD, é correto:",
+   "ops": [
+    "Está indicado em toda cetoacidose com pH < 7,3",
+    "Pode ser considerado, pois o pH está abaixo de 6,9, com monitorização do potássio",
+    "É contraindicado em qualquer situação na cetoacidose",
+    "Deve substituir a insulina até o pH normalizar"
+   ],
+   "certa": 1,
+   "exp": "O bicarbonato não é rotina na CAD, porque a insulina e a hidratação corrigem a acidose. Pode ser considerado com pH < 6,9 (50 a 100 mmol em solução isotônica), sempre vigiando o potássio, que cai com a correção da acidose.",
+   "erradas": [
+    "pH < 7,3 é critério diagnóstico de CAD, não de bicarbonato.",
+    "",
+    "A diretriz admite seu uso na acidose extrema (pH < 6,9).",
+    "A insulina é o tratamento da causa; o bicarbonato nunca a substitui."
+   ]
+  },
+  {
+   "id": "dm13",
+   "tema": "dm",
+   "sub": "Estado hiperosmolar",
+   "enun": "Mulher, 79 anos, com DM2 sem acompanhamento, trazida por confusão mental progressiva há 4 dias, com febre e disúria. Muito desidratada. Glicemia 940 mg/dL, sódio 150 mEq/L, potássio 4,4 mEq/L, pH 7,34, bicarbonato 21 mEq/L, cetonemia 0,9 mmol/L. Qual o diagnóstico e a prioridade inicial?",
+   "ops": [
+    "Cetoacidose diabética; insulina em bolus e bicarbonato",
+    "Cetoacidose euglicêmica; soro glicosado desde o início",
+    "Estado hiperglicêmico hiperosmolar; reposição volêmica com SF 0,9% como prioridade, seguida de insulina EV em dose baixa",
+    "Hipoglicemia de rebote; glicose 50% EV"
+   ],
+   "certa": 2,
+   "exp": "Glicemia > 600, osmolalidade efetiva de 2 × 150 + 940/18 ≈ 352 mOsm/kg, sem acidose (pH 7,34, HCO₃ 21) e cetonemia discreta: estado hiperosmolar, provavelmente desencadeado por infecção urinária. A prioridade é o volume (SF 0,9% 15–20 mL/kg na 1ª hora); a insulina (0,05 U/kg/h) vem depois, com K ≥ 3,3.",
+   "erradas": [
+    "Não há acidose nem cetonemia significativa para cetoacidose, e bicarbonato não está indicado.",
+    "CAD euglicêmica tem glicemia abaixo de 200–250 e acidose.",
+    "",
+    "A glicemia está extremamente alta, não baixa."
+   ]
+  },
+  {
+   "id": "dm14",
+   "tema": "dm",
+   "sub": "Cetoacidose",
+   "enun": "Homem, 56 anos, DM2 em uso de metformina e dapagliflozina, no 2º dia de pós-operatório de colecistectomia, com náuseas, vômitos e taquipneia. Glicemia 186 mg/dL, pH 7,16, bicarbonato 9 mEq/L, ânion gap 24, cetonemia 4,6 mmol/L, lactato normal. Qual o diagnóstico e a conduta?",
+   "ops": [
+    "Cetoacidose euglicêmica associada ao iSGLT2: suspender a dapagliflozina e tratar como CAD, com insulina EV e soro glicosado desde o início",
+    "Acidose lática pela metformina: hemodiálise",
+    "Não é cetoacidose, pois a glicemia está abaixo de 250 mg/dL",
+    "Acidose metabólica pós-operatória: apenas hidratação"
+   ],
+   "certa": 0,
+   "exp": "Acidose com ânion gap alto e cetonemia ≥ 3 mmol/L com glicemia < 250 em usuário de iSGLT2, num contexto de jejum e estresse cirúrgico, é cetoacidose euglicêmica. Suspende-se o iSGLT2 e trata-se como CAD; como a glicemia já é baixa, o soro glicosado entra junto com a insulina.",
+   "erradas": [
+    "",
+    "O lactato normal afasta acidose lática.",
+    "A CAD euglicêmica existe justamente com glicemia normal ou pouco elevada.",
+    "A cetonemia alta mostra que é cetoacidose, que exige insulina para ser revertida."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Você confirma: glicemia 486, pH 7,08, HCO₃ 7, cetonemia 5,8. Calcula o ânion gap: 28.",
+   "perg": "Qual o diagnóstico?",
+   "ops": [
+    "Estado hiperosmolar",
+    "Cetoacidose diabética grave, provável estreia de DM1",
+    "Acidose lática por sepse"
+   ],
+   "certa": 1,
+   "fb": "Glicemia > 200, cetonemia ≥ 3 e acidose com pH < 7,0 e bicarbonato < 10: CAD grave. Jovem magra com poliúria, polidipsia e emagrecimento sugere estreia de DM1.",
+   "errado": [
+    "No EHH não há acidose importante e a glicemia costuma passar de 600.",
+    "",
+    "A cetonemia muito alta explica a acidose; não há dados de sepse grave."
+   ]
+  },
+  {
+   "texto": "Ela pesa 50 kg. Está taquicárdica e hipotensa.",
+   "perg": "Qual o primeiro passo?",
+   "ops": [
+    "Insulina regular EV 0,1 U/kg/h",
+    "SF 0,9% (ou Ringer) 15–20 mL/kg na primeira hora",
+    "Bicarbonato de sódio"
+   ],
+   "certa": 1,
+   "fb": "O primeiro passo é o volume: cerca de 750 mL a 1 L na primeira hora. A hidratação melhora a perfusão, reduz a glicemia e os contrarreguladores.",
+   "errado": [
+    "A insulina vem depois do volume e da checagem do potássio.",
+    "",
+    "pH 7,08 não indica bicarbonato (só abaixo de 6,9)."
+   ]
+  },
+  {
+   "texto": "Potássio de 3,9 mEq/L, diurese presente.",
+   "perg": "E agora?",
+   "ops": [
+    "Iniciar insulina regular EV 0,1 U/kg/h (5 U/h) e repor KCl no soro",
+    "Repor potássio e esperar para iniciar a insulina",
+    "Iniciar insulina sem potássio, pois está normal"
+   ],
+   "certa": 0,
+   "fb": "K entre 3,3 e 5,2 com diurese: iniciar insulina e repor potássio junto (KCl 10–30 mEq/h), mantendo K entre 4 e 5. O potássio vai cair com a insulina e a correção da acidose.",
+   "errado": [
+    "",
+    "Adiar a insulina é só com K < 3,3.",
+    "O potássio sérico normal esconde um estoque corporal baixo; sem reposição, ela fará hipocalemia."
+   ]
+  },
+  {
+   "texto": "Seis horas depois: glicemia 238, pH 7,22, HCO₃ 13, cetonemia 2,4. K 4,1.",
+   "perg": "O que ajustar?",
+   "ops": [
+    "Desligar a insulina, porque a glicemia passou de 250",
+    "Acrescentar SG 5% e reduzir a insulina para 0,02–0,05 U/kg/h, mantendo até resolver a acidose",
+    "Passar para insulina SC"
+   ],
+   "certa": 1,
+   "fb": "A glicose melhora antes da acidose. Com glicemia de 200–250, entra soro glicosado e a infusão é reduzida, mas mantida até pH ≥ 7,3, HCO₃ ≥ 18 e cetonemia < 0,6.",
+   "errado": [
+    "Desligar a insulina faz a cetose voltar.",
+    "",
+    "A CAD ainda não resolveu e ela não está comendo."
+   ]
+  },
+  {
+   "texto": "No dia seguinte: pH 7,36, HCO₃ 21, cetonemia 0,4. Ela está com fome e quer comer.",
+   "perg": "Como fazer a transição?",
+   "ops": [
+    "Desligar a bomba e iniciar insulina SC no dia seguinte",
+    "Aplicar a insulina basal SC e manter a infusão EV por mais 1–2 horas antes de desligar, em esquema basal-bolus",
+    "Liberar com metformina"
+   ],
+   "certa": 1,
+   "fb": "Com a CAD resolvida e o paciente se alimentando, aplica-se a insulina basal SC e só depois de 1–2 horas desliga-se a bomba, porque a insulina regular EV dura poucos minutos. Estreia de DM1: basal-bolus (0,4–0,8 U/kg/dia), educação e retorno.",
+   "errado": [
+    "Sem sobreposição, a falta de insulina por horas faz a CAD voltar.",
+    "",
+    "DM1 precisa de insulina; metformina não trata a falta absoluta de insulina."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "dm1",
+   "Critérios de diabetes (4 exames)",
+   "Jejum ≥ 126 · TOTG 1 h ≥ 209 · TOTG 2 h ≥ 200 · HbA1c ≥ 6,5% (casual ≥ 200 com sintomas)"
+  ],
+  [
+   "dm2",
+   "Faixas de pré-diabetes",
+   "Jejum 100–125 · TOTG 1 h 155–208 · TOTG 2 h 140–199 · HbA1c 5,7–6,4%"
+  ],
+  [
+   "dm3",
+   "Como confirmar em assintomático",
+   "2 resultados alterados: 2 exames na mesma amostra ou repetir o exame"
+  ],
+  [
+   "dm4",
+   "Quem rastrear",
+   "Todos ≥ 35 anos; qualquer idade com sobrepeso + 1 fator de risco · normal: a cada 3 anos"
+  ],
+  [
+   "dm5",
+   "Metas glicêmicas do adulto",
+   "HbA1c < 7% · jejum 80–130 · pós-prandial < 180 · TIR > 70%"
+  ],
+  [
+   "dm6",
+   "Quando começar com terapia dupla",
+   "HbA1c > 7,5% no diagnóstico"
+  ],
+  [
+   "dm7",
+   "Quando insulina já no início do DM2",
+   "Sintomas de insulinopenia, HbA1c > 9% ou glicemia de jejum ≥ 300"
+  ],
+  [
+   "dm8",
+   "iSGLT2 independentemente da HbA1c",
+   "Doença cardiovascular, insuficiência cardíaca ou doença renal crônica"
+  ],
+  [
+   "dm9",
+   "Metformina e função renal",
+   "TFG 30–45: máximo 1 g/dia · < 30: contraindicada"
+  ],
+  [
+   "dm10",
+   "Início e titulação da NPH no DM2",
+   "10 U (0,1–0,2 U/kg) às 22 h · +2 U a cada 3 dias até jejum 80–130"
+  ],
+  [
+   "dm11",
+   "Alvorecer × Somogyi",
+   "Medir às 3 h: normal/alta = alvorecer (↑ NPH) · hipoglicemia = Somogyi (↓ NPH)"
+  ],
+  [
+   "dm12",
+   "Níveis de hipoglicemia e tratamento",
+   "1: 54–69 → 15 g · 2: < 54 → 30 g · 3: rebaixado → glucagon 1 mg IM ou glicose 50% EV"
+  ],
+  [
+   "dm13",
+   "Critérios da cetoacidose",
+   "Glicemia > 200 · cetonemia ≥ 3 mmol/L · pH < 7,3 e/ou HCO₃ baixo"
+  ],
+  [
+   "dm14",
+   "Potássio na CAD",
+   "< 3,3: repor e adiar insulina · 3,3–5,2: repor junto · > 5,2: não repor"
+  ],
+  [
+   "dm15",
+   "Insulina e soro glicosado na CAD",
+   "Regular EV 0,1 U/kg/h · glicemia 200–250: SG 5% e 0,02–0,05 U/kg/h"
+  ],
+  [
+   "dm16",
+   "Bicarbonato na CAD",
+   "Só considerar com pH < 6,9"
+  ],
+  [
+   "dm17",
+   "Critérios do estado hiperosmolar",
+   "Glicemia > 600 · osm efetiva > 320 · pH > 7,3 · HCO₃ > 15"
+  ],
+  [
+   "dm18",
+   "Osmolalidade efetiva",
+   "2 × Na + glicose/18"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Jejum: pré / DM",
+    "100–125 · ≥ 126"
+   ],
+   [
+    "TOTG 1 h: pré / DM",
+    "155–208 · ≥ 209"
+   ],
+   [
+    "TOTG 2 h: pré / DM",
+    "140–199 · ≥ 200"
+   ],
+   [
+    "HbA1c: pré / DM",
+    "5,7–6,4% · ≥ 6,5%"
+   ],
+   [
+    "Rastreamento universal",
+    "≥ 35 anos"
+   ],
+   [
+    "Meta HbA1c (adulto / idoso)",
+    "< 7% · 7,5–8%"
+   ],
+   [
+    "Terapia dupla inicial",
+    "HbA1c > 7,5%"
+   ],
+   [
+    "Insulina no início",
+    "HbA1c > 9% · jejum ≥ 300 · sintomas"
+   ],
+   [
+    "Metformina contraindicada",
+    "TFG < 30"
+   ],
+   [
+    "Hipoglicemia nível 1 / 2",
+    "54–69 · < 54"
+   ],
+   [
+    "CAD",
+    "glicemia > 200 · cetonemia ≥ 3 · pH < 7,3"
+   ],
+   [
+    "CAD grave",
+    "pH < 7,0 · HCO₃ < 10"
+   ],
+   [
+    "Adiar insulina",
+    "K < 3,3"
+   ],
+   [
+    "SG na CAD / no EHH",
+    "200–250 · 250–300"
+   ],
+   [
+    "Bicarbonato",
+    "pH < 6,9"
+   ],
+   [
+    "EHH",
+    "glicemia > 600 · osm > 320"
+   ]
+  ],
+  "doses": [
+   [
+    "Metformina",
+    "500–850 mg/dia → máx. 2.550 mg"
+   ],
+   [
+    "NPH inicial",
+    "10 U ou 0,1–0,2 U/kg às 22 h; +2 U/3 dias"
+   ],
+   [
+    "Hipoglicemia",
+    "15 g (nível 1) · 30 g (nível 2)"
+   ],
+   [
+    "Glucagon",
+    "1 mg IM/SC · 3 mg nasal"
+   ],
+   [
+    "Volume (CAD/EHH)",
+    "SF 0,9% 15–20 mL/kg na 1ª hora"
+   ],
+   [
+    "Insulina na CAD / EHH",
+    "0,1 · 0,05 U/kg/h"
+   ],
+   [
+    "KCl",
+    "10–30 mEq/h se K 3,3–5,2"
+   ],
+   [
+    "Bicarbonato (pH < 6,9)",
+    "50–100 mmol"
+   ]
+  ]
+ },
+ "fixe": {
+  "dm-diag": [
+   [
+    "Em assintomático, glicemia de jejum de 130 e HbA1c de 6,6% na mesma amostra confirmam diabetes.",
+    true,
+    "Dois exames alterados na mesma amostra bastam."
+   ],
+   [
+    "Glicemia de 1 hora no TOTG de 170 mg/dL é normal.",
+    false,
+    "155–208 é pré-diabetes."
+   ],
+   [
+    "O rastreamento universal começa aos 45 anos.",
+    false,
+    "Hoje começa aos 35 anos."
+   ]
+  ],
+  "dm-trat": [
+   [
+    "Com HbA1c de 8% no diagnóstico, a diretriz recomenda iniciar com terapia dupla.",
+    true,
+    "HbA1c > 7,5% → dupla inicial."
+   ],
+   [
+    "iSGLT2 só deve ser usado se a HbA1c estiver acima da meta.",
+    false,
+    "Com DCV, IC ou DRC, independe da HbA1c."
+   ],
+   [
+    "A pioglitazona é segura na insuficiência cardíaca.",
+    false,
+    "Retém líquido; é contraindicada."
+   ]
+  ],
+  "dm-insulina": [
+   [
+    "No DM2, a NPH inicial costuma ser 10 U ao deitar.",
+    true,
+    "Ou 0,1–0,2 U/kg, por volta das 22 h."
+   ],
+   [
+    "No efeito Somogyi, a conduta é aumentar a NPH noturna.",
+    false,
+    "Há hipoglicemia de madrugada; deve-se reduzir."
+   ]
+  ],
+  "dm-hipo": [
+   [
+    "Glicemia de 62 em paciente consciente: 15 g de carboidrato rápido e nova glicemia em 15 minutos.",
+    true,
+    "Regra dos 15 (nível 1)."
+   ],
+   [
+    "Paciente com hipoglicemia e rebaixamento deve receber açúcar na boca.",
+    false,
+    "Risco de aspiração: glucagon ou glicose EV."
+   ]
+  ],
+  "dm-cad": [
+   [
+    "Com potássio de 3,0 mEq/L, a insulina deve ser adiada na cetoacidose.",
+    true,
+    "K < 3,3: repor antes da insulina."
+   ],
+   [
+    "Quando a glicemia chega a 250, a infusão de insulina deve ser desligada.",
+    false,
+    "Acrescentar SG e reduzir a dose, mantendo até resolver a acidose."
+   ],
+   [
+    "Bicarbonato está indicado em toda CAD grave.",
+    false,
+    "Só se considera com pH < 6,9."
+   ]
+  ],
+  "dm-ehh": [
+   [
+    "No estado hiperosmolar, a prioridade inicial é a reposição volêmica.",
+    true,
+    "A hidratação é o pilar; insulina em dose menor depois."
+   ],
+   [
+    "A osmolalidade efetiva inclui a ureia.",
+    false,
+    "Efetiva = 2 × Na + glicose/18."
+   ]
+  ],
+  "dm-cronicas": [
+   [
+    "No DM2, o rastreio de retinopatia começa no diagnóstico.",
+    true,
+    "No DM1, a partir de 5 anos de doença."
+   ],
+   [
+    "A albuminúria é avaliada pela relação albumina/creatinina em amostra isolada de urina.",
+    true,
+    "Junto com a TFG estimada."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "dm-diag",
+  "Rastreamento": "dm-diag",
+  "Tratamento": "dm-trat",
+  "Insulina": "dm-insulina",
+  "Hipoglicemia": "dm-hipo",
+  "Cetoacidose": "dm-cad",
+  "Estado hiperosmolar": "dm-ehh"
+ },
+ "mudancas": [
+  "TOTG de 1 hora entrou nos critérios: ≥ 209 diabetes, 155–208 pré-diabetes (SBD 2024; PCDT 2026).",
+  "Rastreamento universal passou a começar aos 35 anos (antes 45).",
+  "Tratamento do DM2 escolhido pelo perfil: iSGLT2 no risco cardiorrenal e GLP-1 (ou GLP-1/GIP) na obesidade, independentemente da HbA1c (SBD 2026).",
+  "Terapia dupla inicial com HbA1c > 7,5%; intensificar enquanto estiver fora da meta.",
+  "PCDT 2026: dapagliflozina para ≥ 40 anos com DCV ou H ≥ 55 / M ≥ 60 com alto risco; GLP-1 não incorporado.",
+  "CAD (SBD 2023): insulina 0,1 U/kg/h sem bolus; soluções balanceadas aceitas; bicarbonato só com pH < 6,9.",
+  "CAD euglicêmica reconhecida, sobretudo com iSGLT2."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  DIABETES + EMERGÊNCIAS       │\n└───────────────────────────────┘\nDX: jejum 126 · 1h 209 · 2h 200 · A1c 6,5\n    (sem sintoma: 2 alterados)\n   │\n   ▼\nDM2: metformina\n   ├─ A1c > 7,5      → dupla já\n   ├─ DCV/IC/DRC     → iSGLT2\n   ├─ IMC ≥ 30       → GLP-1\n   └─ > 9% / sintomas→ insulina\n        (NPH 10 U às 22h, +2 U/3 d)\n\nHipo: 15 g → 15 min → repete\n      grave: glucagon / glicose EV\n\nCAD / EHH\n   1º soro 15–20 mL/kg\n   2º K < 3,3 → repor e ESPERAR\n   3º insulina 0,1 (EHH 0,05) U/kg/h\n   glicemia 250 → + SG, não desliga"
+}

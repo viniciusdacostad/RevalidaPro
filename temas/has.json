@@ -1,0 +1,692 @@
+{
+ "id": "has",
+ "diretriz": "SBC/SBN/SBH 2025",
+ "revisado": "2026-11",
+ "referencias": [
+  "sbc2025",
+  "sbc2020",
+  "esc2024",
+  "prevent2024",
+  "sprint2015",
+  "pathway2"
+ ],
+ "questoes": [
+  {
+   "id": "has1",
+   "tema": "has",
+   "sub": "Diagnóstico",
+   "enun": "Mulher, 46 anos, assintomática, sem comorbidades, procura a UBS para check-up. Nas duas últimas consultas, com técnica adequada, a PA média foi de 148/94 mmHg e 150/92 mmHg. A MRPA realizada por 7 dias mostrou média de 124/76 mmHg. Exames laboratoriais e ECG normais. Qual o diagnóstico e a conduta mais adequada?",
+   "ops": [
+    "Hipertensão estágio 1; iniciar combinação dupla em comprimido único",
+    "Hipertensão mascarada; iniciar monoterapia com BRA",
+    "Hipertensão do avental branco; mudanças de estilo de vida e reavaliação periódica com MAPA ou MRPA",
+    "Hipertensão estágio 1 de baixo risco; iniciar monoterapia com tiazídico"
+   ],
+   "certa": 2,
+   "exp": "PA elevada no consultório (≥ 140/90) com MRPA normal (< 130/80) define hipertensão do avental branco. Não se inicia remédio só pela PA de consultório: orientar MEV e repetir medidas fora do consultório periodicamente, porque parte desses pacientes evolui para hipertensão sustentada.",
+   "erradas": [
+    "Tratar pela PA de consultório ignora a MRPA normal e expõe a paciente a remédio desnecessário.",
+    "Mascarada é o contrário: consultório normal e medida fora do consultório elevada.",
+    "",
+    "A MRPA normal afasta hipertensão sustentada; não há indicação de remédio neste momento."
+   ]
+  },
+  {
+   "id": "has2",
+   "tema": "has",
+   "sub": "Classificação",
+   "enun": "Homem, 38 anos, sem comorbidades, não fumante, IMC 26 kg/m². Média de PA de 126/82 mmHg em duas consultas com técnica correta. Exames iniciais normais, sem lesão de órgão-alvo. Risco cardiovascular em 10 anos pela calculadora PREVENT de 3%. Segundo a Diretriz Brasileira de Hipertensão Arterial de 2025, a classificação e a conduta são:",
+   "ops": [
+    "Pré-hipertensão; mudanças de estilo de vida, sem medicamento",
+    "PA normal; reavaliar em 1 ano",
+    "Pré-hipertensão; mudanças de estilo de vida e monoterapia se não controlar em 3 meses",
+    "Hipertensão estágio 1; mudanças de estilo de vida e combinação dupla"
+   ],
+   "certa": 0,
+   "exp": "Na diretriz de 2025, a pré-hipertensão vai de 120–139 por 80–89 mmHg. Com risco baixo (PREVENT < 5%) e sem LOA, o tratamento é apenas MEV, com reavaliação. O remédio na pré-hipertensão fica para alto risco cardiovascular que não controla em 3 meses.",
+   "erradas": [
+    "",
+    "Pela diretriz de 2020, 120–129/80–84 era normal; em 2025, essa faixa passou a ser pré-hipertensão.",
+    "Monoterapia após 3 meses de MEV só se aplica à pré-hipertensão com alto risco cardiovascular.",
+    "Estágio 1 começa em 140/90."
+   ]
+  },
+  {
+   "id": "has3",
+   "tema": "has",
+   "sub": "Tratamento",
+   "enun": "Homem, 52 anos, com PA de consultório de 152/96 mmHg em duas consultas, confirmada por MAPA de 24 h com média de 142/88 mmHg. Não tem diabetes, doença renal ou cardiovascular. ECG e exames laboratoriais sem lesão de órgão-alvo. Risco cardiovascular em 10 anos pela PREVENT de 6%. De acordo com a diretriz brasileira de 2025, a conduta inicial mais adequada é:",
+   "ops": [
+    "Mudanças de estilo de vida por 3 a 6 meses e só então reavaliar a necessidade de medicamento",
+    "Monoterapia com hidroclorotiazida e reavaliação em 3 meses",
+    "Betabloqueador em dose baixa, por ser bem tolerado",
+    "Mudanças de estilo de vida associadas a combinação dupla em doses baixas, de preferência em comprimido único, como BRA + anlodipino"
+   ],
+   "certa": 3,
+   "exp": "Hipertensão estágio 1 confirmada, com risco limítrofe: pela diretriz de 2025, o tratamento medicamentoso começa já, junto com as MEV, e a maioria deve iniciar com combinação dupla em doses baixas (IECA ou BRA com BCC ou tiazídico), de preferência em comprimido único. A meta é < 130/80 mmHg.",
+   "erradas": [
+    "Esperar 3 a 6 meses só com MEV era aceito na diretriz de 2020 para baixo risco; em 2025 o remédio entra imediatamente no estágio 1.",
+    "A monoterapia fica para estágio 1 de baixo risco (< 5%), ≥ 80 anos, frágeis ou hipotensão ortostática; este paciente tem risco limítrofe.",
+    "Betabloqueador não é primeira linha sem indicação específica (pós-IAM, angina, IC, arritmia).",
+    ""
+   ]
+  },
+  {
+   "id": "has4",
+   "tema": "has",
+   "sub": "Tratamento",
+   "enun": "Mulher, 58 anos, com diabetes tipo 2 há 10 anos, em uso de metformina. PA de 146/90 mmHg confirmada por MRPA. Creatinina de 1,1 mg/dL (TFGe 56 mL/min/1,73 m²), potássio 4,6 mEq/L e relação albumina/creatinina urinária de 180 mg/g. Qual o esquema anti-hipertensivo inicial mais adequado?",
+   "ops": [
+    "Anlodipino associado a hidroclorotiazida",
+    "IECA ou BRA em combinação com BCC ou diurético tiazídico-símile, titulando até a dose máxima tolerada",
+    "IECA associado a BRA, para máximo efeito antiproteinúrico",
+    "Betabloqueador associado a diurético de alça"
+   ],
+   "certa": 1,
+   "exp": "Diabética com albuminúria e TFG reduzida: o bloqueio do sistema renina-angiotensina com IECA ou BRA é obrigatório, pela proteção renal. A diretriz recomenda, no diabetes, iniciar já com dupla terapia de IECA/BRA com BCC ou tiazídico-símile, com meta < 130/80.",
+   "erradas": [
+    "Sem IECA/BRA, perde-se a proteção renal indicada pela albuminúria.",
+    "",
+    "A associação IECA + BRA é contraindicada: aumenta hipercalemia e lesão renal aguda, sem benefício.",
+    "Não há indicação de betabloqueador, e diurético de alça só se houver congestão."
+   ]
+  },
+  {
+   "id": "has5",
+   "tema": "has",
+   "sub": "Efeitos adversos",
+   "enun": "Mulher, 60 anos, hipertensa, em uso de enalapril 20 mg a cada 12 horas e anlodipino 5 mg/dia, com PA controlada. Há 2 meses tem tosse seca, irritativa, sem febre, dispneia ou outros sintomas. Radiografia de tórax normal. Não é tabagista. Qual a conduta mais adequada?",
+   "ops": [
+    "Manter o enalapril e prescrever antitussígeno",
+    "Trocar o enalapril por captopril",
+    "Trocar o enalapril por um BRA, como losartana",
+    "Suspender o enalapril e iniciar atenolol"
+   ],
+   "certa": 2,
+   "exp": "Tosse seca é efeito adverso de classe dos IECA, pelo acúmulo de bradicinina, e ocorre em até 10–20% dos usuários. A conduta é trocar por BRA, que tem as mesmas indicações e não acumula bradicinina. A tosse some em dias a semanas.",
+   "erradas": [
+    "O antitussígeno não resolve a causa, e a tosse persiste enquanto houver IECA.",
+    "Captopril é outro IECA: a tosse continua.",
+    "",
+    "Betabloqueador não é primeira linha sem indicação específica; o BRA mantém o mesmo benefício do IECA."
+   ]
+  },
+  {
+   "id": "has6",
+   "tema": "has",
+   "sub": "Resistente",
+   "enun": "Homem, 58 anos, hipertenso há 15 anos, em uso há 3 meses de losartana 100 mg/dia, anlodipino 10 mg/dia e clortalidona 25 mg/dia. Traz as caixas dos remédios e confirma uso regular. Restringe o sal e não usa anti-inflamatórios. A PA de consultório é 152/94 mmHg, e a MAPA de 24 h mostra média de 144/90 mmHg. Potássio 4,2 mEq/L, TFGe 72 mL/min/1,73 m². A investigação de causas secundárias foi negativa. Qual a melhor conduta?",
+   "ops": [
+    "Acrescentar espironolactona 25 mg/dia",
+    "Trocar a clortalidona por furosemida",
+    "Acrescentar enalapril ao esquema",
+    "Acrescentar clonidina como quarto fármaco"
+   ],
+   "certa": 0,
+   "exp": "Hipertensão resistente verdadeira: três classes sinérgicas em dose máxima, adesão confirmada e MAPA elevada (afasta avental branco). O quarto fármaco recomendado é a espironolactona, 25 a 50 mg/dia, a mais eficaz nessa situação (PATHWAY-2), com potássio e TFG adequados e monitorização periódica.",
+   "erradas": [
+    "",
+    "Diurético de alça só substitui o tiazídico quando há congestão ou TFG muito reduzida; não é o caso.",
+    "IECA + BRA é contraindicado.",
+    "Clonidina (simpatolítico) é opção de quinto fármaco ou quando a espironolactona não pode ser usada."
+   ]
+  },
+  {
+   "id": "has7",
+   "tema": "has",
+   "sub": "Secundária",
+   "enun": "Mulher, 34 anos, com diagnóstico de hipertensão há 1 ano, hoje em uso de anlodipino 10 mg/dia e losartana 100 mg/dia, com PA de 162/102 mmHg. Nunca usou diurético. Queixa-se de cãibras e fraqueza. Exames: potássio 3,0 mEq/L, sódio 142 mEq/L, creatinina 0,8 mg/dL. Qual o exame inicial mais adequado para investigar a principal hipótese?",
+   "ops": [
+    "USG com Doppler de artérias renais",
+    "Metanefrinas plasmáticas livres",
+    "Tomografia computadorizada de adrenais",
+    "Dosagem de aldosterona e de renina plasmáticas"
+   ],
+   "certa": 3,
+   "exp": "Hipertensão de difícil controle com hipocalemia espontânea sugere hiperaldosteronismo primário. O rastreio começa pela dosagem de aldosterona e renina (relação aldosterona/renina). Se positiva, faz-se teste confirmatório, e só depois a TC de adrenais para localizar.",
+   "erradas": [
+    "Doppler renal investiga estenose de artéria renal, que cursa com hipocalemia menos marcada e outras pistas (sopro, assimetria renal, piora com IECA/BRA).",
+    "Metanefrinas são para feocromocitoma, que se apresenta com crises de cefaleia, sudorese e palpitações.",
+    "A imagem só vem depois da confirmação bioquímica; nódulo sem bioquímica alterada pode ser apenas incidentaloma.",
+    ""
+   ]
+  },
+  {
+   "id": "has8",
+   "tema": "has",
+   "sub": "Secundária",
+   "enun": "Homem, 23 anos, com PA de 164/96 mmHg no braço direito em duas consultas. Queixa-se de cefaleia e de pernas frias ao caminhar. Ao exame: pulsos femorais diminuídos e atrasados em relação aos radiais, PA nos membros inferiores 30 mmHg menor que nos membros superiores e sopro sistólico na região interescapular. A radiografia de tórax mostra erosões na borda inferior de algumas costelas. Qual o diagnóstico mais provável?",
+   "ops": [
+    "Displasia fibromuscular de artéria renal",
+    "Coarctação da aorta",
+    "Feocromocitoma",
+    "Hiperaldosteronismo primário"
+   ],
+   "certa": 1,
+   "exp": "Hipertensão em jovem com PA nos braços maior que nas pernas, pulsos femorais fracos e atrasados, sopro interescapular e erosões costais (circulação colateral pelas intercostais) é o quadro clássico de coarctação da aorta. Confirma-se com ecocardiograma e angiotomografia ou RM.",
+   "erradas": [
+    "A displasia fibromuscular causa hipertensão renovascular em mulher jovem, sem diferença de PA entre braços e pernas.",
+    "",
+    "O feocromocitoma dá crises paroxísticas com cefaleia, sudorese e palpitações, sem gradiente braço-perna.",
+    "O hiperaldosteronismo cursa com hipertensão resistente e hipocalemia, sem alterações de pulsos."
+   ]
+  },
+  {
+   "id": "has9",
+   "tema": "has",
+   "sub": "Crise",
+   "enun": "Homem, 62 anos, hipertenso, sem usar a medicação há 1 semana, procura o pronto-socorro por cefaleia leve. PA 210/120 mmHg, confirmada após 10 minutos. Exame neurológico normal, sem dor torácica ou dispneia. Fundo de olho sem hemorragias, exsudatos ou papiledema. ECG sem alterações agudas, creatinina e urina tipo 1 normais. Qual a conduta mais adequada?",
+   "ops": [
+    "Internar em UTI e iniciar nitroprussiato de sódio EV",
+    "Administrar nifedipino sublingual e liberar após queda da PA",
+    "Manter em ambiente calmo, tratar a cefaleia, usar anti-hipertensivo oral se persistir, retomar a medicação e reavaliar no ambulatório em 1 a 7 dias",
+    "Internar e reduzir a PA para menos de 130/80 mmHg nas primeiras 24 horas"
+   ],
+   "certa": 2,
+   "exp": "Não há lesão aguda de órgão-alvo: é elevação da PA sem LOA (antiga urgência hipertensiva). Não precisa de internação nem de remédio EV. Observar em ambiente calmo, tratar sintomas, usar oral (captopril ou clonidina) se persistir, reiniciar a medicação de uso contínuo e reavaliar em 1 a 7 dias, com meta inicial < 160/100.",
+   "erradas": [
+    "Fármaco EV e UTI são reservados à emergência hipertensiva, que exige lesão aguda de órgão-alvo.",
+    "O nifedipino de ação rápida causa quedas bruscas e imprevisíveis da PA, com risco de isquemia cerebral e coronária: é proscrito.",
+    "",
+    "Redução rápida para a meta crônica é desnecessária e perigosa; a normalização é feita em dias a semanas."
+   ]
+  },
+  {
+   "id": "has10",
+   "tema": "has",
+   "sub": "Crise",
+   "enun": "Homem, 59 anos, hipertenso, chega ao pronto-socorro com dor torácica súbita, lancinante, irradiada para o dorso há 1 hora. PA 190/110 mmHg no braço direito e 160/90 mmHg no esquerdo, FC 108 bpm. Angiotomografia confirma dissecção aguda de aorta tipo A. Além de acionar a cirurgia, qual a conduta anti-hipertensiva inicial?",
+   "ops": [
+    "Betabloqueador EV (esmolol ou metoprolol) para FC < 60 bpm, seguido de nitroprussiato se necessário, buscando PAS < 120 mmHg na primeira hora",
+    "Nitroprussiato de sódio isolado, para reduzir rapidamente a PA",
+    "Reduzir a pressão arterial média em até 25% na primeira hora, como nas demais emergências",
+    "Hidralazina EV em bolus, repetida a cada 20 minutos"
+   ],
+   "certa": 0,
+   "exp": "Na dissecção aguda de aorta, a redução é rápida e intensa: PAS < 120 mmHg e FC < 60 bpm na primeira hora, para diminuir a força de cisalhamento na parede. Começa-se pelo betabloqueador EV e só depois se associa vasodilatador (nitroprussiato), para evitar a taquicardia reflexa. Morfina para a dor. Tipo A é cirúrgica.",
+   "erradas": [
+    "",
+    "Vasodilatador sem betabloqueio prévio causa taquicardia reflexa e aumenta o estresse na parede da aorta.",
+    "A regra dos 25% na primeira hora é a geral; a dissecção é exceção, com redução mais agressiva.",
+    "A hidralazina causa taquicardia reflexa e não deve ser usada na dissecção."
+   ]
+  },
+  {
+   "id": "has11",
+   "tema": "has",
+   "sub": "Crise",
+   "enun": "Mulher, 68 anos, chega ao pronto-socorro 2 horas após início súbito de hemiparesia direita e afasia. NIHSS 12. TC de crânio sem hemorragia. Glicemia 128 mg/dL. Não há contraindicações à trombólise, mas a PA é de 198/112 mmHg em medidas repetidas. Qual a conduta em relação à pressão arterial?",
+   "ops": [
+    "Contraindicar a trombólise, pois a PA está acima do limite",
+    "Não tratar a PA, mantendo hipertensão permissiva até 220/120 mmHg, e trombolisar",
+    "Reduzir a PA em 15% nas primeiras 24 horas e trombolisar após esse período",
+    "Reduzir a PA para menos de 185/110 mmHg antes do trombolítico e mantê-la abaixo de 180/105 mmHg nas 24 horas seguintes"
+   ],
+   "certa": 3,
+   "exp": "No AVC isquêmico candidato à trombólise, a PA deve ser reduzida com anti-hipertensivo EV titulável para < 185/110 mmHg antes do trombolítico e mantida < 180/105 mmHg nas 24 horas seguintes. PA elevada só contraindica a trombólise se não for possível baixá-la a esses valores.",
+   "erradas": [
+    "A PA elevada não contraindica a trombólise se puder ser reduzida para menos de 185/110.",
+    "A hipertensão permissiva até 220/120 vale para quem não vai receber trombólise.",
+    "Reduzir 15% em 24 h é a estratégia de quem não será trombolisado; esperar 24 h perderia a janela terapêutica.",
+    ""
+   ]
+  },
+  {
+   "id": "has12",
+   "tema": "has",
+   "sub": "Populações especiais",
+   "enun": "Mulher, 31 anos, hipertensa crônica em uso de losartana 50 mg e hidroclorotiazida 25 mg ao dia, com PA controlada. Descobre gravidez de 7 semanas, desejada. PA atual 132/84 mmHg, sem proteinúria. Qual a conduta mais adequada em relação aos anti-hipertensivos?",
+   "ops": [
+    "Manter o esquema, pois o BRA só é contraindicado no terceiro trimestre",
+    "Suspender a losartana e substituir por metildopa ou nifedipino de ação prolongada, ajustando conforme a PA",
+    "Trocar a losartana por enalapril, mais estudado na gestação",
+    "Suspender todos os anti-hipertensivos, já que a PA cai fisiologicamente na gestação"
+   ],
+   "certa": 1,
+   "exp": "IECA e BRA são contraindicados na gestação (lesão renal fetal, oligoâmnio, malformações) e devem ser suspensos assim que a gravidez é descoberta. As opções seguras são metildopa, nifedipino de ação prolongada, anlodipino ou betabloqueador (exceto atenolol). O tiazídico costuma ser evitado na gestação.",
+   "erradas": [
+    "O risco existe em toda a gestação e é maior no segundo e terceiro trimestres; a suspensão é imediata.",
+    "",
+    "O enalapril é IECA: tem a mesma contraindicação na gestação.",
+    "Hipertensa crônica precisa de controle; suspender tudo expõe a crise hipertensiva e piores desfechos."
+   ]
+  },
+  {
+   "id": "has13",
+   "tema": "has",
+   "sub": "Avaliação",
+   "enun": "Homem, 49 anos, com diagnóstico recente de hipertensão confirmado por MAPA. Assintomático, sem comorbidades conhecidas. Segundo a diretriz brasileira, quais exames compõem a avaliação complementar de rotina na primeira consulta?",
+   "ops": [
+    "Ecocardiograma, MAPA anual, Doppler de carótidas e teste ergométrico",
+    "Hemograma, TSH, cortisol, metanefrinas e relação aldosterona/renina",
+    "Urina tipo 1, potássio, creatinina com TFGe, ácido úrico, relação albumina/creatinina urinária, glicemia de jejum (com HbA1c se houver risco de diabetes), perfil lipídico e ECG",
+    "Apenas creatinina e glicemia, repetidas a cada 5 anos"
+   ],
+   "certa": 2,
+   "exp": "A rotina inicial da diretriz inclui urina tipo 1, potássio, creatinina e TFGe (CKD-EPI), ácido úrico, relação albumina ou proteína/creatinina urinária, glicemia (± HbA1c), perfil lipídico e ECG, repetidos pelo menos anualmente se normais. Esses exames buscam lesão de órgão-alvo, fatores de risco e pistas de causa secundária.",
+   "erradas": [
+    "Eco, Doppler e teste ergométrico são exames complementares indicados em situações específicas, não de rotina.",
+    "Esses exames investigam causas secundárias e só são pedidos diante de pistas clínicas.",
+    "",
+    "Duas dosagens não bastam para avaliar LOA e risco, e o seguimento é pelo menos anual."
+   ]
+  },
+  {
+   "id": "has14",
+   "tema": "has",
+   "sub": "Estilo de vida",
+   "enun": "Mulher, 50 anos, com pré-hipertensão (PA 132/84 mmHg), IMC 29 kg/m², sedentária, consumo diário de embutidos e refrigerantes. Risco cardiovascular baixo. Entre as orientações abaixo, qual está de acordo com a diretriz brasileira de 2025?",
+   "ops": [
+    "Reduzir o sódio para menos de 2 g por dia (cerca de 5 g de sal), dieta tipo DASH, pelo menos 150 minutos semanais de atividade aeróbica moderada e perda de 5 a 10% do peso",
+    "Reduzir o sódio para menos de 5 g por dia e iniciar atividade física somente após normalizar a PA",
+    "Dieta pobre em potássio e rica em proteína animal, com exercício resistido isolado",
+    "Restrição salina apenas se houver edema, pois o sal não interfere na PA de normotensos"
+   ],
+   "certa": 0,
+   "exp": "As MEV indicadas a todos com PA ≥ 120/80 incluem sódio < 2 g/dia (≈ 5 g de sal), padrão DASH (rico em frutas, verduras, laticínios magros e potássio), ≥ 150 min/semana de atividade aeróbica moderada somada ao exercício resistido, perda de 5–10% do peso, moderação do álcool e cessação do tabagismo.",
+   "erradas": [
+    "",
+    "Confunde sódio com sal: o limite é < 2 g de sódio (≈ 5 g de sal). E a atividade física faz parte do tratamento, não é adiada.",
+    "A DASH é rica em potássio, e o exercício aeróbico é a base da recomendação.",
+    "A restrição de sódio reduz a PA e é recomendada a todos com PA ≥ 120/80, independentemente de edema."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "A PA de consultório está alta em duas ocasiões. Ele pergunta se já é hipertenso e se precisa começar remédio hoje.",
+   "perg": "Qual o próximo passo?",
+   "ops": [
+    "Iniciar combinação tripla hoje mesmo",
+    "Confirmar o diagnóstico com MAPA ou MRPA e pedir os exames iniciais",
+    "Repetir a medida daqui a 1 ano"
+   ],
+   "certa": 1,
+   "fb": "Sem lesão aguda e com PA abaixo de 180/110, há tempo para confirmar fora do consultório (afastar avental branco) e fazer a avaliação inicial: urina, K, creatinina/TFGe, ácido úrico, RAC, glicemia, lipídios e ECG.",
+   "errado": [
+    "Tripla é para quem não controlou com dupla em dose plena, e o diagnóstico ainda não foi confirmado.",
+    "",
+    "Adiar 1 ano deixaria uma provável hipertensão estágio 1 sem tratamento."
+   ]
+  },
+  {
+   "texto": "A MAPA de 24 h mostra média de 146/92 mmHg, com vigília de 150/95 e sono de 132/82 mmHg.",
+   "perg": "Como interpretar?",
+   "ops": [
+    "Hipertensão do avental branco",
+    "Hipertensão sustentada (MAPA 24 h ≥ 130/80)",
+    "MAPA normal, porque a média está abaixo de 150/100"
+   ],
+   "certa": 1,
+   "fb": "Os limiares da MAPA são 130/80 (24 h), 135/85 (vigília) e 120/70 (sono). Todos estão acima: hipertensão sustentada. O sono também está alto, o que aumenta o risco (e lembra a apneia do sono num paciente obeso).",
+   "errado": [
+    "Avental branco exige MAPA ou MRPA normais.",
+    "",
+    "Os limiares fora do consultório são mais baixos que os do consultório."
+   ]
+  },
+  {
+   "texto": "Exames: creatinina 1,0 mg/dL (TFGe 84), K 4,3, glicemia 98, LDL 152, relação albumina/creatinina 48 mg/g. ECG com Sokolow-Lyon de 38 mm.",
+   "perg": "Qual o risco cardiovascular?",
+   "ops": [
+    "Baixo, porque não tem diabetes nem doença cardiovascular",
+    "Alto, pela presença de lesão de órgão-alvo (albuminúria e HVE)",
+    "Impossível definir sem calcular a PREVENT"
+   ],
+   "certa": 1,
+   "fb": "Albuminúria ≥ 30 mg/g e Sokolow-Lyon > 35 mm são lesões de órgão-alvo. LOA já coloca o paciente em alto risco, sem necessidade de calculadora.",
+   "errado": [
+    "LOA eleva o risco mesmo sem diabetes ou doença estabelecida.",
+    "",
+    "A calculadora não é necessária quando já existe LOA."
+   ]
+  },
+  {
+   "texto": "Você vai iniciar o tratamento. O paciente aceita parar de fumar e começar a caminhar.",
+   "perg": "Qual esquema e meta?",
+   "ops": [
+    "MEV + monoterapia com hidroclorotiazida; meta < 140/90",
+    "MEV + combinação dupla com BRA (ou IECA) + BCC, em comprimido único se possível; meta < 130/80",
+    "Apenas MEV por 6 meses"
+   ],
+   "certa": 1,
+   "fb": "Estágio 1 com alto risco e albuminúria: MEV e dupla imediata, incluindo IECA ou BRA pela albuminúria. Meta < 130/80. Rever K e creatinina em 1 a 2 semanas. Aproveitar para tratar o LDL e a cessação do tabagismo.",
+   "errado": [
+    "Monoterapia não é indicada no alto risco, e a meta de 2025 é < 130/80.",
+    "",
+    "MEV isolada não basta a partir do estágio 1, principalmente com LOA."
+   ]
+  },
+  {
+   "texto": "Três meses depois, em uso regular de losartana 100 mg e anlodipino 10 mg, a PA é 148/94 mmHg na consulta e 138/88 na MRPA.",
+   "perg": "Qual o próximo passo?",
+   "ops": [
+    "Acrescentar espironolactona 25 mg/dia",
+    "Acrescentar clortalidona (ou outro tiazídico), completando o esquema triplo",
+    "Trocar a losartana por atenolol"
+   ],
+   "certa": 1,
+   "fb": "A dupla está em dose plena e a PA segue acima da meta, confirmada fora do consultório. O passo seguinte é o esquema triplo com tiazídico. Só se não controlar com tripla em dose máxima ele será resistente, e então entra a espironolactona. Vale pedir polissonografia: obeso, PA alta no sono.",
+   "errado": [
+    "A espironolactona é o quarto fármaco, depois da tripla.",
+    "",
+    "Trocar o BRA perderia a proteção renal da albuminúria, e o betabloqueador não tem indicação específica aqui."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "has1",
+   "Definição de hipertensão no consultório",
+   "PA ≥ 140 e/ou ≥ 90 mmHg em pelo menos 2 ocasiões, de preferência confirmada por MAPA ou MRPA"
+  ],
+  [
+   "has2",
+   "Pré-hipertensão na diretriz de 2025",
+   "120–139 / 80–89 mmHg (em 2020 começava em 130/85)"
+  ],
+  [
+   "has3",
+   "Estágios 1, 2 e 3",
+   "E1 140–159/90–99 · E2 160–179/100–109 · E3 ≥ 180/≥ 110"
+  ],
+  [
+   "has4",
+   "Limiares de MAPA e MRPA",
+   "24 h e MRPA ≥ 130/80 · vigília ≥ 135/85 · sono ≥ 120/70"
+  ],
+  [
+   "has5",
+   "Avental branco × mascarada",
+   "Avental branco: consultório alto e fora normal · Mascarada: consultório normal e fora alto (tratar)"
+  ],
+  [
+   "has6",
+   "Exames iniciais de rotina",
+   "Urina 1, K, creatinina + TFGe, ácido úrico, RAC, glicemia (± HbA1c), lipídios, ECG"
+  ],
+  [
+   "has7",
+   "LOA: números do ECG e do rim",
+   "Sokolow-Lyon > 35 mm · Cornell > 28 (H) / > 20 (M) · RAC ≥ 30 mg/g · TFGe < 60"
+  ],
+  [
+   "has8",
+   "Faixas de risco da PREVENT (10 anos)",
+   "Baixo < 5% · limítrofe 5–7,5% · intermediário 7,5–20% · alto ≥ 20%"
+  ],
+  [
+   "has9",
+   "Meta pressórica da diretriz de 2025",
+   "< 130/80 para todos que tolerarem; senão, a menor tolerada"
+  ],
+  [
+   "has10",
+   "Quando a monoterapia ainda é opção",
+   "Estágio 1 de baixo risco, ≥ 80 anos, frágil, hipotensão ortostática, pré-HA de alto risco"
+  ],
+  [
+   "has11",
+   "As 4 classes de primeira linha",
+   "IECA, BRA, BCC di-hidropiridínico de ação longa, tiazídico/tipo tiazídico"
+  ],
+  [
+   "has12",
+   "Hipertensão resistente e refratária",
+   "Resistente: sem controle com 3 classes em dose plena (com diurético) · Refratária: sem controle com ≥ 5"
+  ],
+  [
+   "has13",
+   "Quarto fármaco na resistente",
+   "Espironolactona 25–50 mg/dia (PATHWAY-2)"
+  ],
+  [
+   "has14",
+   "Rastreio do hiperaldosteronismo primário",
+   "Aldosterona e renina (relação aldosterona/renina) → teste confirmatório → TC"
+  ],
+  [
+   "has15",
+   "Regra geral da emergência hipertensiva",
+   "↓ até 25% na 1ª hora · 160/100–110 em 2–6 h · normal em 24–48 h"
+  ],
+  [
+   "has16",
+   "Metas na dissecção de aorta e no AVC com trombólise",
+   "Dissecção: PAS < 120 e FC < 60 na 1ª hora (betabloqueador primeiro) · Trombólise: < 185/110 antes, < 180/105 por 24 h"
+  ],
+  [
+   "has17",
+   "Elevação da PA sem LOA (antiga urgência)",
+   "Oral (captopril, clonidina), sem internar, reavaliar em 1–7 dias; nunca nifedipino sublingual"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Diagnóstico no consultório",
+    "≥ 140/90 em 2 ocasiões"
+   ],
+   [
+    "Pré-hipertensão (2025)",
+    "120–139 / 80–89"
+   ],
+   [
+    "Estágio 3",
+    "≥ 180 / ≥ 110"
+   ],
+   [
+    "MAPA 24 h e MRPA",
+    "≥ 130/80"
+   ],
+   [
+    "MAPA vigília / sono",
+    "≥ 135/85 · ≥ 120/70"
+   ],
+   [
+    "Meta (2025)",
+    "< 130/80"
+   ],
+   [
+    "Sokolow-Lyon (HVE)",
+    "> 35 mm"
+   ],
+   [
+    "Albuminúria (LOA)",
+    "RAC ≥ 30 mg/g"
+   ],
+   [
+    "TFGe (LOA)",
+    "< 60 mL/min/1,73 m²"
+   ],
+   [
+    "ITB alterado",
+    "< 0,9"
+   ],
+   [
+    "PREVENT alto risco",
+    "≥ 20% em 10 anos"
+   ],
+   [
+    "Resistente / refratária",
+    "3 classes · ≥ 5 fármacos"
+   ],
+   [
+    "Crise: referência",
+    "≥ 180/110"
+   ],
+   [
+    "Emergência: 1ª hora",
+    "↓ até 25%"
+   ],
+   [
+    "Dissecção de aorta",
+    "PAS < 120 · FC < 60"
+   ],
+   [
+    "AVC com trombólise",
+    "< 185/110 antes · < 180/105 por 24 h"
+   ],
+   [
+    "AVC sem trombólise",
+    "tratar se ≥ 220/120 (↓ 15%)"
+   ]
+  ],
+  "doses": [
+   [
+    "Dupla inicial",
+    "IECA/BRA + BCC ou tiazídico"
+   ],
+   [
+    "Ex.: losartana",
+    "50–100 mg/dia"
+   ],
+   [
+    "Ex.: anlodipino",
+    "2,5–10 mg/dia"
+   ],
+   [
+    "Ex.: clortalidona",
+    "12,5–25 mg/dia"
+   ],
+   [
+    "4º fármaco",
+    "espironolactona 25–50 mg/dia"
+   ],
+   [
+    "Emergência",
+    "nitroprussiato 0,25–10 µg/kg/min"
+   ],
+   [
+    "Sem LOA",
+    "captopril 25 mg VO ou clonidina 0,1–0,2 mg VO"
+   ],
+   [
+    "Sódio",
+    "< 2 g/dia (≈ 5 g de sal)"
+   ]
+  ]
+ },
+ "fixe": {
+  "has-diag": [
+   [
+    "Em 2025, PA de 124/78 mmHg é classificada como normal.",
+    false,
+    "Em 2025, pré-hipertensão começa em 120/80; 124/78 é pré-hipertensão (sistólica 120–139)."
+   ],
+   [
+    "A MAPA de 24 h indica hipertensão a partir de 130/80 mmHg.",
+    true,
+    "Os limiares fora do consultório são mais baixos: 24 h e MRPA ≥ 130/80."
+   ],
+   [
+    "Hipertensão mascarada tem PA alta no consultório e normal em casa.",
+    false,
+    "É o contrário: normal no consultório e alta fora dele. A descrita é o avental branco."
+   ]
+  ],
+  "has-avaliacao": [
+   [
+    "Relação albumina/creatinina urinária de 45 mg/g é lesão de órgão-alvo.",
+    true,
+    "Albuminúria ≥ 30 mg/g é LOA renal."
+   ],
+   [
+    "Todo hipertenso precisa da calculadora PREVENT para definir o risco.",
+    false,
+    "Quem já tem DCV, DM, DRC, hipercolesterolemia familiar ou LOA é alto ou muito alto risco sem calcular."
+   ],
+   [
+    "Sokolow-Lyon acima de 35 mm sugere HVE.",
+    true,
+    "S em V1 + R em V5 ou V6 > 35 mm."
+   ]
+  ],
+  "has-mev": [
+   [
+    "A diretriz recomenda menos de 2 g de sal por dia.",
+    false,
+    "São menos de 2 g de sódio, o que corresponde a cerca de 5 g de sal."
+   ],
+   [
+    "Mudanças de estilo de vida estão indicadas para todos com PA ≥ 120/80.",
+    true,
+    "Pré-hipertensos e hipertensos, com ou sem remédio."
+   ]
+  ],
+  "has-farmaco": [
+   [
+    "Pela diretriz de 2025, a maioria dos hipertensos deve iniciar com combinação dupla.",
+    true,
+    "Doses baixas, de preferência em comprimido único (IECA/BRA + BCC ou tiazídico)."
+   ],
+   [
+    "A tosse do IECA é resolvida trocando-o por outro IECA.",
+    false,
+    "É efeito de classe; troca-se por BRA."
+   ],
+   [
+    "IECA e BRA podem ser associados em diabéticos com proteinúria.",
+    false,
+    "A associação é contraindicada."
+   ]
+  ],
+  "has-resistente": [
+   [
+    "Cerca de metade das hipertensões aparentemente resistentes é pseudorresistência.",
+    true,
+    "Técnica errada, avental branco, inércia e falta de adesão."
+   ],
+   [
+    "O quarto fármaco na hipertensão resistente é a clonidina.",
+    false,
+    "É a espironolactona; clonidina é opção de quinto."
+   ],
+   [
+    "No hiperaldosteronismo, a TC de adrenais é o primeiro exame.",
+    false,
+    "Primeiro aldosterona e renina; imagem só após confirmação bioquímica."
+   ]
+  ],
+  "has-crise": [
+   [
+    "O que define emergência hipertensiva é a lesão aguda de órgão-alvo, não o valor da PA.",
+    true,
+    "A referência é ≥ 180/110, mas o que decide é a LOA aguda."
+   ],
+   [
+    "Na dissecção aguda de aorta, inicia-se nitroprussiato antes do betabloqueador.",
+    false,
+    "Betabloqueador primeiro, para evitar taquicardia reflexa."
+   ],
+   [
+    "Elevação da PA sem LOA exige internação e anti-hipertensivo EV.",
+    false,
+    "Tratamento oral e reavaliação ambulatorial em 1 a 7 dias."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "has-diag",
+  "Classificação": "has-diag",
+  "Avaliação": "has-avaliacao",
+  "Estilo de vida": "has-mev",
+  "Tratamento": "has-farmaco",
+  "Efeitos adversos": "has-farmaco",
+  "Populações especiais": "has-farmaco",
+  "Resistente": "has-resistente",
+  "Secundária": "has-resistente",
+  "Crise": "has-crise"
+ },
+ "mudancas": [
+  "Pré-hipertensão passou a ser 120–139/80–89 (antes 130–139/85–89); deixou de existir \"PA ótima\".",
+  "Mudanças de estilo de vida para todos com PA ≥ 120/80.",
+  "Estágio 1 começa com remédio imediatamente, em geral em combinação dupla (antes, MEV por 3–6 meses no baixo risco).",
+  "Meta única < 130/80 para todos que tolerarem, sem diferença por idade ou risco.",
+  "Risco cardiovascular estimado pela calculadora PREVENT; nova categoria de risco muito alto.",
+  "MAPA e MRPA recomendadas para confirmar o diagnóstico e acompanhar o tratamento.",
+  "\"Urgência hipertensiva\" passou a se chamar \"elevação da PA sem lesão aguda de órgão-alvo\", com reavaliação em 1–7 dias.",
+  "Referência da crise hipertensiva passou a ser ≥ 180/110 (antes ≥ 180/120)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  HIPERTENSÃO ARTERIAL  2025   │\n└───────────────────────────────┘\nConsultório ≥ 140/90  (2×)\n   │\n   ▼\nConfirmar: MAPA/MRPA ≥ 130/80\n   │      (avental branco? mascarada?)\n   ▼\nExames + LOA + risco (PREVENT)\n   │\n   ├─ 120–139/80–89 → MEV\n   ├─ E1+           → MEV + DUPLA\n   ▼\nMeta < 130/80\n   │\n   ├─ dupla plena → TRIPLA\n   └─ sem controle → espironolactona\n\nCrise ≥ 180/110\n   ├─ sem LOA → oral, retorno 1–7 d\n   └─ com LOA → EV, ↓ 25% 1ª h\n        (dissecção: PAS < 120, FC < 60)"
+}

@@ -1,0 +1,554 @@
+{
+ "id": "hiv",
+ "diretriz": "PCDT HIV 2024, PEP 2025 e PrEP 2024",
+ "revisado": "2026-11",
+ "referencias": [
+  "pcdthiv2024",
+  "pcdthiv2_2024",
+  "mshivdiag2013",
+  "pcdtpep2025",
+  "pcdtprep2024"
+ ],
+ "questoes": [
+  {
+   "id": "hiv1",
+   "tema": "hiv",
+   "sub": "TARV",
+   "enun": "Mulher, 27 anos, recebe diagnóstico de HIV em testagem de rotina, confirmado. Assintomática, CD4 de 620 células/mm³ e carga viral de 18.000 cópias/mL. TFG normal. Não está grávida. Qual a conduta?",
+   "ops": [
+    "Aguardar o CD4 cair abaixo de 350 para iniciar a TARV",
+    "Iniciar TARV só se a carga viral passar de 100.000 cópias/mL",
+    "Iniciar profilaxia com sulfametoxazol-trimetoprima e reavaliar em 6 meses",
+    "Iniciar TARV com TDF/3TC + dolutegravir no mesmo dia ou em até 7 dias"
+   ],
+   "certa": 3,
+   "exp": "A TARV é indicada para todas as pessoas vivendo com HIV, independentemente do CD4 e da carga viral, com início no mesmo dia ou em até 7 dias. O esquema preferencial é TDF/3TC + DTG.",
+   "erradas": [
+    "O critério de CD4 para iniciar TARV foi abandonado; tratar todos.",
+    "Não há corte de carga viral para indicar TARV.",
+    "A profilaxia de pneumocistose é indicada com CD4 < 200, não aqui.",
+    ""
+   ]
+  },
+  {
+   "id": "hiv2",
+   "tema": "hiv",
+   "sub": "Seguimento",
+   "enun": "Homem, 38 anos, em TARV com TDF/3TC + dolutegravir há 9 meses. A carga viral, indetectável no 6º mês, agora é de 1.850 cópias/mL, confirmada em nova coleta após 4 semanas. Relata esquecer doses. Qual a conduta mais adequada?",
+   "ops": [
+    "Trocar imediatamente todo o esquema sem exames adicionais",
+    "Caracterizar falha virológica, reforçar adesão e solicitar genotipagem com o paciente ainda em uso da TARV",
+    "Suspender a TARV até o resultado da genotipagem",
+    "Considerar blip e repetir a carga viral em 1 ano"
+   ],
+   "certa": 1,
+   "exp": "Carga viral > 200 cópias após supressão (rebote), confirmada, caracteriza falha virológica. A conduta é avaliar adesão, interações e tolerância e pedir genotipagem com a TARV em uso (para que as mutações apareçam), trocando o esquema guiado pelo resultado.",
+   "erradas": [
+    "Trocar às cegas pode desperdiçar opções e não resolve a falta de adesão.",
+    "",
+    "Sem TARV, o vírus selvagem volta a predominar e a genotipagem não mostra as mutações.",
+    "Blip é elevação isolada e baixa; aqui há valor confirmado acima de 200."
+   ]
+  },
+  {
+   "id": "hiv3",
+   "tema": "hiv",
+   "sub": "PEP e PrEP",
+   "enun": "Técnica de enfermagem sofre acidente com agulha oca, com sangue visível, ao puncionar um paciente cujo status para HIV é desconhecido e que não pode ser testado no momento. O acidente ocorreu há 3 horas. O teste rápido da profissional é não reagente; ela tem esquema vacinal completo para hepatite B com anti-HBs reagente. Qual a conduta?",
+   "ops": [
+    "Não indicar PEP, pois a fonte não foi testada",
+    "Aguardar o teste da fonte para decidir, desde que em até 72 horas",
+    "Iniciar PEP com TDF/3TC + dolutegravir por 28 dias e repetir o teste de HIV em 30 dias",
+    "Indicar PEP por 7 dias e imunoglobulina para hepatite B"
+   ],
+   "certa": 2,
+   "exp": "Exposição percutânea com sangue e fonte desconhecida: decisão individualizada, que nessa exposição grave favorece a PEP. Ela não deve ser atrasada pela falta de teste da fonte: TDF/3TC + DTG por 28 dias, iniciada o quanto antes, e nova testagem em 30 dias. Com anti-HBs reagente, não precisa de profilaxia para hepatite B.",
+   "erradas": [
+    "A ausência de teste da fonte não impede a PEP.",
+    "Esperar reduz a eficácia; o ideal é começar o mais cedo possível.",
+    "",
+    "A PEP dura 28 dias, e a profissional já é imune à hepatite B."
+   ]
+  },
+  {
+   "id": "hiv4",
+   "tema": "hiv",
+   "sub": "PEP e PrEP",
+   "enun": "Mulher, 23 anos, procura atendimento 4 dias (96 horas) após violência sexual com penetração vaginal, sem preservativo. Teste rápido para HIV não reagente, β-hCG negativo. Qual a conduta correta?",
+   "ops": [
+    "PEP para HIV não está mais indicada, mas fazer profilaxia para sífilis, gonorreia, clamídia e tricomoníase, anticoncepção de emergência, vacina de hepatite B se suscetível e seguimento sorológico",
+    "Iniciar PEP para HIV por 28 dias, pois o prazo é de 7 dias",
+    "Nenhuma profilaxia está indicada após 72 horas",
+    "Somente anticoncepção de emergência"
+   ],
+   "certa": 0,
+   "exp": "A PEP para HIV só é indicada até 72 horas. Mas a consulta continua essencial: profilaxia das IST (penicilina benzatina, ceftriaxona + azitromicina, metronidazol), anticoncepção de emergência com levonorgestrel (até 5 dias), avaliação de hepatite B e seguimento com testagens.",
+   "erradas": [
+    "",
+    "O prazo da PEP para HIV é 72 horas, não 7 dias.",
+    "As IST e a gravidez ainda podem ser prevenidas.",
+    "Há outras profilaxias indicadas além da anticoncepção."
+   ]
+  },
+  {
+   "id": "hiv5",
+   "tema": "hiv",
+   "sub": "Diagnóstico",
+   "enun": "Mulher, 26 anos, faz testagem na UBS. O primeiro teste rápido para HIV (TR1) é reagente e o segundo (TR2), de outro fabricante, é não reagente. Ela está assintomática e refere relação sexual sem preservativo há 2 meses. Qual a conduta correta segundo o fluxo do Ministério da Saúde?",
+   "ops": [
+    "Repetir os dois testes rápidos e, se a discordância persistir, coletar amostra para o fluxo laboratorial",
+    "Confirmar o diagnóstico de HIV, pois o TR1 é o mais sensível",
+    "Descartar HIV, pois o TR2 foi não reagente",
+    "Iniciar TARV e aguardar a carga viral"
+   ],
+   "certa": 0,
+   "exp": "Resultados discordantes entre TR1 e TR2 exigem repetir os dois testes; persistindo a discordância, a amostra segue para o fluxo laboratorial. O diagnóstico exige dois testes reagentes.",
+   "erradas": [
+    "",
+    "Um teste reagente isolado não define o diagnóstico.",
+    "O TR1 reagente impede descartar; pode ser infecção recente ou falso positivo.",
+    "Não se inicia TARV sem diagnóstico definido."
+   ]
+  },
+  {
+   "id": "hiv6",
+   "tema": "hiv",
+   "sub": "Oportunistas",
+   "enun": "Homem, 35 anos, recém-diagnosticado com HIV, procura atendimento por dispneia progressiva e tosse seca há 3 semanas. FR 28 irpm, SatO₂ 87%. Radiografia com infiltrado intersticial bilateral. Gasometria arterial com PaO₂ de 58 mmHg. LDH elevada. CD4 de 60 células/mm³. Qual o tratamento mais adequado?",
+   "ops": [
+    "Ceftriaxona e azitromicina por 7 dias",
+    "Esquema RHZE empírico",
+    "Sulfametoxazol-trimetoprima em dose terapêutica por 21 dias, associado a prednisona",
+    "Sulfametoxazol-trimetoprima 3 vezes por semana"
+   ],
+   "certa": 2,
+   "exp": "Quadro típico de pneumocistose (dispneia progressiva, tosse seca, hipoxemia, infiltrado intersticial, LDH alta, CD4 < 200). Tratamento: SMX-TMP 15–20 mg/kg/dia de trimetoprima por 21 dias. Com PaO₂ < 70 mmHg, associa-se prednisona 40 mg 2×/dia por 5 dias com redução até 21 dias.",
+   "erradas": [
+    "Pneumonia bacteriana típica tem início agudo e consolidação; não explica o quadro subagudo com CD4 de 60.",
+    "O quadro e a radiografia são de pneumocistose; a TB deve ser investigada, mas não justifica RHZE empírico aqui.",
+    "",
+    "3×/semana é a dose de profilaxia, não de tratamento."
+   ]
+  },
+  {
+   "id": "hiv7",
+   "tema": "hiv",
+   "sub": "Oportunistas",
+   "enun": "Mulher, 30 anos, recém-diagnosticada com HIV, assintomática, sem tosse, febre ou emagrecimento. CD4 de 150 células/mm³, IgG para toxoplasmose reagente. Vai iniciar TARV. Além disso, qual profilaxia está indicada?",
+   "ops": [
+    "Nenhuma, pois está assintomática",
+    "Sulfametoxazol-trimetoprima 800/160 mg 3 vezes por semana, até CD4 acima de 200 por mais de 3 meses",
+    "Sulfametoxazol-trimetoprima diário até CD4 acima de 500",
+    "Fluconazol 200 mg/dia"
+   ],
+   "certa": 1,
+   "exp": "CD4 < 200 indica profilaxia primária de pneumocistose com SMX-TMP 800/160 mg 3×/semana. A forma diária (que cobre toxoplasmose) é indicada com CD4 < 100. Suspende-se com CD4 > 200 por mais de 3 meses em TARV.",
+   "erradas": [
+    "O critério é o CD4, não os sintomas.",
+    "",
+    "Diária é para CD4 < 100, e a suspensão é com CD4 > 200 por mais de 3 meses.",
+    "Fluconazol não é profilaxia primária de rotina; abaixo de 200 rastreia-se o criptococo (CrAg)."
+   ]
+  },
+  {
+   "id": "hiv8",
+   "tema": "hiv",
+   "sub": "Oportunistas",
+   "enun": "Homem, 41 anos, com HIV sem tratamento, CD4 de 35, é trazido por hemiparesia direita e cefaleia há 1 semana. TC de crânio com duas lesões com realce anelar e edema perilesional. IgG para toxoplasmose reagente. Qual o tratamento inicial?",
+   "ops": [
+    "Sulfadiazina + pirimetamina + ácido folínico por 6 semanas",
+    "Anfotericina B + flucitosina",
+    "Biópsia cerebral antes de qualquer tratamento",
+    "Corticoide isolado e TARV imediata"
+   ],
+   "certa": 0,
+   "exp": "Lesões com realce anelar em PVHIV com CD4 < 100 e IgG reagente: neurotoxoplasmose até prova em contrário. Trata-se empiricamente com sulfadiazina, pirimetamina e ácido folínico por 6 semanas; a falta de resposta em 10–14 dias leva a investigar linfoma.",
+   "erradas": [
+    "",
+    "Anfotericina e flucitosina tratam a criptococose.",
+    "A biópsia fica para falha do tratamento empírico.",
+    "Corticoide isolado não trata a infecção."
+   ]
+  },
+  {
+   "id": "hiv9",
+   "tema": "hiv",
+   "sub": "PEP e PrEP",
+   "enun": "Homem cis, 24 anos, que faz sexo com homens, tem relações sem preservativo cerca de uma vez por mês, sempre planejadas. Teste de HIV não reagente, clearance de creatinina normal, HBsAg não reagente. Ele pede PrEP sob demanda. Qual a orientação correta?",
+   "ops": [
+    "PrEP sob demanda não existe no SUS",
+    "Tomar 1 comprimido 2 horas antes e nada depois",
+    "Usar TDF/3TC + dolutegravir por 28 dias após cada relação",
+    "2 comprimidos de TDF/FTC de 2 a 24 horas antes da relação, 1 comprimido 24 horas após a primeira dose e outro 24 horas depois (2+1+1)"
+   ],
+   "certa": 3,
+   "exp": "A PrEP sob demanda (2+1+1) com TDF/FTC está prevista no PCDT para homens cis e pessoas designadas homem ao nascer sem uso de estradiol, com relações planejadas e menos de 2 vezes por semana.",
+   "erradas": [
+    "O PCDT de 2024 prevê a modalidade sob demanda.",
+    "O esquema exige as doses de 24 e 48 horas.",
+    "Esse é o esquema de PEP, usado após exposição sem PrEP.",
+    ""
+   ]
+  },
+  {
+   "id": "hiv10",
+   "tema": "hiv",
+   "sub": "Seguimento",
+   "enun": "Homem, 38 anos, iniciou TARV há 4 semanas com CD4 de 45. Melhorou inicialmente, mas agora tem febre e aumento doloroso de linfonodos cervicais, cuja punção mostra bacilos álcool-ácido resistentes. Carga viral caiu de 400.000 para 2.000 cópias/mL. Qual o diagnóstico mais provável e a conduta?",
+   "ops": [
+    "Falha virológica; trocar a TARV",
+    "Síndrome inflamatória da reconstituição imune; tratar a micobacteriose e manter a TARV",
+    "Resistência ao dolutegravir; pedir genotipagem",
+    "Suspender a TARV até resolver a infecção"
+   ],
+   "certa": 1,
+   "exp": "Piora paradoxal de uma infecção entre 4 e 8 semanas após iniciar TARV, com CD4 baixo e carga viral caindo, é SIR. Trata-se a infecção oportunista e mantém-se a TARV; corticoide nos casos intensos.",
+   "erradas": [
+    "A carga viral está caindo bem; não há falha.",
+    "",
+    "Não há critério de falha para indicar genotipagem.",
+    "A TARV só é interrompida em SIR grave, sobretudo neuroinfecções."
+   ]
+  },
+  {
+   "id": "hiv11",
+   "tema": "hiv",
+   "sub": "Diagnóstico",
+   "enun": "Homem, 29 anos, procura a UBS com febre, dor de garganta, linfonodos aumentados e exantema há 5 dias. Teve relação sexual desprotegida há 3 semanas. O teste rápido para HIV é não reagente. Qual a melhor conduta?",
+   "ops": [
+    "Descartar HIV e tratar como faringite viral",
+    "Iniciar PEP",
+    "Repetir o teste rápido em 1 ano",
+    "Suspeitar de infecção aguda pelo HIV: solicitar carga viral e repetir a testagem em 30 dias"
+   ],
+   "certa": 3,
+   "exp": "Quadro de síndrome retroviral aguda semanas após exposição: o teste de anticorpos pode estar na janela. A carga viral detecta o vírus mais cedo, e a testagem deve ser repetida em 30 dias.",
+   "erradas": [
+    "Um teste não reagente na janela não descarta a infecção.",
+    "A PEP só é indicada até 72 horas após a exposição.",
+    "O intervalo para repetir é de 30 dias, não 1 ano.",
+    ""
+   ]
+  },
+  {
+   "id": "hiv12",
+   "tema": "hiv",
+   "sub": "TARV",
+   "enun": "Homem, 45 anos, com HIV e tuberculose pulmonar, vai iniciar TARV após 1 semana de RHZE. Diabético em uso de metformina 2 g/dia. Qual o ajuste correto do esquema preferencial?",
+   "ops": [
+    "TDF/3TC + dolutegravir 50 mg 1×/dia, sem ajustes",
+    "TDF/3TC + darunavir/ritonavir",
+    "TDF/3TC + dolutegravir 50 mg a cada 12 horas, com dose máxima de metformina reduzida para 1 g/dia",
+    "Adiar a TARV para depois do fim do tratamento da TB"
+   ],
+   "certa": 2,
+   "exp": "A rifampicina acelera o metabolismo do dolutegravir, que deve ser dado a cada 12 horas até 15 dias após o fim da TB. O dolutegravir aumenta os níveis de metformina: limitar a 1 g/dia no início.",
+   "erradas": [
+    "Sem dobrar o DTG, os níveis ficam baixos com a rifampicina.",
+    "Inibidores de protease são contraindicados com rifampicina.",
+    "",
+    "A TARV deve começar em até 7 dias do tratamento da TB."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Você faz teste rápido: TR1 e TR2 reagentes.",
+   "perg": "E agora?",
+   "ops": [
+    "Diagnóstico de HIV confirmado; pedir carga viral e CD4",
+    "Repetir os testes em 30 dias antes de qualquer conduta",
+    "Pedir Western blot obrigatório"
+   ],
+   "certa": 0,
+   "fb": "Dois testes rápidos de fabricantes diferentes reagentes definem o diagnóstico. Carga viral e CD4 entram na avaliação inicial.",
+   "errado": [
+    "",
+    "Repetir em 30 dias é para TR1 não reagente com suspeita.",
+    "Com dois testes reagentes, não é necessário Western blot."
+   ]
+  },
+  {
+   "texto": "Gasometria: PaO₂ 58 mmHg. LDH alta. CD4 de 38. Hipótese principal: pneumocistose.",
+   "perg": "Qual o tratamento?",
+   "ops": [
+    "SMX-TMP 3×/semana",
+    "SMX-TMP em dose terapêutica por 21 dias + prednisona",
+    "Amoxicilina e azitromicina"
+   ],
+   "certa": 1,
+   "fb": "Pneumocistose moderada a grave: SMX-TMP 15–20 mg/kg/dia de TMP por 21 dias, de preferência EV no início, com prednisona porque a PaO₂ é < 70.",
+   "errado": [
+    "Essa é a dose de profilaxia.",
+    "",
+    "Não cobre Pneumocystis."
+   ]
+  },
+  {
+   "texto": "Ele está internado com CD4 de 38.",
+   "perg": "Quais rastreios fazer agora?",
+   "ops": [
+    "Nenhum, só tratar a pneumocistose",
+    "CrAg sérico (criptococo) e LF-LAM urinário (tuberculose)",
+    "PT para tuberculose"
+   ],
+   "certa": 1,
+   "fb": "CD4 < 200 indica rastrear criptococo com CrAg; internado com CD4 ≤ 200, LF-LAM na urina para tuberculose.",
+   "errado": [
+    "Com CD4 tão baixo, infecções concomitantes são comuns e mudam a conduta.",
+    "",
+    "Com CD4 < 350, a PT perde valor."
+   ]
+  },
+  {
+   "texto": "CrAg e LF-LAM negativos. Ele melhora com o tratamento.",
+   "perg": "Qual esquema de TARV?",
+   "ops": [
+    "TDF/3TC + dolutegravir",
+    "Aguardar CD4 subir para começar",
+    "AZT/3TC + efavirenz como preferencial"
+   ],
+   "certa": 0,
+   "fb": "O esquema preferencial é TDF/3TC + DTG, iniciado sem esperar o CD4 subir. Não há meningite criptocócica ou tuberculosa que justifique adiar.",
+   "errado": [
+    "",
+    "Quanto mais baixo o CD4, mais urgente a TARV.",
+    "Efavirenz é alternativa, não preferencial."
+   ]
+  },
+  {
+   "texto": "Ao terminar os 21 dias de tratamento, ele pergunta se precisa continuar algum antibiótico.",
+   "perg": "O que orientar?",
+   "ops": [
+    "Nenhum antibiótico depois do tratamento",
+    "SMX-TMP 800/160 mg diário (profilaxia de pneumocistose e toxoplasmose) até CD4 > 200 por mais de 3 meses",
+    "Azitromicina semanal por toda a vida"
+   ],
+   "certa": 1,
+   "fb": "Após a pneumocistose, mantém-se profilaxia. Com CD4 < 100, a dose diária cobre também a toxoplasmose. Suspende-se com CD4 > 200 por mais de 3 meses em TARV.",
+   "errado": [
+    "Sem profilaxia, a recidiva é comum enquanto o CD4 estiver baixo.",
+    "",
+    "Não há indicação de azitromicina por toda a vida."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "tb10",
+   "TARV inicial do adulto",
+   "TDF/3TC 300/300 + DTG 50 mg, 1×/dia, para todos, até 7 dias"
+  ],
+  [
+   "tb11",
+   "TARV na coinfecção com TB",
+   "Até 7 dias do RHZE (meningite: 4–6 semanas); DTG 50 mg 12/12 h"
+  ],
+  [
+   "tb12",
+   "Falha virológica",
+   "CV > 200 após 6 meses ou rebote, confirmada → adesão + genotipagem em uso"
+  ],
+  [
+   "tb13",
+   "Regras da PEP",
+   "Até 72 h · 28 dias · TDF/3TC + DTG · teste de HIV em 30 dias"
+  ],
+  [
+   "hiv1",
+   "Fluxo de diagnóstico com testes rápidos",
+   "TR1 + TR2 (fabricantes diferentes) reagentes = HIV · discordantes: repetir → laboratório · não reagente com suspeita: repetir em 30 dias"
+  ],
+  [
+   "hiv2",
+   "Profilaxia de pneumocistose e toxoplasmose",
+   "CD4 < 200: SMX-TMP 3×/sem · CD4 < 100: diário · suspender com CD4 > 200 por > 3 meses"
+  ],
+  [
+   "hiv3",
+   "Tratamento da pneumocistose",
+   "SMX-TMP 15–20 mg/kg/dia de TMP por 21 dias; prednisona se PaO₂ < 70"
+  ],
+  [
+   "hiv4",
+   "Tratamento da neurotoxoplasmose",
+   "Sulfadiazina + pirimetamina + ácido folínico, 6 semanas"
+  ],
+  [
+   "hiv5",
+   "Meningite criptocócica",
+   "Anfotericina B + flucitosina (indução ≥ 2 sem); TARV em 4–6 semanas"
+  ],
+  [
+   "hiv6",
+   "PrEP: quem e como",
+   "≥ 15 anos e ≥ 35 kg · TDF/FTC · diária ou 2+1+1 · seguimento a cada 120 dias"
+  ],
+  [
+   "hiv7",
+   "SIR",
+   "Piora paradoxal 4–8 sem após TARV, CD4 < 100; manter TARV"
+  ],
+  [
+   "hiv8",
+   "Vacinas vivas e CD4",
+   "≥ 350: vacinar · 200–350: avaliar · < 200: não vacinar"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Diagnóstico",
+    "2 testes rápidos reagentes"
+   ],
+   [
+    "Repetir se suspeita",
+    "30 dias"
+   ],
+   [
+    "TARV",
+    "todos, até 7 dias"
+   ],
+   [
+    "Meningite TB/cripto",
+    "TARV em 4–6 semanas"
+   ],
+   [
+    "Carga viral",
+    "8 semanas, depois 6/6 meses"
+   ],
+   [
+    "Falha virológica",
+    "CV > 200 confirmada"
+   ],
+   [
+    "PCP profilaxia",
+    "CD4 < 200 (3×/sem)"
+   ],
+   [
+    "Toxo profilaxia",
+    "CD4 < 100 (diário)"
+   ],
+   [
+    "Suspender profilaxias",
+    "CD4 > 200 por > 3 meses"
+   ],
+   [
+    "Vacina viva",
+    "CD4 ≥ 350"
+   ],
+   [
+    "PEP",
+    "até 72 h · 28 dias · teste em 30 dias"
+   ],
+   [
+    "PrEP",
+    "≥ 15 anos · ≥ 35 kg · ClCr ≥ 60"
+   ]
+  ],
+  "doses": [
+   [
+    "TARV",
+    "TDF/3TC 300/300 + DTG 50 mg"
+   ],
+   [
+    "DTG com rifampicina",
+    "50 mg 12/12 h"
+   ],
+   [
+    "SMX-TMP profilaxia",
+    "800/160 mg 3×/sem (ou diário)"
+   ],
+   [
+    "PCP tratamento",
+    "TMP 15–20 mg/kg/dia, 21 dias"
+   ],
+   [
+    "PrEP sob demanda",
+    "2 + 1 + 1 comprimidos"
+   ]
+  ]
+ },
+ "fixe": {
+  "hiv-diag": [
+   [
+    "Dois testes rápidos reagentes de fabricantes diferentes definem o diagnóstico de HIV.",
+    true,
+    "Fluxo 1 do Ministério da Saúde."
+   ],
+   [
+    "Teste não reagente 2 semanas após exposição exclui infecção.",
+    false,
+    "Pode ser janela: repetir em 30 dias."
+   ]
+  ],
+  "hiv-tarv": [
+   [
+    "A TARV deve aguardar o CD4 cair abaixo de 350.",
+    false,
+    "É indicada para todos, em até 7 dias."
+   ],
+   [
+    "Com rifampicina, o dolutegravir é usado a cada 12 horas.",
+    true,
+    "A rifampicina acelera sua eliminação."
+   ]
+  ],
+  "hiv-seg": [
+   [
+    "A genotipagem deve ser colhida com o paciente em uso da TARV.",
+    true,
+    "Sem pressão dos remédios, as mutações deixam de aparecer."
+   ],
+   [
+    "Na SIR, a TARV sempre deve ser suspensa.",
+    false,
+    "Na maioria, mantém-se a TARV."
+   ]
+  ],
+  "hiv-io": [
+   [
+    "Com CD4 de 150, a profilaxia de pneumocistose é SMX-TMP 3×/semana.",
+    true,
+    "Diária só abaixo de 100."
+   ],
+   [
+    "Na pneumocistose com PaO₂ de 60, associa-se corticoide.",
+    true,
+    "PaO₂ < 70 mmHg."
+   ],
+   [
+    "Neurotoxoplasmose é tratada com anfotericina B.",
+    false,
+    "Sulfadiazina + pirimetamina + ácido folínico."
+   ]
+  ],
+  "hiv-prev": [
+   [
+    "A PEP para HIV pode ser iniciada em até 72 horas.",
+    true,
+    "E dura 28 dias."
+   ],
+   [
+    "PrEP sob demanda é indicada para mulheres cis.",
+    false,
+    "Mulheres cis usam a modalidade diária."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "hiv-diag",
+  "TARV": "hiv-tarv",
+  "Seguimento": "hiv-seg",
+  "Oportunistas": "hiv-io",
+  "PEP e PrEP": "hiv-prev"
+ },
+ "mudancas": [
+  "PCDT HIV 2024: TARV no mesmo dia ou até 7 dias, para todos, com TDF/3TC + DTG.",
+  "TB-HIV: TARV em até 7 dias do tratamento da TB, qualquer CD4 (meningite: 4–6 semanas).",
+  "Rastreio de criptococo (CrAg) com CD4 < 200 e LF-LAM para TB em CD4 baixo.",
+  "PEP 2025: esquema único TDF/3TC + DTG para qualquer exposição; teste de HIV em 30 dias.",
+  "PrEP 2024: a partir de 15 anos e 35 kg; modalidade sob demanda 2+1+1; seguimento a cada 120 dias."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  HIV E AIDS                   │\n└───────────────────────────────┘\nTR1 + TR2 reagentes → HIV → CV + CD4\n   │  (não reagente e suspeita → 30 dias)\n   ▼\nTARV p/ TODOS até 7 dias: TDF/3TC + DTG\n   ├─ + rifampicina → DTG 12/12 h\n   ├─ meningite     → TARV em 4–6 sem\n   └─ CV > 200      → adesão + genotipagem\n\nCD4 < 200 → SMX-TMP 3×/sem + CrAg\nCD4 < 100 → SMX-TMP diário (toxo)\n\nPEP ≤ 72 h · 28 d   ·   PrEP 2+1+1"
+}

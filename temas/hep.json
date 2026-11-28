@@ -1,0 +1,489 @@
+{
+ "id": "hep",
+ "diretriz": "PCDT Hepatite B 2023 e Hepatite C 2026",
+ "revisado": "2026-11",
+ "referencias": [
+  "pcdthepb2023",
+  "pcdthepc2026",
+  "pcdtpep2025",
+  "mshepa"
+ ],
+ "questoes": [
+  {
+   "id": "hep1",
+   "tema": "hep",
+   "sub": "Hepatite B: marcadores",
+   "enun": "Homem, 42 anos, doador de sangue, tem os seguintes exames: HBsAg não reagente, anti-HBc total reagente, anti-HBc IgM não reagente e anti-HBs reagente. Transaminases normais. Qual a interpretação?",
+   "ops": [
+    "Hepatite B aguda",
+    "Hepatite B crônica com baixa replicação",
+    "Resposta à vacina contra hepatite B",
+    "Infecção passada por hepatite B, curada, com imunidade"
+   ],
+   "certa": 3,
+   "exp": "HBsAg negativo afasta infecção atual. Anti-HBc total positivo mostra que houve contato com o vírus (a vacina não gera anti-HBc), e anti-HBs positivo mostra imunidade: infecção passada resolvida.",
+   "erradas": [
+    "A aguda tem HBsAg e anti-HBc IgM reagentes.",
+    "A crônica exige HBsAg reagente por 6 meses ou mais.",
+    "A vacina gera apenas anti-HBs, sem anti-HBc.",
+    ""
+   ]
+  },
+  {
+   "id": "hep2",
+   "tema": "hep",
+   "sub": "Hepatite B: conduta",
+   "enun": "Recém-nascido a termo, 3.200 g, filho de mãe com HBsAg reagente identificado no pré-natal. Nasceu há 1 hora, em boas condições. Qual a conduta?",
+   "ops": [
+    "Vacina contra hepatite B ao completar 1 mês e contraindicar o aleitamento materno",
+    "Vacina contra hepatite B e imunoglobulina anti-hepatite B (IGHAHB), em locais diferentes, nas primeiras 12 horas de vida, mantendo o aleitamento",
+    "Apenas imunoglobulina nas primeiras 24 horas",
+    "Pesquisar HBsAg no RN antes de decidir"
+   ],
+   "certa": 1,
+   "exp": "RN de mãe HBsAg reagente recebe vacina e IGHAHB em sítios diferentes, idealmente nas primeiras 12 horas (imunoglobulina até no máximo 7 dias), completa o esquema vacinal e faz anti-HBs depois. O aleitamento não é contraindicado.",
+   "erradas": [
+    "A vacina deve ser feita ao nascer, e a amamentação é permitida.",
+    "",
+    "A vacina é essencial; a imunoglobulina sozinha dá proteção passageira.",
+    "A profilaxia não pode esperar exames."
+   ]
+  },
+  {
+   "id": "hep3",
+   "tema": "hep",
+   "sub": "Hepatite B: conduta",
+   "enun": "Mulher, 34 anos, com hepatite B crônica (HBsAg reagente há 3 anos), HBeAg reagente, HBV-DNA de 8.000.000 UI/mL e ALT persistentemente normal. Elastografia sem fibrose significativa. Não planeja gestação. Segundo o PCDT de hepatite B (2023), qual a conduta?",
+   "ops": [
+    "Não tratar enquanto a ALT estiver normal",
+    "Tratar com interferon peguilado por 48 semanas",
+    "Indicar tratamento com tenofovir (TDF) 300 mg/dia, pois é HBeAg reagente com mais de 30 anos",
+    "Indicar lamivudina em monoterapia"
+   ],
+   "certa": 2,
+   "exp": "O PCDT indica tratamento para pessoas HBeAg reagentes com mais de 30 anos, independentemente de ALT e histologia. O fármaco preferencial é o tenofovir (TDF) 300 mg/dia.",
+   "erradas": [
+    "Acima de 30 anos com HBeAg reagente, a ALT normal não afasta a indicação.",
+    "O TDF é o preferencial no SUS.",
+    "",
+    "A lamivudina tem alta taxa de resistência e não é primeira escolha."
+   ]
+  },
+  {
+   "id": "hep4",
+   "tema": "hep",
+   "sub": "Hepatite C",
+   "enun": "Homem, 51 anos, ex-usuário de drogas injetáveis, tem teste rápido para hepatite C reagente na UBS. Assintomático, sem sinais de doença hepática crônica. Qual o próximo passo?",
+   "ops": [
+    "Solicitar HCV-RNA (carga viral) para confirmar infecção ativa",
+    "Iniciar sofosbuvir + daclatasvir por 12 semanas",
+    "Solicitar genotipagem antes de qualquer conduta",
+    "Indicar biópsia hepática"
+   ],
+   "certa": 0,
+   "exp": "O anti-HCV indica exposição ao vírus, mas parte das pessoas elimina a infecção espontaneamente. A infecção ativa é confirmada pelo HCV-RNA. Se detectável, trata-se todos com antivirais de ação direta, escolhendo o esquema pelo APRI e pela presença de cirrose.",
+   "erradas": [
+    "",
+    "Tratar sem confirmar a viremia pode tratar quem já está curado.",
+    "Os esquemas atuais são pangenotípicos; a genotipagem não é necessária.",
+    "A fibrose é avaliada por métodos não invasivos (APRI, elastografia)."
+   ]
+  },
+  {
+   "id": "hep5",
+   "tema": "hep",
+   "sub": "Hepatite A",
+   "enun": "Criança de 6 anos, frequenta creche onde houve outros casos, apresenta há 5 dias febre baixa, náuseas, urina escura e icterícia. Bom estado geral, sem sangramentos ou alteração de consciência. TGP 1.450 U/L, INR normal. Qual exame confirma a principal hipótese e qual a conduta?",
+   "ops": [
+    "Anti-HAV IgM; tratamento de suporte, sem medicação específica, com orientação de higiene",
+    "Anti-HAV IgG; iniciar antiviral",
+    "HBsAg; iniciar tenofovir",
+    "Anti-HCV; tratar com sofosbuvir"
+   ],
+   "certa": 0,
+   "exp": "Surto em creche com icterícia aguda sugere hepatite A. O anti-HAV IgM confirma a infecção aguda. Não há antiviral: suporte, hidratação, evitar hepatotóxicos e higiene para conter a transmissão. Internar só se insuficiência hepática.",
+   "erradas": [
+    "",
+    "IgG indica infecção passada ou vacina, e não existe antiviral para hepatite A.",
+    "Hepatite B em criança vacinada e com surto em creche é improvável.",
+    "A hepatite C não se transmite em surtos fecal-orais."
+   ]
+  },
+  {
+   "id": "hep6",
+   "tema": "hep",
+   "sub": "Hepatite B: marcadores",
+   "enun": "Homem, 29 anos, com icterícia há 1 semana após relação sexual desprotegida há 2 meses. Exames: HBsAg reagente, anti-HBc IgM reagente, anti-HBc total reagente, anti-HBs não reagente, TGP 1.800 U/L. Qual a interpretação?",
+   "ops": [
+    "Hepatite B crônica",
+    "Infecção passada curada",
+    "Hepatite B aguda",
+    "Resposta vacinal"
+   ],
+   "certa": 2,
+   "exp": "HBsAg reagente com anti-HBc IgM reagente define hepatite B aguda. A cronicidade só se define com HBsAg persistente por 6 meses ou mais. Na maioria dos adultos, o vírus é eliminado.",
+   "erradas": [
+    "Crônica exige HBsAg por ≥ 6 meses e anti-HBc IgM negativo.",
+    "Infecção curada tem HBsAg negativo e anti-HBs positivo.",
+    "",
+    "A vacina gera apenas anti-HBs."
+   ]
+  },
+  {
+   "id": "hep7",
+   "tema": "hep",
+   "sub": "Hepatite B: conduta",
+   "enun": "Estudante de medicina, 22 anos, não vacinado contra hepatite B (nunca tomou nenhuma dose), sofre acidente com agulha contaminada com sangue de paciente HBsAg reagente. Aconteceu há 4 horas. Qual a conduta em relação à hepatite B?",
+   "ops": [
+    "Apenas acompanhar com sorologias",
+    "Vacina contra hepatite B e imunoglobulina anti-hepatite B (IGHAHB), de preferência nas primeiras 24 horas",
+    "Apenas imunoglobulina",
+    "Iniciar tenofovir por 28 dias"
+   ],
+   "certa": 1,
+   "exp": "Exposto suscetível com fonte HBsAg reagente: vacina (primeira dose já no atendimento, completando 3 doses) e IGHAHB 0,06 mL/kg IM, idealmente nas primeiras 24 horas (até 7 dias na exposição percutânea).",
+   "erradas": [
+    "O acompanhamento isolado deixa o estudante exposto ao risco de infecção.",
+    "",
+    "A imunoglobulina dá proteção passageira; a vacina garante a proteção duradoura.",
+    "O tenofovir na PEP é para HIV; para hepatite B a profilaxia é vacina + IGHAHB."
+   ]
+  },
+  {
+   "id": "hep8",
+   "tema": "hep",
+   "sub": "Hepatite C",
+   "enun": "Mulher, 58 anos, com hepatite C confirmada (HCV-RNA detectável). Plaquetas 98.000/mm³, AST 120 U/L, APRI de 1,6. Ultrassonografia com sinais de hepatopatia crônica, sem ascite, encefalopatia ou varizes sangrantes (Child-Pugh A). Sem tratamento prévio. Qual o esquema indicado pelo PCDT de 2026?",
+   "ops": [
+    "Sofosbuvir + daclatasvir por 12 semanas na atenção primária",
+    "Sofosbuvir/velpatasvir por 24 semanas com ribavirina",
+    "Interferon peguilado + ribavirina por 48 semanas",
+    "Sofosbuvir/velpatasvir por 12 semanas"
+   ],
+   "certa": 3,
+   "exp": "APRI ≥ 1 ou cirrose compensada (Child A): sofosbuvir/velpatasvir por 12 semanas. A cirrose descompensada usa o mesmo esquema por 24 semanas. Ribavirina e interferon não fazem parte dos esquemas atuais.",
+   "erradas": [
+    "Sofosbuvir + daclatasvir é para APRI < 1 sem cirrose.",
+    "24 semanas são para cirrose descompensada, e a ribavirina não é usada.",
+    "Interferon e ribavirina foram abandonados.",
+    ""
+   ]
+  },
+  {
+   "id": "hep9",
+   "tema": "hep",
+   "sub": "Hepatite C",
+   "enun": "Homem, 50 anos, terminou há 14 semanas tratamento de 12 semanas para hepatite C. HCV-RNA atual não detectado; anti-HCV continua reagente. Como interpretar?",
+   "ops": [
+    "Resposta virológica sustentada: cura",
+    "Falha terapêutica, pois o anti-HCV continua reagente",
+    "Reinfecção, que exige novo tratamento",
+    "Resultado inconclusivo: repetir anti-HCV em 6 meses"
+   ],
+   "certa": 0,
+   "exp": "A cura é a resposta virológica sustentada: HCV-RNA indetectável 12 semanas ou mais após o fim do tratamento. O anti-HCV continua reagente por anos e não indica infecção ativa nem proteção.",
+   "erradas": [
+    "",
+    "O anticorpo permanece mesmo após a cura; quem define é o HCV-RNA.",
+    "Sem HCV-RNA detectável, não há infecção.",
+    "O anti-HCV não serve para acompanhar a cura."
+   ]
+  },
+  {
+   "id": "hep10",
+   "tema": "hep",
+   "sub": "Hepatite B: conduta",
+   "enun": "Gestante de 26 semanas, HBsAg reagente descoberto no pré-natal, assintomática. Exames: HBeAg reagente, HBV-DNA de 6.500.000 UI/mL, ALT normal. Além de garantir vacina e IGHAHB ao recém-nascido, qual conduta é adequada?",
+   "ops": [
+    "Contraindicar o parto vaginal e a amamentação",
+    "Iniciar entecavir",
+    "Encaminhar para avaliação de tenofovir (TDF) no fim da gestação para reduzir a transmissão vertical",
+    "Nenhuma conduta adicional até o parto"
+   ],
+   "certa": 2,
+   "exp": "Gestantes com carga viral alta (e HBeAg reagente) têm indicação de antiviral para reduzir a transmissão vertical, e o tenofovir é o fármaco seguro na gestação. Vacina + IGHAHB no RN e amamentação liberada.",
+   "erradas": [
+    "A via de parto segue indicação obstétrica, e a amamentação é permitida.",
+    "O entecavir é contraindicado na gestação.",
+    "",
+    "Com carga viral alta, a profilaxia neonatal sozinha pode falhar."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "O teste rápido para hepatite C é reagente.",
+   "perg": "Qual o próximo exame?",
+   "ops": [
+    "HCV-RNA (carga viral)",
+    "Genotipagem",
+    "Biópsia hepática"
+   ],
+   "certa": 0,
+   "fb": "O anti-HCV mostra exposição; a infecção ativa é confirmada pelo HCV-RNA.",
+   "errado": [
+    "",
+    "Os esquemas atuais são pangenotípicos.",
+    "A fibrose é avaliada por métodos não invasivos."
+   ]
+  },
+  {
+   "texto": "HCV-RNA detectável: 1.200.000 UI/mL. AST 60 U/L (LSN 40), plaquetas 210.000. APRI ≈ 0,7. Sem sinais de cirrose.",
+   "perg": "Onde e com o que tratar?",
+   "ops": [
+    "Na atenção primária, com sofosbuvir + daclatasvir por 12 semanas",
+    "Encaminhar ao hepatologista para interferon",
+    "Não tratar, porque não tem fibrose"
+   ],
+   "certa": 0,
+   "fb": "APRI < 1, sem cirrose nem comorbidades graves: sofosbuvir + daclatasvir por 12 semanas, que pode ser conduzido na APS.",
+   "errado": [
+    "",
+    "Interferon não é mais usado.",
+    "A hepatite C é tratada em todos, qualquer fibrose."
+   ]
+  },
+  {
+   "texto": "Antes de começar, você revisa a lista de remédios. Ele usa amiodarona por arritmia.",
+   "perg": "O que fazer?",
+   "ops": [
+    "Iniciar normalmente",
+    "Encaminhar para atendimento especializado antes de tratar",
+    "Trocar a amiodarona por conta própria e iniciar"
+   ],
+   "certa": 1,
+   "fb": "Uso de amiodarona é critério de encaminhamento ao especialista, pelo risco de bradicardia grave com sofosbuvir.",
+   "errado": [
+    "A interação pode causar bradicardia grave.",
+    "",
+    "A troca do antiarrítmico é decisão do cardiologista."
+   ]
+  },
+  {
+   "texto": "Ele completa o tratamento.",
+   "perg": "Quando e como confirmar a cura?",
+   "ops": [
+    "Anti-HCV logo ao fim do tratamento",
+    "HCV-RNA 12 semanas ou mais após o fim do tratamento",
+    "Não é preciso exame"
+   ],
+   "certa": 1,
+   "fb": "A resposta virológica sustentada é o HCV-RNA indetectável 12 semanas ou mais após o fim do tratamento.",
+   "errado": [
+    "O anti-HCV continua reagente após a cura.",
+    "",
+    "A cura deve ser documentada."
+   ]
+  },
+  {
+   "texto": "Cura confirmada. Ele pergunta se está protegido para sempre.",
+   "perg": "O que responder?",
+   "ops": [
+    "Sim, o anticorpo protege",
+    "Não: pode se reinfectar; manter prevenção e testar se houver nova exposição; vacinar contra hepatites A e B se suscetível",
+    "Sim, porque a hepatite C não volta"
+   ],
+   "certa": 1,
+   "fb": "O anti-HCV não protege; reinfecção é possível. Orientar prevenção, testar após novas exposições e vacinar contra A e B se suscetível.",
+   "errado": [
+    "O anticorpo não é protetor.",
+    "",
+    "A cura não impede nova infecção."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "tb14",
+   "Marcador de infecção aguda × crônica na hepatite B",
+   "Anti-HBc IgM (aguda) · HBsAg ≥ 6 meses (crônica)"
+  ],
+  [
+   "tb15",
+   "Curado × vacinado (hepatite B)",
+   "Curado: anti-HBc + anti-HBs · Vacinado: só anti-HBs"
+  ],
+  [
+   "tb16",
+   "RN de mãe HBsAg reagente",
+   "Vacina + IGHAHB em sítios diferentes nas primeiras 12 h; amamentar"
+  ],
+  [
+   "tb17",
+   "Tratamento da hepatite C",
+   "Confirmar HCV-RNA · tratar todos · SOF + DCV (APRI < 1) ou SOF/VEL, 12 semanas"
+  ],
+  [
+   "hep1",
+   "Hepatites que não cronificam",
+   "A e E (fecal-oral)"
+  ],
+  [
+   "hep2",
+   "Diagnóstico e vacina da hepatite A",
+   "Anti-HAV IgM · vacina dose única aos 15 meses (PNI)"
+  ],
+  [
+   "hep3",
+   "Critérios para tratar hepatite B crônica",
+   "DNA ≥ 2.000 + ALT ↑ · HBeAg+ > 30 anos · fibrose avançada/cirrose · coinfecção D"
+  ],
+  [
+   "hep4",
+   "Fármaco preferencial da hepatite B",
+   "Tenofovir (TDF) 300 mg/dia, inclusive na gestação"
+  ],
+  [
+   "hep5",
+   "PEP para hepatite B (exposto suscetível, fonte HBsAg+)",
+   "Vacina + IGHAHB 0,06 mL/kg (até 7 dias percutânea, 14 dias sexual)"
+  ],
+  [
+   "hep6",
+   "Quem pesquisar para hepatite D",
+   "Pessoas da Região Amazônica ou com vínculo; piora com HBV-DNA baixo"
+  ],
+  [
+   "hep7",
+   "Esquemas da hepatite C (PCDT 2026)",
+   "APRI < 1: SOF + DCV 12 sem · APRI ≥ 1/cirrose A: SOF/VEL 12 sem · descompensada: SOF/VEL 24 sem"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Não cronificam",
+    "A e E"
+   ],
+   [
+    "Hepatite B crônica",
+    "HBsAg ≥ 6 meses"
+   ],
+   [
+    "Tratar B: DNA",
+    "≥ 2.000 UI/mL + ALT ↑"
+   ],
+   [
+    "ALT elevada (B)",
+    "≥ 52 H · ≥ 37 M"
+   ],
+   [
+    "HBeAg+",
+    "> 30 anos → tratar"
+   ],
+   [
+    "RN de mãe HBsAg+",
+    "vacina + IGHAHB em 12 h"
+   ],
+   [
+    "IGHAHB após exposição",
+    "até 7 d (percutânea) · 14 d (sexual)"
+   ],
+   [
+    "Hepatite C: APRI",
+    "< 1 → SOF + DCV · ≥ 1 → SOF/VEL"
+   ],
+   [
+    "Cura da C",
+    "HCV-RNA indetectável ≥ 12 sem após"
+   ]
+  ],
+  "doses": [
+   [
+    "Hepatite B",
+    "TDF 300 mg/dia"
+   ],
+   [
+    "IGHAHB",
+    "0,06 mL/kg IM (máx. 5 mL)"
+   ],
+   [
+    "Hepatite C (APRI < 1)",
+    "sofosbuvir 400 + daclatasvir 60 mg, 12 sem"
+   ],
+   [
+    "Hepatite C (APRI ≥ 1)",
+    "sofosbuvir/velpatasvir 400/100 mg, 12 sem"
+   ],
+   [
+    "Vacina hepatite A",
+    "dose única aos 15 meses"
+   ]
+  ]
+ },
+ "fixe": {
+  "hep-geral": [
+   [
+    "As hepatites A e E não cronificam.",
+    true,
+    "Transmissão fecal-oral, infecção autolimitada."
+   ],
+   [
+    "A hepatite D pode infectar quem não tem hepatite B.",
+    false,
+    "Só infecta quem tem o vírus B."
+   ]
+  ],
+  "hep-a": [
+   [
+    "O diagnóstico de hepatite A aguda é feito com anti-HAV IgM.",
+    true,
+    "O IgG indica infecção passada ou vacina."
+   ],
+   [
+    "Existe antiviral específico para a hepatite A.",
+    false,
+    "Tratamento de suporte."
+   ]
+  ],
+  "hep-bdiag": [
+   [
+    "Anti-HBs isolado indica imunidade vacinal.",
+    true,
+    "A vacina só gera anti-HBs."
+   ],
+   [
+    "Hepatite B crônica é definida por HBsAg reagente por 6 meses ou mais.",
+    true,
+    "Critério de cronicidade."
+   ]
+  ],
+  "hep-btrat": [
+   [
+    "Mãe HBsAg reagente não deve amamentar.",
+    false,
+    "Pode amamentar; o RN recebe vacina e IGHAHB."
+   ],
+   [
+    "HBeAg reagente acima de 30 anos indica tratamento da hepatite B.",
+    true,
+    "Independentemente da ALT."
+   ]
+  ],
+  "hep-c": [
+   [
+    "O anti-HCV reagente confirma infecção ativa.",
+    false,
+    "Confirmação com HCV-RNA."
+   ],
+   [
+    "A hepatite C é tratada em todos os infectados, qualquer que seja a fibrose.",
+    true,
+    "PCDT 2026."
+   ]
+  ]
+ },
+ "mapa": {
+  "Hepatite A": "hep-a",
+  "Hepatite B: marcadores": "hep-bdiag",
+  "Hepatite B: conduta": "hep-btrat",
+  "Hepatite C": "hep-c"
+ },
+ "mudancas": [
+  "Hepatite B 2023: HBeAg reagente acima de 30 anos passou a indicar tratamento; TDF preferencial.",
+  "Hepatite B 2023: pesquisa de hepatite D para pessoas com vínculo com a Região Amazônica.",
+  "Hepatite C 2026: tratar todos; esquema escolhido pelo APRI e pela cirrose; sem ribavirina.",
+  "Hepatite C 2026: APRI < 1 sem comorbidades graves pode ser tratado na atenção primária."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  HEPATITES VIRAIS             │\n└───────────────────────────────┘\nA, E → boca (fecal-oral) · não cronificam\nB, C, D → sangue/sexo/vertical\n\nHBsAg +  → vírus\n   ├─ IgM anti-HBc + → aguda\n   └─ ≥ 6 meses      → crônica → TDF?\nHBsAg −, anti-HBs +\n   ├─ anti-HBc +     → curado\n   └─ anti-HBc −     → vacinado\nRN mãe HBsAg+ → vacina + IGHAHB 12 h\n\nAnti-HCV + → HCV-RNA → DAA 12 sem\n   APRI < 1 → SOF + DCV (APS)"
+}

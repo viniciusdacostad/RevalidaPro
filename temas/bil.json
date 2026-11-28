@@ -1,0 +1,570 @@
+{
+ "id": "bil",
+ "diretriz": "Tokyo Guidelines 2018, WSES 2020 e ASGE 2019",
+ "revisado": "2026-11",
+ "referencias": [
+  "tg18col",
+  "tg18flow",
+  "tg18cholang",
+  "tg18miura",
+  "wses2020col",
+  "asge2019",
+  "sabiston21"
+ ],
+ "questoes": [
+  {
+   "id": "bil1",
+   "tema": "bil",
+   "sub": "Colecistite: diagnóstico",
+   "enun": "Mulher, 47 anos, com dor no hipocôndrio direito há 36 horas, náuseas e febre de 38,3 °C. Ao exame, interrompe a inspiração durante a palpação profunda do hipocôndrio direito. Leucócitos 14.200/mm³, PCR 9 mg/dL. Bilirrubina normal. Segundo as Diretrizes de Tóquio 2018, qual a situação diagnóstica e o próximo passo?",
+   "ops": [
+    "Diagnóstico definitivo de colecistite; operar sem exame de imagem",
+    "Cólica biliar; analgesia e alta",
+    "Suspeita de colecistite aguda (critérios A e B); confirmar com ultrassom",
+    "Colangite aguda; CPRE de urgência"
+   ],
+   "certa": 2,
+   "exp": "Murphy positivo (A) com febre, leucocitose e PCR elevada (B) configuram suspeita de colecistite aguda. O diagnóstico definitivo exige o critério C, a imagem; o exame inicial é o ultrassom.",
+   "erradas": [
+    "Sem imagem, o diagnóstico é apenas de suspeita.",
+    "Cólica biliar não tem febre, leucocitose nem Murphy.",
+    "",
+    "Sem icterícia nem colestase, não há critérios de colangite."
+   ]
+  },
+  {
+   "id": "bil2",
+   "tema": "bil",
+   "sub": "Colecistite: gravidade",
+   "enun": "Homem, 64 anos, diabético, com colecistite aguda confirmada por ultrassom, sintomas há 4 dias. Leucócitos 16.800/mm³. PA 130/80, consciente, creatinina 1,0 mg/dL, plaquetas 240.000, INR 1,1. O ultrassom mostra vesícula com parede espessada, sem gás ou abscesso. Qual a gravidade pelas Diretrizes de Tóquio 2018?",
+   "ops": [
+    "Grau II (moderada), por sintomas há mais de 72 horas",
+    "Grau I (leve), pois os leucócitos estão abaixo de 18.000",
+    "Grau III (grave), por ser diabético",
+    "Não é possível graduar sem tomografia"
+   ],
+   "certa": 0,
+   "exp": "Duração dos sintomas acima de 72 horas é critério de grau II, mesmo com leucócitos abaixo de 18.000. Não há disfunção orgânica (grau III).",
+   "erradas": [
+    "",
+    "Basta um critério de grau II; a duração > 72 h já preenche.",
+    "Diabetes não é critério de gravidade; grau III exige disfunção orgânica.",
+    "A graduação usa clínica, laboratório e ultrassom."
+   ]
+  },
+  {
+   "id": "bil3",
+   "tema": "bil",
+   "sub": "Colecistite: conduta",
+   "enun": "Mulher, 38 anos, sem comorbidades (ASA 1), com colecistite aguda grau I diagnosticada há 1 dia, sintomas há 2 dias. Hospital com cirurgião de videolaparoscopia disponível. Qual a melhor conduta?",
+   "ops": [
+    "Antibiótico por 7 dias e colecistectomia eletiva após 6 a 8 semanas",
+    "Colecistostomia percutânea",
+    "Tratamento clínico e alta sem cirurgia",
+    "Colecistectomia laparoscópica precoce, nesta internação"
+   ],
+   "certa": 3,
+   "exp": "Colecistectomia laparoscópica precoce (até 7 dias da admissão e 10 dias dos sintomas) é o tratamento de primeira linha, com menos complicações, internação e custos do que a cirurgia tardia.",
+   "erradas": [
+    "A cirurgia tardia fica para quando a precoce não é possível.",
+    "A drenagem é para pacientes sem condição cirúrgica.",
+    "Sem cirurgia, há alto risco de recorrência e complicações.",
+    ""
+   ]
+  },
+  {
+   "id": "bil4",
+   "tema": "bil",
+   "sub": "Colecistite: conduta",
+   "enun": "Homem, 88 anos, com cardiopatia grave (fração de ejeção 25%), DPOC em oxigênio domiciliar (ASA 4), apresenta colecistite aguda grau II. Após 48 horas de antibiótico, mantém febre e dor e há piora do leucograma. Qual a conduta mais adequada?",
+   "ops": [
+    "Colecistectomia aberta de urgência",
+    "Drenagem percutânea da vesícula (colecistostomia), com colecistectomia a considerar após melhora",
+    "Manter o antibiótico por mais 10 dias",
+    "CPRE com papilotomia"
+   ],
+   "certa": 1,
+   "exp": "Paciente de altíssimo risco cirúrgico, sem resposta ao tratamento clínico: a drenagem percutânea da vesícula controla a sepse. A colecistectomia é considerada depois, se o risco permitir.",
+   "erradas": [
+    "A cirurgia de urgência tem risco proibitivo neste paciente.",
+    "",
+    "Manter só o antibiótico, sem resposta, arrisca gangrena e perfuração.",
+    "CPRE trata o colédoco, não a vesícula."
+   ]
+  },
+  {
+   "id": "bil5",
+   "tema": "bil",
+   "sub": "Coledocolitíase",
+   "enun": "Mulher, 58 anos, com cólicas biliares de repetição. Ultrassom: colelitíase, colédoco de 8 mm, sem cálculo visível no colédoco. Bilirrubina total 1,6 mg/dL, fosfatase alcalina e GGT 2 vezes o normal. Sem febre. Segundo a ASGE, qual a conduta?",
+   "ops": [
+    "CPRE imediata",
+    "Colecistectomia sem exame adicional",
+    "Colangiorressonância (ou ecoendoscopia) antes de decidir pela CPRE",
+    "Tomografia de abdome com contraste"
+   ],
+   "certa": 2,
+   "exp": "Idade > 55 anos, provas hepáticas alteradas e colédoco dilatado são preditores de risco intermediário. Sem cálculo visível, colangite ou bilirrubina > 4, confirma-se antes com CPRM, ecoendoscopia ou colangiografia intraoperatória.",
+   "erradas": [
+    "CPRE direta é para alto risco.",
+    "Há preditores de risco intermediário; ignorá-los arrisca deixar cálculo no colédoco.",
+    "",
+    "A tomografia é pouco sensível para cálculos no colédoco."
+   ]
+  },
+  {
+   "id": "bil6",
+   "tema": "bil",
+   "sub": "Coledocolitíase",
+   "enun": "Homem, 45 anos, com icterícia há 5 dias, colúria e acolia, sem febre. Bilirrubina total 6,8 mg/dL (direta 5,9). Ultrassom: colelitíase, colédoco de 11 mm com imagem de cálculo de 9 mm no colédoco distal. Qual a conduta mais adequada?",
+   "ops": [
+    "CPRE com papilotomia e retirada do cálculo, seguida de colecistectomia",
+    "Colangiorressonância para confirmar",
+    "Colecistectomia isolada",
+    "Ácido ursodesoxicólico e observação"
+   ],
+   "certa": 0,
+   "exp": "Cálculo visto no colédoco ao ultrassom (e bilirrubina > 4 com colédoco dilatado) é alto risco: CPRE para extrair o cálculo, e colecistectomia depois, de preferência na mesma internação.",
+   "erradas": [
+    "",
+    "Com o cálculo já visto, a CPRM é desnecessária.",
+    "A colecistectomia sozinha não trata o cálculo do colédoco.",
+    "Ursodesoxicólico não dissolve cálculo obstrutivo no colédoco."
+   ]
+  },
+  {
+   "id": "bil7",
+   "tema": "bil",
+   "sub": "Colangite",
+   "enun": "Mulher, 78 anos, com febre de 38,6 °C com calafrios, icterícia e dor no hipocôndrio direito. Leucócitos 15.500/mm³, bilirrubina total 4,2 mg/dL, fosfatase alcalina 3 vezes o normal. Ultrassom: colédoco dilatado com cálculo. PA 124/76, lúcida, creatinina normal. Qual o diagnóstico, a gravidade e a conduta?",
+   "ops": [
+    "Colecistite grau I; colecistectomia",
+    "Colangite grau III; UTI e cirurgia aberta",
+    "Coledocolitíase sem infecção; CPRE eletiva",
+    "Colangite aguda grau II; antibiótico e drenagem biliar precoce por CPRE"
+   ],
+   "certa": 3,
+   "exp": "Febre, colestase e imagem com cálculo: colangite definitiva (A + B + C). Há dois critérios de grau II, leucócitos ≥ 12.000 e idade ≥ 75 anos, sem disfunção orgânica: grau II, com indicação de antibiótico e drenagem biliar precoce, preferencialmente por CPRE.",
+   "erradas": [
+    "Icterícia e colédoco dilatado com cálculo indicam colangite, não colecistite.",
+    "Não há disfunção orgânica para grau III, e a drenagem é endoscópica.",
+    "Febre com calafrios e leucocitose indicam infecção: é colangite, não coledocolitíase simples.",
+    ""
+   ]
+  },
+  {
+   "id": "bil8",
+   "tema": "bil",
+   "sub": "Colangite",
+   "enun": "Homem, 79 anos, é trazido confuso, com febre, icterícia e dor abdominal. PA 78/40 mmHg, que não sobe após 2 litros de cristaloide, iniciada noradrenalina. Ultrassom: colédoco dilatado. Qual o diagnóstico e a conduta?",
+   "ops": [
+    "Colangite aguda grave (pêntade de Reynolds): suporte intensivo, antibiótico de amplo espectro e drenagem biliar o mais cedo possível",
+    "Colecistite grau III; colecistectomia imediata",
+    "Colangite leve; antibiótico oral e retorno",
+    "Pancreatite grave; hidratação e jejum"
+   ],
+   "certa": 0,
+   "exp": "Febre, icterícia, dor, hipotensão e confusão (Reynolds) com disfunção cardiovascular (noradrenalina) e neurológica: colangite grau III. Suporte, antibiótico e drenagem biliar (CPRE ou percutânea) o mais cedo possível após estabilizar.",
+   "erradas": [
+    "",
+    "A dilatação do colédoco e a icterícia indicam colangite.",
+    "A disfunção orgânica define grau III.",
+    "Não há dados de pancreatite."
+   ]
+  },
+  {
+   "id": "bil9",
+   "tema": "bil",
+   "sub": "Especiais",
+   "enun": "Mulher, 81 anos, com distensão abdominal, vômitos e parada de eliminação de gases há 3 dias. História de crises de dor biliar não tratadas. Tomografia: ar nas vias biliares, alças de delgado dilatadas e imagem calcificada de 3 cm no íleo terminal. Qual o diagnóstico?",
+   "ops": [
+    "Síndrome de Mirizzi",
+    "Íleo biliar",
+    "Volvo de sigmoide",
+    "Colangite aguda"
+   ],
+   "certa": 1,
+   "exp": "Pneumobilia, obstrução de delgado e cálculo ectópico formam a tríade de Rigler do íleo biliar: um cálculo grande passa por fístula colecistoentérica e impacta no íleo terminal. Tratamento: enterotomia para retirar o cálculo.",
+   "erradas": [
+    "Mirizzi causa icterícia por compressão do hepático comum, não obstrução intestinal.",
+    "",
+    "Volvo de sigmoide obstrui o cólon, sem pneumobilia.",
+    "Não há febre nem icterícia."
+   ]
+  },
+  {
+   "id": "bil10",
+   "tema": "bil",
+   "sub": "Especiais",
+   "enun": "Homem, 45 anos, internado há 15 dias em UTI por politrauma, em nutrição parenteral, evolui com febre e dor no hipocôndrio direito. Ultrassom: vesícula distendida, parede de 6 mm, líquido perivesicular e ausência de cálculos. Qual o diagnóstico e a conduta habitual?",
+   "ops": [
+    "Colecistite alitiásica; antibiótico e colecistostomia percutânea pela gravidade",
+    "Cólica biliar; analgesia",
+    "Hepatite isquêmica; suporte",
+    "Colangite; CPRE"
+   ],
+   "certa": 0,
+   "exp": "Paciente crítico, em jejum e nutrição parenteral, com vesícula inflamada sem cálculos: colecistite alitiásica, de alto risco de gangrena e perfuração. Como o risco cirúrgico costuma ser alto, a colecistostomia percutânea é frequente.",
+   "erradas": [
+    "",
+    "Há sinais inflamatórios e alterações no ultrassom.",
+    "O quadro é de inflamação da vesícula, não do fígado.",
+    "Não há colestase ou dilatação biliar."
+   ]
+  },
+  {
+   "id": "bil11",
+   "tema": "bil",
+   "sub": "Colelitíase",
+   "enun": "Mulher, 42 anos, faz ultrassom por check-up e descobre cálculos de 8 mm na vesícula. Nunca teve dor abdominal. Vesícula de paredes finas, sem calcificação. Sem doenças hemolíticas. Qual a conduta?",
+   "ops": [
+    "Colecistectomia laparoscópica eletiva",
+    "Ácido ursodesoxicólico por 6 meses",
+    "Orientação e observação, com cirurgia se surgirem sintomas",
+    "CPRE para prevenir coledocolitíase"
+   ],
+   "certa": 2,
+   "exp": "Colelitíase assintomática, sem fatores especiais (vesícula em porcelana, cálculos muito grandes, doença hemolítica), não tem indicação rotineira de cirurgia. Orientar sobre os sintomas de cólica biliar.",
+   "erradas": [
+    "A cirurgia em assintomáticos não é rotineira.",
+    "O ursodesoxicólico tem papel limitado e não é conduta de rotina.",
+    "",
+    "CPRE não tem papel na colelitíase sem cálculo no colédoco."
+   ]
+  },
+  {
+   "id": "bil12",
+   "tema": "bil",
+   "sub": "Colecistite: conduta",
+   "enun": "Gestante de 18 semanas com colecistite aguda grau I confirmada por ultrassom. Sem comorbidades. Qual a conduta mais adequada?",
+   "ops": [
+    "Adiar qualquer cirurgia para depois do parto, com antibiótico",
+    "Interromper a gestação",
+    "Colecistostomia percutânea obrigatória",
+    "Colecistectomia laparoscópica nesta internação"
+   ],
+   "certa": 3,
+   "exp": "A WSES recomenda colecistectomia laparoscópica também na gestação; o segundo trimestre é o melhor momento. Adiar aumenta recidivas, internações e risco para o feto.",
+   "erradas": [
+    "Adiar aumenta o risco de complicações e de trabalho de parto prematuro.",
+    "Não há indicação obstétrica.",
+    "A drenagem fica para quem não tem condição cirúrgica.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Leucócitos 16.500, PCR 14 mg/dL. Bilirrubina 1,0, FA e GGT normais, lipase normal.",
+   "perg": "Qual exame confirma o diagnóstico?",
+   "ops": [
+    "Tomografia de abdome",
+    "Ultrassom de abdome",
+    "Colangiorressonância"
+   ],
+   "certa": 1,
+   "fb": "O ultrassom é o exame inicial preferido: espessamento da parede, distensão, cálculo impactado, líquido perivesicular e Murphy ultrassonográfico.",
+   "errado": [
+    "A TC é menos acurada para colecistite.",
+    "",
+    "CPRM investiga o colédoco, sem indicação aqui."
+   ]
+  },
+  {
+   "texto": "Ultrassom: vesícula distendida, parede de 6 mm, cálculo impactado no infundíbulo, líquido perivesicular. Sintomas há 2 dias. Sem disfunção orgânica.",
+   "perg": "Diagnóstico e gravidade (TG18)?",
+   "ops": [
+    "Colecistite aguda definitiva, grau I",
+    "Colecistite aguda definitiva, grau III",
+    "Cólica biliar"
+   ],
+   "certa": 0,
+   "fb": "A + B + C: diagnóstico definitivo. Leucócitos abaixo de 18.000, sem massa palpável, sem complicação local e com menos de 72 h: grau I.",
+   "errado": [
+    "",
+    "Não há disfunção orgânica.",
+    "Há febre, Murphy e inflamação na imagem."
+   ]
+  },
+  {
+   "texto": "Ela é hipertensa controlada, sem outras doenças (ASA 2).",
+   "perg": "Qual a conduta?",
+   "ops": [
+    "Antibiótico e colecistectomia em 6–8 semanas",
+    "Colecistectomia laparoscópica precoce nesta internação",
+    "Colecistostomia"
+   ],
+   "certa": 1,
+   "fb": "Grau I, CCI e ASA baixos: colecistectomia laparoscópica precoce, de preferência em até 7 dias da admissão.",
+   "errado": [
+    "Cirurgia tardia só quando a precoce não é possível.",
+    "",
+    "Drenagem é para quem não tem condição cirúrgica."
+   ]
+  },
+  {
+   "texto": "Antes da cirurgia, no 2º dia, ela fica ictérica: bilirrubina 5,2, colédoco de 10 mm, sem cálculo visto no ultrassom. Sem febre nova.",
+   "perg": "Qual o risco de coledocolitíase e o que fazer?",
+   "ops": [
+    "Baixo; operar sem exames",
+    "Alto (bilirrubina > 4 com colédoco dilatado); CPRE antes da colecistectomia",
+    "Intermediário; só observar"
+   ],
+   "certa": 1,
+   "fb": "Bilirrubina acima de 4 com colédoco dilatado é critério de alto risco pela ASGE: CPRE para retirar o cálculo e, depois, colecistectomia.",
+   "errado": [
+    "Há preditores de alto risco.",
+    "",
+    "Com alto risco, a conduta é ativa."
+   ]
+  },
+  {
+   "texto": "Na fila da CPRE, ela tem calafrios, febre de 39,2 °C e PA 88/50, que melhora com volume, sem precisar de noradrenalina. Lúcida.",
+   "perg": "O que está acontecendo e qual a prioridade?",
+   "ops": [
+    "Colangite aguda: antibiótico e drenagem biliar precoce (CPRE)",
+    "Reação ao antibiótico: suspender",
+    "Colecistite piorando: colecistectomia de urgência aberta"
+   ],
+   "certa": 0,
+   "fb": "Febre, icterícia e dor com colédoco dilatado: colangite. Febre ≥ 39 °C e leucócitos ≥ 12.000 são dois critérios de grau II; a hipotensão respondeu a volume, sem vasopressor, então não há disfunção orgânica de grau III. Conduta: antibiótico de amplo espectro e drenagem biliar precoce por CPRE.",
+   "errado": [
+    "",
+    "Os sinais são de infecção biliar, não de alergia.",
+    "O foco agora é o colédoco; drenar a via biliar é a prioridade."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "bil1",
+   "Critérios A, B e C de colecistite (TG18)",
+   "A: Murphy, dor/massa HD · B: febre, PCR, leucocitose · C: imagem · suspeita A+B, definitiva A+B+C"
+  ],
+  [
+   "bil2",
+   "Colecistite grau II (TG18)",
+   "Leucócitos > 18.000, massa dolorosa, sintomas > 72 h ou inflamação local acentuada"
+  ],
+  [
+   "bil3",
+   "Disfunções do grau III (colecistite e colangite)",
+   "Dopamina ≥ 5 ou noradrenalina; rebaixamento; PaO₂/FiO₂ < 300; oligúria ou Cr > 2; INR > 1,5; plaquetas < 100 mil"
+  ],
+  [
+   "bil4",
+   "Prazo da colecistectomia precoce (WSES)",
+   "Até 7 dias da admissão e 10 dias do início dos sintomas"
+  ],
+  [
+   "bil5",
+   "Fluxograma TG18 por grau",
+   "I: cirurgia precoce (CCI ≤ 5, ASA ≤ 2) · II: precoce se apto, senão ATB ± drenagem · III: drenagem (cirurgia só em centro avançado)"
+  ],
+  [
+   "bil6",
+   "Antibiótico após colecistectomia",
+   "Não complicada: não manter após a cirurgia"
+  ],
+  [
+   "bil7",
+   "Alto risco de coledocolitíase (ASGE)",
+   "Cálculo no colédoco na imagem, colangite ou BT > 4 + colédoco dilatado → CPRE"
+  ],
+  [
+   "bil8",
+   "Risco intermediário (ASGE)",
+   "Enzimas alteradas, > 55 anos ou colédoco dilatado → CPRM, ecoendoscopia ou CIO"
+  ],
+  [
+   "bil9",
+   "Critérios de colangite (TG18)",
+   "A: febre > 38/calafrios, inflamação · B: BT ≥ 2, enzimas > 1,5× · C: dilatação/causa · suspeita A + B ou C"
+  ],
+  [
+   "bil10",
+   "Colangite grau II",
+   "2 de: leuco ≥ 12 mil ou < 4 mil; T ≥ 39; ≥ 75 anos; BT ≥ 5; albumina baixa"
+  ],
+  [
+   "bil11",
+   "Tratamento da colangite por grau",
+   "I: ATB (drenar se não responder) · II: drenagem precoce · III: suporte + drenagem o mais cedo possível"
+  ],
+  [
+   "bil12",
+   "Charcot × Reynolds",
+   "Charcot: febre, icterícia, dor · Reynolds: + hipotensão + confusão"
+  ],
+  [
+   "bil13",
+   "Tríade de Rigler",
+   "Pneumobilia + obstrução de delgado + cálculo ectópico = íleo biliar"
+  ],
+  [
+   "bil14",
+   "Colecistite alitiásica",
+   "Paciente crítico (UTI, queimado, NPT); conduta frequente: colecistostomia"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Colecistite: suspeita / definitiva",
+    "A + B · A + B + C"
+   ],
+   [
+    "Grau II: leucócitos",
+    "> 18.000"
+   ],
+   [
+    "Grau II: duração",
+    "> 72 h"
+   ],
+   [
+    "Cirurgia precoce",
+    "≤ 7 d da admissão · ≤ 10 d dos sintomas"
+   ],
+   [
+    "Grau I/II apto",
+    "CCI ≤ 5 · ASA ≤ 2"
+   ],
+   [
+    "Grau III cirurgia",
+    "CCI ≤ 3 · ASA ≤ 2 · centro avançado"
+   ],
+   [
+    "ASGE alto",
+    "cálculo visto · colangite · BT > 4 + dilatado"
+   ],
+   [
+    "ASGE intermediário",
+    "enzimas · > 55 a · colédoco dilatado"
+   ],
+   [
+    "Colangite: icterícia (B-1)",
+    "BT ≥ 2"
+   ],
+   [
+    "Colangite grau II",
+    "2 de: leuco ≥ 12 mil/< 4 mil · T ≥ 39 · ≥ 75 a · BT ≥ 5 · albumina"
+   ],
+   [
+    "Parede da vesícula (USG)",
+    "> 4 mm"
+   ]
+  ],
+  "doses": [
+   [
+    "Colecistite grau I",
+    "colecistectomia laparoscópica precoce"
+   ],
+   [
+    "Sem condição cirúrgica",
+    "colecistostomia percutânea"
+   ],
+   [
+    "Pós-op não complicada",
+    "sem antibiótico"
+   ],
+   [
+    "Colangite",
+    "antibiótico + drenagem (CPRE)"
+   ],
+   [
+    "Íleo biliar",
+    "enterotomia e retirada do cálculo"
+   ]
+  ]
+ },
+ "fixe": {
+  "bil-lit": [
+   [
+    "Colelitíase assintomática tem indicação rotineira de colecistectomia.",
+    false,
+    "Não; opera-se quem tem sintomas ou situações especiais."
+   ],
+   [
+    "Cólica biliar não tem febre nem leucocitose.",
+    true,
+    "Febre e leucocitose sugerem colecistite."
+   ]
+  ],
+  "bil-colec": [
+   [
+    "Murphy positivo com febre é diagnóstico definitivo de colecistite.",
+    false,
+    "É suspeita; o definitivo exige imagem (C)."
+   ],
+   [
+    "Sintomas há mais de 72 horas classificam a colecistite como grau II.",
+    true,
+    "Critério de grau II do TG18."
+   ]
+  ],
+  "bil-conduta": [
+   [
+    "A colecistectomia precoce deve ocorrer em até 7 dias da admissão.",
+    true,
+    "E até 10 dias do início dos sintomas (WSES)."
+   ],
+   [
+    "No grau III, a primeira opção para a maioria é a drenagem da vesícula.",
+    true,
+    "Cirurgia precoce só em centro avançado e paciente selecionado."
+   ]
+  ],
+  "bil-coled": [
+   [
+    "Enzimas hepáticas alteradas isoladas indicam CPRE.",
+    false,
+    "São preditor intermediário: CPRM, ecoendoscopia ou CIO."
+   ],
+   [
+    "Cálculo visto no colédoco ao ultrassom é alto risco.",
+    true,
+    "Indica CPRE."
+   ]
+  ],
+  "bil-colang": [
+   [
+    "Na colangite, o antibiótico sozinho é o tratamento definitivo.",
+    false,
+    "Drenagem biliar é o outro pilar."
+   ],
+   [
+    "Idade ≥ 75 anos é um dos critérios de colangite grau II.",
+    true,
+    "Junto com febre ≥ 39, leucócitos, bilirrubina ≥ 5 e albumina."
+   ]
+  ],
+  "bil-especiais": [
+   [
+    "A tríade de Rigler indica íleo biliar.",
+    true,
+    "Pneumobilia, obstrução de delgado e cálculo ectópico."
+   ],
+   [
+    "Colecistite alitiásica é típica de jovens saudáveis.",
+    false,
+    "Ocorre em pacientes críticos."
+   ]
+  ]
+ },
+ "mapa": {
+  "Colelitíase": "bil-lit",
+  "Colecistite: diagnóstico": "bil-colec",
+  "Colecistite: gravidade": "bil-colec",
+  "Colecistite: conduta": "bil-conduta",
+  "Coledocolitíase": "bil-coled",
+  "Colangite": "bil-colang",
+  "Especiais": "bil-especiais"
+ },
+ "mudancas": [
+  "TG18: colecistectomia laparoscópica precoce ampliada aos três graus, guiada por CCI e ASA.",
+  "WSES 2020: cirurgia precoce até 7 dias da admissão e 10 dias dos sintomas, inclusive idosos e gestantes.",
+  "WSES 2020: sem antibiótico pós-operatório na colecistite não complicada.",
+  "ASGE 2019: novo limiar de alto risco para coledocolitíase (BT > 4 com colédoco dilatado) e risco intermediário com CPRM ou ecoendoscopia antes da CPRE."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  DOENÇAS BILIARES             │\n└───────────────────────────────┘\nPedra no cístico\n   ├─ passageira  → cólica (eletiva)\n   └─ + inflamou  → COLECISTITE\n        A (Murphy) + B (febre/PCR) + C (USG)\n        grau I/II apto → vídeo ≤ 7 dias\n        grau III/inapto → colecistostomia\n\nPedra no colédoco → risco ASGE\n   ├─ alto  → CPRE\n   ├─ médio → CPRM / eco-endo / CIO\n   └─ baixo → colecistectomia\n   + febre = COLANGITE → ATB + DRENAR"
+}

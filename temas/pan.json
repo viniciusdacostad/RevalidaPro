@@ -1,0 +1,554 @@
+{
+ "id": "pan",
+ "diretriz": "Atlanta 2012, WSES 2019 e ACG 2024",
+ "revisado": "2026-11",
+ "referencias": [
+  "atlanta2012",
+  "wses2019pan",
+  "acg2024pan"
+ ],
+ "questoes": [
+  {
+   "id": "pan1",
+   "tema": "pan",
+   "sub": "Diagnóstico",
+   "enun": "Homem, 41 anos, etilista, com dor epigástrica intensa em faixa, irradiada para o dorso, há 12 horas, com vômitos. Lipase 1.450 U/L (limite superior 60 U/L). Hemodinamicamente estável. Qual a conduta em relação à confirmação diagnóstica?",
+   "ops": [
+    "Solicitar TC com contraste imediatamente para confirmar",
+    "O diagnóstico de pancreatite aguda está estabelecido; não é necessária TC de admissão",
+    "Repetir a lipase em 24 horas antes de concluir",
+    "Solicitar amilase para confirmar"
+   ],
+   "certa": 1,
+   "exp": "Dor típica e lipase acima de 3 vezes o limite superior preenchem 2 de 3 critérios: diagnóstico feito. A TC não é rotina na admissão; fica para dúvida diagnóstica ou falta de melhora em 48–72 h.",
+   "erradas": [
+    "TC de admissão não é rotina e subestima a necrose nas primeiras horas.",
+    "",
+    "Não há necessidade de repetir; o diagnóstico já está feito.",
+    "A lipase é superior à amilase; a amilase não acrescenta."
+   ]
+  },
+  {
+   "id": "pan2",
+   "tema": "pan",
+   "sub": "Diagnóstico",
+   "enun": "Mulher, 34 anos, com segundo episódio de pancreatite aguda em 1 ano. Não bebe álcool. Ultrassom de abdome sem cálculos, vias biliares normais. Usa anticoncepcional oral. Soro de aspecto leitoso na coleta. Qual o exame mais importante para definir a causa?",
+   "ops": [
+    "Dosagem de triglicerídeos",
+    "Dosagem de IgG4",
+    "CPRE diagnóstica",
+    "Teste genético para fibrose cística"
+   ],
+   "certa": 0,
+   "exp": "Sem cálculo e sem álcool, a investigação começa por triglicerídeos e cálcio. Soro leitoso sugere hipertrigliceridemia; valores acima de 1.000 mg/dL explicam a pancreatite.",
+   "erradas": [
+    "",
+    "Pancreatite autoimune é causa rara, investigada depois das comuns.",
+    "CPRE diagnóstica não é indicada; tem risco de causar pancreatite.",
+    "Investigação genética fica para casos recorrentes sem causa após a investigação inicial."
+   ]
+  },
+  {
+   "id": "pan3",
+   "tema": "pan",
+   "sub": "Gravidade",
+   "enun": "Homem, 58 anos, internado por pancreatite aguda biliar, evolui com PaO₂/FiO₂ de 240 nas primeiras horas, que se normaliza em 36 horas com suporte. TC no 4º dia sem necrose ou coleções. Pela classificação de Atlanta revisada, como se classifica?",
+   "ops": [
+    "Leve",
+    "Grave",
+    "Moderadamente grave",
+    "Crítica"
+   ],
+   "certa": 2,
+   "exp": "Falência orgânica transitória (resolvida em menos de 48 horas), sem complicações locais: moderadamente grave. Grave exige falência persistente por mais de 48 horas.",
+   "erradas": [
+    "Leve não tem nenhuma falência orgânica.",
+    "Grave exige falência que persiste por mais de 48 h.",
+    "",
+    "\"Crítica\" não faz parte da classificação de Atlanta revisada."
+   ]
+  },
+  {
+   "id": "pan4",
+   "tema": "pan",
+   "sub": "Tratamento",
+   "enun": "Mulher, 50 anos, 70 kg, com pancreatite aguda leve, sem sinais de hipovolemia, PA 128/78, FC 88, diurese preservada. Segundo a ACG 2024, qual a hidratação inicial mais adequada?",
+   "ops": [
+    "Soro fisiológico 500 mL/h nas primeiras 24 horas",
+    "Hidratação restrita a 40 mL/h para evitar edema",
+    "Coloide (albumina) como primeira escolha",
+    "Ringer lactato em ritmo moderado (até ~1,5 mL/kg/h), com reavaliação em 6–8 horas"
+   ],
+   "certa": 3,
+   "exp": "A ACG 2024 sugere hidratação moderadamente agressiva com cristaloide, preferindo Ringer lactato: sem hipovolemia, até 1,5 mL/kg/h (aqui ≈ 100 mL/h), com reavaliação clínica e laboratorial em 6–8 h. A hidratação agressiva aumenta sobrecarga sem benefício.",
+   "erradas": [
+    "A hidratação agressiva aumenta a sobrecarga de volume sem melhorar desfechos.",
+    "Hidratação insuficiente favorece hipoperfusão e necrose.",
+    "Cristaloides isotônicos são os preferidos.",
+    ""
+   ]
+  },
+  {
+   "id": "pan5",
+   "tema": "pan",
+   "sub": "Tratamento",
+   "enun": "Homem, 39 anos, com pancreatite aguda leve por álcool, no 2º dia de internação, sem dor, com fome, abdome flácido. Lipase ainda 4 vezes o limite superior. Qual a conduta em relação à dieta?",
+   "ops": [
+    "Manter jejum até a lipase normalizar",
+    "Iniciar dieta oral, podendo ser sólida pobre em gordura, conforme tolerância",
+    "Iniciar nutrição parenteral",
+    "Passar sonda nasojejunal"
+   ],
+   "certa": 1,
+   "exp": "Na pancreatite leve, a dieta oral é iniciada em 24–48 h conforme tolerância, sem esperar a lipase normalizar, e pode ser sólida pobre em gordura, sem precisar começar por líquidos.",
+   "erradas": [
+    "A lipase não guia a realimentação.",
+    "",
+    "Nutrição parenteral não tem indicação em quem tolera via oral.",
+    "Sonda só é usada quando a via oral não é possível."
+   ]
+  },
+  {
+   "id": "pan6",
+   "tema": "pan",
+   "sub": "Tratamento",
+   "enun": "Mulher, 62 anos, com pancreatite aguda necrosante (necrose de 40% na TC do 4º dia), afebril, sem sinais de infecção, em UTI com suporte. O residente sugere iniciar imipenem profilático. Qual a conduta correta?",
+   "ops": [
+    "Iniciar imipenem por 14 dias",
+    "Iniciar fluconazol profilático",
+    "Não iniciar antibiótico profilático; reservar para infecção comprovada ou muito provável",
+    "Iniciar ciprofloxacino e metronidazol"
+   ],
+   "certa": 2,
+   "exp": "Antibiótico profilático não é recomendado na pancreatite grave nem na necrose estéril. Ele entra quando há infecção da necrose (piora clínica, gás na coleção) ou outro foco infeccioso.",
+   "erradas": [
+    "Profilaxia antibiótica não reduz mortalidade e seleciona resistência.",
+    "Antifúngico profilático também não é recomendado.",
+    "",
+    "Qualquer esquema profilático tem a mesma falta de benefício."
+   ]
+  },
+  {
+   "id": "pan7",
+   "tema": "pan",
+   "sub": "Biliar",
+   "enun": "Mulher, 47 anos, com pancreatite aguda biliar. Na admissão, bilirrubina de 2,8 mg/dL; em 48 horas, cai para 1,1 mg/dL. Sem febre. Ultrassom: colelitíase, colédoco de 6 mm sem cálculo. Melhora clínica, aceita dieta. Qual a conduta?",
+   "ops": [
+    "Colecistectomia laparoscópica na mesma internação",
+    "CPRE de urgência",
+    "Alta e colecistectomia eletiva em 3 meses",
+    "Colangiorressonância e alta sem cirurgia"
+   ],
+   "certa": 0,
+   "exp": "Pancreatite biliar leve, sem colangite e com bilirrubina em queda (o cálculo provavelmente passou): colecistectomia laparoscópica na mesma internação, para evitar novos eventos biliares.",
+   "erradas": [
+    "",
+    "CPRE só se colangite ou obstrução persistente.",
+    "Adiar a cirurgia aumenta a recorrência de eventos biliares.",
+    "Sem colecistectomia, o risco de nova pancreatite é alto."
+   ]
+  },
+  {
+   "id": "pan8",
+   "tema": "pan",
+   "sub": "Biliar",
+   "enun": "Homem, 70 anos, com pancreatite aguda biliar, evolui no 1º dia com febre de 39 °C, calafrios, icterícia progressiva (bilirrubina 6,5 mg/dL) e colédoco dilatado com cálculo. Qual a conduta mais adequada?",
+   "ops": [
+    "Colecistectomia de urgência",
+    "Antibiótico e observação, sem procedimento",
+    "TC com contraste antes de qualquer conduta",
+    "Antibiótico e CPRE com papilotomia nas primeiras 24 horas"
+   ],
+   "certa": 3,
+   "exp": "Pancreatite biliar com colangite associada: antibiótico e CPRE precoce, idealmente nas primeiras 24 horas. A colecistectomia vem depois.",
+   "erradas": [
+    "A colecistectomia não resolve a colangite no colédoco.",
+    "A colangite exige drenagem biliar.",
+    "A TC não muda a conduta urgente.",
+    ""
+   ]
+  },
+  {
+   "id": "pan9",
+   "tema": "pan",
+   "sub": "Necrose",
+   "enun": "Homem, 55 anos, no 18º dia de pancreatite necrosante, evolui com febre e piora clínica. TC: coleção necrótica de 10 cm com bolhas de gás, ainda sem parede bem definida. Estável hemodinamicamente com suporte. Qual a conduta mais adequada?",
+   "ops": [
+    "Necrosectomia aberta imediata",
+    "Antibiótico que penetre na necrose e, se necessário, drenagem percutânea ou endoscópica, adiando a necrosectomia para quando a necrose encapsular",
+    "Apenas observar, pois gás é achado comum",
+    "Punção diagnóstica e só tratar após cultura"
+   ],
+   "certa": 1,
+   "exp": "Gás na necrose com piora clínica indica necrose infectada. Começa-se por antibiótico (carbapenêmico, quinolona ou metronidazol) e abordagem em etapas: drenagem e, se necessário, necrosectomia minimamente invasiva, idealmente após ~4 semanas.",
+   "erradas": [
+    "Cirurgia aberta precoce aumenta a mortalidade.",
+    "",
+    "Gás na coleção com piora clínica indica infecção.",
+    "A punção aspirativa deixou de ser rotina e não deve atrasar o tratamento."
+   ]
+  },
+  {
+   "id": "pan10",
+   "tema": "pan",
+   "sub": "Necrose",
+   "enun": "Mulher, 44 anos, 7 semanas após pancreatite aguda, faz TC de controle que mostra coleção homogênea de 7 cm, com parede bem definida, sem conteúdo sólido, junto ao corpo do pâncreas. Está assintomática, comendo normalmente. Qual o diagnóstico e a conduta?",
+   "ops": [
+    "Necrose encapsulada; drenagem endoscópica imediata",
+    "Abscesso pancreático; cirurgia",
+    "Pseudocisto; acompanhamento, sem drenagem enquanto assintomático",
+    "Coleção líquida aguda; antibiótico"
+   ],
+   "certa": 2,
+   "exp": "Coleção só de líquido, com parede definida, após 4 semanas: pseudocisto. Assintomático, não precisa de drenagem, qualquer que seja o tamanho.",
+   "erradas": [
+    "Necrose encapsulada tem conteúdo sólido (necrose).",
+    "\"Abscesso pancreático\" não é termo da classificação atual, e não há sinais de infecção.",
+    "",
+    "Coleção líquida aguda é definida até 4 semanas e sem parede."
+   ]
+  },
+  {
+   "id": "pan11",
+   "tema": "pan",
+   "sub": "Gravidade",
+   "enun": "Paciente com pancreatite aguda na admissão: ureia elevada, confusão mental leve, critérios de SIRS, 66 anos e derrame pleural na radiografia. Pelo escore BISAP, qual a pontuação?",
+   "ops": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "certa": 3,
+   "exp": "BISAP: ureia (BUN > 25 mg/dL), alteração do estado mental, SIRS, idade > 60 anos e derrame pleural, 1 ponto cada. Os 5 presentes: 5 pontos, alto risco de mortalidade.",
+   "erradas": [
+    "Todos os 5 critérios estão presentes.",
+    "Todos os 5 critérios estão presentes.",
+    "Todos os 5 critérios estão presentes.",
+    ""
+   ]
+  },
+  {
+   "id": "pan12",
+   "tema": "pan",
+   "sub": "Tratamento",
+   "enun": "Homem, 48 anos, com pancreatite aguda grave em UTI, sem condições de comer por via oral no 3º dia, com íleo leve. Qual a via de nutrição preferida?",
+   "ops": [
+    "Nutrição enteral por sonda (gástrica ou jejunal)",
+    "Nutrição parenteral total",
+    "Jejum até completar 7 dias",
+    "Dieta oral forçada"
+   ],
+   "certa": 0,
+   "exp": "Quando a via oral não é possível, a nutrição enteral precoce é preferida à parenteral: mantém a barreira intestinal e reduz infecções. As vias gástrica e jejunal são seguras.",
+   "erradas": [
+    "",
+    "A parenteral fica para quando a enteral é insuficiente ou impossível.",
+    "Jejum prolongado aumenta a translocação bacteriana.",
+    "O paciente não tolera via oral."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Lipase 2.300 U/L (normal até 60). ALT 280 U/L. Bilirrubina 1,8. Leucócitos 15.000, hematócrito 46%, ureia 48.",
+   "perg": "Qual o diagnóstico e a provável causa?",
+   "ops": [
+    "Pancreatite aguda, provável causa biliar",
+    "Pancreatite aguda alcoólica",
+    "Colecistite aguda isolada"
+   ],
+   "certa": 0,
+   "fb": "Dor típica e lipase > 3× fecham o diagnóstico. Mulher, obesa, com cólicas biliares prévias e ALT alta sugere causa biliar; confirmar com USG.",
+   "errado": [
+    "",
+    "Ela não bebe.",
+    "A lipase muito alta e a dor em faixa indicam pancreatite."
+   ]
+  },
+  {
+   "texto": "USG: colelitíase, colédoco de 6 mm sem cálculo visível.",
+   "perg": "Precisa de TC agora?",
+   "ops": [
+    "Sim, para confirmar e graduar",
+    "Não; TC só se houver dúvida ou falta de melhora em 48–72 h",
+    "Sim, para ver a necrose"
+   ],
+   "certa": 1,
+   "fb": "O diagnóstico já está feito e a causa identificada. A necrose só se define após 72 h; TC precoce não muda a conduta.",
+   "errado": [
+    "O diagnóstico já está feito.",
+    "",
+    "Nas primeiras horas a TC subestima a necrose."
+   ]
+  },
+  {
+   "texto": "Hematócrito 46% sugere hemoconcentração. Ela está taquicárdica.",
+   "perg": "Como hidratar?",
+   "ops": [
+    "SF 0,9% 500 mL/h por 24 h",
+    "Ringer lactato com bolus de 10 mL/kg (hipovolemia) e depois ritmo moderado, reavaliando em 6–8 h",
+    "Restringir líquidos"
+   ],
+   "certa": 1,
+   "fb": "Com sinais de hipovolemia, bolus de 10 mL/kg e depois ritmo moderado, preferindo Ringer lactato, reavaliando ureia, hematócrito e diurese.",
+   "errado": [
+    "Hidratação agressiva fixa aumenta a sobrecarga.",
+    "",
+    "Restringir líquidos favorece hipoperfusão."
+   ]
+  },
+  {
+   "texto": "Em 36 horas está sem dor, com fome, sem falência orgânica. Bilirrubina 1,0, afebril.",
+   "perg": "Qual a conduta?",
+   "ops": [
+    "Manter jejum até a lipase normalizar",
+    "Liberar dieta oral pobre em gordura e programar colecistectomia nesta internação",
+    "CPRE antes da alta"
+   ],
+   "certa": 1,
+   "fb": "Pancreatite biliar leve: dieta precoce e colecistectomia na mesma internação.",
+   "errado": [
+    "A lipase não guia a dieta.",
+    "",
+    "Sem colangite nem obstrução, CPRE não está indicada."
+   ]
+  },
+  {
+   "texto": "Ela pergunta se pode operar só daqui a 2 meses.",
+   "perg": "Qual a orientação?",
+   "ops": [
+    "Pode esperar, não há diferença",
+    "Recomendar a cirurgia antes da alta, porque esperar aumenta o risco de nova pancreatite e outros eventos biliares",
+    "Não precisa operar"
+   ],
+   "certa": 1,
+   "fb": "A colecistectomia na mesma internação reduz eventos biliares recorrentes; adiar expõe a nova pancreatite, colecistite e colangite.",
+   "errado": [
+    "Há diferença: a recorrência é maior com a cirurgia tardia.",
+    "",
+    "A causa (cálculos) continua presente."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "pan1",
+   "Diagnóstico da pancreatite aguda",
+   "2 de 3: dor típica · lipase ou amilase > 3× · imagem característica"
+  ],
+  [
+   "pan2",
+   "Atlanta revisada",
+   "Leve: sem falência/complicação · Moderadamente grave: falência < 48 h ou complicação local · Grave: falência > 48 h"
+  ],
+  [
+   "pan3",
+   "Investigação etiológica inicial",
+   "USG de abdome para todos · sem cálculo e sem álcool: triglicerídeos (> 1.000) e cálcio"
+  ],
+  [
+   "pan4",
+   "Hidratação (ACG 2024)",
+   "Ringer lactato, moderada: ≤ 1,5 mL/kg/h sem hipovolemia; bolus 10 mL/kg se hipovolemia; reavaliar em 6–8 h"
+  ],
+  [
+   "pan5",
+   "Dieta na pancreatite leve",
+   "Oral em 24–48 h conforme tolerância; sólida pobre em gordura"
+  ],
+  [
+   "pan6",
+   "Antibiótico profilático",
+   "Não; só se infecção comprovada ou muito provável"
+  ],
+  [
+   "pan7",
+   "Quando pedir TC",
+   "Dúvida diagnóstica ou sem melhora em 48–72 h; ideal 72–96 h"
+  ],
+  [
+   "pan8",
+   "CPRE na pancreatite biliar",
+   "Só com colangite (nas primeiras 24 h) ou obstrução persistente"
+  ],
+  [
+   "pan9",
+   "Colecistectomia na biliar leve",
+   "Na mesma internação"
+  ],
+  [
+   "pan10",
+   "Coleções: até e depois de 4 semanas",
+   "< 4 sem: coleção líquida aguda / necrótica aguda · > 4 sem: pseudocisto / necrose encapsulada (WON)"
+  ],
+  [
+   "pan11",
+   "Necrose infectada",
+   "Gás + piora → ATB (carbapenêmico, quinolona, metronidazol) → drenagem → necrosectomia mínima (≥ 4 sem)"
+  ],
+  [
+   "pan12",
+   "BISAP",
+   "BUN > 25 · alteração mental · SIRS · idade > 60 · derrame pleural (1 ponto cada)"
+  ],
+  [
+   "pan13",
+   "Marcadores de risco",
+   "Ht ≥ 44% · ureia alta · PCR ≥ 150 no 3º dia · SIRS persistente · idade, obesidade"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Diagnóstico",
+    "2 de 3 · lipase > 3×"
+   ],
+   [
+    "Triglicerídeos causais",
+    "> 1.000 mg/dL"
+   ],
+   [
+    "Leve / moderada / grave",
+    "sem falência · < 48 h · > 48 h"
+   ],
+   [
+    "Hematócrito de risco",
+    "≥ 44%"
+   ],
+   [
+    "PCR prognóstica",
+    "≥ 150 mg/L no 3º dia"
+   ],
+   [
+    "BISAP",
+    "5 itens, 1 ponto cada"
+   ],
+   [
+    "TC",
+    "dúvida ou sem melhora 48–72 h"
+   ],
+   [
+    "Dieta (leve)",
+    "24–48 h"
+   ],
+   [
+    "CPRE na colangite",
+    "primeiras 24 h"
+   ],
+   [
+    "Coleções",
+    "< 4 sem agudas · > 4 sem pseudocisto/WON"
+   ],
+   [
+    "Intervir na necrose",
+    "≥ 4 semanas"
+   ]
+  ],
+  "doses": [
+   [
+    "Ringer lactato (sem hipovolemia)",
+    "≤ 1,5 mL/kg/h"
+   ],
+   [
+    "Bolus (hipovolemia)",
+    "10 mL/kg"
+   ],
+   [
+    "Volume nas 24 h",
+    "~3–4 L (individualizar)"
+   ],
+   [
+    "Necrose infectada",
+    "carbapenêmico, quinolona ou metronidazol"
+   ],
+   [
+    "Nutrição",
+    "oral > enteral > parenteral"
+   ]
+  ]
+ },
+ "fixe": {
+  "pan-diag": [
+   [
+    "Dor típica com lipase 3 vezes o normal já fecha o diagnóstico.",
+    true,
+    "2 de 3 critérios."
+   ],
+   [
+    "O valor da lipase indica a gravidade da pancreatite.",
+    false,
+    "Não há correlação com gravidade."
+   ]
+  ],
+  "pan-grav": [
+   [
+    "Pancreatite grave é definida pela presença de necrose.",
+    false,
+    "É falência orgânica persistente (> 48 h)."
+   ],
+   [
+    "Pseudocisto é uma coleção só de líquido, com parede, após 4 semanas.",
+    true,
+    "Atlanta 2012."
+   ]
+  ],
+  "pan-trat": [
+   [
+    "Antibiótico profilático é indicado na pancreatite necrosante.",
+    false,
+    "Não; só na infecção."
+   ],
+   [
+    "Na pancreatite leve, a dieta oral pode começar em 24–48 h.",
+    true,
+    "Conforme tolerância."
+   ],
+   [
+    "A hidratação deve ser a mais agressiva possível nas primeiras 24 h.",
+    false,
+    "Moderada e reavaliada."
+   ]
+  ],
+  "pan-biliar": [
+   [
+    "CPRE está indicada em toda pancreatite biliar.",
+    false,
+    "Só com colangite ou obstrução."
+   ],
+   [
+    "Na pancreatite biliar leve, a colecistectomia é feita na mesma internação.",
+    true,
+    "Reduz eventos biliares recorrentes."
+   ]
+  ],
+  "pan-necrose": [
+   [
+    "A intervenção na necrose infectada deve, se possível, ser adiada para depois de ~4 semanas.",
+    true,
+    "Necrose encapsulada; menor mortalidade."
+   ],
+   [
+    "Pseudocisto assintomático de 8 cm deve ser drenado.",
+    false,
+    "Drena-se só se sintomático ou complicado."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico": "pan-diag",
+  "Gravidade": "pan-grav",
+  "Tratamento": "pan-trat",
+  "Biliar": "pan-biliar",
+  "Necrose": "pan-necrose"
+ },
+ "mudancas": [
+  "Hidratação moderada (≤ 1,5 mL/kg/h sem hipovolemia) em vez de agressiva; Ringer lactato preferido (ACG 2024).",
+  "Dieta oral em 24–48 h na leve, já sólida pobre em gordura.",
+  "Sem antibiótico profilático, inclusive na necrose.",
+  "TC não é rotina na admissão.",
+  "CPRE só com colangite ou obstrução; colecistectomia na mesma internação.",
+  "Necrose infectada: step-up e intervenção após ~4 semanas."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PANCREATITE AGUDA            │\n└───────────────────────────────┘\nDor em faixa + lipase > 3× → DX (2 de 3)\n   │\n   ├─ causa: USG · álcool · TG > 1000 · Ca\n   ▼\nRinger moderado (≤ 1,5 mL/kg/h)\nDieta em 24–48 h · SEM ATB profilático\n   │\n   ├─ grave = falência > 48 h\n   ├─ sem melhora 72 h → TC\n   ├─ colangite → CPRE ≤ 24 h\n   ├─ biliar leve → colecistectomia já\n   └─ necrose infectada → ATB → drenar\n        (step-up, ≥ 4 semanas)"
+}

@@ -1,0 +1,2230 @@
+{
+ "mgso4": {
+  "tipo": "Bulário",
+  "nome": "Sulfato de magnésio",
+  "resumo": "Anticonvulsivante de escolha na pré-eclâmpsia com gravidade, iminência de eclâmpsia, eclâmpsia e HELLP. Também usado para neuroproteção fetal antes de 32 semanas.",
+  "campos": [
+   [
+    "Classe",
+    "Anticonvulsivante (bloqueio de canais de cálcio NMDA, vasodilatação cerebral)"
+   ],
+   [
+    "Zuspan",
+    "4 g EV em 15–20 min + 1 g/h EV"
+   ],
+   [
+    "Pritchard",
+    "4 g EV + 10 g IM; 5 g IM 4/4 h"
+   ],
+   [
+    "Monitorar",
+    "Reflexo patelar, FR ≥ 16, diurese ≥ 25 mL/h"
+   ],
+   [
+    "Ajuste renal",
+    "Cr ≥ 1,0: metade da manutenção"
+   ],
+   [
+    "Antídoto",
+    "Gluconato de cálcio 10%, 10 mL EV lento"
+   ],
+   [
+    "Duração",
+    "24 h após parto ou última crise"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": true
+ },
+ "hidralazina": {
+  "tipo": "Bulário",
+  "nome": "Hidralazina",
+  "resumo": "Vasodilatador arterial direto. Primeira linha na crise hipertensiva da gestação.",
+  "campos": [
+   [
+    "Crise",
+    "5 mg EV a cada 20 min, máx. 30 mg"
+   ],
+   [
+    "Diluição",
+    "20 mg/mL + 19 mL AD = 1 mg/mL"
+   ],
+   [
+    "Manutenção VO",
+    "50–150 mg/dia em 2–3 tomadas (3ª droga)"
+   ],
+   [
+    "Efeitos",
+    "Taquicardia reflexa, cefaleia, rubor, hipotensão"
+   ],
+   [
+    "Gestação",
+    "Segura"
+   ]
+  ],
+  "sec": "antihipertensivos",
+  "sus": true
+ },
+ "nifedipino": {
+  "tipo": "Bulário",
+  "nome": "Nifedipino",
+  "resumo": "Bloqueador de canal de cálcio. Liberação rápida na crise; retard na manutenção.",
+  "campos": [
+   [
+    "Crise",
+    "10 mg VO a cada 20 min, máx. 30 mg"
+   ],
+   [
+    "Manutenção",
+    "Retard 20–120 mg/dia"
+   ],
+   [
+    "Atenção",
+    "Nunca sublingual ou mastigado; retard não serve para crise"
+   ],
+   [
+    "Gestação e lactação",
+    "Seguro"
+   ]
+  ],
+  "sec": "antihipertensivos",
+  "sus": true
+ },
+ "metildopa": {
+  "tipo": "Bulário",
+  "nome": "Metildopa",
+  "resumo": "Agonista alfa-2 central. Anti-hipertensivo clássico de manutenção na gestação.",
+  "campos": [
+   [
+    "Dose",
+    "750–2.000 mg/dia em 2–4 tomadas"
+   ],
+   [
+    "Início de ação",
+    "Lento: não serve para crise"
+   ],
+   [
+    "Efeitos",
+    "Sonolência, boca seca, depressão; hepatite e anemia hemolítica (raras)"
+   ],
+   [
+    "Puerpério",
+    "Preferir trocar, pelo risco de depressão pós-parto"
+   ]
+  ],
+  "sec": "antihipertensivos",
+  "sus": true
+ },
+ "aas": {
+  "tipo": "Bulário",
+  "nome": "Ácido acetilsalicílico (profilaxia de PE)",
+  "resumo": "Reduz o risco de pré-eclâmpsia precoce em gestantes de risco.",
+  "campos": [
+   [
+    "Dose",
+    "100 mg VO à noite (FEBRASGO aceita até 150 mg)"
+   ],
+   [
+    "Início",
+    "12–20 sem, idealmente antes de 16"
+   ],
+   [
+    "Término",
+    "36 semanas"
+   ],
+   [
+    "Indicação",
+    "1 fator de risco alto ou ≥ 2 moderados"
+   ],
+   [
+    "Suspender",
+    "Se a pré-eclâmpsia for confirmada"
+   ]
+  ],
+  "sec": "risco"
+ },
+ "beta": {
+  "tipo": "Bulário",
+  "nome": "Betametasona (maturação pulmonar)",
+  "resumo": "Corticoide para acelerar a maturação pulmonar fetal no risco de parto pré-termo.",
+  "campos": [
+   [
+    "Dose",
+    "12 mg IM 24/24 h, 2 doses"
+   ],
+   [
+    "Alternativa",
+    "Dexametasona 6 mg IM 12/12 h, 4 doses"
+   ],
+   [
+    "Idade gestacional",
+    "23 a < 34 semanas"
+   ],
+   [
+    "Benefício",
+    "Menos síndrome do desconforto respiratório, hemorragia intraventricular e enterocolite"
+   ]
+  ],
+  "sec": "conduta"
+ },
+ "hellp": {
+  "tipo": "Verbete",
+  "nome": "Síndrome HELLP",
+  "resumo": "Forma grave da pré-eclâmpsia com hemólise, lesão hepática e plaquetopenia. Pode surgir com PA pouco elevada.",
+  "campos": [
+   [
+    "Hemólise",
+    "LDH > 600 · BI ≥ 1,0 · esquizócitos · Hb ≤ 8 · haptoglobina < 25"
+   ],
+   [
+    "Fígado",
+    "TGO/TGP > 70 UI/L"
+   ],
+   [
+    "Plaquetas",
+    "< 100.000/mm³"
+   ],
+   [
+    "Clínica",
+    "Dor epigástrica/HD, náuseas, mal-estar"
+   ],
+   [
+    "Conduta",
+    "MgSO₄, controle da PA, resolução em qualquer IG"
+   ],
+   [
+    "Complicação",
+    "Hematoma ou rotura hepática"
+   ]
+  ],
+  "sec": "hellp"
+ },
+ "eclampsia": {
+  "tipo": "Verbete",
+  "nome": "Eclâmpsia",
+  "resumo": "Convulsão tônico-clônica generalizada em gestante com síndrome hipertensiva, sem outra causa neurológica.",
+  "campos": [
+   [
+    "Quando",
+    "Anteparto, intraparto ou até o puerpério (≈ 30% puerperal)"
+   ],
+   [
+    "Conduta",
+    "Decúbito lateral, via aérea, O₂, MgSO₄, controle da PA, resolver após estabilizar"
+   ],
+   [
+    "Recorrência",
+    "MgSO₄ 2 g EV em bolus"
+   ],
+   [
+    "Não usar",
+    "Diazepam como primeira linha"
+   ]
+  ],
+  "sec": "hellp"
+ },
+ "sflt": {
+  "tipo": "Exame",
+  "nome": "Relação sFlt-1/PlGF",
+  "resumo": "Marcadores angiogênicos no sangue materno usados para afastar ou reforçar a suspeita de pré-eclâmpsia.",
+  "campos": [
+   [
+    "< 38",
+    "Afasta PE por ~1 semana (VPN > 99%)"
+   ],
+   [
+    "> 85 (< 34 sem)",
+    "Forte suspeita"
+   ],
+   [
+    "> 110 (≥ 34 sem)",
+    "Forte suspeita"
+   ],
+   [
+    "Limite",
+    "Não decide o momento do parto; não é rastreio de rotina"
+   ]
+  ],
+  "sec": "diagnostico"
+ },
+ "mola": {
+  "tipo": "Verbete",
+  "nome": "Mola hidatiforme",
+  "resumo": "Doença trofoblástica gestacional. Pode causar pré-eclâmpsia antes de 20 semanas.",
+  "campos": [
+   [
+    "Pistas",
+    "Sangramento, útero maior que a IG, β-hCG muito alto, hiperêmese, hipertireoidismo"
+   ],
+   [
+    "USG",
+    "Imagem em \"flocos de neve\" (mola completa)"
+   ],
+   [
+    "Conduta",
+    "Esvaziamento uterino por aspiração e seguimento com β-hCG"
+   ]
+  ],
+  "sec": "classificacao"
+ },
+ "bishop": {
+  "tipo": "Escore",
+  "nome": "Índice de Bishop",
+  "resumo": "Avalia se o colo uterino está favorável para a indução do parto. Soma 5 itens do toque vaginal, de 0 a 13 pontos.",
+  "campos": [
+   [
+    "Favorável",
+    "≥ 6: indução com ocitocina tende a funcionar (quanto maior, melhor; > 8 é muito favorável)"
+   ],
+   [
+    "Desfavorável",
+    "< 6: preparar o colo antes (misoprostol ou sonda de Foley)"
+   ],
+   [
+    "Na PE",
+    "Com deterioração e colo desfavorável, a RBEHG indica cesárea"
+   ]
+  ],
+  "sec": "parto",
+  "calc": [
+   [
+    "Dilatação",
+    [
+     [
+      "0 cm",
+      0
+     ],
+     [
+      "1–2 cm",
+      1
+     ],
+     [
+      "3–4 cm",
+      2
+     ],
+     [
+      "≥ 5 cm",
+      3
+     ]
+    ]
+   ],
+   [
+    "Apagamento",
+    [
+     [
+      "0–30%",
+      0
+     ],
+     [
+      "40–50%",
+      1
+     ],
+     [
+      "60–70%",
+      2
+     ],
+     [
+      "≥ 80%",
+      3
+     ]
+    ]
+   ],
+   [
+    "Altura da apresentação (De Lee)",
+    [
+     [
+      "−3",
+      0
+     ],
+     [
+      "−2",
+      1
+     ],
+     [
+      "−1 ou 0",
+      2
+     ],
+     [
+      "+1 ou +2",
+      3
+     ]
+    ]
+   ],
+   [
+    "Consistência",
+    [
+     [
+      "Firme",
+      0
+     ],
+     [
+      "Médio",
+      1
+     ],
+     [
+      "Amolecido",
+      2
+     ]
+    ]
+   ],
+   [
+    "Posição do colo",
+    [
+     [
+      "Posterior",
+      0
+     ],
+     [
+      "Intermediário",
+      1
+     ],
+     [
+      "Anterior (centralizado)",
+      2
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    5,
+    "Colo desfavorável: preparo do colo"
+   ],
+   [
+    6,
+    13,
+    "Colo favorável: indução"
+   ]
+  ]
+ },
+ "apgar": {
+  "tipo": "Escore",
+  "nome": "Boletim de Apgar",
+  "resumo": "Avalia a adaptação do recém-nascido no 1º e no 5º minuto de vida. Soma 5 itens, de 0 a 10. Não é usado para decidir se começa a reanimação.",
+  "campos": [
+   [
+    "7–10",
+    "Boa adaptação"
+   ],
+   [
+    "4–6",
+    "Asfixia moderada"
+   ],
+   [
+    "0–3",
+    "Asfixia grave"
+   ],
+   [
+    "Se < 7 no 5º min",
+    "Repetir a cada 5 min até 20 min"
+   ],
+   [
+    "Truque",
+    "SINAIS: FC, respiração, tônus, irritabilidade reflexa, cor"
+   ]
+  ],
+  "sec": "caso",
+  "calc": [
+   [
+    "Frequência cardíaca",
+    [
+     [
+      "Ausente",
+      0
+     ],
+     [
+      "< 100 bpm",
+      1
+     ],
+     [
+      "≥ 100 bpm",
+      2
+     ]
+    ]
+   ],
+   [
+    "Esforço respiratório",
+    [
+     [
+      "Ausente",
+      0
+     ],
+     [
+      "Irregular, fraco",
+      1
+     ],
+     [
+      "Choro forte",
+      2
+     ]
+    ]
+   ],
+   [
+    "Tônus muscular",
+    [
+     [
+      "Flácido",
+      0
+     ],
+     [
+      "Alguma flexão",
+      1
+     ],
+     [
+      "Movimentos ativos",
+      2
+     ]
+    ]
+   ],
+   [
+    "Irritabilidade reflexa",
+    [
+     [
+      "Ausente",
+      0
+     ],
+     [
+      "Careta",
+      1
+     ],
+     [
+      "Choro, tosse ou espirro",
+      2
+     ]
+    ]
+   ],
+   [
+    "Cor",
+    [
+     [
+      "Cianose ou palidez",
+      0
+     ],
+     [
+      "Extremidades cianóticas",
+      1
+     ],
+     [
+      "Toda rosada",
+      2
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    3,
+    "Asfixia grave"
+   ],
+   [
+    4,
+    6,
+    "Asfixia moderada"
+   ],
+   [
+    7,
+    10,
+    "Boa adaptação"
+   ]
+  ]
+ },
+ "ctg": {
+  "tipo": "Classificação",
+  "nome": "Cardiotocografia: categorias (NICHD)",
+  "resumo": "Classifica o traçado da frequência cardíaca fetal (FCF) em três categorias para guiar a conduta.",
+  "tabela": {
+   "cab": [
+    "Categoria",
+    "Traçado",
+    "Conduta"
+   ],
+   "linhas": [
+    [
+     "I · normal",
+     "FCF basal 110–160 bpm, variabilidade moderada (6–25 bpm), sem desacelerações tardias ou variáveis; acelerações e desacelerações precoces podem existir",
+     "Seguimento de rotina"
+    ],
+    [
+     "II · indeterminado",
+     "Tudo que não é I nem III (ex.: taquicardia, variabilidade mínima, desacelerações variáveis recorrentes com variabilidade presente)",
+     "Vigilância e medidas de reanimação intrauterina; reavaliar"
+    ],
+    [
+     "III · anormal",
+     "Variabilidade ausente com desacelerações tardias recorrentes, variáveis recorrentes ou bradicardia; ou padrão sinusoidal",
+     "Reanimação intrauterina e parto rápido se não melhorar"
+    ]
+   ]
+  },
+  "campos": [
+   [
+    "Reanimação intrauterina",
+    "Decúbito lateral esquerdo, suspender ocitocina, corrigir hipotensão, O₂ se hipóxia materna"
+   ]
+  ],
+  "sec": "caso"
+ },
+ "alvarado": {
+  "tipo": "Escore",
+  "nome": "Escore de Alvarado (MANTRELS)",
+  "resumo": "Estima a probabilidade de apendicite aguda com 8 itens clínicos e laboratoriais, de 0 a 10. Melhor para afastar do que para confirmar.",
+  "campos": [
+   [
+    "1–4",
+    "Improvável: afasta com boa sensibilidade"
+   ],
+   [
+    "5–6",
+    "Possível: imagem"
+   ],
+   [
+    "7–8",
+    "Provável"
+   ],
+   [
+    "9–10",
+    "Muito provável (< 40 anos: pode operar sem TC)"
+   ],
+   [
+    "Limite",
+    "WSES desaconselha usar para confirmar em adultos; pouco confiável em idosos"
+   ]
+  ],
+  "sec": "ap-escores",
+  "calc": [
+   [
+    "Migração da dor para FID",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Anorexia",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Náuseas ou vômitos",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Dor à palpação da FID",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      2
+     ]
+    ]
+   ],
+   [
+    "Descompressão dolorosa",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Temperatura ≥ 37,3 °C",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Leucócitos > 10.000",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      2
+     ]
+    ]
+   ],
+   [
+    "Desvio à esquerda (neutrófilos > 75%)",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    4,
+    "Improvável"
+   ],
+   [
+    5,
+    6,
+    "Possível: indicar imagem"
+   ],
+   [
+    7,
+    8,
+    "Provável"
+   ],
+   [
+    9,
+    10,
+    "Muito provável"
+   ]
+  ]
+ },
+ "air": {
+  "tipo": "Escore",
+  "nome": "Escore AIR (Appendicitis Inflammatory Response)",
+  "resumo": "Escore recomendado pela WSES. Usa sintomas, grau de irritação peritoneal, temperatura, leucócitos, neutrófilos e PCR. Vai de 0 a 12.",
+  "campos": [
+   [
+    "0–4",
+    "Baixa probabilidade: observar ou alta com reavaliação"
+   ],
+   [
+    "5–8",
+    "Intermediária: imagem"
+   ],
+   [
+    "9–12",
+    "Alta: cirurgia (< 40 anos, TC opcional)"
+   ]
+  ],
+  "sec": "ap-escores",
+  "calc": [
+   [
+    "Vômitos",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Dor em FID",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Irritação peritoneal (defesa/descompressão)",
+    [
+     [
+      "Ausente",
+      0
+     ],
+     [
+      "Leve",
+      1
+     ],
+     [
+      "Moderada",
+      2
+     ],
+     [
+      "Intensa",
+      3
+     ]
+    ]
+   ],
+   [
+    "Temperatura ≥ 38,5 °C",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Neutrófilos",
+    [
+     [
+      "< 70%",
+      0
+     ],
+     [
+      "70–84%",
+      1
+     ],
+     [
+      "≥ 85%",
+      2
+     ]
+    ]
+   ],
+   [
+    "Leucócitos (× 10⁹/L)",
+    [
+     [
+      "< 10",
+      0
+     ],
+     [
+      "10–14,9",
+      1
+     ],
+     [
+      "≥ 15",
+      2
+     ]
+    ]
+   ],
+   [
+    "PCR (mg/L)",
+    [
+     [
+      "< 10",
+      0
+     ],
+     [
+      "10–49",
+      1
+     ],
+     [
+      "≥ 50",
+      2
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    4,
+    "Baixa probabilidade"
+   ],
+   [
+    5,
+    8,
+    "Intermediária: imagem"
+   ],
+   [
+    9,
+    12,
+    "Alta probabilidade"
+   ]
+  ]
+ },
+ "plastrao": {
+  "tipo": "Verbete",
+  "nome": "Plastrão apendicular",
+  "resumo": "Massa inflamatória em FID formada por apêndice perfurado bloqueado por alças, omento e ceco. Pode conter abscesso.",
+  "campos": [
+   [
+    "Quando suspeitar",
+    "Quadro com mais de 5 dias, massa palpável, febre"
+   ],
+   [
+    "Exame",
+    "TC com contraste"
+   ],
+   [
+    "Conduta",
+    "ATB EV; drenagem percutânea se abscesso drenável; laparoscopia se houver experiência"
+   ],
+   [
+    "Depois",
+    "Intervalo não rotineiro < 40 anos; ≥ 40 anos: colonoscopia e TC"
+   ]
+  ],
+  "sec": "ap-complicacoes"
+ },
+ "tne": {
+  "tipo": "Verbete",
+  "nome": "Tumor neuroendócrino do apêndice",
+  "resumo": "Antes chamado carcinoide. Tumor mais comum do apêndice, geralmente achado no anatomopatológico, na ponta do órgão.",
+  "campos": [
+   [
+    "≤ 1 cm",
+    "Apendicectomia é suficiente"
+   ],
+   [
+    "1–2 cm",
+    "Individualizar (invasão do mesoapêndice, base, margens)"
+   ],
+   [
+    "> 2 cm ou base comprometida",
+    "Hemicolectomia direita"
+   ],
+   [
+    "Outro achado",
+    "Neoplasia mucinosa: risco de pseudomixoma peritoneal"
+   ]
+  ],
+  "sec": "ap-complicacoes"
+ },
+ "mapa": {
+  "tipo": "Tabela",
+  "nome": "MAPA e MRPA: valores de referência",
+  "resumo": "Medidas fora do consultório confirmam o diagnóstico, revelam avental branco e hipertensão mascarada e acompanham o tratamento. Os limiares são mais baixos que os do consultório.",
+  "campos": [
+   [
+    "Consultório",
+    "≥ 140 e/ou ≥ 90 mmHg"
+   ],
+   [
+    "MAPA 24 h",
+    "≥ 130 e/ou ≥ 80 mmHg"
+   ],
+   [
+    "MAPA vigília",
+    "≥ 135 e/ou ≥ 85 mmHg"
+   ],
+   [
+    "MAPA sono",
+    "≥ 120 e/ou ≥ 70 mmHg"
+   ],
+   [
+    "MRPA",
+    "≥ 130 e/ou ≥ 80 mmHg"
+   ],
+   [
+    "MRPA, protocolo",
+    "Aparelho validado; medidas em casa por vários dias (manhã e noite)"
+   ],
+   [
+    "Avental branco",
+    "Consultório ≥ 140/90 com MAPA 24 h ou MRPA < 130/80"
+   ],
+   [
+    "Mascarada",
+    "Consultório normal com MAPA ou MRPA elevadas"
+   ]
+  ],
+  "sec": "has-diag"
+ },
+ "prevent": {
+  "tipo": "Escore",
+  "nome": "Calculadora PREVENT (AHA)",
+  "resumo": "Equações da American Heart Association adotadas pela diretriz brasileira de 2025 para estimar o risco cardiovascular em 10 e 30 anos, entre 30 e 79 anos. Incluem função renal (TFGe) e dispensam raça.",
+  "campos": [
+   [
+    "Entradas",
+    "Idade, sexo, colesterol total e HDL, PAS, uso de anti-hipertensivo, DM, tabagismo, TFGe; opcionais: RAC, HbA1c, CEP/índice social"
+   ],
+   [
+    "Baixo",
+    "< 5% em 10 anos"
+   ],
+   [
+    "Limítrofe",
+    "5% a < 7,5%"
+   ],
+   [
+    "Intermediário",
+    "7,5% a < 20%"
+   ],
+   [
+    "Alto",
+    "≥ 20% em 10 anos"
+   ],
+   [
+    "Já é alto ou muito alto",
+    "DCV, DM, DRC, hipercolesterolemia familiar ou LOA, sem calcular"
+   ],
+   [
+    "Na prova",
+    "Não exige conta: a banca informa o risco ou dá os critérios"
+   ]
+  ],
+  "sec": "has-avaliacao"
+ },
+ "hvecg": {
+  "tipo": "Critério",
+  "nome": "Hipertrofia ventricular esquerda no ECG",
+  "resumo": "Critérios de voltagem usados na avaliação de lesão de órgão-alvo. Específicos, porém pouco sensíveis: ECG normal não afasta HVE.",
+  "campos": [
+   [
+    "Sokolow-Lyon",
+    "S em V1 + R em V5 ou V6 > 35 mm"
+   ],
+   [
+    "R em aVL",
+    "≥ 11 mm"
+   ],
+   [
+    "Cornell",
+    "S em V3 + R em aVL > 28 mm (homem) ou > 20 mm (mulher)"
+   ],
+   [
+    "Eco (IMVE/SC)",
+    "≥ 116 g/m² (homem) · ≥ 96 g/m² (mulher)"
+   ],
+   [
+    "Eco (IMVE/altura^2,7)",
+    "≥ 45 g/m² (homem) · ≥ 49 g/m² (mulher)"
+   ]
+  ],
+  "sec": "has-avaliacao"
+ },
+ "kwb": {
+  "tipo": "Classificação",
+  "nome": "Retinopatia hipertensiva (Keith-Wagener-Barker)",
+  "resumo": "Classifica o fundo de olho do hipertenso em quatro graus. Os graus III e IV indicam dano grave; o papiledema caracteriza a emergência com retinopatia avançada (antiga hipertensão maligna).",
+  "campos": [
+   [
+    "Grau I",
+    "Estreitamento arteriolar discreto"
+   ],
+   [
+    "Grau II",
+    "Estreitamento mais acentuado e cruzamentos arteriovenosos patológicos"
+   ],
+   [
+    "Grau III",
+    "Hemorragias em chama de vela e exsudatos algodonosos"
+   ],
+   [
+    "Grau IV",
+    "Grau III + papiledema"
+   ],
+   [
+    "Prova",
+    "Hemorragias, exsudatos ou papiledema em PA muito alta = lesão aguda de órgão-alvo"
+   ]
+  ],
+  "sec": "has-avaliacao"
+ },
+ "ieca": {
+  "tipo": "Bulário",
+  "nome": "IECA (enalapril, captopril)",
+  "resumo": "Inibem a enzima conversora: menos angiotensina II e mais bradicinina. Primeira linha, com benefício extra em DRC com albuminúria, DM, IC e pós-IAM.",
+  "campos": [
+   [
+    "Enalapril",
+    "5–40 mg/dia em 1–2 tomadas"
+   ],
+   [
+    "Captopril",
+    "25–150 mg/dia em 2–3 tomadas"
+   ],
+   [
+    "Efeitos",
+    "Tosse seca (bradicinina), hipercalemia, aumento de creatinina, angioedema"
+   ],
+   [
+    "Creatinina",
+    "Elevação de até 30% no início é aceitável"
+   ],
+   [
+    "Contraindicação",
+    "Gestação, angioedema prévio, estenose bilateral de artéria renal"
+   ],
+   [
+    "Não associar",
+    "IECA + BRA (mais hipercalemia e lesão renal, sem benefício)"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true
+ },
+ "bra": {
+  "tipo": "Bulário",
+  "nome": "BRA (losartana e outros)",
+  "resumo": "Bloqueiam o receptor AT1 da angiotensina II. Mesmas indicações do IECA, sem a tosse por bradicinina: é a troca quando o IECA dá tosse.",
+  "campos": [
+   [
+    "Losartana",
+    "50–100 mg/dia em 1–2 tomadas"
+   ],
+   [
+    "Outros",
+    "Valsartana, olmesartana, candesartana, telmisartana"
+   ],
+   [
+    "Efeitos",
+    "Hipercalemia, aumento de creatinina; angioedema raro"
+   ],
+   [
+    "Contraindicação",
+    "Gestação; estenose bilateral de artéria renal"
+   ],
+   [
+    "Não associar",
+    "BRA + IECA"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true
+ },
+ "anlodipino": {
+  "tipo": "Bulário",
+  "nome": "Anlodipino (BCC di-hidropiridínico)",
+  "resumo": "Bloqueador de canal de cálcio de ação longa, vasodilatador arterial. Primeira linha, metabolicamente neutro.",
+  "campos": [
+   [
+    "Dose",
+    "2,5–10 mg/dia, 1 tomada"
+   ],
+   [
+    "Efeitos",
+    "Edema de tornozelo (dose-dependente), cefaleia, rubor"
+   ],
+   [
+    "Edema",
+    "Melhora ao associar IECA/BRA; não responde a diurético"
+   ],
+   [
+    "Não di-hidropiridínicos",
+    "Verapamil e diltiazem: reduzem FC; evitar com betabloqueador e na IC com FE reduzida"
+   ],
+   [
+    "Gestação",
+    "Opção (com nifedipino de ação longa e metildopa)"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true
+ },
+ "tiazidico": {
+  "tipo": "Bulário",
+  "nome": "Diuréticos tiazídicos e tipo tiazídico",
+  "resumo": "Clortalidona e indapamida (tipo tiazídico, ação longa) ou hidroclorotiazida. Primeira linha e quase obrigatórios no esquema triplo.",
+  "campos": [
+   [
+    "Clortalidona",
+    "12,5–25 mg/dia"
+   ],
+   [
+    "Indapamida",
+    "1,5 mg/dia (liberação prolongada)"
+   ],
+   [
+    "Hidroclorotiazida",
+    "12,5–50 mg/dia"
+   ],
+   [
+    "Efeitos",
+    "Hipocalemia, hiponatremia, hiperuricemia (gota), hiperglicemia, dislipidemia"
+   ],
+   [
+    "TFG baixa",
+    "Clortalidona funciona mesmo em DRC avançada; diurético de alça se congestão"
+   ],
+   [
+    "Evitar",
+    "Gota ativa"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true
+ },
+ "espironolactona": {
+  "tipo": "Bulário",
+  "nome": "Espironolactona",
+  "resumo": "Antagonista do receptor mineralocorticoide. É o quarto fármaco da hipertensão resistente (PATHWAY-2) e trata o hiperaldosteronismo.",
+  "campos": [
+   [
+    "Dose na HAR",
+    "25–50 mg/dia"
+   ],
+   [
+    "Efeitos",
+    "Ginecomastia, hipercalemia, piora da função renal"
+   ],
+   [
+    "Ginecomastia",
+    "Reduzir para 12,5 mg ou trocar por eplerenona"
+   ],
+   [
+    "Cautela",
+    "TFGe < 30 ou K > 5,5 mEq/L"
+   ],
+   [
+    "Monitorar",
+    "Potássio e TFGe a cada 3–6 meses"
+   ],
+   [
+    "Alternativa",
+    "Amilorida"
+   ]
+  ],
+  "sec": "has-resistente",
+  "sus": true
+ },
+ "nitroprussiato": {
+  "tipo": "Bulário",
+  "nome": "Nitroprussiato de sódio",
+  "resumo": "Vasodilatador arterial e venoso EV de ação imediata e curta. Droga clássica das emergências hipertensivas, em bomba de infusão e com PA monitorada.",
+  "campos": [
+   [
+    "Dose",
+    "0,25–10 µg/kg/min em infusão contínua"
+   ],
+   [
+    "Início / fim",
+    "Segundos / 1–2 min após parar"
+   ],
+   [
+    "Cuidados",
+    "Proteger da luz; risco de intoxicação por cianeto/tiocianato (doses altas, uso prolongado, insuficiência renal)"
+   ],
+   [
+    "Dissecção de aorta",
+    "Só depois do betabloqueador (evita taquicardia reflexa)"
+   ],
+   [
+    "Gestação",
+    "Evitar (cianeto fetal), salvo exceção"
+   ]
+  ],
+  "sec": "has-crise"
+ },
+ "clonidina": {
+  "tipo": "Bulário",
+  "nome": "Clonidina",
+  "resumo": "Agonista alfa-2 central. Opção oral na elevação da PA sem lesão de órgão-alvo e quinto fármaco na hipertensão refratária.",
+  "campos": [
+   [
+    "Elevação sem LOA",
+    "0,1–0,2 mg VO, pode repetir"
+   ],
+   [
+    "Crônico",
+    "0,2–0,6 mg/dia em 2–3 tomadas"
+   ],
+   [
+    "Efeitos",
+    "Sonolência, boca seca, bradicardia"
+   ],
+   [
+    "Atenção",
+    "Suspensão abrupta: rebote hipertensivo"
+   ]
+  ],
+  "sec": "has-crise"
+ },
+ "findrisc": {
+  "tipo": "Escore",
+  "nome": "FINDRISC (risco de diabetes em 10 anos)",
+  "resumo": "Questionário finlandês que estima o risco de desenvolver DM2 em 10 anos sem exame de sangue. O PCDT de 2026 sugere usá-lo para estratificar quem rastrear.",
+  "campos": [
+   [
+    "< 7",
+    "Baixo (~1%)"
+   ],
+   [
+    "7–11",
+    "Levemente elevado (~4%)"
+   ],
+   [
+    "12–14",
+    "Moderado (~17%)"
+   ],
+   [
+    "15–20",
+    "Alto (~33%)"
+   ],
+   [
+    "> 20",
+    "Muito alto (~50%)"
+   ]
+  ],
+  "sec": "dm-diag",
+  "calc": [
+   [
+    "Idade",
+    [
+     [
+      "< 45 anos",
+      0
+     ],
+     [
+      "45–54",
+      2
+     ],
+     [
+      "55–64",
+      3
+     ],
+     [
+      "> 64",
+      4
+     ]
+    ]
+   ],
+   [
+    "IMC (kg/m²)",
+    [
+     [
+      "< 25",
+      0
+     ],
+     [
+      "25–30",
+      1
+     ],
+     [
+      "> 30",
+      3
+     ]
+    ]
+   ],
+   [
+    "Cintura",
+    [
+     [
+      "H < 94 / M < 80 cm",
+      0
+     ],
+     [
+      "H 94–102 / M 80–88",
+      3
+     ],
+     [
+      "H > 102 / M > 88",
+      4
+     ]
+    ]
+   ],
+   [
+    "Atividade física ≥ 30 min/dia",
+    [
+     [
+      "Sim",
+      0
+     ],
+     [
+      "Não",
+      2
+     ]
+    ]
+   ],
+   [
+    "Come verduras ou frutas todo dia",
+    [
+     [
+      "Sim",
+      0
+     ],
+     [
+      "Não",
+      1
+     ]
+    ]
+   ],
+   [
+    "Usa anti-hipertensivo",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      2
+     ]
+    ]
+   ],
+   [
+    "Já teve glicemia alta",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      5
+     ]
+    ]
+   ],
+   [
+    "Familiar com diabetes",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Avós, tios ou primos",
+      3
+     ],
+     [
+      "Pais, irmãos ou filhos",
+      5
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    6,
+    "Baixo risco (~1% em 10 anos)"
+   ],
+   [
+    7,
+    11,
+    "Levemente elevado (~4%)"
+   ],
+   [
+    12,
+    14,
+    "Moderado (~17%)"
+   ],
+   [
+    15,
+    20,
+    "Alto (~33%): rastrear"
+   ],
+   [
+    21,
+    26,
+    "Muito alto (~50%): rastrear"
+   ]
+  ]
+ },
+ "metformina": {
+  "tipo": "Bulário",
+  "nome": "Metformina",
+  "resumo": "Biguanida: reduz a produção hepática de glicose e melhora a sensibilidade à insulina. Base do tratamento do DM2.",
+  "campos": [
+   [
+    "Dose",
+    "Iniciar 500–850 mg 1×/dia com refeição; máx. 2.550 mg/dia (SUS)"
+   ],
+   [
+    "Efeitos",
+    "Diarreia, náusea, gosto metálico; deficiência de B12 no uso longo"
+   ],
+   [
+    "TFG",
+    "30–45: máx. 1 g/dia · < 30: contraindicada"
+   ],
+   [
+    "Suspender",
+    "Contraste iodado em risco, cirurgia, choque, hipóxia (acidose lática, rara)"
+   ],
+   [
+    "Vantagem",
+    "Não causa hipoglicemia isolada nem ganho de peso"
+   ]
+  ],
+  "sec": "dm-trat",
+  "sus": true
+ },
+ "isglt2": {
+  "tipo": "Bulário",
+  "nome": "Inibidores de SGLT2 (dapagliflozina, empagliflozina)",
+  "resumo": "Bloqueiam a reabsorção de glicose no túbulo proximal: a glicose sai na urina. Reduzem internação por IC e progressão da doença renal.",
+  "campos": [
+   [
+    "Dapagliflozina",
+    "10 mg 1×/dia"
+   ],
+   [
+    "Indicação",
+    "Risco cardiorrenal (DCV, IC, DRC), independentemente da HbA1c"
+   ],
+   [
+    "SUS",
+    "Dapagliflozina: ≥ 40 anos com DCV, ou H ≥ 55 / M ≥ 60 com alto risco CV"
+   ],
+   [
+    "Efeitos",
+    "Infecção genital, desidratação, cetoacidose euglicêmica"
+   ],
+   [
+    "Suspender",
+    "Doença aguda, jejum prolongado, cirurgia (3 dias antes)"
+   ],
+   [
+    "TFG",
+    "Não iniciar abaixo de 25 (SUS)"
+   ]
+  ],
+  "sec": "dm-trat",
+  "sus": "com critérios"
+ },
+ "aglp1": {
+  "tipo": "Bulário",
+  "nome": "Agonistas de GLP-1 (semaglutida, liraglutida, dulaglutida)",
+  "resumo": "Imitam um hormônio intestinal: aumentam a insulina só quando a glicose está alta, retardam o esvaziamento gástrico e reduzem o apetite.",
+  "campos": [
+   [
+    "Indicação",
+    "IMC ≥ 30 (considerar 27–30) para perda de peso; DCV aterosclerótica"
+   ],
+   [
+    "Coagonista",
+    "Tirzepatida (GLP-1/GIP): perda de peso ainda maior"
+   ],
+   [
+    "Efeitos",
+    "Náusea, vômitos, diarreia; colelitíase"
+   ],
+   [
+    "Contraindicação",
+    "História pessoal ou familiar de carcinoma medular de tireoide ou NEM 2"
+   ],
+   [
+    "SUS",
+    "Não incorporados"
+   ]
+  ],
+  "sec": "dm-trat"
+ },
+ "sulfonilureia": {
+  "tipo": "Bulário",
+  "nome": "Sulfonilureias (gliclazida, glibenclamida)",
+  "resumo": "Estimulam o pâncreas a liberar insulina, mesmo com glicose normal: potentes e baratas, mas causam hipoglicemia.",
+  "campos": [
+   [
+    "Gliclazida MR",
+    "30–120 mg 1×/dia; menos hipoglicemia (preferir em idosos)"
+   ],
+   [
+    "Glibenclamida",
+    "2,5–20 mg/dia; mais hipoglicemia prolongada"
+   ],
+   [
+    "Efeitos",
+    "Hipoglicemia, ganho de peso"
+   ],
+   [
+    "TFG < 30",
+    "Evitar (gliclazida MR com cautela)"
+   ],
+   [
+    "Hipoglicemia por SU",
+    "Pode durar > 24 h e voltar: observar com glicose EV"
+   ]
+  ],
+  "sec": "dm-trat",
+  "sus": true
+ },
+ "nph": {
+  "tipo": "Bulário",
+  "nome": "Insulina NPH",
+  "resumo": "Insulina humana de ação intermediária, a mais usada no SUS como insulina basal.",
+  "campos": [
+   [
+    "Início no DM2",
+    "10 U ou 0,1–0,2 U/kg ao deitar (~22 h)"
+   ],
+   [
+    "Titulação",
+    "+2 U a cada 3 dias até jejum 80–130 mg/dL"
+   ],
+   [
+    "Hipoglicemia",
+    "Jejum < 70 ou hipo noturna: −2 a 4 U"
+   ],
+   [
+    "Ação",
+    "Início 2–4 h · pico 4–10 h · duração 10–18 h"
+   ],
+   [
+    "Troca para glargina",
+    "1:1 (reduzir 20% se NPH era 2×/dia)"
+   ]
+  ],
+  "sec": "dm-insulina",
+  "sus": true
+ },
+ "glucagon": {
+  "tipo": "Bulário",
+  "nome": "Glucagon",
+  "resumo": "Hormônio que libera a glicose estocada no fígado. Usado na hipoglicemia grave quando não há acesso venoso ou o paciente não pode engolir.",
+  "campos": [
+   [
+    "Dose",
+    "1 mg IM ou SC (0,5 mg se < 25 kg); 3 mg intranasal"
+   ],
+   [
+    "Efeito",
+    "Em 10–15 min"
+   ],
+   [
+    "Falha",
+    "Pouco efeito em alcoolistas e desnutridos (sem glicogênio)"
+   ],
+   [
+    "Efeitos",
+    "Náusea e vômitos: lateralizar o paciente"
+   ],
+   [
+    "Depois",
+    "Alimentar assim que acordar"
+   ]
+  ],
+  "sec": "dm-hipo"
+ },
+ "cadgrav": {
+  "tipo": "Classificação",
+  "nome": "Gravidade da cetoacidose diabética",
+  "resumo": "Classificação pela acidose e pelo nível de consciência (ADA 2024). Grave pede terapia intensiva.",
+  "campos": [
+   [
+    "Leve",
+    "pH 7,25–7,30 · HCO₃ 15–18 · alerta"
+   ],
+   [
+    "Moderada",
+    "pH 7,00–7,24 · HCO₃ 10–14 · alerta ou sonolento"
+   ],
+   [
+    "Grave",
+    "pH < 7,00 · HCO₃ < 10 · torpor ou coma"
+   ],
+   [
+    "Resolução",
+    "pH ≥ 7,3, HCO₃ ≥ 18 e cetonemia < 0,6 mmol/L"
+   ],
+   [
+    "Diagnóstico",
+    "Glicemia > 200, cetonemia ≥ 3 mmol/L, pH < 7,3 e/ou HCO₃ baixo"
+   ]
+  ],
+  "sec": "dm-cad"
+ },
+ "anion": {
+  "tipo": "Fórmula",
+  "nome": "Ânion gap e sódio corrigido",
+  "resumo": "Contas que a banca pede na cetoacidose e no estado hiperosmolar.",
+  "campos": [
+   [
+    "Ânion gap",
+    "Na − (Cl + HCO₃) · normal 8–12"
+   ],
+   [
+    "Na CAD",
+    "Ânion gap alto (cetoácidos)"
+   ],
+   [
+    "Sódio corrigido",
+    "Na + 1,6 × (glicose − 100)/100"
+   ],
+   [
+    "Uso",
+    "Guia o tipo de soro: Na corrigido ≥ 150 → considerar NaCl 0,45%"
+   ]
+  ],
+  "sec": "dm-cad"
+ },
+ "osm": {
+  "tipo": "Fórmula",
+  "nome": "Osmolalidade plasmática",
+  "resumo": "Mede a concentração de partículas no plasma; a efetiva (sem ureia) define o estado hiperosmolar e acompanha o rebaixamento.",
+  "campos": [
+   [
+    "Efetiva",
+    "2 × Na + glicose/18"
+   ],
+   [
+    "Total",
+    "2 × Na + glicose/18 + ureia/6"
+   ],
+   [
+    "Normal",
+    "275–295 mOsm/kg"
+   ],
+   [
+    "EHH",
+    "Efetiva ≥ 320 mOsm/kg"
+   ],
+   [
+    "Correção",
+    "Cair 3–8 mOsm/kg por hora (evitar edema cerebral)"
+   ]
+  ],
+  "sec": "dm-ehh"
+ },
+ "trm": {
+  "tipo": "Exame",
+  "nome": "Teste rápido molecular para tuberculose (TRM-TB)",
+  "resumo": "PCR automatizado no escarro (ou outros materiais) que detecta o DNA do M. tuberculosis e mutações de resistência à rifampicina em cerca de 2 horas. Exame inicial preferido no SUS.",
+  "campos": [
+   [
+    "Resultado",
+    "Detectado / não detectado / traços"
+   ],
+   [
+    "Resistência",
+    "Informa resistência à rifampicina"
+   ],
+   [
+    "Se resistente",
+    "Nova amostra para cultura + TS; referência terciária"
+   ],
+   [
+    "Não usar para",
+    "Seguimento do tratamento (detecta bacilo morto)"
+   ],
+   [
+    "Com TRM",
+    "Pedir cultura nos casos indicados (retratamento, vulneráveis, TRM negativo com suspeita)"
+   ]
+  ],
+  "sec": "tb-tbdiag"
+ },
+ "pt": {
+  "tipo": "Exame",
+  "nome": "Prova tuberculínica (PT) e IGRA",
+  "resumo": "Mostram resposta imune ao bacilo: infecção (latente ou não). Não diferenciam infecção de doença ativa.",
+  "campos": [
+   [
+    "PT",
+    "0,1 mL de PPD intradérmico; leitura do endurado em 48–72 h"
+   ],
+   [
+    "Positiva (contatos, PVHIV, imunossuprimidos)",
+    "≥ 5 mm, com ou sem BCG"
+   ],
+   [
+    "≥ 10 mm",
+    "Silicose, diabetes, diálise, neoplasias, baixo peso, tabagismo"
+   ],
+   [
+    "Conversão",
+    "Aumento ≥ 10 mm em relação à PT anterior"
+   ],
+   [
+    "IGRA",
+    "Exame de sangue; indicado em crianças 2–10 anos contatos, PVHIV CD4 > 350, imunossuprimidos"
+   ],
+   [
+    "Não fazer",
+    "PT e IGRA no mesmo paciente; repetir em quem já foi positivo"
+   ]
+  ],
+  "sec": "tb-iltb"
+ },
+ "rhze": {
+  "tipo": "Bulário",
+  "nome": "Esquema básico da tuberculose (RHZE/RH)",
+  "resumo": "Rifampicina (R), isoniazida (H), pirazinamida (Z) e etambutol (E) em dose fixa combinada, para adultos e adolescentes ≥ 10 anos com TB sensível.",
+  "campos": [
+   [
+    "Fase intensiva",
+    "2 meses de RHZE (150/75/400/275 mg por comprimido)"
+   ],
+   [
+    "Manutenção",
+    "4 meses de RH"
+   ],
+   [
+    "Comprimidos (RHZE)",
+    "20–35 kg: 2 · 36–50: 3 · 51–70: 4 · > 70: 5"
+   ],
+   [
+    "SNC e óssea",
+    "Manutenção de 10 meses (total 12)"
+   ],
+   [
+    "Hepatotoxicidade",
+    "Suspender se TGO/TGP ≥ 5× LSN, ou ≥ 3× com sintomas, ou icterícia"
+   ],
+   [
+    "Piridoxina",
+    "PVHIV, diabéticos, gestantes, desnutridos, neuropatia"
+   ]
+  ],
+  "sec": "tb-tbtrat",
+  "sus": true
+ },
+ "hp3": {
+  "tipo": "Bulário",
+  "nome": "3HP (rifapentina + isoniazida)",
+  "resumo": "Esquema preferencial do tratamento da infecção latente da tuberculose: curto e semanal, com boa adesão.",
+  "campos": [
+   [
+    "Dose (≥ 14 anos)",
+    "3 comprimidos de dose fixa (rifapentina 300 + isoniazida 300) 1×/semana"
+   ],
+   [
+    "Duração",
+    "12 doses em 12 a 15 semanas"
+   ],
+   [
+    "Crianças 2–14 anos",
+    "Comprimidos separados, dose por peso"
+   ],
+   [
+    "Não usar",
+    "< 2 anos, gestantes e lactantes"
+   ],
+   [
+    "Perda de seguimento",
+    "3 doses perdidas"
+   ],
+   [
+    "Tomar",
+    "Com alimentos"
+   ]
+  ],
+  "sec": "tb-iltb",
+  "sus": true
+ },
+ "tarv": {
+  "tipo": "Bulário",
+  "nome": "TARV inicial: TDF/3TC + dolutegravir",
+  "resumo": "Esquema preferencial do adulto vivendo com HIV no SUS, iniciado em até 7 dias do diagnóstico para todos.",
+  "campos": [
+   [
+    "Comprimidos",
+    "TDF/3TC 300/300 mg 1×/dia + DTG 50 mg 1×/dia"
+   ],
+   [
+    "Com rifampicina",
+    "DTG 50 mg 12/12 h (até 15 dias após fim da TB)"
+   ],
+   [
+    "Tenofovir",
+    "Evitar no início se TFG < 60; perda óssea"
+   ],
+   [
+    "Dolutegravir",
+    "↑ creatinina 10–15% sem lesão renal; separar de cátions (Ca, Mg, Al, Fe); metformina máx. 1 g/dia"
+   ],
+   [
+    "Carga viral",
+    "8 semanas após início; depois 6/6 meses"
+   ],
+   [
+    "PEP",
+    "O mesmo esquema por 28 dias"
+   ]
+  ],
+  "sec": "hiv-tarv",
+  "sus": true
+ },
+ "smxtmp": {
+  "tipo": "Bulário",
+  "nome": "Sulfametoxazol-trimetoprima na pessoa com HIV",
+  "resumo": "Antibiótico usado para prevenir e tratar pneumocistose e para prevenir toxoplasmose, conforme o CD4.",
+  "campos": [
+   [
+    "Profilaxia de pneumocistose",
+    "CD4 < 200 (ou < 14%), candidíase oral, febre > 2 semanas ou doença definidora: 800/160 mg 3×/semana"
+   ],
+   [
+    "Profilaxia de toxoplasmose",
+    "CD4 < 100: 800/160 mg 1×/dia"
+   ],
+   [
+    "Suspender",
+    "CD4 > 200 por mais de 3 meses em TARV"
+   ],
+   [
+    "Tratamento da pneumocistose",
+    "TMP 15–20 mg/kg/dia de 6/6 ou 8/8 h, 21 dias"
+   ],
+   [
+    "Corticoide",
+    "PaO₂ < 70 mmHg: prednisona 40 mg 2×/dia por 5 dias, depois reduzir até 21 dias"
+   ],
+   [
+    "Alternativa",
+    "Dapsona 100 mg/dia (dosar G6PD)"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true
+ },
+ "prep": {
+  "tipo": "Bulário",
+  "nome": "PrEP: tenofovir + entricitabina (TDF/FTC)",
+  "resumo": "Profilaxia antes da exposição ao HIV para pessoas em contexto de maior vulnerabilidade.",
+  "campos": [
+   [
+    "Quem",
+    "≥ 15 anos, ≥ 35 kg, sexualmente ativo, com vulnerabilidade"
+   ],
+   [
+    "Não usar",
+    "HIV reagente; clearance de creatinina < 60"
+   ],
+   [
+    "Diária",
+    "2 comprimidos no 1º dia, depois 1/dia (obrigatória na hepatite B crônica)"
+   ],
+   [
+    "Sob demanda",
+    "2 comp. 2–24 h antes + 1 após 24 h + 1 após 48 h (homens cis e designados homem sem estradiol)"
+   ],
+   [
+    "Proteção",
+    "7 dias (mulheres cis, uso de estradiol) · 2 h (demais)"
+   ],
+   [
+    "Seguimento",
+    "A cada 120 dias, teste de HIV em toda visita"
+   ]
+  ],
+  "sec": "hiv-prev",
+  "sus": true
+ },
+ "apri": {
+  "tipo": "Fórmula",
+  "nome": "APRI (índice AST/plaquetas)",
+  "resumo": "Estimativa simples de fibrose hepática usada pelo PCDT da hepatite C para escolher o esquema e o local de tratamento.",
+  "campos": [
+   [
+    "Fórmula",
+    "(AST ÷ limite superior da AST) ÷ plaquetas (×10⁹/L) × 100"
+   ],
+   [
+    "< 1",
+    "Sem fibrose avançada: SOF + DCV 12 semanas, pode ser na APS"
+   ],
+   [
+    "≥ 1",
+    "Fibrose avançada provável: SOF/VEL 12 semanas"
+   ],
+   [
+    "Exemplo",
+    "AST 80 (LSN 40), plaquetas 100 mil → (2 ÷ 100) × 100 = 2,0"
+   ]
+  ],
+  "sec": "hep-c"
+ },
+ "ighahb": {
+  "tipo": "Bulário",
+  "nome": "Imunoglobulina anti-hepatite B (IGHAHB)",
+  "resumo": "Anticorpos prontos contra o vírus B, para proteção imediata após exposição; sempre associada à vacina.",
+  "campos": [
+   [
+    "RN de mãe HBsAg+",
+    "Ao nascer, nas primeiras 12 h (máx. 7 dias), com vacina em outro local"
+   ],
+   [
+    "Após exposição",
+    "0,06 mL/kg IM, dose única (máx. 5 mL)"
+   ],
+   [
+    "Prazo",
+    "Ideal nas primeiras 24 h; até 7 dias (percutânea) ou 14 dias (sexual)"
+   ],
+   [
+    "Onde",
+    "CRIE"
+   ]
+  ],
+  "sec": "hep-btrat",
+  "sus": true
+ },
+ "tg18col": {
+  "tipo": "Classificação",
+  "nome": "Critérios de Tóquio 2018 para colecistite aguda",
+  "resumo": "Diagnóstico por três grupos de critérios e gravidade em três graus, que guiam a conduta (cirurgia precoce ou drenagem).",
+  "campos": [
+   [
+    "A · inflamação local",
+    "Sinal de Murphy; dor, massa ou sensibilidade no hipocôndrio direito"
+   ],
+   [
+    "B · inflamação sistêmica",
+    "Febre; PCR elevada; leucocitose"
+   ],
+   [
+    "C · imagem",
+    "Achados característicos (ultrassom)"
+   ],
+   [
+    "Suspeita / definitivo",
+    "A + B / A + B + C"
+   ],
+   [
+    "Grau III",
+    "Disfunção orgânica (cardiovascular, neurológica, respiratória, renal, hepática, hematológica)"
+   ],
+   [
+    "Grau II",
+    "Leucócitos > 18.000; massa dolorosa; > 72 h; inflamação local acentuada"
+   ],
+   [
+    "Grau I",
+    "Nenhum dos anteriores"
+   ]
+  ],
+  "sec": "bil-colec"
+ },
+ "tg18ang": {
+  "tipo": "Classificação",
+  "nome": "Critérios de Tóquio 2018 para colangite aguda",
+  "resumo": "Diagnóstico por inflamação sistêmica, colestase e imagem; gravidade em três graus, que definem a urgência da drenagem.",
+  "campos": [
+   [
+    "A · inflamação",
+    "Febre > 38 °C ou calafrios; leucócitos < 4.000 ou > 10.000, ou PCR ≥ 1 mg/dL"
+   ],
+   [
+    "B · colestase",
+    "Bilirrubina ≥ 2 mg/dL; FA, GGT, AST ou ALT > 1,5× o normal"
+   ],
+   [
+    "C · imagem",
+    "Dilatação biliar; causa visível (cálculo, estenose, prótese)"
+   ],
+   [
+    "Suspeita / definitivo",
+    "A + B ou C / A + B + C"
+   ],
+   [
+    "Grau III",
+    "Disfunção orgânica"
+   ],
+   [
+    "Grau II",
+    "2 de: leuco ≥ 12.000 ou < 4.000; T ≥ 39 °C; ≥ 75 anos; BT ≥ 5; albumina < 0,7 × limite inferior"
+   ],
+   [
+    "Drenagem",
+    "I: se não responder · II: precoce · III: o mais cedo possível"
+   ]
+  ],
+  "sec": "bil-colang"
+ },
+ "asgecol": {
+  "tipo": "Classificação",
+  "nome": "Risco de coledocolitíase (ASGE 2019)",
+  "resumo": "Estratifica a chance de cálculo no colédoco para indicar CPRE só quando a probabilidade é alta.",
+  "campos": [
+   [
+    "Alto",
+    "Cálculo no colédoco no USG ou TC; colangite; ou BT > 4 mg/dL com colédoco dilatado → CPRE"
+   ],
+   [
+    "Intermediário",
+    "Provas hepáticas alteradas; idade > 55 anos; ou colédoco dilatado → CPRM, ecoendoscopia, CIO ou USG intraoperatório"
+   ],
+   [
+    "Baixo",
+    "Nenhum preditor → colecistectomia (± CIO)"
+   ]
+  ],
+  "sec": "bil-coled"
+ },
+ "hinchey": {
+  "tipo": "Classificação",
+  "nome": "Classificação de Hinchey",
+  "resumo": "Classificação cirúrgica clássica da diverticulite perfurada, ainda muito cobrada; hoje convive com a classificação WSES por tomografia.",
+  "campos": [
+   [
+    "I",
+    "Abscesso pericólico ou mesentérico confinado"
+   ],
+   [
+    "II",
+    "Abscesso pélvico, retroperitoneal ou à distância"
+   ],
+   [
+    "III",
+    "Peritonite purulenta generalizada"
+   ],
+   [
+    "IV",
+    "Peritonite fecal generalizada"
+   ],
+   [
+    "WSES (TC)",
+    "0 · 1A · 1B (abscesso ≤ 4 cm) · 2A (> 4 cm) · 2B (gás à distância) · 3 · 4"
+   ]
+  ],
+  "sec": "div-diag"
+ },
+ "atlanta": {
+  "tipo": "Classificação",
+  "nome": "Classificação de Atlanta revisada (2012)",
+  "resumo": "Define o diagnóstico, a gravidade e as complicações locais da pancreatite aguda.",
+  "campos": [
+   [
+    "Diagnóstico",
+    "2 de 3: dor típica; lipase/amilase > 3×; imagem"
+   ],
+   [
+    "Leve",
+    "Sem falência orgânica, sem complicações"
+   ],
+   [
+    "Moderadamente grave",
+    "Falência transitória (< 48 h) e/ou complicação local ou piora de comorbidade"
+   ],
+   [
+    "Grave",
+    "Falência orgânica persistente (> 48 h)"
+   ],
+   [
+    "Falência (Marshall ≥ 2)",
+    "Respiratória (PaO₂/FiO₂ ≤ 300), renal (creatinina ≥ 1,9), cardiovascular (PAS < 90 sem resposta a volume)"
+   ],
+   [
+    "Coleções < 4 sem",
+    "Coleção líquida peripancreática aguda; coleção necrótica aguda"
+   ],
+   [
+    "Coleções > 4 sem",
+    "Pseudocisto; necrose encapsulada (WON)"
+   ]
+  ],
+  "sec": "pan-grav"
+ },
+ "bisap": {
+  "tipo": "Escore",
+  "nome": "BISAP (pancreatite aguda)",
+  "resumo": "Escore simples de beira de leito, calculado nas primeiras 24 horas, para estimar o risco de gravidade e morte.",
+  "campos": [
+   [
+    "Itens",
+    "BUN > 25 mg/dL (ureia ≈ 54), alteração mental, SIRS, idade > 60, derrame pleural"
+   ],
+   [
+    "0–2",
+    "Menor risco"
+   ],
+   [
+    "3–5",
+    "Maior risco de gravidade e morte"
+   ]
+  ],
+  "sec": "pan-grav",
+  "calc": [
+   [
+    "BUN > 25 mg/dL (ureia > ~54)",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Alteração do estado mental",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "SIRS (≥ 2 critérios)",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Idade > 60 anos",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Derrame pleural",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    2,
+    "Menor risco de gravidade e morte"
+   ],
+   [
+    3,
+    5,
+    "Maior risco de gravidade e morte: vigilância intensiva"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "id": "tb",
+ "diretriz": "Ministério da Saúde (Manual 2019 e notas 2023–2026)",
+ "revisado": "2026-11",
+ "referencias": [
+  "mstb2019",
+  "spni10_2026",
+  "spni5_2024",
+  "spnt12_2023",
+  "pcdthiv2024"
+ ],
+ "questoes": [
+  {
+   "id": "tb1",
+   "tema": "tb",
+   "sub": "TB diagnóstico",
+   "enun": "Homem, 40 anos, procura a UBS com tosse produtiva há 4 semanas, febre baixa no fim da tarde, sudorese noturna e perda de 5 kg. Tabagista. Ausculta com estertores em ápice esquerdo. A unidade tem acesso à rede de teste rápido molecular. Qual o exame inicial mais adequado para o diagnóstico?",
+   "ops": [
+    "Radiografia de tórax isolada",
+    "Prova tuberculínica",
+    "Teste rápido molecular para tuberculose (TRM-TB) no escarro",
+    "Broncoscopia com lavado broncoalveolar"
+   ],
+   "certa": 2,
+   "exp": "Sintomático respiratório (tosse ≥ 3 semanas) com quadro sugestivo: o exame inicial preferencial é o TRM-TB no escarro, que detecta o bacilo e a resistência à rifampicina em cerca de 2 horas. A cultura com teste de sensibilidade complementa quando indicada.",
+   "erradas": [
+    "A radiografia apoia, mas não confirma o diagnóstico.",
+    "A PT avalia infecção, não doença ativa.",
+    "",
+    "Broncoscopia é reservada a quem não consegue escarro ou tem exames negativos com suspeita mantida."
+   ]
+  },
+  {
+   "id": "tb2",
+   "tema": "tb",
+   "sub": "TB tratamento",
+   "enun": "Homem, 35 anos, 62 kg, HIV negativo, com tuberculose pulmonar confirmada por TRM-TB, sem resistência à rifampicina. É o primeiro tratamento. Qual o esquema correto?",
+   "ops": [
+    "2 meses de RHZE (4 comprimidos/dia) seguidos de 4 meses de RH",
+    "6 meses de RHZE",
+    "2 meses de RHZE seguidos de 10 meses de RH",
+    "Isoniazida por 6 meses"
+   ],
+   "certa": 0,
+   "exp": "Tuberculose pulmonar sensível em adulto: esquema básico de 2 meses de RHZE e 4 meses de RH, em dose fixa combinada. Na faixa de 51–70 kg, são 4 comprimidos de RHZE por dia na fase intensiva.",
+   "erradas": [
+    "",
+    "A fase de manutenção é só com RH; etambutol e pirazinamida param após 2 meses.",
+    "12 meses (2 + 10) são para TB meníngea e osteoarticular.",
+    "Isoniazida isolada é tratamento de infecção latente, não de doença ativa."
+   ]
+  },
+  {
+   "id": "tb3",
+   "tema": "tb",
+   "sub": "Efeitos adversos",
+   "enun": "Mulher, 48 anos, no 25º dia de RHZE para tuberculose pulmonar, assintomática, faz exames de rotina: TGO 260 U/L e TGP 310 U/L (limite superior 40 U/L), bilirrubinas normais. Qual a conduta correta?",
+   "ops": [
+    "Manter o esquema, pois ela está assintomática",
+    "Reduzir a dose de todos os fármacos pela metade",
+    "Trocar a rifampicina por levofloxacino e manter os demais",
+    "Suspender o esquema e reintroduzir os fármacos um a um após a normalização das transaminases"
+   ],
+   "certa": 3,
+   "exp": "Transaminases acima de 5 vezes o limite superior, mesmo sem sintomas (ou acima de 3 vezes com sintomas ou icterícia), indicam suspensão do esquema. Após a normalização, os fármacos são reintroduzidos sequencialmente, com monitorização, para identificar o responsável.",
+   "erradas": [
+    "Acima de 5× o LSN suspende mesmo sem sintomas.",
+    "Reduzir dose não resolve a hepatotoxicidade e favorece resistência.",
+    "Trocas de fármacos são decididas após reintrodução e, se necessário, com a referência.",
+    ""
+   ]
+  },
+  {
+   "id": "tb4",
+   "tema": "tb",
+   "sub": "ILTB",
+   "enun": "Mulher, 30 anos, vacinada com BCG na infância, é contato domiciliar do marido, com tuberculose pulmonar confirmada por TRM-TB. Está assintomática, com radiografia de tórax normal. A prova tuberculínica mediu 7 mm. Não é gestante e não tem HIV. Qual a conduta?",
+   "ops": [
+    "Não tratar, pois a PT abaixo de 10 mm em vacinada com BCG é esperada",
+    "Tratar a infecção latente, preferencialmente com 3HP (rifapentina + isoniazida semanal por 12 doses)",
+    "Iniciar RHZE por 6 meses",
+    "Repetir a PT em 8 semanas antes de decidir"
+   ],
+   "certa": 1,
+   "exp": "Em contatos de TB pulmonar, PT ≥ 5 mm (com ou sem BCG) indica infecção latente. Sem sintomas e com RX normal, a doença ativa está afastada, e trata-se a ILTB. O esquema preferencial é o 3HP.",
+   "erradas": [
+    "O corte de 5 mm para contatos independe da BCG.",
+    "",
+    "RHZE é para doença ativa, que foi afastada.",
+    "A PT já é positiva; repetir só atrasa o tratamento. Repetição em 8 semanas é para PT inicial negativa."
+   ]
+  },
+  {
+   "id": "tb5",
+   "tema": "tb",
+   "sub": "Situações especiais",
+   "enun": "Homem, 29 anos, recebe na mesma semana o diagnóstico de HIV e de tuberculose pulmonar (TRM-TB detectado, sensível à rifampicina). CD4 de 80 células/mm³. Sem sinais de meningite. Qual a conduta mais adequada?",
+   "ops": [
+    "Tratar a tuberculose por 2 meses e só então iniciar a TARV",
+    "Iniciar a TARV imediatamente e adiar o tratamento da TB",
+    "Iniciar RHZE e começar a TARV em até 7 dias, com dolutegravir 50 mg a cada 12 horas",
+    "Iniciar TARV com inibidor de protease e rifampicina"
+   ],
+   "certa": 2,
+   "exp": "Na coinfecção TB-HIV, inicia-se o tratamento da TB e a TARV em até 7 dias, independentemente do CD4 (só a meningite tuberculosa espera 4–6 semanas). A rifampicina induz o metabolismo do dolutegravir, que deve ser dado a cada 12 horas.",
+   "erradas": [
+    "Atrasar a TARV aumenta a mortalidade, sobretudo com CD4 baixo.",
+    "A tuberculose ativa precisa ser tratada já.",
+    "",
+    "Inibidores de protease são contraindicados com rifampicina (a rifabutina é a alternativa)."
+   ]
+  },
+  {
+   "id": "tb6",
+   "tema": "tb",
+   "sub": "TB tratamento",
+   "enun": "Homem, 44 anos, em tratamento de tuberculose pulmonar, tomou RHZE por 45 dias e parou por conta própria há 40 dias, porque se sentia bem. Retorna com tosse e febre. Qual a classificação e a conduta?",
+   "ops": [
+    "Abandono; coletar baciloscopia, TRM-TB e cultura com teste de sensibilidade e reiniciar o tratamento, com TDO",
+    "Falência; encaminhar para esquema de multirresistência",
+    "Abandono primário; manter de onde parou",
+    "Recidiva; iniciar esquema de 12 meses"
+   ],
+   "certa": 0,
+   "exp": "Abandono é o uso por 30 dias ou mais seguido de interrupção de 30 dias consecutivos ou mais. O retorno exige nova investigação (baciloscopia, TRM-TB para resistência à rifampicina, cultura com TS) e reinício do tratamento, com TDO para garantir adesão.",
+   "erradas": [
+    "",
+    "Falência é baciloscopia positiva no fim do tratamento ou fortemente positiva até o 4º mês, em quem está tomando.",
+    "Abandono primário é a interrupção com menos de 30 dias de uso.",
+    "Recidiva ocorre após cura documentada."
+   ]
+  },
+  {
+   "id": "tb15",
+   "tema": "tb",
+   "sub": "Situações especiais",
+   "enun": "Homem, 36 anos, com febre, cefaleia progressiva há 3 semanas, vômitos e sonolência. Líquor com 220 células (85% linfócitos), proteína 180 mg/dL, glicose 28 mg/dL (glicemia 104). TRM-TB no líquor detectado, sem resistência à rifampicina. HIV não reagente. Qual o tratamento?",
+   "ops": [
+    "2RHZE/4RH, sem corticoide",
+    "2RHZE/10RH sem corticoide, pois o corticoide piora a infecção",
+    "Anfotericina B e fluconazol",
+    "2RHZE/10RH associado a corticoide (prednisona 1–2 mg/kg/dia por 4 semanas ou dexametasona nos casos graves)"
+   ],
+   "certa": 3,
+   "exp": "Meningoencefalite tuberculosa: esquema de 12 meses (2 meses de RHZE e 10 de RH) associado a corticoide, que reduz sequelas e mortalidade: prednisona 1–2 mg/kg/dia por 4 semanas ou, nos graves, dexametasona 0,3–0,4 mg/kg/dia por 4–8 semanas, com retirada gradual.",
+   "erradas": [
+    "6 meses é insuficiente para a forma meníngea.",
+    "O corticoide é recomendado na meningite tuberculosa.",
+    "Anfotericina e fluconazol tratam meningite criptocócica.",
+    ""
+   ]
+  },
+  {
+   "id": "tb16",
+   "tema": "tb",
+   "sub": "Efeitos adversos",
+   "enun": "Mulher, 41 anos, no fim do 2º mês de tratamento de tuberculose pulmonar com RHZE, relata na consulta mensal que as cores parecem 'desbotadas' e que a visão piorou nas últimas semanas. Qual fármaco deve ser suspeitado e qual a conduta?",
+   "ops": [
+    "Isoniazida; aumentar a piridoxina",
+    "Etambutol; suspender o etambutol, encaminhar ao oftalmologista e ajustar o esquema",
+    "Rifampicina; manter, pois é efeito esperado",
+    "Pirazinamida; reduzir a dose"
+   ],
+   "certa": 1,
+   "exp": "Alteração da visão de cores e da acuidade é a neurite óptica do etambutol, dose-dependente e reversível se detectada cedo. Conduta: suspender o etambutol, avaliação oftalmológica e esquema especial.",
+   "erradas": [
+    "A isoniazida causa neuropatia periférica, não neurite óptica.",
+    "",
+    "O efeito esperado da rifampicina é a cor alaranjada de urina e suor.",
+    "A pirazinamida causa hiperuricemia, artralgia e hepatotoxicidade."
+   ]
+  },
+  {
+   "id": "tb17",
+   "tema": "tb",
+   "sub": "ILTB",
+   "enun": "Recém-nascido a termo, 2 dias de vida, filho de mãe com tuberculose pulmonar bacilífera diagnosticada no fim da gestação e em tratamento há 1 semana. O RN está assintomático. Qual a conduta?",
+   "ops": [
+    "Vacinar com BCG imediatamente e liberar",
+    "Contraindicar a amamentação e vacinar com BCG",
+    "Não vacinar com BCG agora, iniciar quimioprofilaxia com rifampicina por 4 meses e vacinar ao final; manter a amamentação com a mãe usando máscara",
+    "Iniciar RHZE no RN"
+   ],
+   "certa": 2,
+   "exp": "RN coabitante de caso bacilífero recebe quimioprofilaxia primária, preferencialmente com rifampicina por 4 meses (4R), sem BCG nesse período; ao final, vacina-se. A amamentação continua, com a mãe de máscara.",
+   "erradas": [
+    "A BCG é adiada, porque o RN está exposto e vai usar quimioprofilaxia.",
+    "A amamentação não é contraindicada.",
+    "",
+    "RN assintomático não tem doença ativa para justificar RHZE."
+   ]
+  },
+  {
+   "id": "tb18",
+   "tema": "tb",
+   "sub": "TB diagnóstico",
+   "enun": "Homem, 28 anos, privado de liberdade em uma penitenciária estadual, refere tosse seca há 8 dias, sem febre. Durante a busca ativa da unidade, qual a conduta correta?",
+   "ops": [
+    "Considerá-lo sintomático respiratório e investigar com TRM-TB no escarro",
+    "Aguardar completar 3 semanas de tosse para investigar",
+    "Prescrever antibiótico e reavaliar em 2 semanas",
+    "Solicitar prova tuberculínica"
+   ],
+   "certa": 0,
+   "exp": "Em pessoas privadas de liberdade (e em situação de rua e indígenas), tosse de qualquer duração define sintomático respiratório, pela alta prevalência de TB. Investiga-se com TRM-TB.",
+   "erradas": [
+    "",
+    "O critério de 3 semanas é da população geral.",
+    "Antibiótico empírico atrasa o diagnóstico e pode mascarar a TB (quinolonas).",
+    "A PT não diagnostica doença ativa."
+   ]
+  },
+  {
+   "id": "tb19",
+   "tema": "tb",
+   "sub": "Efeitos adversos",
+   "enun": "Mulher, 52 anos, teve o esquema básico suspenso no 20º dia por hepatotoxicidade (TGP 6× o limite superior). Após 2 semanas, as transaminases normalizaram. Como deve ser a reintrodução dos fármacos, segundo o Manual do Ministério da Saúde?",
+   "ops": [
+    "Reiniciar o RHZE completo na dose habitual",
+    "Reintroduzir um de cada vez, com intervalo de 3 a 7 dias e controle da função hepática: rifampicina + etambutol, depois isoniazida e por último pirazinamida",
+    "Trocar definitivamente por esquema com levofloxacino sem reintroduzir",
+    "Reintroduzir a pirazinamida primeiro, por ser a mais importante"
+   ],
+   "certa": 1,
+   "exp": "Após a normalização, os fármacos são reintroduzidos sequencialmente (RE → H → Z), com intervalo de 3 a 7 dias e provas hepáticas antes de cada etapa, para identificar o responsável e manter o esquema mais eficaz possível.",
+   "erradas": [
+    "Reiniciar tudo junto impede saber qual fármaco causou a lesão e repete o risco.",
+    "",
+    "Esquemas especiais ficam para quando o responsável é identificado ou não há normalização.",
+    "A pirazinamida é a mais hepatotóxica e entra por último."
+   ]
+  },
+  {
+   "id": "tb20",
+   "tema": "tb",
+   "sub": "ILTB",
+   "enun": "Homem, 33 anos, vivendo com HIV, em início de TARV, CD4 de 240 células/mm³. Sem tosse, febre, emagrecimento ou sudorese. Radiografia de tórax normal. Nunca tratou tuberculose. Qual a conduta em relação à tuberculose?",
+   "ops": [
+    "Solicitar PT e tratar só se ≥ 5 mm",
+    "Tratar a infecção latente, sem necessidade de PT ou IGRA",
+    "Não há indicação de intervenção",
+    "Iniciar RHZE empiricamente"
+   ],
+   "certa": 1,
+   "exp": "PVHIV com CD4 ≤ 350, sem sinais de TB ativa (rastreio clínico negativo e RX normal), deve tratar a ILTB sem precisar de PT ou IGRA.",
+   "erradas": [
+    "Com CD4 ≤ 350, a PT perde sensibilidade e não é necessária.",
+    "",
+    "A ILTB em PVHIV com CD4 baixo tem alto risco de adoecer.",
+    "Não há doença ativa para justificar RHZE."
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Você suspeita de tuberculose pulmonar.",
+   "perg": "Quais exames pede agora?",
+   "ops": [
+    "Prova tuberculínica e radiografia",
+    "TRM-TB no escarro, radiografia de tórax e teste rápido de HIV",
+    "Hemograma e PCR, e reavaliar em 2 semanas"
+   ],
+   "certa": 1,
+   "fb": "Sintomático respiratório: TRM-TB no escarro como exame inicial, radiografia como apoio, e teste de HIV para todo caso suspeito ou confirmado de TB.",
+   "errado": [
+    "PT não diagnostica doença ativa.",
+    "",
+    "Atrasar o diagnóstico mantém a transmissão para a família."
+   ]
+  },
+  {
+   "texto": "TRM-TB: M. tuberculosis detectado, sem resistência à rifampicina. HIV não reagente. RX com cavidade no ápice direito.",
+   "perg": "Qual o tratamento? (58 kg)",
+   "ops": [
+    "2RHZE + 4RH: 4 comprimidos de RHZE por dia nos 2 primeiros meses",
+    "RHZE por 12 meses",
+    "Aguardar a cultura para iniciar"
+   ],
+   "certa": 0,
+   "fb": "TB pulmonar sensível no adulto: esquema básico, 2 meses de RHZE (51–70 kg: 4 comprimidos) e 4 meses de RH. Notificar, oferecer TDO e pedir provas hepáticas no início.",
+   "errado": [
+    "",
+    "12 meses são para meníngea e osteoarticular.",
+    "Com TRM detectado e sensível, o tratamento começa já; a cultura não deve atrasá-lo."
+   ]
+  },
+  {
+   "texto": "Ele pergunta sobre a família: esposa de 32 anos e filhos de 3 e 9 anos, todos sem sintomas.",
+   "perg": "O que fazer com os contatos?",
+   "ops": [
+    "Nada, pois estão sem sintomas",
+    "Avaliar todos: consulta, RX de tórax e PT (ou IGRA); tratar ILTB se positivos e TB ativa afastada",
+    "Iniciar RHZE em todos"
+   ],
+   "certa": 1,
+   "fb": "Todo contato de TB pulmonar é avaliado. Sem sintomas: RX e PT ou IGRA (IGRA preferível nas crianças de 2 a 10 anos). PT ≥ 5 mm ou IGRA positivo, com doença ativa afastada: tratar ILTB.",
+   "errado": [
+    "A infecção latente é silenciosa e pode adoecer depois, sobretudo em crianças.",
+    "",
+    "Contato sem doença ativa não recebe RHZE."
+   ]
+  },
+  {
+   "texto": "A esposa tem PT de 9 mm e RX normal. Não está grávida.",
+   "perg": "Qual o esquema para ela?",
+   "ops": [
+    "3HP: rifapentina + isoniazida 1×/semana, 12 doses",
+    "Isoniazida por 2 meses",
+    "RHZE por 6 meses"
+   ],
+   "certa": 0,
+   "fb": "PT ≥ 5 mm em contato, sem doença ativa: ILTB. O 3HP é o preferencial para ≥ 14 anos (não em gestantes).",
+   "errado": [
+    "",
+    "Isoniazida isolada é por 6 ou 9 meses, não 2.",
+    "RHZE é para doença ativa."
+   ]
+  },
+  {
+   "texto": "No 2º mês, ele está melhor e a baciloscopia de controle é negativa, mas diz que quer parar porque 'já sarou'.",
+   "perg": "Como orientar?",
+   "ops": [
+    "Liberar a interrupção, pois a baciloscopia negativou",
+    "Explicar que precisa completar os 6 meses (4 de RH), reforçar TDO e manter baciloscopia mensal",
+    "Trocar para esquema de 4 meses"
+   ],
+   "certa": 1,
+   "fb": "Melhorar não é curar: bacilos dormentes exigem a fase de manutenção. Interromper leva a recidiva e resistência. TDO e baciloscopias mensais até o fim; a cura é documentada com baciloscopia negativa no final.",
+   "errado": [
+    "A negativação no 2º mês é esperada e não indica cura.",
+    "",
+    "O esquema encurtado de 4 meses do SUS é para crianças e adolescentes com doença não grave."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "tb1",
+   "Quem é sintomático respiratório",
+   "Tosse ≥ 3 semanas; PPL, situação de rua e indígenas: qualquer duração; PVHIV: tosse, febre, emagrecimento ou sudorese em toda consulta"
+  ],
+  [
+   "tb2",
+   "Exame inicial e exame de seguimento da TB",
+   "Inicial: TRM-TB · Seguimento: baciloscopia mensal"
+  ],
+  [
+   "tb3",
+   "Esquema básico da TB",
+   "2 meses RHZE + 4 meses RH (meníngea e óssea: 2 + 10)"
+  ],
+  [
+   "tb4",
+   "Efeitos adversos de cada droga da TB",
+   "R: urina laranja, interações · H: neuropatia · Z: ácido úrico, fígado · E: neurite óptica"
+  ],
+  [
+   "tb5",
+   "Quando suspender por hepatotoxicidade",
+   "TGO/TGP ≥ 5× LSN sem sintomas, ou ≥ 3× com sintomas ou icterícia"
+  ],
+  [
+   "tb6",
+   "Definição de abandono",
+   "Uso ≥ 30 dias e interrupção ≥ 30 dias consecutivos"
+  ],
+  [
+   "tb7",
+   "Corte da PT em contatos e PVHIV",
+   "≥ 5 mm, com ou sem BCG"
+  ],
+  [
+   "tb8",
+   "Esquema preferencial da ILTB",
+   "3HP: rifapentina + isoniazida 1×/semana, 12 doses (≥ 14 anos; não em gestantes)"
+  ],
+  [
+   "tb9",
+   "Quando usar 4R na ILTB",
+   "> 50 anos, hepatopatas, intolerância à H, RN coabitante"
+  ],
+  [
+   "tb18",
+   "Meningite tuberculosa: esquema e corticoide",
+   "2RHZE/10RH + prednisona 1–2 mg/kg/dia 4 sem (grave: dexametasona 0,3–0,4 mg/kg/dia 4–8 sem)"
+  ],
+  [
+   "tb19",
+   "Ordem de reintrodução após hepatotoxicidade",
+   "RE → H → Z, com 3 a 7 dias entre cada e provas hepáticas"
+  ],
+  [
+   "tb20",
+   "Efeito adverso maior de cada fármaco",
+   "H: psicose/convulsão · E: neurite óptica · R: plaquetopenia, nefrite · Z: rabdomiólise"
+  ],
+  [
+   "tb21",
+   "RN de mãe bacilífera",
+   "Sem BCG; rifampicina 4 meses; BCG ao final; amamentar com máscara"
+  ],
+  [
+   "tb22",
+   "TB-HIV: quando iniciar a TARV",
+   "Até 7 dias do RHZE; meningite: 4–6 semanas; DTG 12/12 h"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Sintomático respiratório",
+    "tosse ≥ 3 semanas"
+   ],
+   [
+    "PPL, rua, indígenas",
+    "tosse de qualquer duração"
+   ],
+   [
+    "Esquema básico",
+    "2RHZE + 4RH"
+   ],
+   [
+    "Meníngea / óssea",
+    "12 meses"
+   ],
+   [
+    "Hepatotoxicidade",
+    "≥ 5× LSN · ≥ 3× com sintomas"
+   ],
+   [
+    "Reintrodução",
+    "RE → H → Z (3–7 dias)"
+   ],
+   [
+    "Abandono",
+    "≥ 30 dias de uso e ≥ 30 de interrupção"
+   ],
+   [
+    "PT em contatos/PVHIV",
+    "≥ 5 mm"
+   ],
+   [
+    "PVHIV sem PT",
+    "CD4 ≤ 350 → tratar ILTB"
+   ],
+   [
+    "TARV na TB",
+    "até 7 dias (meningite 4–6 sem)"
+   ]
+  ],
+  "doses": [
+   [
+    "RHZE",
+    "20–35 kg: 2 · 36–50: 3 · 51–70: 4 · > 70: 5 comp."
+   ],
+   [
+    "3HP",
+    "3 comprimidos 1×/semana, 12 doses"
+   ],
+   [
+    "4R",
+    "rifampicina 10 mg/kg/dia (máx. 600) 4 meses"
+   ],
+   [
+    "Meningite",
+    "prednisona 1–2 mg/kg/dia 4 semanas"
+   ],
+   [
+    "DTG com rifampicina",
+    "50 mg 12/12 h"
+   ]
+  ]
+ },
+ "fixe": {
+  "tb-tbdiag": [
+   [
+    "O TRM-TB também informa resistência à rifampicina.",
+    true,
+    "Detecta mutações de resistência em cerca de 2 horas."
+   ],
+   [
+    "A prova tuberculínica positiva confirma tuberculose ativa.",
+    false,
+    "PT mostra infecção, não doença."
+   ],
+   [
+    "Em pessoa privada de liberdade, tosse de qualquer duração justifica investigar TB.",
+    true,
+    "Também em situação de rua e indígenas."
+   ]
+  ],
+  "tb-tbtrat": [
+   [
+    "A fase de manutenção do esquema básico tem 4 meses de RH.",
+    true,
+    "2RHZE + 4RH."
+   ],
+   [
+    "Transaminases 3× o limite, sem sintomas, obrigam a suspender o esquema.",
+    false,
+    "Sem sintomas, o corte é 5×; com sintomas ou icterícia, 3×."
+   ],
+   [
+    "Rifampicina reduz a eficácia do anticoncepcional hormonal.",
+    true,
+    "É indutora enzimática."
+   ]
+  ],
+  "tb-efeitos": [
+   [
+    "Urina alaranjada pela rifampicina exige suspender o tratamento.",
+    false,
+    "É esperada; apenas orientar."
+   ],
+   [
+    "A neurite óptica do etambutol é reversível quando detectada cedo.",
+    true,
+    "Perguntar sobre visão em toda consulta."
+   ]
+  ],
+  "tb-iltb": [
+   [
+    "Antes de tratar ILTB, é obrigatório afastar doença ativa com RX de tórax.",
+    true,
+    "Tratar ILTB em doença ativa gera resistência."
+   ],
+   [
+    "Em contato vacinado com BCG, a PT só é positiva a partir de 10 mm.",
+    false,
+    "Em contatos, ≥ 5 mm com ou sem BCG."
+   ]
+  ],
+  "tb-especiais": [
+   [
+    "Na meningite tuberculosa, o tratamento dura 12 meses e inclui corticoide.",
+    true,
+    "2RHZE/10RH + prednisona ou dexametasona."
+   ],
+   [
+    "Na TB-HIV sem meningite, a TARV deve esperar 8 semanas.",
+    false,
+    "Até 7 dias do início do tratamento da TB."
+   ]
+  ]
+ },
+ "mapa": {
+  "TB diagnóstico": "tb-tbdiag",
+  "TB tratamento": "tb-tbtrat",
+  "Efeitos adversos": "tb-efeitos",
+  "ILTB": "tb-iltb",
+  "Situações especiais": "tb-especiais"
+ },
+ "mudancas": [
+  "PT ≥ 5 mm passou a indicar tratamento de ILTB em contatos, com ou sem BCG.",
+  "3HP (rifapentina + isoniazida semanal, 12 doses) virou o esquema preferencial da ILTB; 4R para > 50 anos, hepatopatas e RN.",
+  "Esquema encurtado de 4 meses para crianças e adolescentes com TB não grave.",
+  "TB-HIV: TARV em até 7 dias do início do tratamento da TB, qualquer CD4 (meningite: 4–6 semanas)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  TUBERCULOSE                  │\n└───────────────────────────────┘\nTosse ≥ 3 sem (PPL/rua/indígena: qualquer)\n   │\n   ▼\nTRM-TB  (+ cultura e TS)\n   ├─ sensível   → 2RHZE + 4RH\n   │               notificar · HIV · TDO\n   ├─ meningite  → 2 + 10 meses + corticoide\n   └─ R resist.  → referência terciária\n\nFígado ≥ 5× (ou ≥ 3× + sintoma) → para\n   volta: RE → H → Z\n\nContato sem sintoma → RX + PT ≥ 5 mm → 3HP"
+}
