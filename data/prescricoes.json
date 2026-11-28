@@ -451,5 +451,50 @@
    "Imunossuprimido, sinais sistêmicos ou comorbidade: antibiótico (preferir VO)",
    "Abscesso > 4–5 cm: drenagem percutânea + antibiótico"
   ]
+ },
+ {
+  "id": "trauma-choque",
+  "tema": "trauma",
+  "sec": "trauma-choque",
+  "titulo": "Choque hemorrágico no trauma: primeira hora",
+  "cenario": "Sala de emergência",
+  "quando": "Politraumatizado com sinais de choque",
+  "blocos": [
+   {
+    "titulo": "Controle e acesso",
+    "escolha": false,
+    "itens": [
+     "Hemorragia externa: pressão direta ou torniquete",
+     "O₂ e via aérea conforme o A",
+     "2 acessos venosos periféricos calibrosos (ou intraósseo)",
+     "Colher tipagem, prova cruzada, hemograma, gasometria com lactato, β-hCG"
+    ]
+   },
+   {
+    "titulo": "Reposição",
+    "escolha": false,
+    "itens": [
+     "Cristaloide aquecido até 1 L (criança 20 mL/kg)",
+     "Sem resposta ou resposta transitória: concentrado de hemácias; transfusão maciça 1:1:1",
+     "<button class=\"vb\" data-v=\"atx\">Ácido tranexâmico</button> 1 g EV em 10 min + 1 g EV em 8 h (até 3 h do trauma)",
+     "Pelve instável: cinta pélvica nos trocânteres"
+    ]
+   },
+   {
+    "titulo": "Metas",
+    "escolha": false,
+    "itens": [
+     "PAS 80–90 mmHg até controle do sangramento (sem TCE)",
+     "TCE grave: PAM ≥ 80 mmHg",
+     "Aquecer paciente e fluidos"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Instável + FAST positivo: laparotomia",
+   "Evitar grandes volumes de cristaloide",
+   "Evitar Ringer lactato no TCE grave (hipotônico)",
+   "Não atrasar transferência por exames"
+  ]
  }
 ]

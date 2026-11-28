@@ -113,7 +113,8 @@
    "id": "trauma",
    "area": "CIR",
    "nome": "Trauma: atendimento inicial",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "periop",

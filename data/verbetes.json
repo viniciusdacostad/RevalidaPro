@@ -2226,5 +2226,300 @@
     "Maior risco de gravidade e morte: vigilância intensiva"
    ]
   ]
+ },
+ "glasgow": {
+  "tipo": "Escore",
+  "nome": "Escala de coma de Glasgow (com pupilas)",
+  "resumo": "Avalia o nível de consciência por três respostas. Some as três; se marcar as pupilas, o resultado é o GCS-P (Glasgow menos a reatividade pupilar).",
+  "campos": [
+   [
+    "Ocular",
+    "4 espontânea · 3 ao som · 2 à pressão · 1 nenhuma"
+   ],
+   [
+    "Verbal",
+    "5 orientado · 4 confuso · 3 palavras · 2 sons · 1 nenhuma"
+   ],
+   [
+    "Motora",
+    "6 obedece · 5 localiza · 4 flexão normal · 3 flexão anormal · 2 extensão · 1 nenhuma"
+   ],
+   [
+    "Pupilas (GCS-P)",
+    "−1 se uma não reage · −2 se as duas não reagem"
+   ],
+   [
+    "TCE",
+    "Leve 13–15 · moderado 9–12 · grave 3–8"
+   ],
+   [
+    "NT",
+    "Não testável (ex.: intubado, edema palpebral)"
+   ]
+  ],
+  "sec": "trauma-de",
+  "calc": [
+   [
+    "Abertura ocular",
+    [
+     [
+      "Nenhuma",
+      1
+     ],
+     [
+      "À pressão",
+      2
+     ],
+     [
+      "Ao som",
+      3
+     ],
+     [
+      "Espontânea",
+      4
+     ]
+    ]
+   ],
+   [
+    "Resposta verbal",
+    [
+     [
+      "Nenhuma",
+      1
+     ],
+     [
+      "Sons",
+      2
+     ],
+     [
+      "Palavras",
+      3
+     ],
+     [
+      "Confuso",
+      4
+     ],
+     [
+      "Orientado",
+      5
+     ]
+    ]
+   ],
+   [
+    "Resposta motora",
+    [
+     [
+      "Nenhuma",
+      1
+     ],
+     [
+      "Extensão",
+      2
+     ],
+     [
+      "Flexão anormal",
+      3
+     ],
+     [
+      "Flexão normal (retirada)",
+      4
+     ],
+     [
+      "Localiza",
+      5
+     ],
+     [
+      "Obedece",
+      6
+     ]
+    ]
+   ],
+   [
+    "Pupilas sem reação à luz (GCS-P)",
+    [
+     [
+      "Nenhuma",
+      0
+     ],
+     [
+      "Uma",
+      -1
+     ],
+     [
+      "As duas",
+      -2
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    13,
+    15,
+    "TCE leve"
+   ],
+   [
+    9,
+    12,
+    "TCE moderado"
+   ],
+   [
+    -1,
+    8,
+    "TCE grave: via aérea definitiva"
+   ]
+  ]
+ },
+ "choqueatls": {
+  "tipo": "Classificação",
+  "nome": "Classes de choque hemorrágico (ATLS)",
+  "resumo": "Estima a perda de sangue pelos sinais clínicos e pelo déficit de bases (ATLS 10). Na prática, a resposta ao volume inicial guia a conduta.",
+  "campos": [
+   [
+    "Classe I",
+    "< 15% · sinais normais · DB 0 a −2 · observar"
+   ],
+   [
+    "Classe II",
+    "15–30% · FC normal/↑, pressão de pulso ↓ · DB −2 a −6 · sangue possível"
+   ],
+   [
+    "Classe III",
+    "31–40% · FC ↑, PA normal/↓, diurese ↓, Glasgow ↓ · DB −6 a −10 · sangue"
+   ],
+   [
+    "Classe IV",
+    "> 40% · FC ↑↑, PA ↓, diurese mínima · DB ≤ −10 · transfusão maciça"
+   ],
+   [
+    "Tabela clássica (9ª ed.)",
+    "FC < 100 · 100–120 · 120–140 · > 140"
+   ]
+  ],
+  "sec": "trauma-choque"
+ },
+ "atx": {
+  "tipo": "Bulário",
+  "nome": "Ácido tranexâmico",
+  "resumo": "Antifibrinolítico. No trauma com sangramento importante, reduz a morte por sangramento quando dado em até 3 horas.",
+  "campos": [
+   [
+    "Classe",
+    "Antifibrinolítico (bloqueia a ativação do plasminogênio)"
+   ],
+   [
+    "Dose no trauma",
+    "1 g EV em 10 min + 1 g EV em 8 h"
+   ],
+   [
+    "Janela",
+    "Até 3 h do trauma, o quanto antes (inclusive pré-hospitalar)"
+   ],
+   [
+    "Não esperar",
+    "Exames de coagulação"
+   ],
+   [
+    "Ajuste renal",
+    "Reduzir doses repetidas na insuficiência renal"
+   ],
+   [
+    "Cuidado",
+    "Risco teórico de trombose; convulsões em doses altas"
+   ]
+  ],
+  "sec": "trauma-choque"
+ },
+ "beck": {
+  "tipo": "Critério",
+  "nome": "Tríade de Beck",
+  "resumo": "Sinais clássicos do tamponamento cardíaco. Nem sempre está completa, sobretudo no paciente hipovolêmico.",
+  "campos": [
+   [
+    "1",
+    "Hipotensão"
+   ],
+   [
+    "2",
+    "Turgência jugular"
+   ],
+   [
+    "3",
+    "Bulhas abafadas"
+   ],
+   [
+    "Também",
+    "Pulso paradoxal, sinal de Kussmaul"
+   ],
+   [
+    "Confirmação",
+    "FAST (janela subxifoide)"
+   ],
+   [
+    "Conduta",
+    "Cirurgia; pericardiocentese só como ponte"
+   ]
+  ],
+  "sec": "trauma-xab"
+ },
+ "fast": {
+  "tipo": "Exame",
+  "nome": "FAST e eFAST",
+  "resumo": "Ultrassom à beira do leito no trauma para procurar líquido livre (sangue) e, no eFAST, pneumotórax.",
+  "campos": [
+   [
+    "Janelas",
+    "Pericárdio (subxifoide) · hepatorrenal (Morison) · esplenorrenal · pelve"
+   ],
+   [
+    "eFAST",
+    "+ janelas torácicas (pneumotórax, hemotórax)"
+   ],
+   [
+    "Instável + FAST +",
+    "Laparotomia"
+   ],
+   [
+    "Instável + FAST −",
+    "Procurar outra fonte: tórax, pelve, membros"
+   ],
+   [
+    "Estável",
+    "TC com contraste"
+   ],
+   [
+    "Limite",
+    "Não avalia bem o retroperitônio nem lesões de víscera oca"
+   ]
+  ],
+  "sec": "trauma-fast"
+ },
+ "ampla": {
+  "tipo": "Critério",
+  "nome": "AMPLA (história no trauma)",
+  "resumo": "Roteiro da história na avaliação secundária.",
+  "campos": [
+   [
+    "A",
+    "Alergias"
+   ],
+   [
+    "M",
+    "Medicamentos em uso (anticoagulantes, betabloqueadores)"
+   ],
+   [
+    "P",
+    "Passado médico e prenhez"
+   ],
+   [
+    "L",
+    "Líquidos e alimentos ingeridos por último"
+   ],
+   [
+    "A",
+    "Ambiente e eventos relacionados ao trauma"
+   ]
+  ],
+  "sec": "trauma-adj"
  }
 }

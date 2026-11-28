@@ -1,0 +1,585 @@
+{
+ "id": "trauma",
+ "diretriz": "ATLS 10ª e 11ª ed. e Diretriz Europeia 2023",
+ "revisado": "2026-11",
+ "referencias": [
+  "atls10",
+  "atls11",
+  "eu2023trauma",
+  "crash2",
+  "mutschler2013",
+  "gcsp2018",
+  "msdhemotorax",
+  "pedtrauma2023"
+ ],
+ "questoes": [
+  {
+   "id": "trauma1",
+   "tema": "trauma",
+   "sub": "Avaliação primária",
+   "enun": "Homem, 24 anos, motociclista, chega ao pronto-socorro após colisão. Apresenta amputação traumática parcial da perna direita com sangramento arterial em jato, roncos respiratórios e Glasgow 12. Segundo a sequência mais atual do ATLS (11ª edição), qual a primeira medida?",
+   "ops": [
+    "Aplicar torniquete proximal à lesão do membro",
+    "Intubação orotraqueal com proteção cervical",
+    "Puncionar dois acessos venosos calibrosos e infundir cristaloide",
+    "Realizar FAST para afastar sangramento abdominal"
+   ],
+   "certa": 0,
+   "exp": "A 11ª edição do ATLS introduziu o \"x\" antes do A: controle da hemorragia externa exsanguinante. Sangramento arterial em jato de membro se controla com pressão direta e torniquete, ao mesmo tempo que a equipe abre a via aérea.",
+   "erradas": [
+    "",
+    "A via aérea vem logo depois do x; com sangramento em jato, o controle da hemorragia vem primeiro.",
+    "Acessos e volume são do C e não param o sangramento.",
+    "O FAST é adjunto do C; não controla o sangramento externo."
+   ]
+  },
+  {
+   "id": "trauma2",
+   "tema": "trauma",
+   "sub": "Via aérea",
+   "enun": "Mulher, 35 anos, vítima de queda de 6 metros, chega com abertura ocular à pressão, sons incompreensíveis e flexão anormal à dor. SpO₂ 93% com máscara, FC 104, PA 132/80. Coluna cervical imobilizada. Qual a conduta em relação à via aérea?",
+   "ops": [
+    "Manter máscara não reinalante e reavaliar em 30 minutos",
+    "Intubação orotraqueal com restrição de movimento da coluna cervical",
+    "Cricotireoidostomia cirúrgica imediata",
+    "Cânula nasofaríngea e TC de crânio antes de decidir"
+   ],
+   "certa": 1,
+   "exp": "Glasgow 2 + 2 + 3 = 7. Glasgow ≤ 8 indica via aérea definitiva, porque o paciente não protege a via aérea. A intubação é feita com restrição de movimento cervical.",
+   "erradas": [
+    "Glasgow ≤ 8 não permite esperar.",
+    "",
+    "A cricotireoidostomia é para quando não se consegue intubar nem ventilar.",
+    "A cânula nasal é contraindicada em suspeita de fratura de base de crânio, e a TC não deve atrasar a via aérea."
+   ]
+  },
+  {
+   "id": "trauma3",
+   "tema": "trauma",
+   "sub": "Tórax",
+   "enun": "Homem, 30 anos, vítima de agressão com faca no hemitórax esquerdo. Chega dispneico, com PA 76/44, FC 138, jugulares túrgidas, murmúrio vesicular abolido e hipertimpanismo à esquerda, traqueia desviada para a direita. Qual a conduta imediata?",
+   "ops": [
+    "Radiografia de tórax para confirmar o diagnóstico",
+    "Pericardiocentese de urgência",
+    "Descompressão imediata do hemitórax esquerdo no 4º ou 5º espaço intercostal, à frente da linha axilar média, seguida de drenagem",
+    "Expansão com 2 litros de cristaloide e reavaliação"
+   ],
+   "certa": 2,
+   "exp": "Quadro clássico de pneumotórax hipertensivo: diagnóstico clínico, tratamento imediato. No adulto, o ATLS 10 recomenda descomprimir no 4º ou 5º espaço intercostal, logo à frente da linha axilar média, e depois drenar o tórax.",
+   "erradas": [
+    "Esperar a radiografia atrasa um tratamento que salva a vida.",
+    "No tamponamento o murmúrio é normal e não há desvio traqueal nem hipertimpanismo.",
+    "",
+    "O choque é obstrutivo; volume não resolve."
+   ]
+  },
+  {
+   "id": "trauma4",
+   "tema": "trauma",
+   "sub": "Tórax",
+   "enun": "Homem, 42 anos, vítima de ferimento por arma branca no precórdio. Hipotenso (PA 80/60), taquicárdico, com jugulares túrgidas, bulhas abafadas e murmúrio vesicular presente bilateralmente. FAST com líquido no saco pericárdico. Hospital com cirurgião de trauma disponível. Qual a conduta mais adequada?",
+   "ops": [
+    "Drenagem torácica bilateral",
+    "Reposição com 2 L de cristaloide e observação",
+    "Tomografia de tórax com contraste",
+    "Abordagem cirúrgica imediata (toracotomia ou janela pericárdica), usando a pericardiocentese apenas como ponte se a cirurgia não for possível de imediato"
+   ],
+   "certa": 3,
+   "exp": "Tríade de Beck (hipotensão, turgência jugular, bulhas abafadas) com FAST positivo no pericárdio: tamponamento cardíaco. O tratamento definitivo é cirúrgico; a pericardiocentese é medida temporária quando não há cirurgião.",
+   "erradas": [
+    "O murmúrio está presente; não há pneumotórax nem hemotórax.",
+    "Volume não resolve o choque obstrutivo e atrasa o tratamento.",
+    "Paciente instável não vai para a TC.",
+    ""
+   ]
+  },
+  {
+   "id": "trauma5",
+   "tema": "trauma",
+   "sub": "Tórax",
+   "enun": "Homem, 27 anos, ferimento por projétil de arma de fogo no hemitórax direito. Após drenagem torácica, saem imediatamente 1.700 mL de sangue. Segue hipotenso apesar de hemoderivados. Qual a conduta?",
+   "ops": [
+    "Toracotomia",
+    "Manter o dreno e repetir radiografia em 6 horas",
+    "Instalar segundo dreno torácico",
+    "Videotoracoscopia eletiva em 48 horas"
+   ],
+   "certa": 0,
+   "exp": "Hemotórax maciço: drenagem inicial ≥ 1.500 mL, ou saída maior que 200 mL/h por 2 a 4 horas, indica toracotomia, sobretudo com instabilidade.",
+   "erradas": [
+    "",
+    "Observar um sangramento maciço em paciente instável é inaceitável.",
+    "Outro dreno não controla a fonte do sangramento.",
+    "A videotoracoscopia é para hemotórax retido em paciente estável, não para sangramento maciço."
+   ]
+  },
+  {
+   "id": "trauma6",
+   "tema": "trauma",
+   "sub": "Choque",
+   "enun": "Homem, 38 anos, 70 kg, após colisão automobilística, apresenta FC 128 bpm, PA 88/60, FR 32 irpm, ansioso e confuso, diurese de 10 mL/h e déficit de bases de −8 mmol/L. Segundo a classificação de choque do ATLS, qual a perda sanguínea estimada?",
+   "ops": [
+    "Menos de 15%",
+    "31 a 40%",
+    "15 a 30%",
+    "Mais de 40% com necessidade de transfusão maciça imediata"
+   ],
+   "certa": 1,
+   "exp": "Taquicardia acentuada, queda da PA, diurese baixa, confusão e déficit de bases entre −6 e −10 correspondem ao choque classe III, com perda de 31 a 40% da volemia. Precisa de sangue.",
+   "erradas": [
+    "Na classe I os sinais vitais são normais.",
+    "",
+    "Na classe II a PA ainda é normal, a diurese preservada e o déficit de bases entre −2 e −6.",
+    "Na classe IV há hipotensão grave, diurese mínima e déficit de bases ≤ −10."
+   ]
+  },
+  {
+   "id": "trauma7",
+   "tema": "trauma",
+   "sub": "Choque",
+   "enun": "Mulher, 30 anos, 60 kg, atropelada há 1 hora, com PA 80/50 e FC 130, sem sinais de TCE. Após dois acessos calibrosos, qual a reposição inicial mais adequada segundo as recomendações atuais?",
+   "ops": [
+    "Ringer lactato 2 litros em bolus e repetir se não responder",
+    "Coloide sintético 1 litro",
+    "Cristaloide aquecido até 1 litro, iniciar hemoderivados precocemente se não responder, ácido tranexâmico e hipotensão permissiva (PAS 80–90 mmHg) até controle do sangramento",
+    "Noradrenalina como primeira medida para normalizar a PA"
+   ],
+   "certa": 2,
+   "exp": "O ATLS 10 limita o cristaloide inicial a 1 L aquecido (a 11ª edição, menos ainda), com sangue precoce em proporção balanceada. O ácido tranexâmico é dado em até 3 horas e aceita-se PAS de 80–90 mmHg até o controle do sangramento, na ausência de TCE.",
+   "erradas": [
+    "Grandes volumes de cristaloide aumentam sangramento e coagulopatia.",
+    "Coloides sintéticos não são recomendados na reposição do trauma.",
+    "",
+    "Vasopressor não é primeira linha no choque hemorrágico; entra só se a reposição restrita falhar."
+   ]
+  },
+  {
+   "id": "trauma8",
+   "tema": "trauma",
+   "sub": "Choque",
+   "enun": "Homem, 45 anos, vítima de acidente de moto há 5 horas, transferido de outro hospital com sangramento ativo e choque. O residente pergunta se deve iniciar ácido tranexâmico. Com base no estudo CRASH-2, qual a orientação?",
+   "ops": [
+    "Iniciar 1 g em 10 minutos e 1 g em 8 horas, pois o benefício independe do tempo",
+    "Iniciar dose dobrada para compensar o atraso",
+    "Iniciar apenas se o fibrinogênio estiver baixo",
+    "Não iniciar ácido tranexâmico: o benefício foi demonstrado quando dado em até 3 horas do trauma"
+   ],
+   "certa": 3,
+   "exp": "No CRASH-2, o ácido tranexâmico reduziu a morte por sangramento quando dado até 3 horas do trauma; depois disso não mostrou benefício. A diretriz europeia recomenda dá-lo o quanto antes, dentro de 3 horas.",
+   "erradas": [
+    "O benefício depende do tempo; depois de 3 horas não houve benefício.",
+    "Não existe recomendação de dose dobrada no trauma.",
+    "O ácido tranexâmico não deve esperar exames de coagulação.",
+    ""
+   ]
+  },
+  {
+   "id": "trauma9",
+   "tema": "trauma",
+   "sub": "Abdome",
+   "enun": "Homem, 33 anos, vítima de colisão, com PA 74/40 e FC 140 após 1 litro de cristaloide e 2 concentrados de hemácias. Radiografia de tórax e pelve normais. FAST com líquido livre no espaço hepatorrenal e esplenorrenal. Qual a conduta?",
+   "ops": [
+    "Laparotomia exploradora",
+    "TC de abdome com contraste para localizar a lesão",
+    "Lavado peritoneal diagnóstico para confirmar",
+    "Angioembolização esplênica"
+   ],
+   "certa": 0,
+   "exp": "Paciente instável com FAST positivo no abdome: laparotomia. A TC e a angioembolização são para pacientes estáveis, e o FAST positivo dispensa o lavado.",
+   "erradas": [
+    "",
+    "Paciente instável não deve ir para a TC.",
+    "O FAST já mostrou líquido livre; o lavado só atrasa.",
+    "A angioembolização exige estabilidade ou resposta à reanimação."
+   ]
+  },
+  {
+   "id": "trauma10",
+   "tema": "trauma",
+   "sub": "Abdome",
+   "enun": "Mulher, 26 anos, vítima de colisão, PA 122/78 e FC 92, estável desde a chegada, com dor no hipocôndrio esquerdo e escoriação na parede abdominal. FAST com pequena quantidade de líquido no espaço esplenorrenal. Qual a conduta mais adequada?",
+   "ops": [
+    "Laparotomia exploradora imediata",
+    "TC de abdome com contraste",
+    "Alta com orientações",
+    "Lavado peritoneal diagnóstico"
+   ],
+   "certa": 1,
+   "exp": "No paciente estável, mesmo com FAST positivo, a TC com contraste define a lesão (por exemplo, grau da lesão esplênica) e permite o tratamento não operatório quando possível.",
+   "erradas": [
+    "Laparotomia imediata é para o instável ou com peritonite.",
+    "",
+    "Há líquido livre e dor: precisa investigar.",
+    "O lavado é pouco específico e foi substituído pelo FAST e pela TC."
+   ]
+  },
+  {
+   "id": "trauma11",
+   "tema": "trauma",
+   "sub": "Pelve",
+   "enun": "Homem, 50 anos, atropelado, com PA 80/50 após 1 litro de cristaloide. FAST negativo, radiografia de tórax normal, dor e instabilidade à compressão da pelve, com fratura em \"livro aberto\" na radiografia. Qual a medida imediata?",
+   "ops": [
+    "Laparotomia exploradora",
+    "TC de pelve antes de qualquer conduta",
+    "Aplicar cinta pélvica (binder) na altura dos trocânteres maiores, transfundir e planejar controle do sangramento pélvico",
+    "Fixação interna definitiva da fratura nas próximas 24 horas"
+   ],
+   "certa": 2,
+   "exp": "Fratura pélvica instável com choque e FAST negativo: a fonte é retroperitoneal. Fecha-se a pelve com binder, transfunde-se e controla-se o sangramento com angioembolização ou tamponamento pré-peritoneal.",
+   "erradas": [
+    "Com FAST negativo, a laparotomia não trata o sangramento pélvico retroperitoneal.",
+    "Paciente instável não vai para a TC.",
+    "",
+    "A fixação definitiva vem depois da estabilização."
+   ]
+  },
+  {
+   "id": "trauma12",
+   "tema": "trauma",
+   "sub": "Adjuntos",
+   "enun": "Homem, 29 anos, vítima de queda a cavaleiro, com dor perineal. Ao exame: sangue no meato uretral e hematoma escrotal. Hemodinamicamente estável. Qual a conduta antes da sondagem vesical?",
+   "ops": [
+    "Sondagem vesical de demora com sonda fina",
+    "Sonda de alívio com lubrificante anestésico",
+    "Cistostomia suprapúbica imediata sem exame de imagem",
+    "Uretrocistografia retrógrada"
+   ],
+   "certa": 3,
+   "exp": "Sangue no meato, hematoma perineal ou escrotal e próstata alta sugerem lesão de uretra: a sonda vesical é contraindicada até a uretrocistografia retrógrada avaliar a uretra.",
+   "erradas": [
+    "Passar a sonda pode transformar uma lesão parcial em completa.",
+    "Qualquer sondagem uretral está contraindicada antes da imagem.",
+    "A cistostomia pode ser necessária, mas a investigação vem antes no paciente estável.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Sem sangramento externo. Ele fala frases curtas. À direita: murmúrio abolido, hipertimpanismo e traqueia desviada para a esquerda.",
+   "perg": "Qual a primeira conduta?",
+   "ops": [
+    "Radiografia de tórax",
+    "Descompressão imediata do hemitórax direito (4º/5º EIC, à frente da linha axilar média) e drenagem",
+    "Intubação orotraqueal"
+   ],
+   "certa": 1,
+   "fb": "x sem sangramento, A pérvia (fala). No B: pneumotórax hipertensivo, diagnóstico clínico. Descompressão imediata e dreno.",
+   "errado": [
+    "Esperar a radiografia pode ser fatal.",
+    "",
+    "Ele fala: via aérea pérvia. O problema é o B."
+   ]
+  },
+  {
+   "texto": "Após a descompressão e o dreno, a SpO₂ sobe para 95%, mas a PA segue 82/54 e a FC 128. Recebeu 1 L de cristaloide aquecido. FAST: líquido no espaço hepatorrenal.",
+   "perg": "Qual a conduta?",
+   "ops": [
+    "TC de abdome com contraste",
+    "Mais 2 L de cristaloide",
+    "Hemoderivados (protocolo de transfusão maciça), ácido tranexâmico e laparotomia"
+   ],
+   "certa": 2,
+   "fb": "Instável com FAST positivo no abdome: sangue, ácido tranexâmico (ainda dentro de 3 horas) e laparotomia.",
+   "errado": [
+    "Instável não vai para a TC.",
+    "Mais cristaloide piora coagulopatia e sangramento.",
+    ""
+   ]
+  },
+  {
+   "texto": "Na preparação para o centro cirúrgico, nota-se dor e instabilidade à compressão da pelve.",
+   "perg": "O que acrescentar agora?",
+   "ops": [
+    "Cinta pélvica na altura dos trocânteres",
+    "Radiografia de bacia em incidências especiais antes de tudo",
+    "Nada; a laparotomia resolve"
+   ],
+   "certa": 0,
+   "fb": "Fratura pélvica instável também sangra: fecha-se a pelve com binder enquanto se segue com a reanimação.",
+   "errado": [
+    "",
+    "Exames adicionais não devem atrasar a medida.",
+    "A laparotomia não controla o sangramento retroperitoneal da pelve."
+   ]
+  },
+  {
+   "texto": "Foram 40 minutos desde o trauma até a chegada e mais 30 minutos de sala.",
+   "perg": "Ainda cabe o ácido tranexâmico?",
+   "ops": [
+    "Não; só funciona na primeira hora",
+    "Sim; está dentro de 3 horas: 1 g em 10 min e 1 g em 8 h",
+    "Sim, mas só após resultado do coagulograma"
+   ],
+   "certa": 1,
+   "fb": "Cerca de 70 minutos do trauma: dentro da janela de 3 horas. Dose 1 g EV em 10 minutos e 1 g em 8 horas, sem esperar exames.",
+   "errado": [
+    "A janela é de 3 horas.",
+    "",
+    "Não se espera coagulograma para dar ácido tranexâmico."
+   ]
+  },
+  {
+   "texto": "A enfermeira vai passar a sonda vesical e nota sangue no meato uretral.",
+   "perg": "Qual a orientação?",
+   "ops": [
+    "Passar com cuidado, sonda fina",
+    "Não passar a sonda uretral; avaliar a uretra (uretrocistografia retrógrada) e, se necessário, cistostomia",
+    "Passar sonda de alívio só uma vez"
+   ],
+   "certa": 1,
+   "fb": "Sangue no meato contraindica a sonda uretral. No paciente que vai à cirurgia, a uretra é avaliada; se não puder ser sondado, faz-se cistostomia.",
+   "errado": [
+    "Pode completar uma lesão de uretra.",
+    "",
+    "Qualquer sonda uretral está contraindicada antes da avaliação."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "trauma1",
+   "Sequência da avaliação primária (ATLS 11)",
+   "x (hemorragia exsanguinante) → A (via aérea + coluna cervical) → B → C → D → E"
+  ],
+  [
+   "trauma2",
+   "Indicações de via aérea definitiva",
+   "Glasgow ≤ 8 · apneia · risco de aspiração · queimadura de via aérea · trauma maxilofacial grave · hipoxemia refratária"
+  ],
+  [
+   "trauma3",
+   "Pneumotórax hipertensivo: diagnóstico e conduta",
+   "Clínico (MV abolido, hipertimpanismo, jugular túrgida, traqueia desviada) → punção 4º/5º EIC à frente da LAM (adulto) → dreno"
+  ],
+  [
+   "trauma4",
+   "Descompressão na criança",
+   "2º EIC, linha hemiclavicular"
+  ],
+  [
+   "trauma5",
+   "Hemotórax maciço → toracotomia",
+   "≥ 1.500 mL na drenagem inicial ou > 200 mL/h por 2–4 h"
+  ],
+  [
+   "trauma6",
+   "Tríade de Beck",
+   "Hipotensão · turgência jugular · bulhas abafadas (tamponamento)"
+  ],
+  [
+   "trauma7",
+   "Cristaloide inicial (ATLS 10)",
+   "Adulto: até 1 L aquecido · criança: 20 mL/kg · depois, sangue"
+  ],
+  [
+   "trauma8",
+   "Hipotensão permissiva",
+   "PAS 80–90 mmHg até controle do sangramento · exceto TCE grave (PAM ≥ 80)"
+  ],
+  [
+   "trauma9",
+   "Ácido tranexâmico",
+   "1 g EV em 10 min + 1 g em 8 h · em até 3 h do trauma"
+  ],
+  [
+   "trauma10",
+   "Classes de choque (perda)",
+   "I < 15% · II 15–30% · III 31–40% · IV > 40%"
+  ],
+  [
+   "trauma11",
+   "Déficit de bases por classe",
+   "I 0 a −2 · II −2 a −6 · III −6 a −10 · IV ≤ −10"
+  ],
+  [
+   "trauma12",
+   "FAST: janelas",
+   "Pericárdio · hepatorrenal (Morison) · esplenorrenal · pelve (+ tórax no eFAST)"
+  ],
+  [
+   "trauma13",
+   "Instável + FAST positivo",
+   "Laparotomia (estável: TC com contraste)"
+  ],
+  [
+   "trauma14",
+   "Contraindicação da sonda vesical",
+   "Sangue no meato · hematoma perineal/escrotal · próstata alta → uretrocistografia retrógrada"
+  ],
+  [
+   "trauma15",
+   "Glasgow",
+   "Ocular 4 · verbal 5 · motor 6 · TCE leve 13–15, moderado 9–12, grave 3–8"
+  ],
+  [
+   "trauma16",
+   "AMPLA",
+   "Alergias · Medicamentos · Passado médico/prenhez · Líquidos e alimentos · Ambiente/eventos"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Sequência",
+    "x → A → B → C → D → E"
+   ],
+   [
+    "Via aérea definitiva",
+    "Glasgow ≤ 8"
+   ],
+   [
+    "Punção do hipertensivo (adulto)",
+    "4º/5º EIC, à frente da LAM"
+   ],
+   [
+    "Punção na criança",
+    "2º EIC, hemiclavicular"
+   ],
+   [
+    "Hemotórax maciço",
+    "≥ 1.500 mL ou > 200 mL/h por 2–4 h"
+   ],
+   [
+    "Classes de choque",
+    "< 15 · 15–30 · 31–40 · > 40%"
+   ],
+   [
+    "Déficit de bases",
+    "0 a −2 · −2 a −6 · −6 a −10 · ≤ −10"
+   ],
+   [
+    "Hipotensão permissiva",
+    "PAS 80–90 (sem TCE)"
+   ],
+   [
+    "TCE grave",
+    "PAM ≥ 80 · Glasgow 3–8"
+   ],
+   [
+    "ATX",
+    "até 3 h do trauma"
+   ],
+   [
+    "Instável + FAST +",
+    "laparotomia"
+   ],
+   [
+    "Estável",
+    "TC com contraste"
+   ]
+  ],
+  "doses": [
+   [
+    "Cristaloide inicial (adulto)",
+    "até 1 L aquecido"
+   ],
+   [
+    "Cristaloide (criança)",
+    "20 mL/kg"
+   ],
+   [
+    "Hemoderivados",
+    "1:1:1 (hemácias:plasma:plaquetas)"
+   ],
+   [
+    "Ácido tranexâmico",
+    "1 g EV em 10 min + 1 g em 8 h"
+   ],
+   [
+    "Sangue na criança",
+    "10 mL/kg por alíquota"
+   ]
+  ]
+ },
+ "fixe": {
+  "trauma-xab": [
+   [
+    "O pneumotórax hipertensivo precisa de radiografia antes da punção.",
+    false,
+    "Diagnóstico clínico; punção imediata."
+   ],
+   [
+    "Glasgow ≤ 8 é indicação de via aérea definitiva.",
+    true,
+    "Não protege a via aérea."
+   ],
+   [
+    "No adulto, a descompressão é no 4º ou 5º espaço intercostal, perto da linha axilar média.",
+    true,
+    "ATLS 10; o 2º EIC vale para criança."
+   ]
+  ],
+  "trauma-choque": [
+   [
+    "No trauma, o choque é considerado hemorrágico até prova em contrário.",
+    true,
+    "Procure e controle o sangramento."
+   ],
+   [
+    "O ácido tranexâmico traz benefício mesmo se iniciado 6 horas após o trauma.",
+    false,
+    "Benefício até 3 horas."
+   ],
+   [
+    "No TCE grave, aceita-se PAS de 80 mmHg.",
+    false,
+    "Mantém-se PAM ≥ 80 mmHg."
+   ]
+  ],
+  "trauma-fast": [
+   [
+    "Paciente instável com FAST positivo deve ir à TC antes da cirurgia.",
+    false,
+    "Vai para laparotomia."
+   ],
+   [
+    "Na fratura pélvica instável, a cinta pélvica é colocada na altura dos trocânteres maiores.",
+    true,
+    "Fecha o anel e reduz o sangramento."
+   ]
+  ],
+  "trauma-de": [
+   [
+    "O GCS-P subtrai 2 pontos quando as duas pupilas não reagem.",
+    true,
+    "1 ponto se só uma não reage."
+   ],
+   [
+    "Hipotensão com bradicardia no trauma dispensa procurar sangramento.",
+    false,
+    "Afaste primeiro o choque hemorrágico."
+   ]
+  ],
+  "trauma-adj": [
+   [
+    "Sangue no meato uretral contraindica a sonda vesical.",
+    true,
+    "Uretrocistografia retrógrada antes."
+   ],
+   [
+    "Na suspeita de fratura de base de crânio, a sonda gástrica deve ser nasal.",
+    false,
+    "Orogástrica."
+   ]
+  ]
+ },
+ "mapa": {
+  "Avaliação primária": "trauma-xab",
+  "Via aérea": "trauma-xab",
+  "Tórax": "trauma-xab",
+  "Choque": "trauma-choque",
+  "Abdome": "trauma-fast",
+  "Pelve": "trauma-fast",
+  "Adjuntos": "trauma-adj"
+ },
+ "mudancas": [
+  "ATLS 11 (2025): \"x\" antes do A, controlar a hemorragia exsanguinante primeiro.",
+  "Cristaloide mínimo, como ponte; sangue balanceado 1:1:1 ou sangue total precoce.",
+  "Ácido tranexâmico em até 3 horas.",
+  "Videolaringoscopia preferida; corrigir o choque antes da intubação.",
+  "Restrição de movimento da coluna seletiva, menos colar rígido de rotina.",
+  "ATLS 10: descompressão do adulto no 4º/5º EIC (antes, 2º EIC); 1 L de cristaloide (antes, 2 L)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  TRAUMA: AVALIAÇÃO PRIMÁRIA   │\n└───────────────────────────────┘\nx  sangue em jato → torniquete\nA  via aérea + colar (IOT se GCS ≤ 8)\nB  hipertensivo → punção 4º/5º EIC\nC  choque = sangue\n   ├─ ≤ 1 L aquecido → sangue 1:1:1\n   ├─ ATX ≤ 3 h · PAS 80–90\n   └─ FAST: instável + → LAPAROTOMIA\nD  Glasgow + pupilas (TCE: PAM ≥ 80)\nE  despir · aquecer\n   │\n   ▼\nsangue no meato → sem sonda\ncrânio quebrado → sonda pela boca"
+}

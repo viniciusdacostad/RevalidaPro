@@ -223,5 +223,45 @@
   "texto": "Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol. 2024;119(3):419-437.",
   "url": "https://doi.org/10.14309/ajg.0000000000002645",
   "conferida": true
+ },
+ "atls10": {
+  "texto": "American College of Surgeons, Committee on Trauma. Advanced Trauma Life Support (ATLS): Student Course Manual. 10ª ed. Chicago: ACS; 2018.",
+  "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/",
+  "conferida": true
+ },
+ "atls11": {
+  "texto": "American College of Surgeons. Lançamento do ATLS 11ª edição (ACS Brief, 16 set. 2025); resumo das mudanças em Injury. 2026;57(4):113079.",
+  "url": "https://doi.org/10.1016/j.injury.2026.113079",
+  "conferida": true
+ },
+ "eu2023trauma": {
+  "texto": "Rossaint R, Afshari A, Bouillon B, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. Crit Care. 2023;27:80.",
+  "url": "https://doi.org/10.1186/s13054-023-04327-7",
+  "conferida": true
+ },
+ "crash2": {
+  "texto": "CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2): a randomised, placebo-controlled trial. Lancet. 2010;376(9734):23-32.",
+  "url": "https://doi.org/10.1016/S0140-6736(10)60835-5",
+  "conferida": true
+ },
+ "mutschler2013": {
+  "texto": "Mutschler M, Nienaber U, Brockamp T, et al. Renaissance of base deficit for the initial assessment of trauma patients: a base deficit-based classification for hypovolemic shock developed on data from 16,305 patients derived from the TraumaRegister DGU. Crit Care. 2013;17(2):R42.",
+  "url": "https://doi.org/10.1186/cc12555",
+  "conferida": true
+ },
+ "gcsp2018": {
+  "texto": "Brennan PM, Murray GD, Teasdale GM. Simplifying the use of prognostic information in traumatic brain injury. Part 1: The GCS-Pupils score: an extended index of clinical severity. J Neurosurg. 2018;128(6):1612-1620.",
+  "url": "https://glasgowcomascale.org/what-is-gcs-p/",
+  "conferida": true
+ },
+ "msdhemotorax": {
+  "texto": "Forrester JD. Hemothorax. Manual MSD, versão para profissionais de saúde. Revisado em maio de 2026.",
+  "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/hemothorax",
+  "conferida": true
+ },
+ "pedtrauma2023": {
+  "texto": "Guyther J, Wiltjer R. Pediatric Trauma. Emerg Med Clin North Am. 2023;41(2):205-222.",
+  "url": "https://doi.org/10.1016/j.emc.2022.09.002",
+  "conferida": true
  }
 }
