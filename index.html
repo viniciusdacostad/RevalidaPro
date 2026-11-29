@@ -426,6 +426,9 @@ details.vtema>.vgrid{padding:0 16px 16px}
 .c2f{display:grid;grid-template-columns:52px 1fr;gap:8px;font-size:.86rem;padding:6px 8px;border-radius:8px}
 .c2f.on{background:var(--accent-soft,#E2F2EF);font-weight:600}
 .plantao{display:grid;gap:10px;margin-bottom:18px}
+.pedg{border:1px solid var(--line);border-radius:12px;padding:0 12px;margin:10px 0}.pedg>summary{cursor:pointer;font-weight:700;padding:10px 0}.pedg .tbl{margin-bottom:12px!important}.pdose{white-space:nowrap}
+.atbc{cursor:default;text-align:left}.atbdl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0 0;font-size:.9rem}.atbdl dt{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}.atbdl dd{margin:0}
+@media(max-width:640px){.pedg table,.pedg tbody,.pedg tr,.pedg td{display:block;width:100%}.pedg thead{display:none}.pedg tr{border-bottom:1px solid var(--line);padding:8px 0}.pedg td{border:0!important;padding:2px 0!important}.pedg td:nth-child(2){font-size:1.05rem}}
 details.p30{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 16px}
 details.p30>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:13px 0}
 details.p30>summary::-webkit-details-marker{display:none}
@@ -1402,6 +1405,18 @@ function openFlow(fid){const F=allFlows().find(x=>x.id===fid);if(!F)return;const
   <div class="drawer-b">${legend}${F.el.outerHTML}<div class="row"><button type="button" class="btn sm ghost" id="dvGo">Ver no tema</button></div></div></aside>`;
   const close=()=>{root.innerHTML="";};root.querySelector(".scrim").onclick=close;document.getElementById("dvX").onclick=close;document.getElementById("dvGo").onclick=()=>{close();jumpTo(F.sec);};}
 
+/* --- auto-link: remédio citado no texto abre a bula --- */
+(function(){const A=[];Object.entries(VERBETES).forEach(([k,v])=>(v.alias||[]).forEach(a=>A.push([a,k])));if(!A.length)return;
+ A.sort((x,y)=>y[0].length-x[0].length);const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+ const re=new RegExp("(^|[^\\p{L}\\d])("+A.map(a=>esc(a[0])).join("|")+")(?![\\p{L}\\d])","iu");const map=new Map(A.map(([a,k])=>[a.toLowerCase(),k]));
+ const SKIP="button,a,h1,h2,h3,h4,summary,svg,pre,code,.sheet,.flow,.legend,.vb,.eyebrow";
+ document.querySelectorAll(".theme .content .sec").forEach(sec=>{const done=new Set();
+  const w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest(SKIP)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(n=>{let node=n,guard=0;while(node&&guard++<8){const m=node.nodeValue.match(re);if(!m)break;const k=map.get(m[2].toLowerCase());const i=m.index+m[1].length;
+    if(!k||done.has(k)){node=node.splitText(i+m[2].length);continue;}done.add(k);
+    const r=node.splitText(i);const tail=r.splitText(m[2].length);const b=document.createElement("button");b.type="button";b.className="vb";b.dataset.v=k;b.textContent=r.nodeValue;r.replaceWith(b);node=tail;}});
+ });})();
 /* --- fase 6: em 30 segundos + fase 7: ferramentas deste tema --- */
 document.querySelectorAll(".theme").forEach(th=>{const t=th.dataset.tema;const content=th.querySelector(".content");if(!content)return;
   const pre=th.querySelector(".sheet pre");const vks=[...new Set([...th.querySelectorAll(".content .vb")].map(b=>b.dataset.v))].filter(k=>VERBETES[k]);
@@ -1421,7 +1436,7 @@ document.querySelectorAll(".theme").forEach(th=>{const t=th.dataset.tema;const c
 
 /* --- fase 1: a aba Ferramentas --- */
 const fState={tab:"med",q:"",area:"todas"};
-const FTABS=[["med","Medicamentos"],["calc","Calculadoras e escores"],["class","Classificações e critérios"],["flow","Fluxogramas"],["presc","Prescrições modelo"],["inf","Infusão e diluição"],["ped","Pediatria"],["plant","Condutas em 30 s"],["fav","Favoritos e notas"]];
+const FTABS=[["med","Medicamentos"],["calc","Calculadoras e escores"],["class","Classificações e critérios"],["flow","Fluxogramas"],["presc","Prescrições modelo"],["atb","Antimicrobianos"],["inf","Infusão e diluição"],["ped","Pediatria"],["plant","Condutas em 30 s"],["fav","Favoritos e notas"]];
 const isCalcV=v=>!!v.calc||v.tipo==="Escore"||v.tipo==="Fórmula";
 function vArea(v){return temaInfo(temaOfSec(v.sec)).area;}
 function matchQ(txt){const q=fState.q.trim().toLowerCase();return !q||txt.toLowerCase().includes(q);}
@@ -1445,6 +1460,7 @@ function renderFerr(){
     const L=PRESC.filter(p=>matchA(temaInfo(p.tema).area)&&matchQ(p.titulo+" "+p.quando+" "+strip(JSON.stringify(p.blocos))));
         html=`<p class="pr-aviso" style="margin-top:0">Modelos de estudo escritos a partir das diretrizes de cada tema. Antes de usar na prática, confira dose, via e o protocolo do serviço.</p>`+
       (L.length?L.map(p=>`<details class="prcard"><summary>${prescHead(p)}</summary>${prescBody(p)}</details>`).join(""):'<p class="muted">Nada encontrado.</p>');
+  } else if(fState.tab==="atb"){html=atbHTML();
   } else if(fState.tab==="inf"){html=infHTML();}
   else if(fState.tab==="ped"){html=pedHTML();}
   else if(fState.tab==="plant"){
@@ -1462,6 +1478,38 @@ function renderFerr(){
   if(fState.tab==="inf")wireInf();
   if(fState.tab==="ped")wirePed();
 }
+const ATB=[
+ ["CM","PAC adulto · ambulatorial sem comorbidade","Amoxicilina (ou amoxicilina-clavulanato)","Macrolídeo (azitromicina ou claritromicina)","~5 dias","Ciprofloxacino não serve para PAC","pneumo-pactrat",["amoxicilina","amoxclav","azitromicina","claritromicina"]],
+ ["CM","PAC adulto · ambulatorial com comorbidade ou ATB recente","β-lactâmico + macrolídeo","Quinolona respiratória isolada (levofloxacino, moxifloxacino)","5–7 dias","","pneumo-pactrat",["amoxclav","azitromicina","levofloxacino","moxifloxacino"]],
+ ["CM","PAC adulto · enfermaria","Quinolona respiratória isolada","β-lactâmico (ceftriaxona) + macrolídeo","7–10 dias (moderada/grave)","Macrolídeo isolado não no internado","pneumo-pactrat",["levofloxacino","ceftriaxona","azitromicina"]],
+ ["CM","PAC adulto · UTI","β-lactâmico EV + macrolídeo","β-lactâmico EV + quinolona respiratória","7–10 dias","Corticoide associado na PAC grave","pneumo-pactrat",["ceftriaxona","azitromicina","levofloxacino"]],
+ ["CM","PAC com risco de Pseudomonas","Piperacilina-tazobactam ou meropeném","Cefalosporina antipseudomonas","Conforme evolução","Risco: ATB/internação em 90 dias, imunodepressão, colonização","pneumo-pactrat",["pipetazo","meropenem"]],
+ ["CM","Influenza (SRAG ou síndrome gripal com fator de risco)","Oseltamivir","—","5 dias","Iniciar sem esperar exame","pneumo-sg",["oseltamivir"]],
+ ["CM","Tuberculose pulmonar (adulto)","RHZE 2 meses + RH 4 meses","Esquemas especiais na referência","6 meses","< 10 anos: RHZ","tb-tbtrat",["rhze","rifampicina","isoniazida","pirazinamida","etambutol"]],
+ ["CM","Infecção latente por TB (ILTB)","Isoniazida 6–9 meses ou 3HP","Rifampicina 4 meses","Conforme esquema","Excluir TB ativa antes","tb-iltb",["isoniazida","hp3","rifampicina"]],
+ ["CM","Neurotoxoplasmose (HIV)","Sulfadiazina + pirimetamina + ácido folínico","SMX-TMP","6 semanas, depois manutenção","Ácido folínico, não fólico","hiv-io",["sulfadiazina","pirimetamina","acfolinico","smxtmp"]],
+ ["CM","Criptococose meníngea (HIV)","Indução com anfotericina B (+ flucitosina, se disponível)","—","Indução 2 semanas → consolidação e manutenção com fluconazol","Controlar a pressão de abertura","hiv-io",["anfotericina","fluconazol"]],
+ ["CM","Profilaxia de pneumocistose/toxo (HIV)","Sulfametoxazol-trimetoprima","—","Até recuperação do CD4","Ver critérios de CD4 no tema","hiv-io",["smxtmp"]],
+ ["CIR","Profilaxia cirúrgica","Cefazolina 2 g EV 0–60 min antes da incisão","Alérgico: vancomicina (1–2 h antes) ou clindamicina","Dose única, máx. 24 h","Repique em cirurgia longa","periop-prep",["cefazolina","vancomicina"]],
+ ["CIR","Apendicite · profilaxia (não complicada)","Cefazolina + metronidazol, dose única","—","Sem ATB no pós-operatório","WSES 2020","ap-atb",["cefazolina","metronidazol"]],
+ ["CIR","Apendicite complicada","Ceftriaxona + metronidazol","Amoxicilina-clavulanato VO quando tolerar","3–5 dias após controle do foco","Criança: VO após 48 h, total < 7 dias","ap-atb",["ceftriaxona","metronidazol","amoxclav"]],
+ ["CIR","Diverticulite não complicada (imunocompetente, sem sinais sistêmicos)","Sem antibiótico","—","—","ATB só em imunossuprimido, sinais sistêmicos, comorbidade ou falha; VO preferida","div-nc",[]],
+ ["CIR","Colangite aguda","Antibiótico EV para gram-negativos e anaeróbios (protocolo da CCIH)","—","Conforme drenagem","Drenagem biliar é o outro pilar (urgência pelo grau de Tóquio)","bil-colang",[]],
+ ["PED","Pneumonia · criança ambulatorial (2 m–5 a)","Amoxicilina 50 mg/kg/dia 8/8–12/12 h","Macrolídeo se suspeita de atípico","7 dias","Reavaliar em 48–72 h","pneumo-ped",["amoxicilina","azitromicina"]],
+ ["PED","Pneumonia · criança internada","Ampicilina 50 mg/kg/dose 6/6 h ou penicilina cristalina","< 2 meses: + gentamicina","Conforme evolução","","pneumo-ped",["ampicilina","pencristalina","gentamicina"]],
+ ["PED","Disenteria · 3 meses a 10 anos","Azitromicina 10 mg/kg (D1) + 5 mg/kg/dia (D2–D5)","Ceftriaxona 50 mg/kg IM 1×/dia","3–5 dias","Só com comprometimento do estado geral","diarreia-disent",["azitromicina","ceftriaxona"]],
+ ["PED","Disenteria · < 3 meses ou imunodeprimido","Ceftriaxona 50–100 mg/kg EV + hospital","—","Conforme evolução","","diarreia-disent",["ceftriaxona"]],
+ ["PED","Disenteria · > 10 anos","Ciprofloxacino 500 mg 12/12 h","—","3 dias","","diarreia-disent",["ciprofloxacino"]],
+ ["PED","Amebíase · giardíase","Metronidazol (amebíase 50 mg/kg/dia; giardíase 15 mg/kg/dia)","—","10 dias · 5 dias","Giardíase: só com diarreia ≥ 14 dias","diarreia-disent",["metronidazol"]],
+ ["PED","Varicela","Aciclovir VO em grupos de risco","Imunodeprimido/grave: aciclovir EV","5 dias VO · 7–14 dias EV","Não usar AAS","exant-varicela",["aciclovir"]],
+ ["GO","Sífilis na gestante","Benzilpenicilina benzatina 2,4 mi UI × 3 semanal","Alergia: dessensibilização","3 semanas (intervalo 7–9 dias)","Parceria: tratamento presuntivo","infgest-sif",["benzatina"]],
+ ["GO","Abortamento infectado","Gentamicina + ampicilina + clindamicina EV","—","Até melhora clínica","Esvaziar após iniciar ATB","sang-abort",["gentamicina","ampicilina","clindamicina"]],
+ ["GO","Vaginose bacteriana · tricomoníase","Metronidazol 500 mg 12/12 h × 7 dias · 2 g dose única","—","—","Tratar parceria na tricomoníase","sang-abort",["metronidazol"]]];
+function atbHTML(){const L=ATB.filter(r=>matchA(r[0])&&matchQ(r.slice(1,6).join(" ")));
+ return `<p class="pr-aviso" style="margin-top:0">Esquemas resumidos de cada tema da plataforma. Ajuste à alergia, à função renal, à gestação e ao perfil de resistência do serviço (CCIH).</p>`+
+ (L.length?`<div class="fgrid">${L.map(r=>`<div class="fcard atbc"><span class="fc-top"><span class="chip ${areaCls(r[0])}">${r[0]}</span></span><b>${r[1]}</b>
+  <dl class="atbdl"><dt>1ª escolha</dt><dd>${r[2]}</dd><dt>Alternativa</dt><dd>${r[3]}</dd><dt>Duração</dt><dd>${r[4]}</dd>${r[5]?`<dt>Atenção</dt><dd>${r[5]}</dd>`:""}</dl>
+  <div class="row" style="gap:6px;margin-top:6px">${r[7].filter(k=>VERBETES[k]).map(k=>`<button type="button" class="pill vb" data-v="${k}">${VERBETES[k].nome.split(" (")[0]}</button>`).join("")}<button type="button" class="pill" data-gosec="${r[6]}">Ver no tema</button></div></div>`).join("")}</div>`:'<p class="muted">Nada encontrado.</p>');}
 /* infusão */
 const INF_PRE=[
  {n:"Personalizado",u:"ug/kg/min",dose:"",amt:"",au:"mg",vol:""},
@@ -1490,12 +1538,47 @@ function wireInf(){const $=id=>document.getElementById(id);
     const r=+$("iRate").value;if(r&&!(/kg/.test(u)&&!kg)){const ph=r*conc;const back={"ug/kg/min":ph/kg/60,"ug/min":ph/60,"mg/h":ph/1000,"g/h":ph/1e6,"U/kg/h":ph/kg,"U/h":ph}[u];$("iBack").textContent=`${r} mL/h = ${back.toFixed(3)} ${$("iU").selectedOptions[0].textContent}`;}else $("iBack").textContent="";};
   $("iPre").onchange=apply;["iKg","iAmt","iAu","iVol","iDose","iU","iRate"].forEach(id=>$(id).oninput=$(id).onchange=calc);apply();}
 /* pediatria */
-function pedHTML(){return `<div class="card infc"><h2>Pediatria por peso</h2>
+const PED_D=[
+ ["PCR e choque","Adrenalina (PCR)",0.01,0.01,"mg",1,"EV/IO a cada 3–5 min","= 0,1 mL/kg da solução 1:10.000","adrenalina"],
+ ["PCR e choque","Amiodarona (FV/TV sem pulso)",5,5,"mg",300,"EV/IO em bolus, até 3 doses","","amiodarona"],
+ ["PCR e choque","Desfibrilação",2,4,"J",200,"1º choque 2 J/kg, depois 4 J/kg","pode subir até 10 J/kg, sem passar a dose de adulto",""],
+ ["PCR e choque","Cardioversão sincronizada",0.5,1,"J",200,"Pode subir para 2 J/kg","",""],
+ ["PCR e choque","Atropina (bradicardia vagal)",0.02,0.02,"mg",0.5,"EV/IO; dose mínima 0,1 mg","","atropina"],
+ ["PCR e choque","Bicarbonato de sódio",1,1,"mEq",50,"EV lento, só em indicações específicas","8,4% = 1 mEq/mL (RN: 4,2%)","bicarbonato"],
+ ["PCR e choque","Expansão com cristaloide",10,20,"mL",1000,"SF 0,9% ou Ringer em 5–20 min, reavaliar","RN e cardiopata: 10 mL/kg","sf09"],
+ ["Anafilaxia","Adrenalina IM",0.01,0.01,"mg",0.5,"IM na face lateral da coxa, repetir em 5–15 min","solução 1:1.000 (1 mg/mL): 0,01 mL/kg","adrenalina"],
+ ["Convulsão","Diazepam EV",0.2,0.3,"mg",10,"EV lento; pode repetir 1 vez em 5 min","","diazepam"],
+ ["Convulsão","Diazepam retal",0.5,0.5,"mg",20,"Retal, se sem acesso","","diazepam"],
+ ["Convulsão","Midazolam IM/intranasal",0.2,0.2,"mg",10,"IM ou intranasal, se sem acesso","","midazolam"],
+ ["Convulsão","Fenitoína (ataque)",20,20,"mg",1500,"EV em SF, máx. 1 mg/kg/min (até 50 mg/min)","monitorar ECG e PA","fenitoina"],
+ ["Convulsão","Fenobarbital (ataque)",20,20,"mg",1000,"EV lento","risco de depressão respiratória","fenobarbital"],
+ ["Asma e crupe","Salbutamol spray com espaçador",0.33,0.5,"jatos",10,"1 jato/2–3 kg a cada 20 min na 1ª hora","100 µg/jato; mín. 4 jatos","salbutamol"],
+ ["Asma e crupe","Prednisolona",1,2,"mg",40,"VO 1×/dia por 3–5 dias","","prednisolona"],
+ ["Asma e crupe","Sulfato de magnésio (crise grave)",25,50,"mg",2000,"EV em 20 min","","mgso4"],
+ ["Asma e crupe","Dexametasona (crupe)",0.15,0.6,"mg",10,"VO ou IM, dose única","","dexametasona"],
+ ["Febre e dor","Paracetamol",10,15,"mg",1000,"VO 4/4–6/6 h (máx. 75 mg/kg/dia)","","paracetamol"],
+ ["Febre e dor","Ibuprofeno",5,10,"mg",400,"VO 6/6–8/8 h, a partir de 6 meses","","ibuprofeno"],
+ ["Febre e dor","Morfina",0.05,0.1,"mg",4,"EV, titular","antídoto: naloxona 0,1 mg/kg","morfina"],
+ ["Antibióticos (por dia)","Amoxicilina",50,50,"mg/dia",1500,"VO dividido 8/8–12/12 h","","amoxicilina"],
+ ["Antibióticos (por dia)","Amoxicilina dose alta (OMA, PAC)",80,90,"mg/dia",4000,"VO dividido 12/12 h","","amoxicilina"],
+ ["Antibióticos (por dia)","Ceftriaxona",50,100,"mg/dia",4000,"EV/IM 1–2×/dia (100 na meningite)","","ceftriaxona"],
+ ["Antibióticos (por dia)","Azitromicina (1º dia)",10,10,"mg/dia",500,"VO; depois 5 mg/kg/dia por 4 dias","","azitromicina"],
+ ["Antibióticos (por dia)","Ampicilina (PAC grave)",150,200,"mg/dia",12000,"EV dividido 6/6 h","","ampicilina"],
+ ["Metabólico","Glicose 10% (hipoglicemia)",2,4,"mL",250,"EV em bolus, depois manutenção","RN: 2 mL/kg","glicose"],
+ ["Metabólico","Naloxona (opioide)",0.1,0.1,"mg",2,"EV/IM/IO","","naloxona"],
+ ["Metabólico","Furosemida",0.5,1,"mg",40,"EV/VO por dose","","furosemida"]];
+function pedHTML(){const g=[...new Set(PED_D.map(d=>d[0]))];return `<div class="card infc"><h2>Pediatria por peso</h2>
  <label class="pedw">Peso da criança (kg)<input id="pKg" type="number" inputmode="decimal" min="0" max="120" step="0.1" placeholder="ex.: 20"></label>
  <div class="pedres"><div><span class="eyebrow">Hidratação de manutenção (Holliday-Segar)</span><b id="pHS">—</b><span class="muted" id="pHSd"></span></div></div>
  <p class="muted" style="font-size:.85rem">Regra: 100 mL/kg/dia nos primeiros 10 kg + 50 mL/kg/dia de 10 a 20 kg + 20 mL/kg/dia acima de 20 kg.</p>
- <div class="call conceito" style="margin:0"><div class="call-h">ⓘ Em construção</div><p>As doses de urgência por peso (convulsão, asma, anafilaxia, PCR, desidratação) entram aqui junto com os temas de Pediatria, cada uma conferida na diretriz brasileira.</p></div></div>`;}
-function wirePed(){const k=document.getElementById("pKg");const f=()=>{const w=+k.value;if(!w){document.getElementById("pHS").textContent="—";document.getElementById("pHSd").textContent="";return;}
+ ${g.map(n=>`<details class="pedg"${n==="PCR e choque"?" open":""}><summary>${n}</summary><div class="tbl" style="margin:0"><table class="stbl"><thead><tr><th>Medicamento</th><th>Dose para o peso</th><th>Por kg</th><th>Via e observação</th></tr></thead><tbody>
+ ${PED_D.filter(d=>d[0]===n).map((d,i)=>`<tr><td>${d[8]?`<button type="button" class="vb" data-v="${d[8]}">${d[1]}</button>`:d[1]}</td><td><b class="pdose" data-i="${PED_D.indexOf(d)}">—</b></td><td class="mono">${d[2]===d[3]?d[2].toLocaleString("pt-BR"):d[2].toLocaleString("pt-BR")+"–"+d[3].toLocaleString("pt-BR")} ${d[4].replace("/dia","")}/kg${d[4].includes("/dia")?"/dia":""}<br><span class="muted">máx. ${d[5].toLocaleString("pt-BR")} ${d[4].replace("/dia","")}</span></td><td>${d[6]}${d[7]?`<br><span class="muted">${d[7]}</span>`:""}</td></tr>`).join("")}</tbody></table></div></details>`).join("")}
+ <p class="pr-aviso">Doses usuais de referência (PALS/AHA, SBP e bulas) para estudo. Confira a apresentação disponível, a diluição e o protocolo do serviço antes de administrar.</p></div>`;}
+function wirePed(){const k=document.getElementById("pKg");const fmt=x=>x.toLocaleString("pt-BR",{maximumFractionDigits:x>=100?0:x>=10?1:2});
+ const f=()=>{const w=+k.value;
+  document.querySelectorAll(".pdose").forEach(el=>{const d=PED_D[+el.dataset.i];if(!w){el.textContent="—";return;}const u=d[4];
+   const lo=Math.min(d[2]*w,d[5]),hi=Math.min(d[3]*w,d[5]);el.textContent=(lo===hi?fmt(lo):fmt(lo)+"–"+fmt(hi))+" "+u+((d[2]*w>d[5]||d[3]*w>d[5])?" (teto)":"");});
+  if(!w){document.getElementById("pHS").textContent="—";document.getElementById("pHSd").textContent="";return;}
   const d=w<=10?w*100:w<=20?1000+(w-10)*50:1500+(w-20)*20;document.getElementById("pHS").textContent=`${Math.round(d)} mL/dia`;document.getElementById("pHSd").textContent=`≈ ${(d/24).toFixed(1)} mL/h`;};k.oninput=f;f();}
 /* favoritos e notas */
 function favHTML(){const items=Object.entries(st.fav).sort((a,b)=>b[1]-a[1]).map(([k])=>{const [tp,id]=[k.slice(0,1),k.slice(2)];

@@ -34,7 +34,12 @@
    ]
   ],
   "sec": "magnesio",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "sulfato de magnésio",
+   "Zuspan",
+   "Pritchard"
+  ]
  },
  "hidralazina": {
   "tipo": "Bulário",
@@ -63,7 +68,10 @@
    ]
   ],
   "sec": "antihipertensivos",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "hidralazina"
+  ]
  },
  "nifedipino": {
   "tipo": "Bulário",
@@ -88,7 +96,10 @@
    ]
   ],
   "sec": "antihipertensivos",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "nifedipino"
+  ]
  },
  "metildopa": {
   "tipo": "Bulário",
@@ -113,7 +124,10 @@
    ]
   ],
   "sec": "antihipertensivos",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "metildopa"
+  ]
  },
  "aas": {
   "tipo": "Bulário",
@@ -141,7 +155,11 @@
     "Se a pré-eclâmpsia for confirmada"
    ]
   ],
-  "sec": "risco"
+  "sec": "risco",
+  "alias": [
+   "ácido acetilsalicílico",
+   "AAS"
+  ]
  },
  "beta": {
   "tipo": "Bulário",
@@ -165,7 +183,10 @@
     "Menos síndrome do desconforto respiratório, hemorragia intraventricular e enterocolite"
    ]
   ],
-  "sec": "conduta"
+  "sec": "conduta",
+  "alias": [
+   "betametasona"
+  ]
  },
  "hellp": {
   "tipo": "Verbete",
@@ -396,6 +417,9 @@
     13,
     "Colo favorável: indução"
    ]
+  ],
+  "alias": [
+   "índice de Bishop"
   ]
  },
  "apgar": {
@@ -720,6 +744,9 @@
     10,
     "Muito provável"
    ]
+  ],
+  "alias": [
+   "Alvarado"
   ]
  },
  "air": {
@@ -1022,7 +1049,11 @@
     "≥ 45 g/m² (homem) · ≥ 49 g/m² (mulher)"
    ]
   ],
-  "sec": "has-avaliacao"
+  "sec": "has-avaliacao",
+  "alias": [
+   "Sokolow-Lyon",
+   "Cornell"
+  ]
  },
  "kwb": {
   "tipo": "Classificação",
@@ -1083,7 +1114,12 @@
    ]
   ],
   "sec": "has-farmaco",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "enalapril",
+   "captopril",
+   "IECA"
+  ]
  },
  "bra": {
   "tipo": "Bulário",
@@ -1112,7 +1148,11 @@
    ]
   ],
   "sec": "has-farmaco",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "losartana",
+   "BRA"
+  ]
  },
  "anlodipino": {
   "tipo": "Bulário",
@@ -1141,7 +1181,10 @@
    ]
   ],
   "sec": "has-farmaco",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "anlodipino"
+  ]
  },
  "tiazidico": {
   "tipo": "Bulário",
@@ -1207,7 +1250,10 @@
    ]
   ],
   "sec": "has-resistente",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "espironolactona"
+  ]
  },
  "nitroprussiato": {
   "tipo": "Bulário",
@@ -1235,7 +1281,10 @@
     "Evitar (cianeto fetal), salvo exceção"
    ]
   ],
-  "sec": "has-crise"
+  "sec": "has-crise",
+  "alias": [
+   "nitroprussiato"
+  ]
  },
  "clonidina": {
   "tipo": "Bulário",
@@ -1259,7 +1308,10 @@
     "Suspensão abrupta: rebote hipertensivo"
    ]
   ],
-  "sec": "has-crise"
+  "sec": "has-crise",
+  "alias": [
+   "clonidina"
+  ]
  },
  "findrisc": {
   "tipo": "Escore",
@@ -1440,6 +1492,9 @@
     26,
     "Muito alto (~50%): rastrear"
    ]
+  ],
+  "alias": [
+   "FINDRISC"
   ]
  },
  "metformina": {
@@ -1469,7 +1524,10 @@
    ]
   ],
   "sec": "dm-trat",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "metformina"
+  ]
  },
  "isglt2": {
   "tipo": "Bulário",
@@ -1502,7 +1560,12 @@
    ]
   ],
   "sec": "dm-trat",
-  "sus": "com critérios"
+  "sus": "com critérios",
+  "alias": [
+   "dapagliflozina",
+   "empagliflozina",
+   "iSGLT2"
+  ]
  },
  "aglp1": {
   "tipo": "Bulário",
@@ -1530,7 +1593,13 @@
     "Não incorporados"
    ]
   ],
-  "sec": "dm-trat"
+  "sec": "dm-trat",
+  "alias": [
+   "semaglutida",
+   "liraglutida",
+   "agonista de GLP-1",
+   "agonistas de GLP-1"
+  ]
  },
  "sulfonilureia": {
   "tipo": "Bulário",
@@ -1559,7 +1628,13 @@
    ]
   ],
   "sec": "dm-trat",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "gliclazida",
+   "glibenclamida",
+   "sulfonilureia",
+   "sulfonilureias"
+  ]
  },
  "nph": {
   "tipo": "Bulário",
@@ -1588,7 +1663,11 @@
    ]
   ],
   "sec": "dm-insulina",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "insulina NPH",
+   "NPH"
+  ]
  },
  "glucagon": {
   "tipo": "Bulário",
@@ -1616,7 +1695,10 @@
     "Alimentar assim que acordar"
    ]
   ],
-  "sec": "dm-hipo"
+  "sec": "dm-hipo",
+  "alias": [
+   "glucagon"
+  ]
  },
  "cadgrav": {
   "tipo": "Classificação",
@@ -1789,7 +1871,10 @@
    ]
   ],
   "sec": "tb-tbtrat",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "RHZE"
+  ]
  },
  "hp3": {
   "tipo": "Bulário",
@@ -1822,7 +1907,11 @@
    ]
   ],
   "sec": "tb-iltb",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "3HP",
+   "rifapentina"
+  ]
  },
  "tarv": {
   "tipo": "Bulário",
@@ -1855,7 +1944,11 @@
    ]
   ],
   "sec": "hiv-tarv",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "dolutegravir",
+   "tenofovir"
+  ]
  },
  "smxtmp": {
   "tipo": "Bulário",
@@ -1888,7 +1981,12 @@
    ]
   ],
   "sec": "hiv-io",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "sulfametoxazol-trimetoprima",
+   "sulfametoxazol",
+   "SMX-TMP"
+  ]
  },
  "prep": {
   "tipo": "Bulário",
@@ -1921,7 +2019,10 @@
    ]
   ],
   "sec": "hiv-prev",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "PrEP"
+  ]
  },
  "apri": {
   "tipo": "Fórmula",
@@ -1945,7 +2046,10 @@
     "AST 80 (LSN 40), plaquetas 100 mil → (2 ÷ 100) × 100 = 2,0"
    ]
   ],
-  "sec": "hep-c"
+  "sec": "hep-c",
+  "alias": [
+   "APRI"
+  ]
  },
  "ighahb": {
   "tipo": "Bulário",
@@ -1970,7 +2074,11 @@
    ]
   ],
   "sec": "hep-btrat",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "IGHAHB",
+   "imunoglobulina anti-hepatite B"
+  ]
  },
  "tg18col": {
   "tipo": "Classificação",
@@ -2006,7 +2114,10 @@
     "Nenhum dos anteriores"
    ]
   ],
-  "sec": "bil-colec"
+  "sec": "bil-colec",
+  "alias": [
+   "Tokyo"
+  ]
  },
  "tg18ang": {
   "tipo": "Classificação",
@@ -2042,7 +2153,11 @@
     "I: se não responder · II: precoce · III: o mais cedo possível"
    ]
   ],
-  "sec": "bil-colang"
+  "sec": "bil-colang",
+  "alias": [
+   "tríade de Charcot",
+   "pêntade de Reynolds"
+  ]
  },
  "asgecol": {
   "tipo": "Classificação",
@@ -2090,7 +2205,10 @@
     "0 · 1A · 1B (abscesso ≤ 4 cm) · 2A (> 4 cm) · 2B (gás à distância) · 3 · 4"
    ]
   ],
-  "sec": "div-diag"
+  "sec": "div-diag",
+  "alias": [
+   "Hinchey"
+  ]
  },
  "atlanta": {
   "tipo": "Classificação",
@@ -2225,6 +2343,9 @@
     5,
     "Maior risco de gravidade e morte: vigilância intensiva"
    ]
+  ],
+  "alias": [
+   "BISAP"
   ]
  },
  "glasgow": {
@@ -2368,6 +2489,9 @@
     8,
     "TCE grave: via aérea definitiva"
    ]
+  ],
+  "alias": [
+   "escala de Glasgow"
   ]
  },
  "choqueatls": {
@@ -2428,7 +2552,10 @@
     "Risco teórico de trombose; convulsões em doses altas"
    ]
   ],
-  "sec": "trauma-choque"
+  "sec": "trauma-choque",
+  "alias": [
+   "ácido tranexâmico"
+  ]
  },
  "beck": {
   "tipo": "Critério",
@@ -2618,7 +2745,10 @@
    ]
   ],
   "sec": "puer-supl",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "sulfato ferroso"
+  ]
  },
  "coracaozinho": {
   "tipo": "Exame",
@@ -2684,7 +2814,10 @@
    ]
   ],
   "sec": "asma-prev",
-  "sus": "com critérios"
+  "sus": "com critérios",
+  "alias": [
+   "nirsevimabe"
+  ]
  },
  "salbutamol": {
   "tipo": "Bulário",
@@ -2717,7 +2850,10 @@
    ]
   ],
   "sec": "asma-trat",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "salbutamol"
+  ]
  },
  "zinco": {
   "tipo": "Bulário",
@@ -2742,7 +2878,10 @@
    ]
   ],
   "sec": "diarreia-remed",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "zinco"
+  ]
  },
  "holliday": {
   "tipo": "Fórmula",
@@ -2835,7 +2974,10 @@
    ]
   ],
   "sec": "exant-varicela",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "aciclovir"
+  ]
  },
  "curb65": {
   "tipo": "Escore",
@@ -2951,6 +3093,10 @@
     5,
     "Internar; avaliar UTI"
    ]
+  ],
+  "alias": [
+   "CRB-65",
+   "CURB-65"
   ]
  },
  "oseltamivir": {
@@ -2984,7 +3130,10 @@
    ]
   ],
   "sec": "pneumo-sg",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "oseltamivir"
+  ]
  },
  "cha2ds2va": {
   "tipo": "Escore",
@@ -3121,6 +3270,10 @@
     8,
     "Anticoagulação oral recomendada (DOAC preferido)"
    ]
+  ],
+  "alias": [
+   "CHA₂DS₂-VA",
+   "CHA2DS2-VA"
   ]
  },
  "adenosina": {
@@ -3150,7 +3303,10 @@
    ]
   ],
   "sec": "arrit-taqui",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "adenosina"
+  ]
  },
  "levotiroxina": {
   "tipo": "Bulário",
@@ -3183,7 +3339,10 @@
    ]
   ],
   "sec": "tireo-hipo",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "levotiroxina"
+  ]
  },
  "tirads": {
   "tipo": "Classificação",
@@ -3211,7 +3370,10 @@
     "TSH; se suprimido, cintilografia (quente: sem PAAF)"
    ]
   ],
-  "sec": "tireo-nodulo"
+  "sec": "tireo-nodulo",
+  "alias": [
+   "TI-RADS"
+  ]
  },
  "litio": {
   "tipo": "Bulário",
@@ -3248,7 +3410,11 @@
    ]
   ],
   "sec": "humor-litio",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "lítio",
+   "carbonato de lítio"
+  ]
  },
  "calciogest": {
   "tipo": "Bulário",
@@ -3277,7 +3443,10 @@
    ]
   ],
   "sec": "prenatal-supl",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "carbonato de cálcio"
+  ]
  },
  "totg": {
   "tipo": "Exame",
@@ -3373,7 +3542,7 @@
   "sus": true
  },
  "aco": {
-  "tipo": "Medicamento",
+  "tipo": "Bulário",
   "nome": "Anticoncepcional hormonal combinado",
   "resumo": "Estrogênio + progestagênio (pílula, injetável mensal, adesivo, anel). Critério 4 da OMS define quem não pode usar.",
   "campos": [
@@ -3391,10 +3560,14 @@
    ]
   ],
   "sec": "contra-eleg",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "anticoncepcional combinado",
+   "pílula combinada"
+  ]
  },
  "implante": {
-  "tipo": "Medicamento",
+  "tipo": "Bulário",
   "nome": "Implante de etonogestrel",
   "resumo": "Bastão subdérmico de progestagênio, método de longa duração.",
   "campos": [
@@ -3416,10 +3589,13 @@
    ]
   ],
   "sec": "contra-esc",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "implante de etonogestrel"
+  ]
  },
  "contraemerg": {
-  "tipo": "Medicamento",
+  "tipo": "Bulário",
   "nome": "Contracepção de emergência",
   "resumo": "Uso após relação desprotegida; não é abortiva.",
   "campos": [
@@ -3445,10 +3621,14 @@
    ]
   ],
   "sec": "contra-pos",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "levonorgestrel",
+   "contracepção de emergência"
+  ]
  },
  "metotrexato": {
-  "tipo": "Medicamento",
+  "tipo": "Bulário",
   "nome": "Metotrexato (gravidez ectópica)",
   "resumo": "Antifolato usado no tratamento clínico da gravidez ectópica íntegra.",
   "campos": [
@@ -3470,10 +3650,13 @@
    ]
   ],
   "sec": "sang-ecto",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "metotrexato"
+  ]
  },
  "benzatina": {
-  "tipo": "Medicamento",
+  "tipo": "Bulário",
   "nome": "Benzilpenicilina benzatina",
   "resumo": "Único tratamento indicado para sífilis na gestação.",
   "campos": [
@@ -3499,7 +3682,12 @@
    ]
   ],
   "sec": "infgest-sif",
-  "sus": true
+  "sus": true,
+  "alias": [
+   "benzatina",
+   "benzilpenicilina benzatina",
+   "penicilina benzatina"
+  ]
  },
  "lee": {
   "tipo": "Escore",
@@ -3531,6 +3719,5348 @@
     "≥ 2: risco intermediário/alto, estratificar"
    ]
   ],
-  "sec": "periop-aval"
+  "sec": "periop-aval",
+  "alias": [
+   "índice de Lee"
+  ]
+ },
+ "hctz": {
+  "tipo": "Bulário",
+  "nome": "Hidroclorotiazida",
+  "resumo": "Diurético tiazídico, uma das classes preferenciais na HAS.",
+  "campos": [
+   [
+    "Classe",
+    "Diurético tiazídico"
+   ],
+   [
+    "Dose adulto",
+    "12,5–25 mg VO 1×/dia (doses maiores aumentam efeitos metabólicos sem ganho pressórico)"
+   ],
+   [
+    "Ajuste renal",
+    "Perde eficácia com TFG < 30 mL/min: preferir diurético de alça"
+   ],
+   [
+    "Gestação",
+    "Evitar iniciar na gestação"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipocalemia, hiponatremia, hiperuricemia/gota, hiperglicemia, dislipidemia"
+   ],
+   [
+    "Monitorar",
+    "Potássio, sódio, creatinina, ácido úrico"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true,
+  "alias": [
+   "hidroclorotiazida"
+  ]
+ },
+ "clortalidona": {
+  "tipo": "Bulário",
+  "nome": "Clortalidona",
+  "resumo": "Diurético tipo tiazídico de ação longa, preferido por alguns protocolos na HAS.",
+  "campos": [
+   [
+    "Classe",
+    "Diurético tipo tiazídico"
+   ],
+   [
+    "Dose adulto",
+    "12,5–25 mg VO 1×/dia"
+   ],
+   [
+    "Ajuste renal",
+    "Menos eficaz com TFG < 30 (alguns dados de benefício na DRC 4)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipocalemia (mais que a hidroclorotiazida), hiponatremia, hiperuricemia"
+   ],
+   [
+    "Monitorar",
+    "Potássio e sódio"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": false,
+  "alias": [
+   "clortalidona"
+  ]
+ },
+ "furosemida": {
+  "tipo": "Bulário",
+  "nome": "Furosemida",
+  "resumo": "Diurético de alça: congestão, edema agudo de pulmão, HAS com DRC avançada, hipercalemia.",
+  "campos": [
+   [
+    "Classe",
+    "Diurético de alça"
+   ],
+   [
+    "Dose adulto",
+    "VO 20–80 mg/dia; EV 20–40 mg em bolus (EAP: 0,5–1 mg/kg)"
+   ],
+   [
+    "Dose infantil",
+    "0,5–1 mg/kg/dose EV/VO (máx. 6 mg/kg/dia VO)"
+   ],
+   [
+    "Ajuste renal",
+    "Na DRC, doses maiores são necessárias para efeito"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipocalemia, hipomagnesemia, hipovolemia, ototoxicidade (bolus rápido, aminoglicosídeo)"
+   ],
+   [
+    "Monitorar",
+    "Eletrólitos, diurese, creatinina"
+   ]
+  ],
+  "sec": "has-crise",
+  "sus": true,
+  "alias": [
+   "furosemida"
+  ]
+ },
+ "atenolol": {
+  "tipo": "Bulário",
+  "nome": "Atenolol",
+  "resumo": "Betabloqueador β1-seletivo. Na HAS não é primeira linha, salvo indicação específica (pós-IAM, angina, FA, IC com o BB adequado).",
+  "campos": [
+   [
+    "Classe",
+    "Betabloqueador β1-seletivo"
+   ],
+   [
+    "Dose adulto",
+    "25–100 mg VO 1×/dia"
+   ],
+   [
+    "Ajuste renal",
+    "TFG < 35: máx. 50 mg/dia; < 15: 25 mg/dia"
+   ],
+   [
+    "Contraindicação",
+    "Asma grave, BAV 2º/3º grau sem marca-passo, bradicardia sintomática"
+   ],
+   [
+    "Efeitos adversos",
+    "Bradicardia, fadiga, broncoespasmo, mascara hipoglicemia"
+   ],
+   [
+    "Atenção",
+    "Não suspender abruptamente (rebote)"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": true,
+  "alias": [
+   "atenolol"
+  ]
+ },
+ "metoprolol": {
+  "tipo": "Bulário",
+  "nome": "Metoprolol",
+  "resumo": "Betabloqueador β1-seletivo: IC (succinato), pós-IAM, controle de frequência na FA, dissecção de aorta.",
+  "campos": [
+   [
+    "Classe",
+    "Betabloqueador β1-seletivo"
+   ],
+   [
+    "Dose adulto",
+    "Succinato 25–200 mg VO 1×/dia; tartarato 50–100 mg 12/12 h; EV 5 mg lento, até 3 doses"
+   ],
+   [
+    "Ajuste hepático",
+    "Reduzir na insuficiência hepática grave"
+   ],
+   [
+    "Contraindicação",
+    "Choque, IC descompensada, BAV avançado, asma grave"
+   ],
+   [
+    "Efeitos adversos",
+    "Bradicardia, hipotensão, broncoespasmo"
+   ]
+  ],
+  "sec": "has-crise",
+  "sus": true,
+  "alias": [
+   "metoprolol"
+  ]
+ },
+ "propranolol": {
+  "tipo": "Bulário",
+  "nome": "Propranolol",
+  "resumo": "Betabloqueador não seletivo: tireotoxicose (sintomas), profilaxia de sangramento varicoso, tremor, enxaqueca.",
+  "campos": [
+   [
+    "Classe",
+    "Betabloqueador não seletivo"
+   ],
+   [
+    "Dose adulto",
+    "Tireotoxicose 20–40 mg VO 6/6–8/8 h; profilaxia de varizes 20–40 mg 12/12 h titulado"
+   ],
+   [
+    "Dose infantil",
+    "0,5–1 mg/kg/dia VO divididos (máx. 4 mg/kg/dia)"
+   ],
+   [
+    "Contraindicação",
+    "Asma, BAV avançado, bradicardia, IC descompensada"
+   ],
+   [
+    "Efeitos adversos",
+    "Broncoespasmo, bradicardia, fadiga, pesadelos, mascara hipoglicemia"
+   ]
+  ],
+  "sec": "has-pratica",
+  "sus": true,
+  "alias": [
+   "propranolol"
+  ]
+ },
+ "verapamil": {
+  "tipo": "Bulário",
+  "nome": "Verapamil",
+  "resumo": "Bloqueador de canal de cálcio não di-hidropiridínico: controle de frequência e TSV.",
+  "campos": [
+   [
+    "Classe",
+    "BCC não di-hidropiridínico (antiarrítmico classe IV)"
+   ],
+   [
+    "Dose adulto",
+    "EV 5–10 mg em 2 min (repetir 10 mg em 30 min); VO 80–120 mg 8/8 h"
+   ],
+   [
+    "Contraindicação",
+    "IC com FE reduzida, hipotensão, pré-excitação (WPW) com FA, BAV avançado"
+   ],
+   [
+    "Interações",
+    "Não associar a betabloqueador EV (bradicardia/assistolia)"
+   ],
+   [
+    "Efeitos adversos",
+    "Constipação, bradicardia, hipotensão"
+   ]
+  ],
+  "sec": "arrit-pratica",
+  "sus": true,
+  "alias": [
+   "verapamil"
+  ]
+ },
+ "diltiazem": {
+  "tipo": "Bulário",
+  "nome": "Diltiazem",
+  "resumo": "BCC não di-hidropiridínico: controle de frequência na FA, angina, HAS com indicação específica.",
+  "campos": [
+   [
+    "Classe",
+    "BCC não di-hidropiridínico"
+   ],
+   [
+    "Dose adulto",
+    "VO 30–90 mg 8/8 h (liberação prolongada 120–360 mg/dia); EV 0,25 mg/kg em 2 min"
+   ],
+   [
+    "Contraindicação",
+    "IC com FE reduzida, hipotensão, BAV avançado, WPW com FA"
+   ],
+   [
+    "Efeitos adversos",
+    "Bradicardia, edema, cefaleia"
+   ]
+  ],
+  "sec": "has-farmaco",
+  "sus": false,
+  "alias": [
+   "diltiazem"
+  ]
+ },
+ "nitroglicerina": {
+  "tipo": "Bulário",
+  "nome": "Nitroglicerina",
+  "resumo": "Nitrato EV para emergência hipertensiva com SCA ou edema agudo de pulmão.",
+  "campos": [
+   [
+    "Classe",
+    "Nitrato, vasodilatador venoso > arterial"
+   ],
+   [
+    "Dose adulto",
+    "EV 5 µg/min, aumentar 5–10 µg/min a cada 3–5 min (até ~200 µg/min)"
+   ],
+   [
+    "Contraindicação",
+    "Uso de inibidor da PDE-5 (sildenafila 24 h, tadalafila 48 h), IAM de VD, PAS < 90"
+   ],
+   [
+    "Efeitos adversos",
+    "Cefaleia, hipotensão, taquicardia reflexa, tolerância"
+   ]
+  ],
+  "sec": "has-crise",
+  "sus": false,
+  "alias": [
+   "nitroglicerina"
+  ]
+ },
+ "doxazosina": {
+  "tipo": "Bulário",
+  "nome": "Doxazosina",
+  "resumo": "Alfabloqueador: HAS resistente (4ª–5ª droga) e sintomas de HPB.",
+  "campos": [
+   [
+    "Classe",
+    "Bloqueador α1-adrenérgico"
+   ],
+   [
+    "Dose adulto",
+    "1 mg VO à noite, titular até 8 mg/dia (HPB) ou 16 mg/dia (HAS)"
+   ],
+   [
+    "Idoso",
+    "Maior risco de hipotensão ortostática e quedas"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipotensão de primeira dose, tontura, síncope"
+   ],
+   [
+    "Atenção",
+    "Iniciar à noite"
+   ]
+  ],
+  "sec": "has-resistente",
+  "sus": true,
+  "alias": [
+   "doxazosina"
+  ]
+ },
+ "dexametasona": {
+  "tipo": "Bulário",
+  "nome": "Dexametasona",
+  "resumo": "Corticoide potente: teste de supressão (Cushing), meningite, edema cerebral tumoral, maturação pulmonar fetal, crupe.",
+  "campos": [
+   [
+    "Classe",
+    "Glicocorticoide de longa ação"
+   ],
+   [
+    "Dose adulto",
+    "Supressão: 1 mg VO às 23 h; maturação fetal: 6 mg IM 12/12 h × 4; meningite: 0,15 mg/kg 6/6 h"
+   ],
+   [
+    "Dose infantil",
+    "Crupe: 0,15–0,6 mg/kg VO/IM dose única (máx. 10–16 mg)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiperglicemia, insônia, psicose, infecção, supressão adrenal (uso prolongado)"
+   ],
+   [
+    "Monitorar",
+    "Glicemia"
+   ]
+  ],
+  "sec": "has-resistente",
+  "sus": true,
+  "alias": [
+   "dexametasona"
+  ]
+ },
+ "morfina": {
+  "tipo": "Bulário",
+  "nome": "Morfina",
+  "resumo": "Opioide forte: dor intensa (SCA refratária, cólica renal refratária, trauma, paliativos).",
+  "campos": [
+   [
+    "Classe",
+    "Agonista opioide μ"
+   ],
+   [
+    "Dose adulto",
+    "EV 2–4 mg a cada 5–15 min, titulada; VO 5–15 mg 4/4 h"
+   ],
+   [
+    "Dose infantil",
+    "0,05–0,1 mg/kg EV (máx. 2–4 mg por dose)"
+   ],
+   [
+    "Ajuste renal",
+    "Metabólitos acumulam: reduzir dose e espaçar"
+   ],
+   [
+    "Antídoto",
+    "Naloxona"
+   ],
+   [
+    "Efeitos adversos",
+    "Depressão respiratória, náusea, constipação, hipotensão, prurido"
+   ]
+  ],
+  "sec": "has-crise",
+  "sus": false,
+  "alias": [
+   "morfina"
+  ]
+ },
+ "adrenalina": {
+  "tipo": "Bulário",
+  "nome": "Adrenalina (epinefrina)",
+  "resumo": "Catecolamina: PCR, anafilaxia, choque, broncoespasmo/crupe (nebulizada) e bradicardia.",
+  "campos": [
+   [
+    "Classe",
+    "Agonista α e β-adrenérgico"
+   ],
+   [
+    "Dose adulto",
+    "PCR 1 mg EV/IO a cada 3–5 min; anafilaxia 0,5 mg IM (0,01 mg/kg) na coxa, repetir em 5–15 min"
+   ],
+   [
+    "Dose infantil",
+    "PCR 0,01 mg/kg EV/IO (0,1 mL/kg de 1:10.000); anafilaxia 0,01 mg/kg IM (máx. 0,3–0,5 mg); RN 0,01–0,03 mg/kg EV"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquiarritmias, hipertensão, isquemia"
+   ],
+   [
+    "Atenção",
+    "Anafilaxia é IM, não EV em bolus"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": true,
+  "alias": [
+   "adrenalina",
+   "epinefrina"
+  ]
+ },
+ "atropina": {
+  "tipo": "Bulário",
+  "nome": "Atropina",
+  "resumo": "Anticolinérgico: bradicardia sintomática e intoxicação por organofosforados.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista muscarínico"
+   ],
+   [
+    "Dose adulto",
+    "Bradicardia 1 mg EV a cada 3–5 min (máx. 3 mg); organofosforado 1–2 mg, dobrar a cada 5 min até secar secreções"
+   ],
+   [
+    "Dose infantil",
+    "0,02 mg/kg EV (mín. 0,1 mg; máx. 0,5 mg por dose)"
+   ],
+   [
+    "Atenção",
+    "Não é usada na PCR (assistolia/AESP) desde as diretrizes de 2010"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquicardia, retenção urinária, delírio, midríase"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": true,
+  "alias": [
+   "atropina"
+  ]
+ },
+ "amiodarona": {
+  "tipo": "Bulário",
+  "nome": "Amiodarona",
+  "resumo": "Antiarrítmico: FV/TV sem pulso refratária, TV estável, controle de ritmo na FA.",
+  "campos": [
+   [
+    "Classe",
+    "Antiarrítmico classe III"
+   ],
+   [
+    "Dose adulto",
+    "PCR 300 mg EV, depois 150 mg; TV estável 150 mg em 10 min + 1 mg/min por 6 h e 0,5 mg/min por 18 h"
+   ],
+   [
+    "Dose infantil",
+    "PCR 5 mg/kg EV/IO (até 3 doses)"
+   ],
+   [
+    "Interações",
+    "Aumenta varfarina e digoxina (reduzir doses)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipotensão, bradicardia, QT longo; uso crônico: tireoide (hipo/hiper), pulmão, fígado, depósitos na córnea"
+   ],
+   [
+    "Monitorar",
+    "TSH, enzimas hepáticas, ECG"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": true,
+  "alias": [
+   "amiodarona"
+  ]
+ },
+ "lidocaina": {
+  "tipo": "Bulário",
+  "nome": "Lidocaína",
+  "resumo": "Anestésico local e antiarrítmico classe IB (alternativa à amiodarona na FV/TV sem pulso).",
+  "campos": [
+   [
+    "Classe",
+    "Antiarrítmico IB / anestésico local"
+   ],
+   [
+    "Dose adulto",
+    "PCR 1–1,5 mg/kg EV, depois 0,5–0,75 mg/kg; anestesia local máx. 4,5 mg/kg (7 mg/kg com adrenalina)"
+   ],
+   [
+    "Dose infantil",
+    "PCR 1 mg/kg EV/IO"
+   ],
+   [
+    "Efeitos adversos",
+    "Toxicidade: parestesia perioral, zumbido, convulsão, arritmia"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": true,
+  "alias": [
+   "lidocaína"
+  ]
+ },
+ "vasopressina": {
+  "tipo": "Bulário",
+  "nome": "Vasopressina",
+  "resumo": "Vasopressor: segunda droga no choque séptico refratário à noradrenalina.",
+  "campos": [
+   [
+    "Classe",
+    "Análogo do hormônio antidiurético"
+   ],
+   [
+    "Dose adulto",
+    "Choque séptico 0,03 U/min EV contínua (associada à noradrenalina)"
+   ],
+   [
+    "Atenção",
+    "Na PCR, as diretrizes atuais não a recomendam em substituição à adrenalina"
+   ],
+   [
+    "Efeitos adversos",
+    "Isquemia digital e mesentérica, hiponatremia"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": false,
+  "alias": [
+   "vasopressina"
+  ]
+ },
+ "bicarbonato": {
+  "tipo": "Bulário",
+  "nome": "Bicarbonato de sódio",
+  "resumo": "Alcalinizante: hipercalemia grave, intoxicação por tricíclico, acidose grave selecionada.",
+  "campos": [
+   [
+    "Classe",
+    "Alcalinizante"
+   ],
+   [
+    "Dose adulto",
+    "1 mEq/kg EV (8,4% = 1 mEq/mL); CAD só se pH < 6,9"
+   ],
+   [
+    "Dose infantil",
+    "1 mEq/kg EV diluído (RN: 4,2%)"
+   ],
+   [
+    "Atenção",
+    "Não é rotina na PCR"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipocalemia, hipernatremia, alcalose, necrose se extravasar"
+   ]
+  ],
+  "sec": "arrit-pcr",
+  "sus": true,
+  "alias": [
+   "bicarbonato de sódio",
+   "bicarbonato"
+  ]
+ },
+ "digoxina": {
+  "tipo": "Bulário",
+  "nome": "Digoxina",
+  "resumo": "Digitálico: controle de frequência na FA com IC e sintomas na IC com FE reduzida.",
+  "campos": [
+   [
+    "Classe",
+    "Glicosídeo cardíaco"
+   ],
+   [
+    "Dose adulto",
+    "0,125–0,25 mg VO 1×/dia (idoso/DRC: 0,0625–0,125 mg)"
+   ],
+   [
+    "Ajuste renal",
+    "Reduzir dose; eliminação renal"
+   ],
+   [
+    "Interações",
+    "Amiodarona, verapamil e claritromicina elevam o nível"
+   ],
+   [
+    "Efeitos adversos",
+    "Intoxicação: náusea, visão amarelada, bradicardia, taquicardia atrial com bloqueio, extrassístoles"
+   ],
+   [
+    "Monitorar",
+    "Potássio (hipocalemia potencializa toxicidade), nível sérico"
+   ]
+  ],
+  "sec": "arrit-bradi",
+  "sus": true,
+  "alias": [
+   "digoxina"
+  ]
+ },
+ "dopamina": {
+  "tipo": "Bulário",
+  "nome": "Dopamina",
+  "resumo": "Catecolamina: bradicardia sintomática refratária à atropina, choque (segunda linha).",
+  "campos": [
+   [
+    "Classe",
+    "Agonista dopaminérgico/β/α (dose-dependente)"
+   ],
+   [
+    "Dose adulto",
+    "Bradicardia 5–20 µg/kg/min EV"
+   ],
+   [
+    "Dose infantil",
+    "5–20 µg/kg/min"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquiarritmias (mais que noradrenalina), necrose se extravasar"
+   ],
+   [
+    "Atenção",
+    "No choque séptico, a noradrenalina é preferida"
+   ]
+  ],
+  "sec": "arrit-bradi",
+  "sus": true,
+  "alias": [
+   "dopamina"
+  ]
+ },
+ "varfarina": {
+  "tipo": "Bulário",
+  "nome": "Varfarina",
+  "resumo": "Anticoagulante antagonista da vitamina K: FA (obrigatória em prótese mecânica e estenose mitral moderada/grave), TEV.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista da vitamina K"
+   ],
+   [
+    "Dose adulto",
+    "Iniciar 5 mg/dia VO, ajustar pelo INR (alvo 2–3; prótese mecânica mitral 2,5–3,5)"
+   ],
+   [
+    "Gestação",
+    "Teratogênica (1º trimestre): trocar por heparina"
+   ],
+   [
+    "Interações",
+    "Muitas: antibióticos, amiodarona, fluconazol aumentam INR; rifampicina e carbamazepina reduzem"
+   ],
+   [
+    "Antídoto",
+    "Vitamina K; sangramento grave: complexo protrombínico"
+   ],
+   [
+    "Monitorar",
+    "INR"
+   ]
+  ],
+  "sec": "arrit-fa",
+  "sus": true,
+  "alias": [
+   "varfarina",
+   "warfarina"
+  ]
+ },
+ "apixabana": {
+  "tipo": "Bulário",
+  "nome": "Apixabana",
+  "resumo": "Anticoagulante oral direto (anti-Xa): FA não valvar e TEV.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor direto do fator Xa"
+   ],
+   [
+    "Dose adulto",
+    "FA 5 mg VO 12/12 h; 2,5 mg se ≥ 2 de: idade ≥ 80, peso ≤ 60 kg, Cr ≥ 1,5"
+   ],
+   [
+    "Ajuste renal",
+    "Evitar com ClCr < 15"
+   ],
+   [
+    "Contraindicação",
+    "Prótese valvar mecânica, estenose mitral moderada/grave"
+   ],
+   [
+    "Efeitos adversos",
+    "Sangramento"
+   ]
+  ],
+  "sec": "arrit-fa",
+  "sus": false,
+  "alias": [
+   "apixabana"
+  ]
+ },
+ "dabigatrana": {
+  "tipo": "Bulário",
+  "nome": "Dabigatrana",
+  "resumo": "Anticoagulante oral direto (inibidor de trombina): FA não valvar e TEV.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor direto da trombina"
+   ],
+   [
+    "Dose adulto",
+    "150 mg VO 12/12 h (110 mg 12/12 h se idoso ≥ 80 ou alto risco de sangramento)"
+   ],
+   [
+    "Ajuste renal",
+    "Contraindicada com ClCr < 30"
+   ],
+   [
+    "Antídoto",
+    "Idarucizumabe"
+   ],
+   [
+    "Contraindicação",
+    "Prótese mecânica"
+   ],
+   [
+    "Efeitos adversos",
+    "Sangramento, dispepsia"
+   ]
+  ],
+  "sec": "arrit-fa",
+  "sus": false,
+  "alias": [
+   "dabigatrana"
+  ]
+ },
+ "noradrenalina": {
+  "tipo": "Bulário",
+  "nome": "Noradrenalina",
+  "resumo": "Vasopressor de primeira escolha no choque séptico.",
+  "campos": [
+   [
+    "Classe",
+    "Agonista α > β1"
+   ],
+   [
+    "Dose adulto",
+    "0,05–1 µg/kg/min EV contínua (meta PAM ≥ 65 mmHg)"
+   ],
+   [
+    "Dose infantil",
+    "0,05–1 µg/kg/min"
+   ],
+   [
+    "Atenção",
+    "Pode começar em veia periférica calibrosa enquanto se obtém acesso central"
+   ],
+   [
+    "Efeitos adversos",
+    "Isquemia periférica, arritmias, necrose se extravasar"
+   ]
+  ],
+  "sec": "bil-colec",
+  "sus": true,
+  "alias": [
+   "noradrenalina",
+   "norepinefrina"
+  ]
+ },
+ "insulinareg": {
+  "tipo": "Bulário",
+  "nome": "Insulina regular",
+  "resumo": "Insulina de ação rápida: CAD, EHH, hipercalemia, correção hospitalar.",
+  "campos": [
+   [
+    "Classe",
+    "Insulina humana de ação rápida"
+   ],
+   [
+    "Dose adulto",
+    "CAD: 0,1 U/kg/h EV (com ou sem bolus de 0,1 U/kg), após K ≥ 3,3; hipercalemia: 10 U EV + glicose 25–50 g"
+   ],
+   [
+    "Dose infantil",
+    "CAD: 0,05–0,1 U/kg/h EV, sem bolus"
+   ],
+   [
+    "Atenção",
+    "Não iniciar insulina com K < 3,3 mEq/L: repor potássio antes"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipoglicemia, hipocalemia"
+   ],
+   [
+    "Monitorar",
+    "Glicemia capilar horária, potássio 2/2–4/4 h"
+   ]
+  ],
+  "sec": "dm-cad",
+  "sus": true,
+  "alias": [
+   "insulina regular"
+  ]
+ },
+ "manitol": {
+  "tipo": "Bulário",
+  "nome": "Manitol",
+  "resumo": "Diurético osmótico: hipertensão intracraniana (inclusive edema cerebral na CAD da criança).",
+  "campos": [
+   [
+    "Classe",
+    "Diurético osmótico"
+   ],
+   [
+    "Dose adulto",
+    "0,25–1 g/kg EV em 15–20 min"
+   ],
+   [
+    "Dose infantil",
+    "Edema cerebral na CAD: 0,5–1 g/kg EV em 10–15 min (alternativa: salina 3%)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipovolemia, distúrbios de sódio, insuficiência renal"
+   ],
+   [
+    "Monitorar",
+    "Osmolaridade, sódio, diurese"
+   ]
+  ],
+  "sec": "dm-cad",
+  "sus": false,
+  "alias": [
+   "manitol"
+  ]
+ },
+ "amoxicilina": {
+  "tipo": "Bulário",
+  "nome": "Amoxicilina",
+  "resumo": "Aminopenicilina: OMA, sinusite, faringite estreptocócica, PAC ambulatorial, profilaxias.",
+  "campos": [
+   [
+    "Classe",
+    "Penicilina (aminopenicilina)"
+   ],
+   [
+    "Dose adulto",
+    "500 mg VO 8/8 h ou 875 mg 12/12 h; PAC 1 g 8/8 h"
+   ],
+   [
+    "Dose infantil",
+    "50 mg/kg/dia 8/8–12/12 h; OMA/PAC 80–90 mg/kg/dia 12/12 h (máx. 3–4 g/dia)"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 30: espaçar para 12/12 h"
+   ],
+   [
+    "Efeitos adversos",
+    "Exantema (sobretudo na mononucleose), diarreia, alergia"
+   ],
+   [
+    "Contraindicação",
+    "Alergia a penicilinas"
+   ]
+  ],
+  "sec": "ap-atb",
+  "sus": true,
+  "alias": [
+   "amoxicilina"
+  ]
+ },
+ "amoxclav": {
+  "tipo": "Bulário",
+  "nome": "Amoxicilina + clavulanato",
+  "resumo": "Penicilina com inibidor de betalactamase: mordeduras, sinusite/OMA refratária, infecções polimicrobianas, PAC com comorbidade.",
+  "campos": [
+   [
+    "Classe",
+    "Penicilina + inibidor de betalactamase"
+   ],
+   [
+    "Dose adulto",
+    "875/125 mg VO 12/12 h ou 500/125 mg 8/8 h"
+   ],
+   [
+    "Dose infantil",
+    "40–50 mg/kg/dia (amoxicilina) 12/12 h; alta dose 80–90 mg/kg/dia com formulação 14:1"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 30: evitar a de 875 mg"
+   ],
+   [
+    "Efeitos adversos",
+    "Diarreia (mais que amoxicilina), hepatite colestática"
+   ]
+  ],
+  "sec": "ap-atb",
+  "sus": true,
+  "alias": [
+   "amoxicilina-clavulanato",
+   "amoxicilina + clavulanato",
+   "amoxicilina com clavulanato"
+  ]
+ },
+ "ceftriaxona": {
+  "tipo": "Bulário",
+  "nome": "Ceftriaxona",
+  "resumo": "Cefalosporina de 3ª geração: meningite, PAC internada, pielonefrite, gonorreia, sepse comunitária.",
+  "campos": [
+   [
+    "Classe",
+    "Cefalosporina 3ª geração"
+   ],
+   [
+    "Dose adulto",
+    "1–2 g EV/IM 1×/dia; meningite 2 g 12/12 h; gonorreia 500 mg IM dose única"
+   ],
+   [
+    "Dose infantil",
+    "50–75 mg/kg/dia 1×/dia; meningite 100 mg/kg/dia (máx. 4 g/dia)"
+   ],
+   [
+    "Contraindicação",
+    "RN com hiperbilirrubinemia ou em uso de cálcio EV (precipitação)"
+   ],
+   [
+    "Efeitos adversos",
+    "Lama biliar, diarreia, alergia"
+   ],
+   [
+    "Atenção",
+    "Sem cobertura de Pseudomonas, Enterococcus e anaeróbios"
+   ]
+  ],
+  "sec": "ap-atb",
+  "sus": true,
+  "alias": [
+   "ceftriaxona"
+  ]
+ },
+ "metronidazol": {
+  "tipo": "Bulário",
+  "nome": "Metronidazol",
+  "resumo": "Nitroimidazólico: anaeróbios (associado em infecções intra-abdominais), C. difficile, giardíase, amebíase, tricomoníase, vaginose.",
+  "campos": [
+   [
+    "Classe",
+    "Nitroimidazólico"
+   ],
+   [
+    "Dose adulto",
+    "500 mg EV/VO 8/8 h; vaginose 500 mg 12/12 h × 7 dias; tricomoníase 2 g dose única"
+   ],
+   [
+    "Dose infantil",
+    "30 mg/kg/dia 6/6–8/8 h (giardíase 15 mg/kg/dia × 5–7 dias)"
+   ],
+   [
+    "Gestação",
+    "Pode ser usado quando indicado"
+   ],
+   [
+    "Interações",
+    "Efeito dissulfiram com álcool; aumenta varfarina"
+   ],
+   [
+    "Efeitos adversos",
+    "Gosto metálico, náusea, neuropatia (uso longo)"
+   ]
+  ],
+  "sec": "ap-atb",
+  "sus": true,
+  "alias": [
+   "metronidazol"
+  ]
+ },
+ "ciprofloxacino": {
+  "tipo": "Bulário",
+  "nome": "Ciprofloxacino",
+  "resumo": "Fluoroquinolona: ITU complicada/pielonefrite, diarreia invasiva no adulto, infecções por gram-negativos.",
+  "campos": [
+   [
+    "Classe",
+    "Fluoroquinolona"
+   ],
+   [
+    "Dose adulto",
+    "500 mg VO 12/12 h (pielonefrite 7 dias); EV 400 mg 12/12 h"
+   ],
+   [
+    "Dose infantil",
+    "Shigelose: 15 mg/kg/dose 12/12 h × 3 dias (uso pediátrico restrito)"
+   ],
+   [
+    "Gestação",
+    "Evitar"
+   ],
+   [
+    "Efeitos adversos",
+    "Tendinite/ruptura de tendão, QT longo, neuropatia, disglicemia"
+   ],
+   [
+    "Interações",
+    "Antiácidos e cálcio reduzem absorção"
+   ]
+  ],
+  "sec": "diarreia-disent",
+  "sus": true,
+  "alias": [
+   "ciprofloxacino"
+  ]
+ },
+ "azitromicina": {
+  "tipo": "Bulário",
+  "nome": "Azitromicina",
+  "resumo": "Macrolídeo: PAC (atípicos), coqueluche, cólera, shigelose na criança, clamídia, profilaxia de MAC no HIV.",
+  "campos": [
+   [
+    "Classe",
+    "Macrolídeo"
+   ],
+   [
+    "Dose adulto",
+    "500 mg VO 1×/dia (PAC 3–5 dias); clamídia 1 g dose única"
+   ],
+   [
+    "Dose infantil",
+    "10 mg/kg no 1º dia e 5 mg/kg/dia por mais 4 dias; coqueluche 10 mg/kg/dia × 5 dias (< 6 meses)"
+   ],
+   [
+    "Gestação",
+    "Segura (opção para clamídia na gestante)"
+   ],
+   [
+    "Efeitos adversos",
+    "Diarreia, QT longo; no RN, estenose hipertrófica de piloro"
+   ]
+  ],
+  "sec": "diarreia-disent",
+  "sus": true,
+  "alias": [
+   "azitromicina"
+  ]
+ },
+ "claritromicina": {
+  "tipo": "Bulário",
+  "nome": "Claritromicina",
+  "resumo": "Macrolídeo: PAC, erradicação do H. pylori, micobactérias atípicas.",
+  "campos": [
+   [
+    "Classe",
+    "Macrolídeo"
+   ],
+   [
+    "Dose adulto",
+    "500 mg VO/EV 12/12 h"
+   ],
+   [
+    "Dose infantil",
+    "15 mg/kg/dia 12/12 h"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 30: metade da dose"
+   ],
+   [
+    "Interações",
+    "Inibe CYP3A4: estatinas, varfarina, digoxina, colchicina"
+   ],
+   [
+    "Efeitos adversos",
+    "QT longo, gosto metálico, diarreia"
+   ]
+  ],
+  "sec": "pneumo-pactrat",
+  "sus": true,
+  "alias": [
+   "claritromicina"
+  ]
+ },
+ "levofloxacino": {
+  "tipo": "Bulário",
+  "nome": "Levofloxacino",
+  "resumo": "Quinolona respiratória: PAC com comorbidade ou alergia a betalactâmico; tuberculose resistente.",
+  "campos": [
+   [
+    "Classe",
+    "Fluoroquinolona respiratória"
+   ],
+   [
+    "Dose adulto",
+    "750 mg VO/EV 1×/dia"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 50: 750 mg a cada 48 h"
+   ],
+   [
+    "Gestação",
+    "Evitar"
+   ],
+   [
+    "Efeitos adversos",
+    "Tendinite, QT longo, disglicemia, delirium no idoso"
+   ],
+   [
+    "Atenção",
+    "Pode mascarar tuberculose: investigar antes se houver suspeita"
+   ]
+  ],
+  "sec": "pneumo-pactrat",
+  "sus": true,
+  "alias": [
+   "levofloxacino"
+  ]
+ },
+ "moxifloxacino": {
+  "tipo": "Bulário",
+  "nome": "Moxifloxacino",
+  "resumo": "Quinolona respiratória com cobertura de anaeróbios: PAC e tuberculose resistente.",
+  "campos": [
+   [
+    "Classe",
+    "Fluoroquinolona respiratória"
+   ],
+   [
+    "Dose adulto",
+    "400 mg VO/EV 1×/dia"
+   ],
+   [
+    "Ajuste renal",
+    "Não precisa"
+   ],
+   [
+    "Efeitos adversos",
+    "QT longo (o mais importante da classe), tendinite, hepatotoxicidade"
+   ]
+  ],
+  "sec": "pneumo-pactrat",
+  "sus": true,
+  "alias": [
+   "moxifloxacino"
+  ]
+ },
+ "pipetazo": {
+  "tipo": "Bulário",
+  "nome": "Piperacilina + tazobactam",
+  "resumo": "Penicilina antipseudomonas: PAC grave com risco de Pseudomonas, pneumonia hospitalar, sepse abdominal.",
+  "campos": [
+   [
+    "Classe",
+    "Penicilina antipseudomonas + inibidor de betalactamase"
+   ],
+   [
+    "Dose adulto",
+    "4,5 g EV 6/6 h (infusão estendida possível)"
+   ],
+   [
+    "Dose infantil",
+    "90–100 mg/kg/dose (piperacilina) 6/6–8/8 h"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 40: reduzir"
+   ],
+   [
+    "Efeitos adversos",
+    "Diarreia, alergia, nefrotoxicidade com vancomicina"
+   ]
+  ],
+  "sec": "pneumo-pactrat",
+  "sus": false,
+  "alias": [
+   "piperacilina",
+   "piperacilina-tazobactam"
+  ]
+ },
+ "meropenem": {
+  "tipo": "Bulário",
+  "nome": "Meropeném",
+  "resumo": "Carbapenêmico: infecções graves por gram-negativos multirresistentes (ESBL), neutropenia febril.",
+  "campos": [
+   [
+    "Classe",
+    "Carbapenêmico"
+   ],
+   [
+    "Dose adulto",
+    "1 g EV 8/8 h (meningite 2 g 8/8 h)"
+   ],
+   [
+    "Dose infantil",
+    "20–40 mg/kg 8/8 h"
+   ],
+   [
+    "Ajuste renal",
+    "Reduzir com ClCr < 50"
+   ],
+   [
+    "Interações",
+    "Reduz muito o nível do ácido valproico"
+   ],
+   [
+    "Efeitos adversos",
+    "Convulsão (menos que imipeném), diarreia"
+   ]
+  ],
+  "sec": "pneumo-pactrat",
+  "sus": false,
+  "alias": [
+   "meropenem",
+   "meropeném"
+  ]
+ },
+ "vancomicina": {
+  "tipo": "Bulário",
+  "nome": "Vancomicina",
+  "resumo": "Glicopeptídeo: MRSA, profilaxia em alérgico a betalactâmico, C. difficile (VO).",
+  "campos": [
+   [
+    "Classe",
+    "Glicopeptídeo"
+   ],
+   [
+    "Dose adulto",
+    "15–20 mg/kg EV 8/8–12/12 h (ataque 25–30 mg/kg no grave); profilaxia 15 mg/kg 1–2 h antes da incisão; C. difficile 125 mg VO 6/6 h"
+   ],
+   [
+    "Dose infantil",
+    "15 mg/kg 6/6 h"
+   ],
+   [
+    "Ajuste renal",
+    "Ajustar pelo nível sérico"
+   ],
+   [
+    "Efeitos adversos",
+    "Nefrotoxicidade, síndrome do homem vermelho (infusão rápida), ototoxicidade"
+   ],
+   [
+    "Monitorar",
+    "Vale/AUC, creatinina"
+   ]
+  ],
+  "sec": "periop-prep",
+  "sus": false,
+  "alias": [
+   "vancomicina"
+  ]
+ },
+ "ampicilina": {
+  "tipo": "Bulário",
+  "nome": "Ampicilina",
+  "resumo": "Aminopenicilina EV: sepse neonatal (com gentamicina), Listeria, Enterococcus, PAC grave na criança.",
+  "campos": [
+   [
+    "Classe",
+    "Penicilina (aminopenicilina)"
+   ],
+   [
+    "Dose adulto",
+    "1–2 g EV 4/4–6/6 h (Listeria 2 g 4/4 h)"
+   ],
+   [
+    "Dose infantil",
+    "PAC 150–200 mg/kg/dia 6/6 h; RN 50–100 mg/kg/dose 8/8–12/12 h (meningite: 300 mg/kg/dia)"
+   ],
+   [
+    "Ajuste renal",
+    "Espaçar se ClCr < 30"
+   ],
+   [
+    "Efeitos adversos",
+    "Exantema, diarreia, alergia"
+   ]
+  ],
+  "sec": "pneumo-ped",
+  "sus": false,
+  "alias": [
+   "ampicilina"
+  ]
+ },
+ "gentamicina": {
+  "tipo": "Bulário",
+  "nome": "Gentamicina",
+  "resumo": "Aminoglicosídeo: sepse neonatal (com ampicilina), pielonefrite, aborto infectado, endocardite (sinergismo).",
+  "campos": [
+   [
+    "Classe",
+    "Aminoglicosídeo"
+   ],
+   [
+    "Dose adulto",
+    "5–7 mg/kg EV 1×/dia"
+   ],
+   [
+    "Dose infantil",
+    "5–7,5 mg/kg/dia 1×/dia; RN 4–5 mg/kg/dose a cada 24–48 h conforme IG"
+   ],
+   [
+    "Ajuste renal",
+    "Ajustar intervalo pela função renal e nível"
+   ],
+   [
+    "Efeitos adversos",
+    "Nefrotoxicidade, ototoxicidade (irreversível), bloqueio neuromuscular"
+   ],
+   [
+    "Monitorar",
+    "Creatinina, nível sérico"
+   ]
+  ],
+  "sec": "pneumo-ped",
+  "sus": true,
+  "alias": [
+   "gentamicina"
+  ]
+ },
+ "pencristalina": {
+  "tipo": "Bulário",
+  "nome": "Benzilpenicilina potássica (cristalina)",
+  "resumo": "Penicilina EV: PAC grave na criança, neurossífilis, sífilis congênita, meningococo sensível.",
+  "campos": [
+   [
+    "Classe",
+    "Penicilina natural EV"
+   ],
+   [
+    "Dose adulto",
+    "Neurossífilis 3–4 milhões UI EV 4/4 h × 14 dias"
+   ],
+   [
+    "Dose infantil",
+    "PAC 150.000–200.000 UI/kg/dia 4/4–6/6 h; sífilis congênita 50.000 UI/kg/dose 12/12 h (< 7 dias) ou 8/8 h"
+   ],
+   [
+    "Efeitos adversos",
+    "Alergia, reação de Jarisch-Herxheimer, hipercalemia (sal potássico em altas doses)"
+   ]
+  ],
+  "sec": "pneumo-ped",
+  "sus": true,
+  "alias": [
+   "penicilina cristalina"
+  ]
+ },
+ "fluconazol": {
+  "tipo": "Bulário",
+  "nome": "Fluconazol",
+  "resumo": "Antifúngico azólico: candidíase oral/esofágica/vaginal, criptococose (consolidação e manutenção).",
+  "campos": [
+   [
+    "Classe",
+    "Antifúngico triazólico"
+   ],
+   [
+    "Dose adulto",
+    "Candidíase vaginal 150 mg dose única; esofágica 200–400 mg/dia; criptococose consolidação 800 mg/dia, manutenção 200 mg/dia"
+   ],
+   [
+    "Dose infantil",
+    "6–12 mg/kg/dia"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 50: metade da dose"
+   ],
+   [
+    "Gestação",
+    "Evitar doses altas e prolongadas"
+   ],
+   [
+    "Interações",
+    "Aumenta varfarina, fenitoína, sulfonilureias"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true,
+  "alias": [
+   "fluconazol"
+  ]
+ },
+ "anfotericina": {
+  "tipo": "Bulário",
+  "nome": "Anfotericina B",
+  "resumo": "Antifúngico de amplo espectro: indução da criptococose meníngea, histoplasmose grave, fungos invasivos.",
+  "campos": [
+   [
+    "Classe",
+    "Polieno"
+   ],
+   [
+    "Dose adulto",
+    "Desoxicolato 0,7–1 mg/kg/dia EV; lipossomal 3–4 mg/kg/dia"
+   ],
+   [
+    "Dose infantil",
+    "Desoxicolato 1 mg/kg/dia"
+   ],
+   [
+    "Efeitos adversos",
+    "Nefrotoxicidade, hipocalemia, hipomagnesemia, reação infusional (febre, calafrio)"
+   ],
+   [
+    "Monitorar",
+    "Creatinina, K e Mg diários; hidratar com SF antes"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true,
+  "alias": [
+   "anfotericina"
+  ]
+ },
+ "rifampicina": {
+  "tipo": "Bulário",
+  "nome": "Rifampicina",
+  "resumo": "Base do esquema da tuberculose (R do RHZE); também na hanseníase e profilaxia de meningococo.",
+  "campos": [
+   [
+    "Classe",
+    "Rifamicina"
+   ],
+   [
+    "Dose adulto",
+    "TB: 10 mg/kg/dia (no RHZE em dose fixa combinada); profilaxia meningococo 600 mg 12/12 h × 2 dias"
+   ],
+   [
+    "Dose infantil",
+    "TB 15 mg/kg/dia (10–20); meningococo 10 mg/kg 12/12 h × 2 dias"
+   ],
+   [
+    "Interações",
+    "Indutor potente: reduz anticoncepcional, varfarina, dolutegravir (dobrar DTG), inibidores de protease"
+   ],
+   [
+    "Efeitos adversos",
+    "Urina/suor/lágrima alaranjados, hepatotoxicidade, trombocitopenia, síndrome gripal"
+   ]
+  ],
+  "sec": "hiv-tarv",
+  "sus": true,
+  "alias": [
+   "rifampicina"
+  ]
+ },
+ "pirazinamida": {
+  "tipo": "Bulário",
+  "nome": "Pirazinamida",
+  "resumo": "Componente Z do RHZE, só na fase intensiva (2 meses).",
+  "campos": [
+   [
+    "Classe",
+    "Antituberculoso"
+   ],
+   [
+    "Dose adulto",
+    "25 mg/kg/dia (no RHZE em dose fixa)"
+   ],
+   [
+    "Dose infantil",
+    "35 mg/kg/dia (30–40)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiperuricemia/artralgia, hepatotoxicidade (a mais hepatotóxica do esquema), rash"
+   ],
+   [
+    "Monitorar",
+    "Enzimas hepáticas se sintomas ou risco"
+   ]
+  ],
+  "sec": "tb-tbtrat",
+  "sus": true,
+  "alias": [
+   "pirazinamida"
+  ]
+ },
+ "etambutol": {
+  "tipo": "Bulário",
+  "nome": "Etambutol",
+  "resumo": "Componente E do RHZE na fase intensiva.",
+  "campos": [
+   [
+    "Classe",
+    "Antituberculoso"
+   ],
+   [
+    "Dose adulto",
+    "15–25 mg/kg/dia (no RHZE em dose fixa)"
+   ],
+   [
+    "Dose infantil",
+    "20 mg/kg/dia (15–25); no Brasil, o esquema infantil < 10 anos é RHZ"
+   ],
+   [
+    "Ajuste renal",
+    "Espaçar com ClCr < 30"
+   ],
+   [
+    "Efeitos adversos",
+    "Neurite óptica (acuidade e visão de cores), rash"
+   ]
+  ],
+  "sec": "tb-tbtrat",
+  "sus": true,
+  "alias": [
+   "etambutol"
+  ]
+ },
+ "lamivudina": {
+  "tipo": "Bulário",
+  "nome": "Lamivudina (3TC)",
+  "resumo": "Inibidor nucleosídeo da transcriptase reversa: base da TARV (TDF + 3TC + DTG) e ativa contra hepatite B.",
+  "campos": [
+   [
+    "Classe",
+    "ITRN"
+   ],
+   [
+    "Dose adulto",
+    "300 mg VO 1×/dia (no comprimido 2 em 1 com TDF)"
+   ],
+   [
+    "Dose infantil",
+    "4–5 mg/kg 12/12 h (máx. 150 mg)"
+   ],
+   [
+    "Ajuste renal",
+    "Reduzir com ClCr < 50"
+   ],
+   [
+    "Atenção",
+    "Em monoterapia na hepatite B gera resistência; suspender em coinfectado com HBV pode causar exacerbação"
+   ],
+   [
+    "Efeitos adversos",
+    "Bem tolerada"
+   ]
+  ],
+  "sec": "hep-btrat",
+  "sus": true,
+  "alias": [
+   "lamivudina",
+   "3tc"
+  ]
+ },
+ "efavirenz": {
+  "tipo": "Bulário",
+  "nome": "Efavirenz",
+  "resumo": "ITRNN: alternativa na TARV (substituído pelo dolutegravir no esquema preferencial).",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor não nucleosídeo da transcriptase reversa"
+   ],
+   [
+    "Dose adulto",
+    "600 mg VO à noite"
+   ],
+   [
+    "Efeitos adversos",
+    "Sintomas neuropsiquiátricos (sonhos vívidos, tontura, depressão), rash, dislipidemia"
+   ],
+   [
+    "Interações",
+    "Indutor enzimático: reduz anticoncepcionais hormonais"
+   ],
+   [
+    "Atenção",
+    "Baixa barreira genética à resistência"
+   ]
+  ],
+  "sec": "hiv-tarv",
+  "sus": true,
+  "alias": [
+   "efavirenz"
+  ]
+ },
+ "sulfadiazina": {
+  "tipo": "Bulário",
+  "nome": "Sulfadiazina",
+  "resumo": "Sulfonamida: tratamento da neurotoxoplasmose (com pirimetamina e ácido folínico) e toxoplasmose congênita.",
+  "campos": [
+   [
+    "Classe",
+    "Sulfonamida"
+   ],
+   [
+    "Dose adulto",
+    "Neurotoxoplasmose 1.000 mg (< 60 kg) a 1.500 mg (≥ 60 kg) VO 6/6 h por 6 semanas"
+   ],
+   [
+    "Dose infantil",
+    "Toxoplasmose congênita 100 mg/kg/dia 12/12 h"
+   ],
+   [
+    "Efeitos adversos",
+    "Rash, Stevens-Johnson, cristalúria (hidratar), mielossupressão"
+   ],
+   [
+    "Monitorar",
+    "Hemograma, função renal"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true,
+  "alias": [
+   "sulfadiazina"
+  ]
+ },
+ "pirimetamina": {
+  "tipo": "Bulário",
+  "nome": "Pirimetamina",
+  "resumo": "Antiparasitário antifolato: neurotoxoplasmose e toxoplasmose congênita, sempre com ácido folínico.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista do folato"
+   ],
+   [
+    "Dose adulto",
+    "200 mg VO no 1º dia, depois 50 mg (< 60 kg) ou 75 mg (≥ 60 kg) 1×/dia"
+   ],
+   [
+    "Dose infantil",
+    "1 mg/kg/dia (congênita, após ataque)"
+   ],
+   [
+    "Atenção",
+    "Associar ácido folínico (não ácido fólico)"
+   ],
+   [
+    "Efeitos adversos",
+    "Mielossupressão"
+   ],
+   [
+    "Monitorar",
+    "Hemograma"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true,
+  "alias": [
+   "pirimetamina"
+  ]
+ },
+ "acfolinico": {
+  "tipo": "Bulário",
+  "nome": "Ácido folínico (folinato de cálcio)",
+  "resumo": "Protege a medula da pirimetamina e resgata a toxicidade do metotrexato.",
+  "campos": [
+   [
+    "Classe",
+    "Derivado ativo do folato"
+   ],
+   [
+    "Dose adulto",
+    "Com pirimetamina: 10–25 mg VO 1×/dia (até 50 mg)"
+   ],
+   [
+    "Dose infantil",
+    "Toxoplasmose congênita: 10 mg 3×/semana"
+   ],
+   [
+    "Atenção",
+    "Ácido fólico não substitui: precisa da forma ativa"
+   ]
+  ],
+  "sec": "hiv-io",
+  "sus": true,
+  "alias": [
+   "ácido folínico",
+   "folinato de cálcio"
+  ]
+ },
+ "entecavir": {
+  "tipo": "Bulário",
+  "nome": "Entecavir",
+  "resumo": "Análogo nucleosídeo para hepatite B crônica (alternativa ao tenofovir).",
+  "campos": [
+   [
+    "Classe",
+    "Análogo de nucleosídeo"
+   ],
+   [
+    "Dose adulto",
+    "0,5 mg VO 1×/dia em jejum (1 mg se resistência à lamivudina/cirrose descompensada)"
+   ],
+   [
+    "Ajuste renal",
+    "Reduzir com ClCr < 50"
+   ],
+   [
+    "Gestação",
+    "Prefere-se tenofovir"
+   ],
+   [
+    "Atenção",
+    "Suspensão pode causar exacerbação da hepatite"
+   ]
+  ],
+  "sec": "hep-btrat",
+  "sus": true,
+  "alias": [
+   "entecavir"
+  ]
+ },
+ "sofosbuvir": {
+  "tipo": "Bulário",
+  "nome": "Sofosbuvir",
+  "resumo": "Antiviral de ação direta (inibidor da NS5B): base do tratamento da hepatite C, combinado a daclatasvir ou velpatasvir.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da polimerase NS5B"
+   ],
+   [
+    "Dose adulto",
+    "400 mg VO 1×/dia por 12 semanas (combinado)"
+   ],
+   [
+    "Gestação",
+    "Não usar: tratar após o parto"
+   ],
+   [
+    "Interações",
+    "Amiodarona: risco de bradicardia grave (não associar)"
+   ],
+   [
+    "Efeitos adversos",
+    "Cefaleia, fadiga"
+   ]
+  ],
+  "sec": "hep-c",
+  "sus": true,
+  "alias": [
+   "sofosbuvir"
+  ]
+ },
+ "daclatasvir": {
+  "tipo": "Bulário",
+  "nome": "Daclatasvir",
+  "resumo": "Inibidor da NS5A usado com sofosbuvir na hepatite C.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da NS5A"
+   ],
+   [
+    "Dose adulto",
+    "60 mg VO 1×/dia (ajustar com interações CYP3A4)"
+   ],
+   [
+    "Interações",
+    "Rifampicina e carbamazepina contraindicadas"
+   ]
+  ],
+  "sec": "hep-c",
+  "sus": true,
+  "alias": [
+   "daclatasvir"
+  ]
+ },
+ "velpatasvir": {
+  "tipo": "Bulário",
+  "nome": "Sofosbuvir + velpatasvir",
+  "resumo": "Combinação pangenotípica para hepatite C.",
+  "campos": [
+   [
+    "Classe",
+    "NS5B + NS5A"
+   ],
+   [
+    "Dose adulto",
+    "400/100 mg VO 1×/dia por 12 semanas"
+   ],
+   [
+    "Interações",
+    "IBP reduz absorção; amiodarona contraindicada"
+   ]
+  ],
+  "sec": "hep-c",
+  "sus": true,
+  "alias": [
+   "velpatasvir"
+  ]
+ },
+ "interferon": {
+  "tipo": "Bulário",
+  "nome": "Alfapeginterferona",
+  "resumo": "Imunomodulador hoje com uso restrito na hepatite B (casos selecionados) e hepatite D.",
+  "campos": [
+   [
+    "Classe",
+    "Interferon peguilado"
+   ],
+   [
+    "Dose adulto",
+    "180 µg SC semanal por 48 semanas"
+   ],
+   [
+    "Contraindicação",
+    "Cirrose descompensada, gestação, depressão grave, autoimunidade"
+   ],
+   [
+    "Efeitos adversos",
+    "Síndrome gripal, depressão, citopenias, tireoidite"
+   ]
+  ],
+  "sec": "hep-btrat",
+  "sus": false,
+  "alias": [
+   "interferon",
+   "peginterferon"
+  ]
+ },
+ "metimazol": {
+  "tipo": "Bulário",
+  "nome": "Metimazol (tiamazol)",
+  "resumo": "Antitireoidiano de escolha na doença de Graves (exceto 1º trimestre da gestação).",
+  "campos": [
+   [
+    "Classe",
+    "Tionamida"
+   ],
+   [
+    "Dose adulto",
+    "10–30 mg VO 1×/dia conforme gravidade, reduzir ao eutireoidismo"
+   ],
+   [
+    "Dose infantil",
+    "0,2–0,5 mg/kg/dia"
+   ],
+   [
+    "Gestação",
+    "1º trimestre: trocar por propiltiouracil (embriopatia)"
+   ],
+   [
+    "Efeitos adversos",
+    "Agranulocitose (febre/dor de garganta: hemograma urgente), hepatotoxicidade colestática, rash"
+   ]
+  ],
+  "sec": "tireo-hiper",
+  "sus": true,
+  "alias": [
+   "metimazol",
+   "tiamazol"
+  ]
+ },
+ "ptu": {
+  "tipo": "Bulário",
+  "nome": "Propiltiouracil",
+  "resumo": "Tionamida reservada ao 1º trimestre da gestação e à crise tireotóxica (também inibe conversão de T4 em T3).",
+  "campos": [
+   [
+    "Classe",
+    "Tionamida"
+   ],
+   [
+    "Dose adulto",
+    "50–150 mg VO 8/8 h; crise tireotóxica 200–250 mg 4/4 h"
+   ],
+   [
+    "Gestação",
+    "Preferido no 1º trimestre; depois trocar por metimazol"
+   ],
+   [
+    "Efeitos adversos",
+    "Hepatite fulminante (por isso não é primeira escolha), agranulocitose"
+   ]
+  ],
+  "sec": "tireo-hiper",
+  "sus": true,
+  "alias": [
+   "propiltiouracil",
+   "propiltiouracila"
+  ]
+ },
+ "iodo131": {
+  "tipo": "Bulário",
+  "nome": "Iodo radioativo (¹³¹I)",
+  "resumo": "Tratamento definitivo do hipertireoidismo (Graves, bócio tóxico) e ablação no câncer diferenciado de tireoide.",
+  "campos": [
+   [
+    "Indicação",
+    "Graves, nódulo/bócio tóxico, ablação pós-tireoidectomia"
+   ],
+   [
+    "Contraindicação",
+    "Gestação e amamentação; oftalmopatia grave ativa (relativa)"
+   ],
+   [
+    "Atenção",
+    "Evitar gravidez por 6 meses após; costuma levar a hipotireoidismo (repor levotiroxina)"
+   ]
+  ],
+  "sec": "tireo-hiper",
+  "sus": false,
+  "alias": [
+   "iodo radioativo"
+  ]
+ },
+ "omeprazol": {
+  "tipo": "Bulário",
+  "nome": "Omeprazol",
+  "resumo": "Inibidor de bomba de prótons: DRGE, úlcera péptica, H. pylori, profilaxia de úlcera de estresse.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da bomba de prótons"
+   ],
+   [
+    "Dose adulto",
+    "20–40 mg VO em jejum 1×/dia; H. pylori 20 mg 12/12 h; HDA 80 mg EV + 40 mg 12/12 h"
+   ],
+   [
+    "Dose infantil",
+    "1 mg/kg/dia (máx. 20–40 mg)"
+   ],
+   [
+    "Interações",
+    "Reduz absorção de levotiroxina, ferro e B12; reduz ativação do clopidogrel"
+   ],
+   [
+    "Efeitos adversos",
+    "Uso prolongado: hipomagnesemia, deficiência de B12, C. difficile, fraturas"
+   ]
+  ],
+  "sec": "tireo-hipo",
+  "sus": true,
+  "alias": [
+   "omeprazol"
+  ]
+ },
+ "fluoxetina": {
+  "tipo": "Bulário",
+  "nome": "Fluoxetina",
+  "resumo": "ISRS: depressão, ansiedade, TOC, bulimia.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor seletivo da recaptação de serotonina"
+   ],
+   [
+    "Dose adulto",
+    "20 mg VO pela manhã, até 60–80 mg/dia"
+   ],
+   [
+    "Dose infantil",
+    "Depressão a partir de 8 anos: 10–20 mg/dia"
+   ],
+   [
+    "Atenção",
+    "Efeito em 2–4 semanas; ideação suicida no início em jovens < 25 anos; no bipolar pode induzir virada maníaca"
+   ],
+   [
+    "Interações",
+    "Síndrome serotoninérgica com IMAO, tramadol, triptanos"
+   ],
+   [
+    "Efeitos adversos",
+    "Náusea, insônia, disfunção sexual, hiponatremia no idoso"
+   ]
+  ],
+  "sec": "humor-dep",
+  "sus": true,
+  "alias": [
+   "fluoxetina"
+  ]
+ },
+ "sertralina": {
+  "tipo": "Bulário",
+  "nome": "Sertralina",
+  "resumo": "ISRS com boa segurança cardiovascular e na gestação/lactação.",
+  "campos": [
+   [
+    "Classe",
+    "ISRS"
+   ],
+   [
+    "Dose adulto",
+    "50 mg VO 1×/dia, até 200 mg/dia"
+   ],
+   [
+    "Gestação",
+    "Um dos ISRS preferidos na gestação e na amamentação"
+   ],
+   [
+    "Efeitos adversos",
+    "Diarreia, náusea, disfunção sexual"
+   ],
+   [
+    "Interações",
+    "Síndrome serotoninérgica"
+   ]
+  ],
+  "sec": "humor-dep",
+  "sus": false,
+  "alias": [
+   "sertralina"
+  ]
+ },
+ "amitriptilina": {
+  "tipo": "Bulário",
+  "nome": "Amitriptilina",
+  "resumo": "Antidepressivo tricíclico: hoje mais usado em dor neuropática, cefaleia crônica e insônia.",
+  "campos": [
+   [
+    "Classe",
+    "Tricíclico"
+   ],
+   [
+    "Dose adulto",
+    "Dor 10–25 mg VO à noite (até 75 mg); depressão 75–150 mg/dia"
+   ],
+   [
+    "Idoso",
+    "Evitar (critérios de Beers): anticolinérgico, quedas, delirium"
+   ],
+   [
+    "Contraindicação",
+    "IAM recente, arritmias, glaucoma de ângulo fechado"
+   ],
+   [
+    "Efeitos adversos",
+    "Boca seca, constipação, retenção urinária, sedação, hipotensão ortostática; intoxicação: QRS largo (tratar com bicarbonato)"
+   ]
+  ],
+  "sec": "humor-dep",
+  "sus": true,
+  "alias": [
+   "amitriptilina"
+  ]
+ },
+ "nortriptilina": {
+  "tipo": "Bulário",
+  "nome": "Nortriptilina",
+  "resumo": "Tricíclico com menos efeitos anticolinérgicos; também no tratamento do tabagismo.",
+  "campos": [
+   [
+    "Classe",
+    "Tricíclico"
+   ],
+   [
+    "Dose adulto",
+    "25 mg VO à noite, até 75–150 mg/dia"
+   ],
+   [
+    "Contraindicação",
+    "IAM recente, arritmias"
+   ],
+   [
+    "Efeitos adversos",
+    "Boca seca, constipação, hipotensão (menos que amitriptilina)"
+   ]
+  ],
+  "sec": "humor-dep",
+  "sus": true,
+  "alias": [
+   "nortriptilina"
+  ]
+ },
+ "valproato": {
+  "tipo": "Bulário",
+  "nome": "Ácido valproico (valproato)",
+  "resumo": "Estabilizador do humor e anticonvulsivante de amplo espectro.",
+  "campos": [
+   [
+    "Classe",
+    "Anticonvulsivante / estabilizador"
+   ],
+   [
+    "Dose adulto",
+    "Mania 750 mg/dia (ou 20 mg/kg/dia) VO, nível 50–125 µg/mL"
+   ],
+   [
+    "Dose infantil",
+    "Epilepsia 10–15 mg/kg/dia, até 60 mg/kg/dia"
+   ],
+   [
+    "Gestação",
+    "Evitar em mulheres em idade fértil: defeitos do tubo neural e déficit cognitivo"
+   ],
+   [
+    "Efeitos adversos",
+    "Hepatotoxicidade, pancreatite, trombocitopenia, ganho de peso, tremor, hiperamonemia"
+   ],
+   [
+    "Monitorar",
+    "Enzimas hepáticas, plaquetas, nível sérico"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "ácido valproico",
+   "valproato",
+   "divalproato"
+  ]
+ },
+ "carbamazepina": {
+  "tipo": "Bulário",
+  "nome": "Carbamazepina",
+  "resumo": "Anticonvulsivante (crises focais), estabilizador do humor e primeira escolha na neuralgia do trigêmeo.",
+  "campos": [
+   [
+    "Classe",
+    "Anticonvulsivante"
+   ],
+   [
+    "Dose adulto",
+    "200 mg VO 12/12 h, até 800–1.200 mg/dia"
+   ],
+   [
+    "Dose infantil",
+    "10–20 mg/kg/dia divididos"
+   ],
+   [
+    "Interações",
+    "Indutor enzimático potente: reduz anticoncepcional, varfarina, outros anticonvulsivantes"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiponatremia (SIADH), agranulocitose, Stevens-Johnson (HLA-B*1502), tontura, diplopia"
+   ],
+   [
+    "Monitorar",
+    "Hemograma, sódio, enzimas"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "carbamazepina"
+  ]
+ },
+ "lamotrigina": {
+  "tipo": "Bulário",
+  "nome": "Lamotrigina",
+  "resumo": "Estabilizador do humor (prevenção da depressão bipolar) e anticonvulsivante.",
+  "campos": [
+   [
+    "Classe",
+    "Anticonvulsivante"
+   ],
+   [
+    "Dose adulto",
+    "Titular lentamente: 25 mg/dia por 2 semanas, 50 mg/dia por 2 semanas, até 200 mg/dia"
+   ],
+   [
+    "Interações",
+    "Valproato dobra o nível (usar metade da dose)"
+   ],
+   [
+    "Efeitos adversos",
+    "Rash grave / Stevens-Johnson (risco maior com titulação rápida)"
+   ],
+   [
+    "Gestação",
+    "Opção relativamente segura"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "lamotrigina"
+  ]
+ },
+ "quetiapina": {
+  "tipo": "Bulário",
+  "nome": "Quetiapina",
+  "resumo": "Antipsicótico atípico: mania, depressão bipolar, esquizofrenia.",
+  "campos": [
+   [
+    "Classe",
+    "Antipsicótico de 2ª geração"
+   ],
+   [
+    "Dose adulto",
+    "Mania 400–800 mg/dia; depressão bipolar 300 mg à noite"
+   ],
+   [
+    "Efeitos adversos",
+    "Sedação, ganho de peso, síndrome metabólica, hipotensão ortostática"
+   ],
+   [
+    "Monitorar",
+    "Peso, glicemia, lipídios"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "quetiapina"
+  ]
+ },
+ "olanzapina": {
+  "tipo": "Bulário",
+  "nome": "Olanzapina",
+  "resumo": "Antipsicótico atípico: mania aguda, esquizofrenia, agitação.",
+  "campos": [
+   [
+    "Classe",
+    "Antipsicótico de 2ª geração"
+   ],
+   [
+    "Dose adulto",
+    "10–20 mg/dia VO; agitação 10 mg IM"
+   ],
+   [
+    "Efeitos adversos",
+    "Ganho de peso importante, síndrome metabólica, sedação"
+   ],
+   [
+    "Monitorar",
+    "Peso, glicemia, lipídios"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "olanzapina"
+  ]
+ },
+ "risperidona": {
+  "tipo": "Bulário",
+  "nome": "Risperidona",
+  "resumo": "Antipsicótico atípico: esquizofrenia, mania, irritabilidade no autismo.",
+  "campos": [
+   [
+    "Classe",
+    "Antipsicótico de 2ª geração"
+   ],
+   [
+    "Dose adulto",
+    "2–6 mg/dia VO"
+   ],
+   [
+    "Dose infantil",
+    "Autismo (≥ 5 anos) 0,25–0,5 mg/dia, titulado"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiperprolactinemia (galactorreia, amenorreia), extrapiramidais em dose alta, ganho de peso"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "risperidona"
+  ]
+ },
+ "haloperidol": {
+  "tipo": "Bulário",
+  "nome": "Haloperidol",
+  "resumo": "Antipsicótico típico de alta potência: agitação, delirium, psicose aguda.",
+  "campos": [
+   [
+    "Classe",
+    "Antipsicótico de 1ª geração (butirofenona)"
+   ],
+   [
+    "Dose adulto",
+    "Agitação 2,5–5 mg IM (repetir em 30–60 min); delirium 0,5–1 mg"
+   ],
+   [
+    "Idoso",
+    "Usar doses menores; aumenta mortalidade em demência"
+   ],
+   [
+    "Efeitos adversos",
+    "Distonia aguda (tratar com biperideno), acatisia, parkinsonismo, síndrome neuroléptica maligna, QT longo"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "haloperidol"
+  ]
+ },
+ "clonazepam": {
+  "tipo": "Bulário",
+  "nome": "Clonazepam",
+  "resumo": "Benzodiazepínico de longa ação: pânico (ponte até o ISRS agir), epilepsia, acatisia.",
+  "campos": [
+   [
+    "Classe",
+    "Benzodiazepínico"
+   ],
+   [
+    "Dose adulto",
+    "0,25–0,5 mg VO 12/12 h, até 4 mg/dia"
+   ],
+   [
+    "Idoso",
+    "Evitar (quedas, delirium)"
+   ],
+   [
+    "Atenção",
+    "Dependência e tolerância: usar pelo menor tempo; retirada gradual"
+   ],
+   [
+    "Antídoto",
+    "Flumazenil"
+   ],
+   [
+    "Efeitos adversos",
+    "Sedação, déficit cognitivo"
+   ]
+  ],
+  "sec": "humor-tab",
+  "sus": true,
+  "alias": [
+   "clonazepam"
+  ]
+ },
+ "ibuprofeno": {
+  "tipo": "Bulário",
+  "nome": "Ibuprofeno",
+  "resumo": "AINE: dor, febre, inflamação.",
+  "campos": [
+   [
+    "Classe",
+    "Anti-inflamatório não esteroide"
+   ],
+   [
+    "Dose adulto",
+    "200–600 mg VO 6/6–8/8 h (máx. 2,4 g/dia)"
+   ],
+   [
+    "Dose infantil",
+    "5–10 mg/kg/dose 6/6–8/8 h (a partir de 6 meses; máx. 40 mg/kg/dia)"
+   ],
+   [
+    "Ajuste renal",
+    "Evitar na DRC e na hipovolemia"
+   ],
+   [
+    "Gestação",
+    "Evitar, especialmente a partir de 20 semanas"
+   ],
+   [
+    "Interações",
+    "Aumenta o lítio; reduz efeito de anti-hipertensivos; sangramento com anticoagulantes"
+   ],
+   [
+    "Efeitos adversos",
+    "Gastrite/úlcera, lesão renal, retenção de sódio"
+   ]
+  ],
+  "sec": "humor-litio",
+  "sus": true,
+  "alias": [
+   "ibuprofeno"
+  ]
+ },
+ "sf09": {
+  "tipo": "Bulário",
+  "nome": "Soro fisiológico 0,9%",
+  "resumo": "Cristaloide isotônico: expansão volêmica, reidratação venosa, diluente.",
+  "campos": [
+   [
+    "Classe",
+    "Cristaloide (NaCl 0,9%: 154 mEq/L de Na)"
+   ],
+   [
+    "Dose adulto",
+    "Choque/hipovolemia: 500–1.000 mL em bolus, reavaliar; CAD 15–20 mL/kg na 1ª hora"
+   ],
+   [
+    "Dose infantil",
+    "Choque 10–20 mL/kg em 5–20 min, repetir após reavaliação (RN e cardiopata: 10 mL/kg); plano C da desidratação 20 mL/kg"
+   ],
+   [
+    "Efeitos adversos",
+    "Acidose hiperclorêmica e sobrecarga com grandes volumes"
+   ]
+  ],
+  "sec": "diarreia-planos",
+  "sus": true,
+  "alias": [
+   "soro fisiológico",
+   "SF 0,9%"
+  ]
+ },
+ "ringer": {
+  "tipo": "Bulário",
+  "nome": "Ringer com lactato",
+  "resumo": "Cristaloide balanceado: reposição volêmica no trauma, sepse, queimados, pancreatite e desidratação grave.",
+  "campos": [
+   [
+    "Classe",
+    "Cristaloide balanceado"
+   ],
+   [
+    "Dose adulto",
+    "Trauma: 1 L aquecido (ATLS); pancreatite 5–10 mL/kg/h guiado por metas"
+   ],
+   [
+    "Dose infantil",
+    "Plano C (MS): 30 mL/kg em 30 min (< 1 ano: 1 h) + 70 mL/kg em 2 h 30 (< 1 ano: 5 h)"
+   ],
+   [
+    "Atenção",
+    "Contém potássio (4 mEq/L) e cálcio: não misturar com sangue no mesmo equipo"
+   ]
+  ],
+  "sec": "diarreia-planos",
+  "sus": true,
+  "alias": [
+   "ringer",
+   "ringer lactato",
+   "ringer com lactato"
+  ]
+ },
+ "glicose": {
+  "tipo": "Bulário",
+  "nome": "Glicose hipertônica",
+  "resumo": "Correção de hipoglicemia grave e suporte em hipercalemia (com insulina).",
+  "campos": [
+   [
+    "Classe",
+    "Carboidrato"
+   ],
+   [
+    "Dose adulto",
+    "Hipoglicemia grave: 25–50 mL de glicose 50% EV (ou 100 mL a 25%)"
+   ],
+   [
+    "Dose infantil",
+    "2–4 mL/kg de glicose 10% EV (RN: 2 mL/kg de glicose 10%)"
+   ],
+   [
+    "Atenção",
+    "Alcoolista/desnutrido: tiamina antes ou junto"
+   ],
+   [
+    "Efeitos adversos",
+    "Flebite (soluções concentradas)"
+   ]
+  ],
+  "sec": "dm-hipo",
+  "sus": true,
+  "alias": [
+   "glicose hipertônica",
+   "glicose a 50%",
+   "glicose 50%"
+  ]
+ },
+ "sro": {
+  "tipo": "Bulário",
+  "nome": "Sais de reidratação oral (SRO)",
+  "resumo": "Base dos planos A e B do tratamento da diarreia (osmolaridade reduzida, OMS).",
+  "campos": [
+   [
+    "Classe",
+    "Solução de reidratação oral"
+   ],
+   [
+    "Dose adulto",
+    "Livre demanda após cada evacuação"
+   ],
+   [
+    "Dose infantil",
+    "Plano A: < 1 ano 50–100 mL, 1–10 anos 100–200 mL após cada evacuação; Plano B: 50–100 mL/kg em 4–6 h na UBS"
+   ],
+   [
+    "Atenção",
+    "Diluir 1 envelope em 1 litro de água filtrada/fervida; não acrescentar açúcar"
+   ],
+   [
+    "Efeitos adversos",
+    "Vômitos (oferecer em pequenos volumes)"
+   ]
+  ],
+  "sec": "diarreia-planos",
+  "sus": true,
+  "alias": [
+   "SRO",
+   "sais de reidratação oral",
+   "soro de reidratação oral"
+  ]
+ },
+ "ondansetrona": {
+  "tipo": "Bulário",
+  "nome": "Ondansetrona",
+  "resumo": "Antiemético antagonista 5-HT3: vômitos que impedem a terapia de reidratação oral, náusea pós-operatória e de quimioterapia.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista 5-HT3"
+   ],
+   [
+    "Dose adulto",
+    "4–8 mg VO/EV 8/8 h"
+   ],
+   [
+    "Dose infantil",
+    "0,15 mg/kg VO/EV (máx. 4–8 mg), a partir de 6 meses"
+   ],
+   [
+    "Gestação",
+    "Pode ser usada; evitar no 1º trimestre se houver alternativa"
+   ],
+   [
+    "Efeitos adversos",
+    "QT longo, constipação, cefaleia"
+   ]
+  ],
+  "sec": "diarreia-planos",
+  "sus": true,
+  "alias": [
+   "ondansetrona"
+  ]
+ },
+ "loperamida": {
+  "tipo": "Bulário",
+  "nome": "Loperamida",
+  "resumo": "Antidiarreico opioide periférico. Não é usado na criança com diarreia aguda.",
+  "campos": [
+   [
+    "Classe",
+    "Agonista opioide periférico"
+   ],
+   [
+    "Dose adulto",
+    "4 mg VO, depois 2 mg após cada evacuação (máx. 16 mg/dia)"
+   ],
+   [
+    "Contraindicação",
+    "Crianças, disenteria (sangue nas fezes), febre alta, suspeita de C. difficile"
+   ],
+   [
+    "Efeitos adversos",
+    "Constipação, íleo; megacólon tóxico na colite"
+   ]
+  ],
+  "sec": "diarreia-planos",
+  "sus": false,
+  "alias": [
+   "loperamida"
+  ]
+ },
+ "prednisolona": {
+  "tipo": "Bulário",
+  "nome": "Prednisolona",
+  "resumo": "Corticoide oral líquido: crise de asma na criança, crupe, síndrome nefrótica.",
+  "campos": [
+   [
+    "Classe",
+    "Glicocorticoide"
+   ],
+   [
+    "Dose adulto",
+    "40–50 mg VO 1×/dia por 5–7 dias (crise de asma)"
+   ],
+   [
+    "Dose infantil",
+    "1–2 mg/kg/dia VO (máx. 40 mg) por 3–5 dias na crise de asma"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiperglicemia, alteração de humor, aumento de apetite; supressão adrenal se > 2 semanas"
+   ],
+   [
+    "Atenção",
+    "Ciclos curtos não precisam de desmame"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true,
+  "alias": [
+   "prednisolona"
+  ]
+ },
+ "prednisona": {
+  "tipo": "Bulário",
+  "nome": "Prednisona",
+  "resumo": "Corticoide oral: asma, DPOC, doenças inflamatórias, profilaxia de reação paradoxal na TB/HIV.",
+  "campos": [
+   [
+    "Classe",
+    "Glicocorticoide (pró-droga da prednisolona)"
+   ],
+   [
+    "Dose adulto",
+    "Crise de asma/DPOC 40–50 mg/dia por 5 dias; anti-inflamatório 0,5–1 mg/kg/dia"
+   ],
+   [
+    "Dose infantil",
+    "1–2 mg/kg/dia (máx. 40–60 mg)"
+   ],
+   [
+    "Efeitos adversos",
+    "Hiperglicemia, HAS, osteoporose, infecções, Cushing iatrogênico"
+   ],
+   [
+    "Atenção",
+    "> 3 semanas: retirada gradual (insuficiência adrenal)"
+   ]
+  ],
+  "sec": "div-nc",
+  "sus": true,
+  "alias": [
+   "prednisona"
+  ]
+ },
+ "budesonida": {
+  "tipo": "Bulário",
+  "nome": "Budesonida",
+  "resumo": "Corticoide inalatório: controle da asma; nebulizada no crupe; associada ao formoterol no esquema de alívio e manutenção.",
+  "campos": [
+   [
+    "Classe",
+    "Corticoide inalatório"
+   ],
+   [
+    "Dose adulto",
+    "Asma: 200–800 µg/dia inalatória conforme a etapa"
+   ],
+   [
+    "Dose infantil",
+    "Crupe 2 mg nebulizada; asma 100–400 µg/dia"
+   ],
+   [
+    "Efeitos adversos",
+    "Candidíase oral e disfonia (lavar a boca após o uso)"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true,
+  "alias": [
+   "budesonida"
+  ]
+ },
+ "beclometasona": {
+  "tipo": "Bulário",
+  "nome": "Beclometasona",
+  "resumo": "Corticoide inalatório disponível na rede básica para o controle da asma.",
+  "campos": [
+   [
+    "Classe",
+    "Corticoide inalatório"
+   ],
+   [
+    "Dose adulto",
+    "200–1.000 µg/dia (dose baixa a alta), com espaçador"
+   ],
+   [
+    "Dose infantil",
+    "100–400 µg/dia com espaçador e máscara/bocal"
+   ],
+   [
+    "Efeitos adversos",
+    "Candidíase oral, disfonia; dose alta prolongada: menor velocidade de crescimento (pequena)"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true,
+  "alias": [
+   "beclometasona"
+  ]
+ },
+ "formoterol": {
+  "tipo": "Bulário",
+  "nome": "Formoterol + budesonida",
+  "resumo": "Associação LABA de início rápido + corticoide: manutenção e alívio (MART) na asma.",
+  "campos": [
+   [
+    "Classe",
+    "β2-agonista de longa ação + corticoide inalatório"
+   ],
+   [
+    "Dose adulto",
+    "6/200 µg: 1 inalação de manutenção 12/12 h e conforme necessidade (máx. 12 inalações/dia)"
+   ],
+   [
+    "Dose infantil",
+    "≥ 6 anos: 6/100 ou 6/200 µg conforme a etapa"
+   ],
+   [
+    "Atenção",
+    "LABA nunca isolado na asma (sempre com corticoide)"
+   ],
+   [
+    "Efeitos adversos",
+    "Tremor, taquicardia, candidíase oral"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true,
+  "alias": [
+   "formoterol"
+  ]
+ },
+ "ipratropio": {
+  "tipo": "Bulário",
+  "nome": "Brometo de ipratrópio",
+  "resumo": "Anticolinérgico inalatório: associado ao salbutamol na crise de asma moderada/grave.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista muscarínico de curta ação"
+   ],
+   [
+    "Dose adulto",
+    "500 µg nebulizado (ou 4–8 jatos) a cada 20 min na 1ª hora"
+   ],
+   [
+    "Dose infantil",
+    "250 µg (< 20 kg) a 500 µg nebulizado a cada 20 min × 3"
+   ],
+   [
+    "Atenção",
+    "Benefício nas primeiras horas da crise grave; não para manutenção na asma"
+   ],
+   [
+    "Efeitos adversos",
+    "Boca seca, midríase se atingir os olhos"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true,
+  "alias": [
+   "ipratrópio",
+   "brometo de ipratrópio"
+  ]
+ },
+ "fenoterol": {
+  "tipo": "Bulário",
+  "nome": "Fenoterol",
+  "resumo": "β2-agonista de curta ação (nebulização), alternativa ao salbutamol.",
+  "campos": [
+   [
+    "Classe",
+    "β2-agonista de curta ação"
+   ],
+   [
+    "Dose infantil",
+    "1 gota/3 kg (máx. 10 gotas) em 3–5 mL de SF, nebulizado a cada 20 min na 1ª hora"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquicardia, tremor, hipocalemia (mais que salbutamol)"
+   ],
+   [
+    "Atenção",
+    "Spray com espaçador é tão eficaz quanto nebulização"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": false,
+  "alias": [
+   "fenoterol"
+  ]
+ },
+ "montelucaste": {
+  "tipo": "Bulário",
+  "nome": "Montelucaste",
+  "resumo": "Antileucotrieno oral: alternativa ou adjuvante no controle da asma e na rinite alérgica.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista do receptor de leucotrienos"
+   ],
+   [
+    "Dose adulto",
+    "10 mg VO à noite"
+   ],
+   [
+    "Dose infantil",
+    "2–5 anos 4 mg; 6–14 anos 5 mg à noite"
+   ],
+   [
+    "Efeitos adversos",
+    "Alterações neuropsiquiátricas (pesadelos, agitação, ideação suicida): alerta da FDA"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": false,
+  "alias": [
+   "montelucaste"
+  ]
+ },
+ "aminofilina": {
+  "tipo": "Bulário",
+  "nome": "Aminofilina",
+  "resumo": "Metilxantina EV, hoje reservada a casos refratários de asma grave em ambiente monitorado.",
+  "campos": [
+   [
+    "Classe",
+    "Metilxantina"
+   ],
+   [
+    "Dose infantil",
+    "Ataque 5 mg/kg EV em 20–30 min (se sem teofilina prévia), manutenção 0,5–1 mg/kg/h"
+   ],
+   [
+    "Efeitos adversos",
+    "Janela terapêutica estreita: náusea, arritmias, convulsões"
+   ],
+   [
+    "Monitorar",
+    "Nível sérico, ECG"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": false,
+  "alias": [
+   "aminofilina"
+  ]
+ },
+ "palivizumabe": {
+  "tipo": "Bulário",
+  "nome": "Palivizumabe",
+  "resumo": "Anticorpo monoclonal anti-VSR (mensal) para grupos de risco; em transição para o nirsevimabe no SUS.",
+  "campos": [
+   [
+    "Classe",
+    "Anticorpo monoclonal anti-VSR"
+   ],
+   [
+    "Dose infantil",
+    "15 mg/kg IM mensal durante a sazonalidade (até 5 doses)"
+   ],
+   [
+    "Indicação",
+    "Prematuros extremos, cardiopatia congênita com repercussão, doença pulmonar crônica da prematuridade (critérios do MS)"
+   ],
+   [
+    "Atenção",
+    "Não trata a bronquiolite já instalada"
+   ]
+  ],
+  "sec": "asma-bva",
+  "sus": true,
+  "alias": [
+   "palivizumabe"
+  ]
+ },
+ "eritromicina": {
+  "tipo": "Bulário",
+  "nome": "Eritromicina",
+  "resumo": "Macrolídeo: coqueluche (alternativa), clamídia neonatal; colírio/pomada oftálmica na profilaxia neonatal.",
+  "campos": [
+   [
+    "Classe",
+    "Macrolídeo"
+   ],
+   [
+    "Dose adulto",
+    "500 mg VO 6/6 h"
+   ],
+   [
+    "Dose infantil",
+    "40–50 mg/kg/dia 6/6 h"
+   ],
+   [
+    "Atenção",
+    "No RN < 2 semanas, associa-se a estenose hipertrófica de piloro (azitromicina é preferida na coqueluche)"
+   ],
+   [
+    "Efeitos adversos",
+    "Intolerância gastrointestinal, QT longo"
+   ]
+  ],
+  "sec": "neo-pratica",
+  "sus": true,
+  "alias": [
+   "eritromicina"
+  ]
+ },
+ "naloxona": {
+  "tipo": "Bulário",
+  "nome": "Naloxona",
+  "resumo": "Antagonista opioide: depressão respiratória por opioide.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista opioide"
+   ],
+   [
+    "Dose adulto",
+    "0,04–0,4 mg EV, repetir a cada 2–3 min (até 2 mg; intranasal 4 mg)"
+   ],
+   [
+    "Dose infantil",
+    "0,1 mg/kg EV/IM/IO (máx. 2 mg)"
+   ],
+   [
+    "Atenção",
+    "Na sala de parto não faz parte da reanimação inicial: prioridade é ventilação"
+   ],
+   [
+    "Efeitos adversos",
+    "Abstinência aguda em dependente; meia-vida menor que a de muitos opioides (observar)"
+   ]
+  ],
+  "sec": "neo-sala",
+  "sus": true,
+  "alias": [
+   "naloxona"
+  ]
+ },
+ "vitk": {
+  "tipo": "Bulário",
+  "nome": "Vitamina K (fitomenadiona)",
+  "resumo": "Profilaxia da doença hemorrágica do RN e reversão da varfarina.",
+  "campos": [
+   [
+    "Classe",
+    "Vitamina lipossolúvel"
+   ],
+   [
+    "Dose infantil",
+    "RN: 1 mg IM na 1ª hora de vida (RN < 2.000 g: 0,5 mg)"
+   ],
+   [
+    "Dose adulto",
+    "Reversão da varfarina: 1–10 mg VO/EV conforme INR e sangramento"
+   ],
+   [
+    "Atenção",
+    "EV lento (risco de anafilaxia)"
+   ]
+  ],
+  "sec": "neo-rotina",
+  "sus": false,
+  "alias": [
+   "vitamina k",
+   "fitomenadiona"
+  ]
+ },
+ "vitd": {
+  "tipo": "Bulário",
+  "nome": "Vitamina D (colecalciferol)",
+  "resumo": "Suplementação na criança para prevenção de raquitismo.",
+  "campos": [
+   [
+    "Classe",
+    "Vitamina lipossolúvel"
+   ],
+   [
+    "Dose infantil",
+    "400 UI/dia VO do nascimento até 12 meses; 600 UI/dia de 12 a 24 meses (SBP)"
+   ],
+   [
+    "Atenção",
+    "Prematuros e grupos de risco podem precisar de doses maiores"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipercalcemia em excesso"
+   ]
+  ],
+  "sec": "puer-supl",
+  "sus": true,
+  "alias": [
+   "vitamina d",
+   "colecalciferol"
+  ]
+ },
+ "vita": {
+  "tipo": "Bulário",
+  "nome": "Vitamina A (retinol)",
+  "resumo": "Suplementação no sarampo e no programa nacional de prevenção da hipovitaminose A.",
+  "campos": [
+   [
+    "Classe",
+    "Vitamina lipossolúvel"
+   ],
+   [
+    "Dose infantil",
+    "Sarampo (OMS): < 6 meses 50.000 UI; 6–11 meses 100.000 UI; ≥ 12 meses 200.000 UI VO, no diagnóstico e no dia seguinte"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipertensão intracraniana benigna (abaulamento de fontanela), vômitos"
+   ],
+   [
+    "Atenção",
+    "Doses do sarampo: conferir a nota técnica vigente do MS"
+   ]
+  ],
+  "sec": "exant-sarampo",
+  "sus": true,
+  "alias": [
+   "vitamina a",
+   "retinol"
+  ]
+ },
+ "paracetamol": {
+  "tipo": "Bulário",
+  "nome": "Paracetamol",
+  "resumo": "Analgésico e antitérmico.",
+  "campos": [
+   [
+    "Classe",
+    "Analgésico/antipirético"
+   ],
+   [
+    "Dose adulto",
+    "500–1.000 mg VO 6/6 h (máx. 4 g/dia; 2–3 g em hepatopata ou alcoolista)"
+   ],
+   [
+    "Dose infantil",
+    "10–15 mg/kg/dose 4/4–6/6 h (máx. 75 mg/kg/dia)"
+   ],
+   [
+    "Gestação",
+    "Analgésico de escolha"
+   ],
+   [
+    "Efeitos adversos",
+    "Hepatotoxicidade em superdose (antídoto: N-acetilcisteína)"
+   ]
+  ],
+  "sec": "exant-pratica",
+  "sus": true,
+  "alias": [
+   "paracetamol"
+  ]
+ },
+ "ocitocina": {
+  "tipo": "Bulário",
+  "nome": "Ocitocina",
+  "resumo": "Uterotônico: prevenção (manejo ativo do 3º período) e tratamento da hemorragia pós-parto; indução e condução do trabalho de parto.",
+  "campos": [
+   [
+    "Classe",
+    "Hormônio uterotônico"
+   ],
+   [
+    "Dose adulto",
+    "Prevenção da HPP: 10 UI IM logo após o nascimento; HPP: 5 UI EV lento + 20–40 UI em 500 mL a 250 mL/h; indução: 1–2 mU/min, aumentar a cada 30–40 min"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquissistolia, intoxicação hídrica (hiponatremia) em doses altas prolongadas, hipotensão em bolus rápido"
+   ],
+   [
+    "Monitorar",
+    "Dinâmica uterina e BCF na indução"
+   ]
+  ],
+  "sec": "parto-fases",
+  "sus": false,
+  "alias": [
+   "ocitocina"
+  ]
+ },
+ "misoprostol": {
+  "tipo": "Bulário",
+  "nome": "Misoprostol",
+  "resumo": "Prostaglandina E1: indução do parto, preparo de colo, abortamento retido/incompleto (conforme protocolo) e HPP.",
+  "campos": [
+   [
+    "Classe",
+    "Análogo da prostaglandina E1"
+   ],
+   [
+    "Dose adulto",
+    "Indução com feto vivo a termo: 25 µg via vaginal a cada 6 h; HPP: 800 µg via retal ou sublingual"
+   ],
+   [
+    "Contraindicação",
+    "Cesárea anterior/cicatriz uterina na indução de termo (risco de rotura)"
+   ],
+   [
+    "Efeitos adversos",
+    "Taquissistolia, febre, calafrios, diarreia"
+   ],
+   [
+    "Atenção",
+    "Doses variam muito com a idade gestacional: conferir o protocolo do MS/Febrasgo"
+   ]
+  ],
+  "sec": "parto-terceiro",
+  "sus": true,
+  "alias": [
+   "misoprostol"
+  ]
+ },
+ "metilergo": {
+  "tipo": "Bulário",
+  "nome": "Metilergometrina",
+  "resumo": "Ergotamínico uterotônico, 2ª linha na HPP por atonia.",
+  "campos": [
+   [
+    "Classe",
+    "Alcaloide do ergot"
+   ],
+   [
+    "Dose adulto",
+    "0,2 mg IM, repetir em 20 min (máx. 5 doses); depois 0,2 mg 4/4–6/6 h"
+   ],
+   [
+    "Contraindicação",
+    "Hipertensão, pré-eclâmpsia, cardiopatia, uso de inibidores de protease"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipertensão, vasoespasmo, náusea"
+   ]
+  ],
+  "sec": "parto-hpp",
+  "sus": false,
+  "alias": [
+   "metilergometrina",
+   "ergometrina"
+  ]
+ },
+ "carbetocina": {
+  "tipo": "Bulário",
+  "nome": "Carbetocina",
+  "resumo": "Análogo da ocitocina de longa ação para prevenção da HPP (dose única).",
+  "campos": [
+   [
+    "Classe",
+    "Análogo da ocitocina termoestável"
+   ],
+   [
+    "Dose adulto",
+    "100 µg IM ou EV lento em dose única após o nascimento"
+   ],
+   [
+    "Contraindicação",
+    "Não usar para indução do parto"
+   ],
+   [
+    "Efeitos adversos",
+    "Cefaleia, náusea, hipotensão"
+   ]
+  ],
+  "sec": "parto-terceiro",
+  "sus": false,
+  "alias": [
+   "carbetocina"
+  ]
+ },
+ "acfolico": {
+  "tipo": "Bulário",
+  "nome": "Ácido fólico",
+  "resumo": "Prevenção de defeitos do tubo neural e de anemia megaloblástica.",
+  "campos": [
+   [
+    "Classe",
+    "Vitamina B9"
+   ],
+   [
+    "Dose adulto",
+    "0,4 mg/dia VO (na rede: 0,4 ou 5 mg conforme apresentação), ao menos 30 dias antes da concepção até 12 semanas; alto risco (DTN prévio, epilepsia em uso de anticonvulsivante, obesidade) 4–5 mg/dia"
+   ],
+   [
+    "Atenção",
+    "Não substitui o ácido folínico (pirimetamina, metotrexato)"
+   ]
+  ],
+  "sec": "risco",
+  "sus": true,
+  "alias": [
+   "ácido fólico"
+  ]
+ },
+ "antid": {
+  "tipo": "Bulário",
+  "nome": "Imunoglobulina anti-D",
+  "resumo": "Prevenção da aloimunização Rh na gestante Rh negativo não sensibilizada.",
+  "campos": [
+   [
+    "Classe",
+    "Imunoglobulina"
+   ],
+   [
+    "Dose adulto",
+    "300 µg IM: com 28 semanas (se Coombs indireto negativo), até 72 h após parto de RN Rh+, e após aborto, ectópica, mola, sangramento ou procedimento invasivo"
+   ],
+   [
+    "Contraindicação",
+    "Gestante já sensibilizada (Coombs indireto positivo)"
+   ],
+   [
+    "Atenção",
+    "Em hemorragia feto-materna volumosa, a dose pode precisar ser aumentada (teste de Kleihauer)"
+   ]
+  ],
+  "sec": "prenatal-cons",
+  "sus": false,
+  "alias": [
+   "imunoglobulina anti-d",
+   "imunoglobulina anti-rh",
+   "anti-d"
+  ]
+ },
+ "gluccalcio": {
+  "tipo": "Bulário",
+  "nome": "Gluconato de cálcio",
+  "resumo": "Antídoto da intoxicação por magnésio e estabilizador de membrana na hipercalemia; reposição na hipocalcemia.",
+  "campos": [
+   [
+    "Classe",
+    "Sal de cálcio"
+   ],
+   [
+    "Dose adulto",
+    "Intoxicação por Mg/hipercalemia: 10 mL a 10% (1 g) EV em 3–10 min, pode repetir"
+   ],
+   [
+    "Dose infantil",
+    "0,5–1 mL/kg a 10% (máx. 20 mL) EV lento"
+   ],
+   [
+    "Interações",
+    "Não misturar com bicarbonato ou ceftriaxona"
+   ],
+   [
+    "Efeitos adversos",
+    "Bradicardia se rápido, necrose se extravasar"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": false,
+  "alias": [
+   "gluconato de cálcio"
+  ]
+ },
+ "carvedilol": {
+  "tipo": "Bulário",
+  "nome": "Carvedilol",
+  "resumo": "Betabloqueador com ação α: IC com FE reduzida, pós-IAM, HAS; profilaxia de sangramento varicoso.",
+  "campos": [
+   [
+    "Classe",
+    "Betabloqueador não seletivo + bloqueio α1"
+   ],
+   [
+    "Dose adulto",
+    "IC: 3,125 mg VO 12/12 h, dobrar a cada 2 semanas até 25 mg 12/12 h (50 mg se > 85 kg)"
+   ],
+   [
+    "Contraindicação",
+    "IC descompensada, asma, BAV avançado"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipotensão, tontura, bradicardia, piora transitória da IC no início"
+   ]
+  ],
+  "sec": "antihipertensivos",
+  "sus": true,
+  "alias": [
+   "carvedilol"
+  ]
+ },
+ "heparina": {
+  "tipo": "Bulário",
+  "nome": "Heparina não fracionada",
+  "resumo": "Anticoagulante parenteral: TEV, SCA, profilaxia de TEV, anticoagulação na gestação e na DRC.",
+  "campos": [
+   [
+    "Classe",
+    "Heparina não fracionada (potencializa antitrombina)"
+   ],
+   [
+    "Dose adulto",
+    "Profilaxia 5.000 UI SC 8/8–12/12 h; tratamento 80 UI/kg EV em bolus + 18 UI/kg/h, ajustar pelo TTPa"
+   ],
+   [
+    "Gestação",
+    "Segura (não atravessa a placenta)"
+   ],
+   [
+    "Antídoto",
+    "Protamina"
+   ],
+   [
+    "Efeitos adversos",
+    "Sangramento, trombocitopenia induzida por heparina (plaquetas no 5º–10º dia)"
+   ],
+   [
+    "Monitorar",
+    "TTPa, plaquetas"
+   ]
+  ],
+  "sec": "risco",
+  "sus": true,
+  "alias": [
+   "heparina não fracionada",
+   "heparina"
+  ]
+ },
+ "enoxaparina": {
+  "tipo": "Bulário",
+  "nome": "Enoxaparina",
+  "resumo": "Heparina de baixo peso molecular: profilaxia e tratamento de TEV, SCA, trombofilia na gestação.",
+  "campos": [
+   [
+    "Classe",
+    "Heparina de baixo peso molecular"
+   ],
+   [
+    "Dose adulto",
+    "Profilaxia 40 mg SC 1×/dia; tratamento 1 mg/kg SC 12/12 h"
+   ],
+   [
+    "Ajuste renal",
+    "ClCr < 30: profilaxia 20 mg/dia; tratamento 1 mg/kg 1×/dia"
+   ],
+   [
+    "Gestação",
+    "Anticoagulante de escolha na gestação"
+   ],
+   [
+    "Efeitos adversos",
+    "Sangramento, TIH (menos que HNF)"
+   ],
+   [
+    "Monitorar",
+    "Plaquetas; anti-Xa em obesos, gestantes e DRC"
+   ]
+  ],
+  "sec": "risco",
+  "sus": true,
+  "alias": [
+   "enoxaparina"
+  ]
+ },
+ "diazepam": {
+  "tipo": "Bulário",
+  "nome": "Diazepam",
+  "resumo": "Benzodiazepínico: crise convulsiva/estado de mal, abstinência alcoólica, ansiedade aguda.",
+  "campos": [
+   [
+    "Classe",
+    "Benzodiazepínico"
+   ],
+   [
+    "Dose adulto",
+    "Convulsão 5–10 mg EV lento (até 2 doses); abstinência alcoólica 10–20 mg VO conforme sintomas"
+   ],
+   [
+    "Dose infantil",
+    "0,2–0,3 mg/kg EV (máx. 10 mg) ou 0,5 mg/kg retal"
+   ],
+   [
+    "Atenção",
+    "Na eclâmpsia, o anticonvulsivante de escolha é o sulfato de magnésio, não o diazepam"
+   ],
+   [
+    "Antídoto",
+    "Flumazenil"
+   ],
+   [
+    "Efeitos adversos",
+    "Depressão respiratória, hipotensão, flebite (EV)"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": true,
+  "alias": [
+   "diazepam"
+  ]
+ },
+ "fenitoina": {
+  "tipo": "Bulário",
+  "nome": "Fenitoína",
+  "resumo": "Anticonvulsivante de 2ª linha no estado de mal epiléptico e na epilepsia focal.",
+  "campos": [
+   [
+    "Classe",
+    "Anticonvulsivante (bloqueio de canais de sódio)"
+   ],
+   [
+    "Dose adulto",
+    "Ataque 20 mg/kg EV em SF, máx. 50 mg/min; manutenção 100 mg 8/8 h"
+   ],
+   [
+    "Dose infantil",
+    "Ataque 20 mg/kg EV (máx. 1 mg/kg/min)"
+   ],
+   [
+    "Gestação",
+    "Teratogênica (síndrome da hidantoína fetal)"
+   ],
+   [
+    "Efeitos adversos",
+    "Arritmia e hipotensão na infusão rápida, hiperplasia gengival, hirsutismo, nistagmo, ataxia"
+   ],
+   [
+    "Monitorar",
+    "ECG e PA na infusão; nível sérico"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": true,
+  "alias": [
+   "fenitoína"
+  ]
+ },
+ "midazolam": {
+  "tipo": "Bulário",
+  "nome": "Midazolam",
+  "resumo": "Benzodiazepínico de ação curta: convulsão sem acesso venoso (IM/intranasal), sedação para procedimentos e IOT.",
+  "campos": [
+   [
+    "Classe",
+    "Benzodiazepínico"
+   ],
+   [
+    "Dose adulto",
+    "Convulsão 10 mg IM (> 40 kg); sedação 1–2,5 mg EV titulado"
+   ],
+   [
+    "Dose infantil",
+    "0,2 mg/kg IM ou intranasal (máx. 10 mg); sedação 0,05–0,1 mg/kg EV"
+   ],
+   [
+    "Antídoto",
+    "Flumazenil"
+   ],
+   [
+    "Efeitos adversos",
+    "Depressão respiratória, hipotensão"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": true,
+  "alias": [
+   "midazolam"
+  ]
+ },
+ "fenobarbital": {
+  "tipo": "Bulário",
+  "nome": "Fenobarbital",
+  "resumo": "Barbitúrico: estado de mal refratário, convulsão neonatal (1ª escolha no RN).",
+  "campos": [
+   [
+    "Classe",
+    "Barbitúrico"
+   ],
+   [
+    "Dose adulto",
+    "Ataque 15–20 mg/kg EV lento"
+   ],
+   [
+    "Dose infantil",
+    "RN e criança: ataque 20 mg/kg EV; manutenção 3–5 mg/kg/dia"
+   ],
+   [
+    "Interações",
+    "Indutor enzimático potente"
+   ],
+   [
+    "Efeitos adversos",
+    "Depressão respiratória, sedação, hipotensão"
+   ]
+  ],
+  "sec": "magnesio",
+  "sus": true,
+  "alias": [
+   "fenobarbital"
+  ]
+ },
+ "clindamicina": {
+  "tipo": "Bulário",
+  "nome": "Clindamicina",
+  "resumo": "Lincosamida: anaeróbios e gram-positivos; abortamento infectado e endometrite (com gentamicina), pele e partes moles, alternativa em alérgicos.",
+  "campos": [
+   [
+    "Classe",
+    "Lincosamida"
+   ],
+   [
+    "Dose adulto",
+    "600–900 mg EV 8/8 h; VO 300–450 mg 6/6–8/8 h"
+   ],
+   [
+    "Dose infantil",
+    "20–40 mg/kg/dia 6/6–8/8 h"
+   ],
+   [
+    "Gestação",
+    "Segura"
+   ],
+   [
+    "Efeitos adversos",
+    "Colite por C. difficile (risco alto), diarreia"
+   ]
+  ],
+  "sec": "sang-abort",
+  "sus": true,
+  "alias": [
+   "clindamicina"
+  ]
+ },
+ "actinomicina": {
+  "tipo": "Bulário",
+  "nome": "Actinomicina D (dactinomicina)",
+  "resumo": "Quimioterápico de agente único na neoplasia trofoblástica gestacional de baixo risco (alternativa ao metotrexato).",
+  "campos": [
+   [
+    "Classe",
+    "Antibiótico antitumoral"
+   ],
+   [
+    "Dose adulto",
+    "Esquemas de centro de referência (ex.: 1,25 mg/m² EV a cada 2 semanas)"
+   ],
+   [
+    "Efeitos adversos",
+    "Náusea, mucosite, alopecia, mielossupressão, necrose se extravasar"
+   ],
+   [
+    "Atenção",
+    "Prescrição restrita a serviço de referência em doença trofoblástica"
+   ]
+  ],
+  "sec": "sang-mola",
+  "sus": false,
+  "alias": [
+   "actinomicina"
+  ]
+ },
+ "cabergolina": {
+  "tipo": "Bulário",
+  "nome": "Cabergolina",
+  "resumo": "Agonista dopaminérgico: inibição da lactação (mãe com HIV, HTLV) e hiperprolactinemia/prolactinoma.",
+  "campos": [
+   [
+    "Classe",
+    "Agonista dopaminérgico D2"
+   ],
+   [
+    "Dose adulto",
+    "Inibição da lactação: 1 mg VO dose única logo após o parto; hiperprolactinemia 0,25–1 mg 2×/semana"
+   ],
+   [
+    "Contraindicação",
+    "Pré-eclâmpsia/hipertensão não controlada, psicose puerperal"
+   ],
+   [
+    "Efeitos adversos",
+    "Náusea, tontura, hipotensão; doses altas prolongadas: valvopatia"
+   ]
+  ],
+  "sec": "infgest-hiv",
+  "sus": true,
+  "alias": [
+   "cabergolina"
+  ]
+ },
+ "azt": {
+  "tipo": "Bulário",
+  "nome": "Zidovudina (AZT)",
+  "resumo": "ITRN usado hoje sobretudo na prevenção da transmissão vertical: AZT EV intraparto e xarope no RN exposto.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor nucleosídeo da transcriptase reversa"
+   ],
+   [
+    "Dose adulto",
+    "Intraparto: 2 mg/kg EV na 1ª hora, depois 1 mg/kg/h até o clampeamento (cesárea: iniciar 3 h antes)"
+   ],
+   [
+    "Dose infantil",
+    "RN exposto: profilaxia VO por 4 semanas (dose conforme IG no PCDT de transmissão vertical)"
+   ],
+   [
+    "Efeitos adversos",
+    "Anemia, neutropenia, náusea, miopatia"
+   ],
+   [
+    "Monitorar",
+    "Hemograma"
+   ]
+  ],
+  "sec": "infgest-hiv",
+  "sus": true,
+  "alias": [
+   "AZT",
+   "zidovudina"
+  ]
+ },
+ "estriol": {
+  "tipo": "Bulário",
+  "nome": "Estriol creme vaginal",
+  "resumo": "Estrogênio tópico: atrofia vulvovaginal da pós-menopausa (inclusive antes da coleta/colposcopia).",
+  "campos": [
+   [
+    "Classe",
+    "Estrogênio de baixa potência"
+   ],
+   [
+    "Dose adulto",
+    "1 aplicação (0,5 mg) à noite por 2–3 semanas, depois 2×/semana"
+   ],
+   [
+    "Contraindicação",
+    "Câncer de mama ou endométrio atual, sangramento genital não investigado, TEV ativo"
+   ],
+   [
+    "Efeitos adversos",
+    "Ardor local, mastalgia"
+   ]
+  ],
+  "sec": "colo-esp",
+  "sus": true,
+  "alias": [
+   "estriol"
+  ]
+ },
+ "imiquimode": {
+  "tipo": "Bulário",
+  "nome": "Imiquimode creme",
+  "resumo": "Imunomodulador tópico para verrugas anogenitais (HPV), aplicado pela própria pessoa.",
+  "campos": [
+   [
+    "Classe",
+    "Imunomodulador tópico"
+   ],
+   [
+    "Dose adulto",
+    "Aplicar à noite 3×/semana por até 16 semanas, lavar após 6–10 h"
+   ],
+   [
+    "Gestação",
+    "Não recomendado"
+   ],
+   [
+    "Efeitos adversos",
+    "Eritema, erosão e ardor local"
+   ]
+  ],
+  "sec": "colo-esp",
+  "sus": true,
+  "alias": [
+   "imiquimode"
+  ]
+ },
+ "cefazolina": {
+  "tipo": "Bulário",
+  "nome": "Cefazolina",
+  "resumo": "Cefalosporina de 1ª geração: profilaxia cirúrgica de escolha; infecções de pele por estafilococo sensível.",
+  "campos": [
+   [
+    "Classe",
+    "Cefalosporina 1ª geração"
+   ],
+   [
+    "Dose adulto",
+    "Profilaxia 2 g EV (3 g se ≥ 120 kg) 0–60 min antes da incisão; repique a cada 4 h de cirurgia"
+   ],
+   [
+    "Dose infantil",
+    "Profilaxia 30 mg/kg EV"
+   ],
+   [
+    "Ajuste renal",
+    "Tratamento: espaçar com ClCr < 35"
+   ],
+   [
+    "Atenção",
+    "Profilaxia por no máximo 24 h"
+   ]
+  ],
+  "sec": "ap-atb",
+  "sus": false,
+  "alias": [
+   "cefazolina"
+  ]
+ },
+ "dipirona": {
+  "tipo": "Bulário",
+  "nome": "Dipirona (metamizol)",
+  "resumo": "Analgésico e antitérmico muito usado no Brasil.",
+  "campos": [
+   [
+    "Classe",
+    "Analgésico/antipirético (pirazolona)"
+   ],
+   [
+    "Dose adulto",
+    "1 g VO/EV 6/6 h (máx. 4 g/dia)"
+   ],
+   [
+    "Dose infantil",
+    "10–25 mg/kg/dose 6/6 h (a partir de 3 meses / 5 kg)"
+   ],
+   [
+    "Contraindicação",
+    "Alergia a pirazolonas, discrasias sanguíneas"
+   ],
+   [
+    "Efeitos adversos",
+    "Hipotensão (EV rápido), agranulocitose (rara)"
+   ]
+  ],
+  "sec": "ap-conduta",
+  "sus": true,
+  "alias": [
+   "dipirona",
+   "metamizol"
+  ]
+ },
+ "diclofenaco": {
+  "tipo": "Bulário",
+  "nome": "Diclofenaco",
+  "resumo": "AINE: cólica biliar e renal, dor musculoesquelética.",
+  "campos": [
+   [
+    "Classe",
+    "AINE"
+   ],
+   [
+    "Dose adulto",
+    "75 mg IM dose única; VO 50 mg 8/8 h"
+   ],
+   [
+    "Ajuste renal",
+    "Evitar na DRC e hipovolemia"
+   ],
+   [
+    "Gestação",
+    "Evitar a partir de 20 semanas"
+   ],
+   [
+    "Efeitos adversos",
+    "Úlcera/sangramento digestivo, lesão renal, risco cardiovascular"
+   ]
+  ],
+  "sec": "bil-colec",
+  "sus": false,
+  "alias": [
+   "diclofenaco"
+  ]
+ },
+ "cetoprofeno": {
+  "tipo": "Bulário",
+  "nome": "Cetoprofeno",
+  "resumo": "AINE parenteral usado na cólica biliar e renal.",
+  "campos": [
+   [
+    "Classe",
+    "AINE"
+   ],
+   [
+    "Dose adulto",
+    "100 mg EV/IM 12/12 h (máx. 300 mg/dia)"
+   ],
+   [
+    "Ajuste renal",
+    "Evitar na DRC"
+   ],
+   [
+    "Efeitos adversos",
+    "Gastrite/úlcera, lesão renal"
+   ]
+  ],
+  "sec": "bil-colec",
+  "sus": false,
+  "alias": [
+   "cetoprofeno"
+  ]
+ },
+ "cetamina": {
+  "tipo": "Bulário",
+  "nome": "Cetamina",
+  "resumo": "Anestésico dissociativo: indução em instável/broncoespasmo, sedoanalgesia, analgesia em dose baixa.",
+  "campos": [
+   [
+    "Classe",
+    "Antagonista NMDA"
+   ],
+   [
+    "Dose adulto",
+    "Indução 1–2 mg/kg EV; analgesia 0,1–0,3 mg/kg EV"
+   ],
+   [
+    "Dose infantil",
+    "Sedação 1–2 mg/kg EV ou 4–5 mg/kg IM"
+   ],
+   [
+    "Efeitos adversos",
+    "Reações de emergência (alucinações), sialorreia, aumento de PA e FC"
+   ]
+  ],
+  "sec": "uro-lit",
+  "sus": false,
+  "alias": [
+   "cetamina"
+  ]
+ },
+ "tansulosina": {
+  "tipo": "Bulário",
+  "nome": "Tansulosina",
+  "resumo": "Alfabloqueador uroseletivo: HPB e terapia expulsiva de cálculo ureteral distal > 5 mm.",
+  "campos": [
+   [
+    "Classe",
+    "Bloqueador α1A"
+   ],
+   [
+    "Dose adulto",
+    "0,4 mg VO 1×/dia"
+   ],
+   [
+    "Efeitos adversos",
+    "Ejaculação retrógrada, tontura, hipotensão ortostática"
+   ],
+   [
+    "Atenção",
+    "Síndrome da íris flácida: avisar o oftalmologista antes de cirurgia de catarata"
+   ]
+  ],
+  "sec": "uro-lit",
+  "sus": false,
+  "alias": [
+   "tansulosina"
+  ]
+ },
+ "finasterida": {
+  "tipo": "Bulário",
+  "nome": "Finasterida",
+  "resumo": "Inibidor da 5-alfa-redutase: HPB com próstata > 30 mL; alopecia androgenética (1 mg).",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da 5-alfa-redutase tipo 2"
+   ],
+   [
+    "Dose adulto",
+    "5 mg VO 1×/dia (efeito em 6–12 meses)"
+   ],
+   [
+    "Efeitos adversos",
+    "Disfunção erétil, redução da libido, ginecomastia"
+   ],
+   [
+    "Atenção",
+    "Reduz o PSA em ~50%: interpretar o PSA considerando o uso"
+   ],
+   [
+    "Contraindicação",
+    "Mulheres grávidas não devem manipular comprimidos partidos"
+   ]
+  ],
+  "sec": "uro-prost",
+  "sus": true,
+  "alias": [
+   "finasterida"
+  ]
+ },
+ "dutasterida": {
+  "tipo": "Bulário",
+  "nome": "Dutasterida",
+  "resumo": "Inibidor da 5-alfa-redutase (tipos 1 e 2) para HPB.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da 5-alfa-redutase"
+   ],
+   [
+    "Dose adulto",
+    "0,5 mg VO 1×/dia"
+   ],
+   [
+    "Efeitos adversos",
+    "Disfunção sexual"
+   ],
+   [
+    "Atenção",
+    "Reduz o PSA em ~50%"
+   ]
+  ],
+  "sec": "uro-prost",
+  "sus": false,
+  "alias": [
+   "dutasterida"
+  ]
+ },
+ "tadalafila": {
+  "tipo": "Bulário",
+  "nome": "Tadalafila",
+  "resumo": "Inibidor da PDE-5: disfunção erétil e sintomas urinários da HPB.",
+  "campos": [
+   [
+    "Classe",
+    "Inibidor da fosfodiesterase 5"
+   ],
+   [
+    "Dose adulto",
+    "HPB 5 mg VO 1×/dia; DE 10–20 mg sob demanda"
+   ],
+   [
+    "Interações",
+    "Contraindicada com nitratos (hipotensão grave) por 48 h"
+   ],
+   [
+    "Efeitos adversos",
+    "Cefaleia, rubor, dispepsia, dor lombar"
+   ]
+  ],
+  "sec": "uro-prost",
+  "sus": false,
+  "alias": [
+   "tadalafila"
+  ]
+ },
+ "oxibutinina": {
+  "tipo": "Bulário",
+  "nome": "Oxibutinina",
+  "resumo": "Antimuscarínico para bexiga hiperativa e incontinência de urgência.",
+  "campos": [
+   [
+    "Classe",
+    "Antimuscarínico"
+   ],
+   [
+    "Dose adulto",
+    "5 mg VO 8/8–12/12 h"
+   ],
+   [
+    "Idoso",
+    "Evitar (critérios de Beers): delirium, constipação, retenção"
+   ],
+   [
+    "Contraindicação",
+    "Retenção urinária, glaucoma de ângulo fechado"
+   ],
+   [
+    "Efeitos adversos",
+    "Boca seca, constipação, confusão"
+   ]
+  ],
+  "sec": "uro-prost",
+  "sus": false,
+  "alias": [
+   "oxibutinina"
+  ]
+ },
+ "tiamina": {
+  "tipo": "Bulário",
+  "nome": "Tiamina (vitamina B1)",
+  "resumo": "Prevenção e tratamento da encefalopatia de Wernicke em alcoolistas e desnutridos.",
+  "campos": [
+   [
+    "Classe",
+    "Vitamina B1"
+   ],
+   [
+    "Dose adulto",
+    "Profilaxia 100 mg/dia; Wernicke 200–500 mg EV 8/8 h por 3–5 dias"
+   ],
+   [
+    "Atenção",
+    "Dar antes ou junto da glicose em alcoolista/desnutrido"
+   ]
+  ],
+  "sec": "pan-trat",
+  "sus": true,
+  "alias": [
+   "tiamina"
+  ]
+ },
+ "isoniazida": {
+  "tipo": "Bulário",
+  "nome": "Isoniazida",
+  "resumo": "Componente H do esquema da tuberculose e base do tratamento da infecção latente (ILTB).",
+  "campos": [
+   [
+    "Classe",
+    "Antituberculoso (inibe síntese de ácido micólico)"
+   ],
+   [
+    "Dose adulto",
+    "TB: 5 mg/kg/dia (no RHZE); ILTB: 5–10 mg/kg/dia (máx. 300 mg) por 6–9 meses, ou no esquema 3HP"
+   ],
+   [
+    "Dose infantil",
+    "TB e ILTB: 10 mg/kg/dia (máx. 300 mg)"
+   ],
+   [
+    "Ajuste hepático",
+    "Suspender se transaminases > 3× com sintomas ou > 5× sem sintomas"
+   ],
+   [
+    "Efeitos adversos",
+    "Hepatite (maior risco em idoso, alcoolista), neuropatia periférica (prevenir com piridoxina)"
+   ],
+   [
+    "Interações",
+    "Aumenta fenitoína e carbamazepina"
+   ]
+  ],
+  "sec": "tb-iltb",
+  "sus": true,
+  "alias": [
+   "isoniazida"
+  ]
+ },
+ "apgarfam": {
+  "tipo": "Escore",
+  "nome": "APGAR familiar",
+  "resumo": "Mede a satisfação de um membro com o funcionamento da sua família (Smilkstein).",
+  "campos": [
+   [
+    "A",
+    "Adaptação: ajuda da família quando algo preocupa"
+   ],
+   [
+    "P",
+    "Participação: conversa e divisão de problemas"
+   ],
+   [
+    "G",
+    "Crescimento (growth): apoio a novas atividades"
+   ],
+   [
+    "A",
+    "Afeição: expressão de afeto e emoções"
+   ],
+   [
+    "R",
+    "Resolução (resolve): tempo compartilhado"
+   ],
+   [
+    "Pontos",
+    "Quase sempre 2 · às vezes 1 · raramente 0"
+   ]
+  ],
+  "sec": "mfc-fam",
+  "alias": [
+   "APGAR familiar"
+  ],
+  "calc": [
+   [
+    "Adaptação",
+    [
+     [
+      "Raramente",
+      0
+     ],
+     [
+      "Às vezes",
+      1
+     ],
+     [
+      "Quase sempre",
+      2
+     ]
+    ]
+   ],
+   [
+    "Participação",
+    [
+     [
+      "Raramente",
+      0
+     ],
+     [
+      "Às vezes",
+      1
+     ],
+     [
+      "Quase sempre",
+      2
+     ]
+    ]
+   ],
+   [
+    "Crescimento",
+    [
+     [
+      "Raramente",
+      0
+     ],
+     [
+      "Às vezes",
+      1
+     ],
+     [
+      "Quase sempre",
+      2
+     ]
+    ]
+   ],
+   [
+    "Afeição",
+    [
+     [
+      "Raramente",
+      0
+     ],
+     [
+      "Às vezes",
+      1
+     ],
+     [
+      "Quase sempre",
+      2
+     ]
+    ]
+   ],
+   [
+    "Resolução",
+    [
+     [
+      "Raramente",
+      0
+     ],
+     [
+      "Às vezes",
+      1
+     ],
+     [
+      "Quase sempre",
+      2
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    7,
+    10,
+    "Família funcional"
+   ],
+   [
+    4,
+    6,
+    "Moderadamente disfuncional"
+   ],
+   [
+    0,
+    3,
+    "Gravemente disfuncional"
+   ]
+  ]
+ },
+ "firo": {
+  "tipo": "Classificação",
+  "nome": "FIRO (abordagem familiar)",
+  "resumo": "Avalia como a família funciona em três dimensões, útil em mudanças de papéis e conflitos.",
+  "campos": [
+   [
+    "Inclusão",
+    "Quem pertence, como os membros se conectam (papéis, estrutura)"
+   ],
+   [
+    "Controle",
+    "Como o poder é exercido (dominante, reativo, colaborativo)"
+   ],
+   [
+    "Intimidade",
+    "Como se compartilham sentimentos e vulnerabilidades"
+   ]
+  ],
+  "sec": "mfc-fam",
+  "alias": [
+   "FIRO"
+  ]
+ },
+ "practice": {
+  "tipo": "Classificação",
+  "nome": "PRACTICE (casos familiares complexos)",
+  "resumo": "Roteiro para organizar a reunião familiar em casos complexos.",
+  "campos": [
+   [
+    "P",
+    "Problema apresentado"
+   ],
+   [
+    "R",
+    "Papéis (roles) e estrutura"
+   ],
+   [
+    "A",
+    "Afeto"
+   ],
+   [
+    "C",
+    "Comunicação"
+   ],
+   [
+    "T",
+    "Tempo no ciclo de vida"
+   ],
+   [
+    "I",
+    "Doença (illness) na família, passada e presente"
+   ],
+   [
+    "C",
+    "Enfrentamento (coping) de estresse"
+   ],
+   [
+    "E",
+    "Ecologia: rede de apoio e meio"
+   ]
+  ],
+  "sec": "mfc-fam",
+  "alias": [
+   "PRACTICE"
+  ]
+ },
+ "leavell": {
+  "tipo": "Classificação",
+  "nome": "Níveis de prevenção (Leavell e Clark + quaternária)",
+  "resumo": "Os níveis de prevenção pela história natural da doença, com a prevenção quaternária de Jamoulle.",
+  "campos": [
+   [
+    "Primária",
+    "Promoção da saúde e proteção específica (vacina, saneamento)"
+   ],
+   [
+    "Secundária",
+    "Diagnóstico precoce e tratamento imediato (rastreamento)"
+   ],
+   [
+    "Terciária",
+    "Limitação do dano e reabilitação"
+   ],
+   [
+    "Quaternária",
+    "Evitar intervenção excessiva e iatrogenia"
+   ]
+  ],
+  "sec": "mfc-prev",
+  "alias": [
+   "Leavell"
+  ]
+ },
+ "starfield": {
+  "tipo": "Classificação",
+  "nome": "Atributos da APS (Starfield)",
+  "resumo": "Atributos que definem uma atenção primária de qualidade.",
+  "campos": [
+   [
+    "Essenciais",
+    "Primeiro contato · longitudinalidade · integralidade · coordenação do cuidado"
+   ],
+   [
+    "Derivados",
+    "Orientação familiar · orientação comunitária · competência cultural"
+   ]
+  ],
+  "sec": "sus-aps",
+  "alias": [
+   "Starfield"
+  ]
+ },
+ "schilling": {
+  "tipo": "Classificação",
+  "nome": "Classificação de Schilling",
+  "resumo": "Relação entre trabalho e doença, usada como referência clássica em saúde do trabalhador.",
+  "campos": [
+   [
+    "Grupo I",
+    "Trabalho como causa necessária (silicose, saturnismo, PAIR)"
+   ],
+   [
+    "Grupo II",
+    "Trabalho como fator contributivo, não necessário (doença coronariana, varizes, alguns cânceres)"
+   ],
+   [
+    "Grupo III",
+    "Trabalho como provocador ou agravante de doença preexistente (asma, dermatite de contato alérgica, transtornos mentais)"
+   ]
+  ],
+  "sec": "trab-nexo",
+  "alias": [
+   "Schilling"
+  ]
+ },
+ "nyhus": {
+  "tipo": "Classificação",
+  "nome": "Classificação de Nyhus",
+  "resumo": "Classificação clássica das hérnias da virilha, ainda cobrada em prova.",
+  "campos": [
+   [
+    "I",
+    "Indireta com anel interno normal (criança/jovem)"
+   ],
+   [
+    "II",
+    "Indireta com anel interno alargado, parede posterior íntegra"
+   ],
+   [
+    "IIIA",
+    "Direta"
+   ],
+   [
+    "IIIB",
+    "Indireta grande com parede posterior comprometida (inclui mista e por deslizamento)"
+   ],
+   [
+    "IIIC",
+    "Femoral"
+   ],
+   [
+    "IV",
+    "Recidivada (A direta, B indireta, C femoral, D mista)"
+   ]
+  ],
+  "sec": "hernia-ing",
+  "alias": [
+   "Nyhus"
+  ]
+ },
+ "meld": {
+  "tipo": "Escore",
+  "nome": "MELD (gravidade da hepatopatia)",
+  "resumo": "Estima a mortalidade em 3 meses na cirrose; usado para priorizar transplante e avaliar risco cirúrgico.",
+  "campos": [
+   [
+    "Variáveis",
+    "Bilirrubina, INR, creatinina (MELD-Na inclui sódio)"
+   ],
+   [
+    "Risco cirúrgico",
+    "MELD < 10 baixo · 10–15 intermediário · > 15 alto (evitar cirurgia eletiva)"
+   ],
+   [
+    "Transplante",
+    "Prioridade na lista conforme MELD"
+   ]
+  ],
+  "sec": "hernia-umb",
+  "alias": [
+   "MELD"
+  ]
+ },
+ "ipss": {
+  "tipo": "Escore",
+  "nome": "IPSS (sintomas prostáticos)",
+  "resumo": "Escore internacional de sintomas prostáticos: 7 perguntas de 0 a 5 sobre o último mês.",
+  "campos": [
+   [
+    "Perguntas",
+    "Esvaziamento incompleto, frequência, intermitência, urgência, jato fraco, esforço, noctúria"
+   ],
+   [
+    "Qualidade de vida",
+    "Pergunta extra (0–6), não soma"
+   ]
+  ],
+  "sec": "uro-prost",
+  "alias": [
+   "IPSS"
+  ],
+  "calc": [
+   [
+    "Esvaziamento incompleto",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Frequência (< 2 h)",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Intermitência",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Urgência",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Jato fraco",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Esforço para urinar",
+    [
+     [
+      "Nunca",
+      0
+     ],
+     [
+      "< 1 em 5",
+      1
+     ],
+     [
+      "< metade",
+      2
+     ],
+     [
+      "Metade",
+      3
+     ],
+     [
+      "> metade",
+      4
+     ],
+     [
+      "Quase sempre",
+      5
+     ]
+    ]
+   ],
+   [
+    "Noctúria (vezes/noite)",
+    [
+     [
+      "0",
+      0
+     ],
+     [
+      "1",
+      1
+     ],
+     [
+      "2",
+      2
+     ],
+     [
+      "3",
+      3
+     ],
+     [
+      "4",
+      4
+     ],
+     [
+      "≥ 5",
+      5
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    7,
+    "Sintomas leves"
+   ],
+   [
+    8,
+    19,
+    "Sintomas moderados"
+   ],
+   [
+    20,
+    35,
+    "Sintomas graves"
+   ]
+  ]
+ },
+ "hasbled": {
+  "tipo": "Escore",
+  "nome": "HAS-BLED (risco de sangramento)",
+  "resumo": "Risco de sangramento maior em anticoagulados; serve para corrigir fatores modificáveis, não para negar anticoagulação.",
+  "campos": [
+   [
+    "H",
+    "Hipertensão não controlada (PAS > 160)"
+   ],
+   [
+    "A",
+    "Função renal ou hepática alterada (1 cada)"
+   ],
+   [
+    "S",
+    "AVC prévio"
+   ],
+   [
+    "B",
+    "Sangramento prévio ou predisposição"
+   ],
+   [
+    "L",
+    "INR lábil"
+   ],
+   [
+    "E",
+    "Idade > 65"
+   ],
+   [
+    "D",
+    "Drogas (antiagregante/AINE) ou álcool (1 cada)"
+   ]
+  ],
+  "sec": "arrit-fa",
+  "alias": [
+   "HAS-BLED"
+  ],
+  "calc": [
+   [
+    "Hipertensão (PAS > 160)",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Função renal alterada",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Função hepática alterada",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "AVC prévio",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Sangramento prévio",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "INR lábil",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Idade > 65",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Antiagregante/AINE",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Álcool ≥ 8 doses/semana",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    2,
+    "Risco baixo a moderado"
+   ],
+   [
+    3,
+    9,
+    "Alto risco: corrigir fatores e acompanhar de perto"
+   ]
+  ]
+ },
+ "phq9": {
+  "tipo": "Escore",
+  "nome": "PHQ-9 (rastreio de depressão)",
+  "resumo": "Questionário de 9 itens sobre as últimas 2 semanas; rastreia e gradua a depressão. O item 9 (ideação suicida) exige avaliação imediata se positivo.",
+  "campos": [
+   [
+    "Itens",
+    "Anedonia, humor deprimido, sono, cansaço, apetite, culpa, concentração, lentidão/agitação, pensamentos de morte"
+   ],
+   [
+    "Atenção",
+    "Qualquer pontuação no item 9: avaliar risco de suicídio"
+   ]
+  ],
+  "sec": "humor-dep",
+  "alias": [
+   "PHQ-9"
+  ],
+  "calc": [
+   [
+    "Pouco interesse ou prazer",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Desânimo, depressão",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Sono (pouco ou demais)",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Cansaço",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Apetite",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Sentir-se mal consigo",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Concentração",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Lentidão ou agitação",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ],
+   [
+    "Pensar em morte ou se ferir",
+    [
+     [
+      "Nenhuma vez",
+      0
+     ],
+     [
+      "Vários dias",
+      1
+     ],
+     [
+      "Mais da metade",
+      2
+     ],
+     [
+      "Quase todo dia",
+      3
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    4,
+    "Mínima"
+   ],
+   [
+    5,
+    9,
+    "Leve"
+   ],
+   [
+    10,
+    14,
+    "Moderada"
+   ],
+   [
+    15,
+    19,
+    "Moderadamente grave"
+   ],
+   [
+    20,
+    27,
+    "Grave"
+   ]
+  ]
+ },
+ "ranson": {
+  "tipo": "Escore",
+  "nome": "Critérios de Ranson",
+  "resumo": "Escore clássico de gravidade da pancreatite (versão não biliar), com 5 critérios na admissão e 6 em 48 h. Hoje BISAP e Atlanta são preferidos, mas ainda cai.",
+  "campos": [
+   [
+    "Admissão",
+    "Idade > 55 · leucócitos > 16.000 · glicose > 200 · LDH > 350 · AST > 250"
+   ],
+   [
+    "48 h",
+    "Queda de Ht > 10% · aumento de ureia > 5 · Ca < 8 · PaO₂ < 60 · déficit de base > 4 · sequestro de líquido > 6 L"
+   ]
+  ],
+  "sec": "pan-grav",
+  "alias": [
+   "Ranson"
+  ],
+  "calc": [
+   [
+    "Idade > 55",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Leucócitos > 16.000",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Glicose > 200",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "LDH > 350",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "AST > 250",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Queda de Ht > 10%",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Aumento de ureia > 5 mg/dL",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Cálcio < 8",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "PaO₂ < 60",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Déficit de base > 4",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Sequestro > 6 L",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    2,
+    "Leve"
+   ],
+   [
+    3,
+    11,
+    "Grave (≥ 3)"
+   ]
+  ]
+ },
+ "bethesda": {
+  "tipo": "Classificação",
+  "nome": "Sistema Bethesda (citologia de tireoide)",
+  "resumo": "Classificação do resultado da PAAF de nódulo tireoidiano e conduta.",
+  "campos": [
+   [
+    "I",
+    "Não diagnóstico: repetir PAAF"
+   ],
+   [
+    "II",
+    "Benigno: seguimento"
+   ],
+   [
+    "III",
+    "Atipia de significado indeterminado: repetir PAAF, molecular ou cirurgia"
+   ],
+   [
+    "IV",
+    "Neoplasia folicular: molecular ou lobectomia"
+   ],
+   [
+    "V",
+    "Suspeito de malignidade: cirurgia"
+   ],
+   [
+    "VI",
+    "Maligno: cirurgia"
+   ]
+  ],
+  "sec": "tireo-nodulo",
+  "alias": [
+   "Bethesda"
+  ]
+ },
+ "kramer": {
+  "tipo": "Classificação",
+  "nome": "Zonas de Kramer (icterícia neonatal)",
+  "resumo": "Estimativa visual da bilirrubina pela progressão craniocaudal da icterícia; não substitui a dosagem.",
+  "campos": [
+   [
+    "Zona 1",
+    "Cabeça e pescoço (~5 mg/dL)"
+   ],
+   [
+    "Zona 2",
+    "Até o umbigo (~9 mg/dL)"
+   ],
+   [
+    "Zona 3",
+    "Até os joelhos (~12 mg/dL)"
+   ],
+   [
+    "Zona 4",
+    "Braços e pernas (~15 mg/dL)"
+   ],
+   [
+    "Zona 5",
+    "Palmas e plantas (> 15 mg/dL)"
+   ],
+   [
+    "Atenção",
+    "Icterícia além da zona 2, nas primeiras 24 h ou em prematuro: dosar bilirrubina"
+   ]
+  ],
+  "sec": "neo-icter",
+  "alias": [
+   "Kramer"
+  ]
+ },
+ "sinaisabd": {
+  "tipo": "Verbete",
+  "nome": "Sinais do abdome agudo",
+  "resumo": "Epônimos de exame físico que a prova cobra.",
+  "campos": [
+   [
+    "Blumberg",
+    "Dor à descompressão brusca no ponto de McBurney (peritonite localizada)"
+   ],
+   [
+    "Rovsing",
+    "Dor na FID ao comprimir a FIE (apendicite)"
+   ],
+   [
+    "Psoas / obturador",
+    "Dor à extensão do quadril / rotação interna (apêndice retrocecal / pélvico)"
+   ],
+   [
+    "Murphy",
+    "Parada da inspiração à palpação do hipocôndrio direito (colecistite)"
+   ],
+   [
+    "Cullen",
+    "Equimose periumbilical (hemorragia retroperitoneal: pancreatite necro-hemorrágica, ectópica rota)"
+   ],
+   [
+    "Grey Turner",
+    "Equimose em flancos (pancreatite grave)"
+   ]
+  ],
+  "sec": "ap-clinica",
+  "alias": [
+   "Blumberg",
+   "Rovsing",
+   "sinal de Murphy",
+   "Cullen",
+   "Grey Turner"
+  ]
+ },
+ "ckdepi": {
+  "tipo": "Fórmula",
+  "nome": "TFG estimada (CKD-EPI 2021)",
+  "resumo": "Estima a taxa de filtração glomerular pela creatinina, idade e sexo (versão 2021, sem raça).",
+  "campos": [
+   [
+    "Estágios (KDIGO)",
+    "G1 ≥ 90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · G5 < 15 mL/min/1,73 m²"
+   ],
+   [
+    "Albuminúria",
+    "A1 < 30 · A2 30–300 · A3 > 300 mg/g"
+   ],
+   [
+    "Uso",
+    "Ajuste de doses (metformina: reduzir < 45, suspender < 30; iSGLT2 iniciar ≥ 20–25)"
+   ]
+  ],
+  "sec": "dm-cronicas",
+  "alias": [
+   "CKD-EPI"
+  ]
+ },
+ "ddepressao": {
+  "tipo": "Critério",
+  "nome": "Episódio depressivo maior (DSM-5)",
+  "resumo": "Critérios diagnósticos do episódio depressivo.",
+  "campos": [
+   [
+    "Tempo",
+    "≥ 2 semanas, quase todos os dias"
+   ],
+   [
+    "Obrigatório",
+    "Humor deprimido ou anedonia"
+   ],
+   [
+    "Total",
+    "≥ 5 de 9 sintomas: humor, anedonia, peso/apetite, sono, agitação/lentidão, fadiga, culpa, concentração, ideias de morte"
+   ],
+   [
+    "Exclusão",
+    "Sem causa por substância ou outra condição médica; prejuízo funcional"
+   ]
+  ],
+  "sec": "humor-dep",
+  "alias": [
+   "DSM-5"
+  ]
  }
 }
