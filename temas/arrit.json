@@ -1,0 +1,567 @@
+{
+ "id": "arrit",
+ "diretriz": "AHA 2025, Diretriz Brasileira de FA 2025 e ESC 2018 (síncope)",
+ "revisado": "2026-11",
+ "referencias": [
+  "aha2025als",
+  "aclsposter2025",
+  "sbcfa2025",
+  "esc2018sincope"
+ ],
+ "questoes": [
+  {
+   "id": "arrit1",
+   "tema": "arrit",
+   "sub": "PCR",
+   "enun": "Homem de 58 anos colapsa na sala de espera. Sem resposta, sem respiração normal e sem pulso. Iniciada RCP; o monitor mostra fibrilação ventricular. Qual a próxima medida?",
+   "ops": [
+    "Desfibrilação imediata, seguida de 2 minutos de RCP",
+    "Adrenalina 1 mg EV antes do choque",
+    "Amiodarona 300 mg EV e reavaliar",
+    "Intubação orotraqueal antes de qualquer choque"
+   ],
+   "certa": 0,
+   "exp": "FV é ritmo chocável: choque o quanto antes e retomar imediatamente a RCP por 2 minutos. A adrenalina entra após as tentativas iniciais de desfibrilação.",
+   "erradas": [
+    "",
+    "Nos chocáveis, a adrenalina vem depois dos choques iniciais.",
+    "Amiodarona é para FV refratária aos choques.",
+    "A via aérea avançada não deve atrasar o choque."
+   ]
+  },
+  {
+   "id": "arrit2",
+   "tema": "arrit",
+   "sub": "PCR",
+   "enun": "Mulher de 70 anos em PCR, ritmo de assistolia confirmado em duas derivações, RCP em andamento, acesso venoso obtido. Qual a conduta medicamentosa?",
+   "ops": [
+    "Atropina 1 mg EV",
+    "Adrenalina 1 mg EV o quanto antes, repetindo a cada 3–5 minutos",
+    "Amiodarona 300 mg EV",
+    "Choque de 200 J"
+   ],
+   "certa": 1,
+   "exp": "Nos ritmos não chocáveis (assistolia, AESP), a adrenalina deve ser dada o quanto antes, a cada 3–5 minutos, junto com a busca das causas reversíveis.",
+   "erradas": [
+    "Atropina não é indicada na PCR.",
+    "",
+    "Amiodarona é para FV/TV refratária.",
+    "Assistolia não é chocável."
+   ]
+  },
+  {
+   "id": "arrit3",
+   "tema": "arrit",
+   "sub": "PCR",
+   "enun": "Paciente em FV persistente após 3 choques, RCP de boa qualidade e adrenalina já administrada. Qual o antiarrítmico e a dose?",
+   "ops": [
+    "Amiodarona 150 mg em 10 minutos",
+    "Lidocaína 3 mg/kg",
+    "Amiodarona 300 mg EV em bolus (2ª dose de 150 mg se necessário)",
+    "Adenosina 6 mg"
+   ],
+   "certa": 2,
+   "exp": "FV/TV refratária: amiodarona 300 mg em bolus e, se necessário, 150 mg; lidocaína é alternativa (1–1,5 mg/kg).",
+   "erradas": [
+    "Essa é a dose para taquicardia com pulso.",
+    "Dose acima do recomendado.",
+    "",
+    "Adenosina não tem papel na FV."
+   ]
+  },
+  {
+   "id": "arrit4",
+   "tema": "arrit",
+   "sub": "PCR",
+   "enun": "Durante PCR em AESP, a equipe discute medicações adicionais. Segundo a AHA 2025, qual das condutas abaixo NÃO é recomendada de rotina?",
+   "ops": [
+    "Adrenalina a cada 3–5 minutos",
+    "Busca das causas reversíveis (5H e 5T)",
+    "Acesso intraósseo se não houver acesso venoso",
+    "Bicarbonato de sódio e cálcio"
+   ],
+   "certa": 3,
+   "exp": "A AHA 2025 não recomenda bicarbonato nem cálcio de rotina na PCR. Adrenalina, busca de causas e acesso IO (quando IV não é possível) são recomendados.",
+   "erradas": [
+    "É recomendada.",
+    "É recomendada.",
+    "É aceita.",
+    ""
+   ]
+  },
+  {
+   "id": "arrit5",
+   "tema": "arrit",
+   "sub": "Bradicardia",
+   "enun": "Homem de 75 anos, FC 36 bpm, PA 78/44, sonolento e com sudorese fria. ECG com bradicardia sinusal. Qual a primeira medida?",
+   "ops": [
+    "Atropina 1 mg EV, repetindo a cada 3–5 min até 3 mg",
+    "Adenosina 6 mg",
+    "Observar e repetir ECG em 1 hora",
+    "Amiodarona 150 mg"
+   ],
+   "certa": 0,
+   "exp": "Bradicardia instável: atropina 1 mg EV a cada 3–5 minutos (máximo 3 mg). Se não houver resposta, marcapasso transcutâneo ou infusão de dopamina/adrenalina.",
+   "erradas": [
+    "",
+    "Adenosina é para taquicardia supraventricular.",
+    "Instabilidade exige tratamento imediato.",
+    "Amiodarona piora bradicardia."
+   ]
+  },
+  {
+   "id": "arrit6",
+   "tema": "arrit",
+   "sub": "Bradicardia",
+   "enun": "Mulher de 80 anos com bloqueio AV total, FC 30, PA 70/40, já recebeu 3 mg de atropina sem resposta. Qual a próxima medida?",
+   "ops": [
+    "Mais 2 mg de atropina",
+    "Marcapasso transcutâneo (ou dopamina/adrenalina em infusão) e preparar marcapasso transvenoso",
+    "Cardioversão sincronizada",
+    "Digoxina EV"
+   ],
+   "certa": 1,
+   "exp": "Atropina ineficaz após a dose máxima: marcapasso transcutâneo e/ou dopamina (5–20 µg/kg/min) ou adrenalina (2–10 µg/min), como ponte para o transvenoso.",
+   "erradas": [
+    "Dose máxima já atingida.",
+    "",
+    "Cardioversão é para taquicardias.",
+    "Digoxina piora a bradicardia."
+   ]
+  },
+  {
+   "id": "arrit7",
+   "tema": "arrit",
+   "sub": "Taquicardia",
+   "enun": "Mulher de 30 anos com palpitação súbita há 40 minutos. FC 190, PA 118/74, lúcida. ECG: taquicardia regular de QRS estreito, sem ondas P visíveis. Manobra vagal sem sucesso. Qual a próxima medida?",
+   "ops": [
+    "Cardioversão elétrica sincronizada",
+    "Amiodarona 300 mg",
+    "Adenosina 6 mg EV em bolus rápido com flush; se necessário, 12 mg",
+    "Atropina 1 mg"
+   ],
+   "certa": 2,
+   "exp": "Taquicardia regular de QRS estreito em paciente estável: manobra vagal e, se falhar, adenosina 6 mg em bolus rápido seguido de flush, e 12 mg se necessário.",
+   "erradas": [
+    "Ela está estável.",
+    "Não é a dose nem a droga de escolha.",
+    "",
+    "Atropina aceleraria ainda mais."
+   ]
+  },
+  {
+   "id": "arrit8",
+   "tema": "arrit",
+   "sub": "Taquicardia",
+   "enun": "Homem de 62 anos, com infarto prévio, chega ao pronto-socorro com palpitação há 1 hora. No monitor, taquicardia regular de QRS largo, FC 180; PA 70/40, confuso, pálido e com dor torácica opressiva. Qual a conduta?",
+   "ops": [
+    "Amiodarona 150 mg em 10 minutos",
+    "Adenosina 6 mg",
+    "Observar no monitor",
+    "Cardioversão elétrica sincronizada imediata"
+   ],
+   "certa": 3,
+   "exp": "Taquicardia com pulso e instabilidade (hipotensão, confusão, dor isquêmica): cardioversão sincronizada imediata, com sedação se possível.",
+   "erradas": [
+    "Droga é para o paciente estável.",
+    "Não é indicada no instável de QRS largo.",
+    "Instabilidade exige ação imediata.",
+    ""
+   ]
+  },
+  {
+   "id": "arrit9",
+   "tema": "arrit",
+   "sub": "Fibrilação atrial",
+   "enun": "Homem de 72 anos com FA permanente, hipertenso e diabético, sem outras doenças. Função renal normal. Segundo a Diretriz Brasileira de FA 2025, qual a conduta antitrombótica?",
+   "ops": [
+    "Anticoagulação oral, de preferência com DOAC (CHA₂DS₂-VA = 3)",
+    "AAS 100 mg/dia",
+    "Nenhum antitrombótico",
+    "Varfarina obrigatória"
+   ],
+   "certa": 0,
+   "exp": "CHA₂DS₂-VA: idade 65–74 (1) + HAS (1) + diabetes (1) = 3. Anticoagulação recomendada com ≥ 2, preferindo DOAC.",
+   "erradas": [
+    "",
+    "AAS não substitui anticoagulação na FA.",
+    "Risco alto exige anticoagulação.",
+    "Varfarina só é obrigatória em estenose mitral moderada-grave ou prótese mecânica."
+   ]
+  },
+  {
+   "id": "arrit10",
+   "tema": "arrit",
+   "sub": "Fibrilação atrial",
+   "enun": "Mulher de 68 anos, com prótese valvar mitral mecânica implantada há 5 anos, tem diagnóstico recente de fibrilação atrial. A filha pergunta se ela pode trocar o anticoagulante por um \"dos novos, que não precisam de exame\". Qual o anticoagulante indicado?",
+   "ops": [
+    "Apixabana",
+    "Varfarina com INR alvo conforme a prótese",
+    "Dabigatrana",
+    "AAS isolado"
+   ],
+   "certa": 1,
+   "exp": "Prótese valvar mecânica (e estenose mitral reumática moderada a grave) mantém a varfarina como escolha; DOAC não é indicado.",
+   "erradas": [
+    "DOAC não é indicado em prótese mecânica.",
+    "",
+    "DOAC não é indicado em prótese mecânica.",
+    "Insuficiente."
+   ]
+  },
+  {
+   "id": "arrit11",
+   "tema": "arrit",
+   "sub": "Fibrilação atrial",
+   "enun": "Homem de 80 anos com FA, hipertenso, HAS-BLED = 3. O residente sugere não anticoagular pelo risco de sangramento. Qual a conduta correta?",
+   "ops": [
+    "Não anticoagular",
+    "Usar AAS no lugar",
+    "Anticoagular (CHA₂DS₂-VA = 3) e corrigir fatores de sangramento modificáveis",
+    "Anticoagular só se houver AVC prévio"
+   ],
+   "certa": 2,
+   "exp": "HAS-BLED ≥ 3 indica risco alto de sangramento, mas não contraindica anticoagulação: serve para corrigir fatores (PA, AINE, álcool) e acompanhar mais de perto.",
+   "erradas": [
+    "O risco de AVC supera o de sangramento.",
+    "AAS não protege adequadamente.",
+    "",
+    "Prevenção primária já é indicada com ≥ 2."
+   ]
+  },
+  {
+   "id": "arrit12",
+   "tema": "arrit",
+   "sub": "Síncope",
+   "enun": "Rapaz de 17 anos, jogador de futebol, desmaiou durante uma corrida no treino, recuperando-se em 1 minuto. O tio morreu subitamente aos 30 anos. Exame físico normal. Qual a conduta?",
+   "ops": [
+    "Diagnóstico de síncope vasovagal e alta",
+    "Orientar hidratação e retorno se repetir",
+    "Tranquilizar: em jovens a síncope é benigna",
+    "Tratar como síncope de alto risco: ECG, ecocardiograma e avaliação cardiológica, afastando-o do esporte até a investigação"
+   ],
+   "certa": 3,
+   "exp": "Síncope ao esforço e história familiar de morte súbita em jovem são sinais de alto risco para causa cardíaca (cardiomiopatia, canalopatias). Exige investigação antes de liberar.",
+   "erradas": [
+    "Os sinais são de alto risco.",
+    "Subestima o risco.",
+    "Subestima o risco.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Sem pulso, monitor com FV.",
+   "perg": "Primeira conduta?",
+   "ops": [
+    "Choque + RCP 2 min",
+    "Adrenalina",
+    "Intubar"
+   ],
+   "certa": 0,
+   "fb": "FV: choque o quanto antes e RCP imediatamente após.",
+   "errado": [
+    "",
+    "Adrenalina depois dos choques iniciais.",
+    "Não atrasar o choque."
+   ]
+  },
+  {
+   "texto": "Após 2 min, segue em FV.",
+   "perg": "Agora?",
+   "ops": [
+    "Choque + adrenalina 1 mg",
+    "Atropina",
+    "Parar RCP"
+   ],
+   "certa": 0,
+   "fb": "Novo choque; adrenalina 1 mg a cada 3–5 min após as tentativas iniciais.",
+   "errado": [
+    "",
+    "Atropina não tem papel.",
+    "Nunca parar a RCP sem motivo."
+   ]
+  },
+  {
+   "texto": "Terceiro choque, FV persistente.",
+   "perg": "Antiarrítmico?",
+   "ops": [
+    "Amiodarona 300 mg",
+    "Adenosina 12 mg",
+    "Digoxina"
+   ],
+   "certa": 0,
+   "fb": "FV refratária: amiodarona 300 mg (depois 150 mg) ou lidocaína.",
+   "errado": [
+    "",
+    "Não serve na FV.",
+    "Não serve na FV."
+   ]
+  },
+  {
+   "texto": "Retorno da circulação. Monitor: FA com FC 150, PA 100/60, lúcido.",
+   "perg": "Está instável?",
+   "ops": [
+    "Sim, cardioverter já",
+    "Não: controlar frequência e investigar",
+    "Sim, choque não sincronizado"
+   ],
+   "certa": 1,
+   "fb": "Sem hipotensão, choque, confusão, dor ou IC aguda: estável; controle de frequência e investigação da causa da PCR.",
+   "errado": [
+    "Não há critérios de instabilidade.",
+    "",
+    "Não é TV polimórfica."
+   ]
+  },
+  {
+   "texto": "Na alta: 64 anos, hipertenso, FA persistente.",
+   "perg": "CHA₂DS₂-VA e conduta?",
+   "ops": [
+    "1: individualizar",
+    "2: anticoagular com DOAC",
+    "0: sem anticoagulação"
+   ],
+   "certa": 0,
+   "fb": "HAS = 1 (64 anos ainda não pontua idade): CHA₂DS₂-VA = 1, decisão individualizada; aos 65, passa a 2.",
+   "errado": [
+    "",
+    "Ele ainda não tem 65 anos.",
+    "A hipertensão soma 1."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "arrit1",
+   "RCP de qualidade",
+   "100–120/min · ≥ 5 cm · retorno completo · 30:2 · trocar a cada 2 min"
+  ],
+  [
+   "arrit2",
+   "Ritmos chocáveis",
+   "FV e TV sem pulso"
+  ],
+  [
+   "arrit3",
+   "Adrenalina na PCR",
+   "1 mg a cada 3–5 min · não chocável: o quanto antes · chocável: após choques iniciais"
+  ],
+  [
+   "arrit4",
+   "Amiodarona na PCR",
+   "300 mg → 150 mg"
+  ],
+  [
+   "arrit5",
+   "5H",
+   "Hipovolemia, Hipóxia, H⁺ (acidose), Hipo/hipercalemia, Hipotermia"
+  ],
+  [
+   "arrit6",
+   "5T",
+   "Tensão (pneumotórax), Tamponamento, Tóxicos, Trombose pulmonar e coronariana"
+  ],
+  [
+   "arrit7",
+   "Não recomendado de rotina na PCR",
+   "Bicarbonato · cálcio · vasopressina · atropina"
+  ],
+  [
+   "arrit8",
+   "Bradicardia instável",
+   "Atropina 1 mg a cada 3–5 min (máx. 3 mg) → marcapasso / dopamina / adrenalina"
+  ],
+  [
+   "arrit9",
+   "Sinais de instabilidade",
+   "Hipotensão · alteração de consciência · choque · dor isquêmica · IC aguda"
+  ],
+  [
+   "arrit10",
+   "Taquicardia instável",
+   "Cardioversão sincronizada"
+  ],
+  [
+   "arrit11",
+   "Adenosina",
+   "6 mg bolus rápido + flush → 12 mg"
+  ],
+  [
+   "arrit12",
+   "Taquicardia de QRS largo estável",
+   "Amiodarona 150 mg em 10 min"
+  ],
+  [
+   "arrit13",
+   "CHA₂DS₂-VA",
+   "IC, HAS, idade ≥ 75 (2), DM, AVC/AIT (2), vascular, idade 65–74 · anticoagular ≥ 2"
+  ],
+  [
+   "arrit14",
+   "Varfarina obrigatória",
+   "Prótese mecânica · estenose mitral moderada-grave"
+  ],
+  [
+   "arrit15",
+   "Hipotensão ortostática",
+   "↓ PAS ≥ 20 ou PAD ≥ 10, ou PAS < 90 em pé"
+  ],
+  [
+   "arrit16",
+   "Síncope de alto risco",
+   "Esforço · deitado · palpitação · cardiopatia · ECG alterado · morte súbita familiar"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Compressões",
+    "100–120/min · ≥ 5 cm"
+   ],
+   [
+    "Relação",
+    "30:2 · com via aérea 1/6 s"
+   ],
+   [
+    "Choque bifásico",
+    "120–200 J (ou máximo)"
+   ],
+   [
+    "FA/flutter",
+    "≥ 200 J"
+   ],
+   [
+    "CHA₂DS₂-VA",
+    "≥ 2 anticoagular"
+   ],
+   [
+    "HAS-BLED",
+    "≥ 3 alto risco (não contraindica)"
+   ],
+   [
+    "Ortostática",
+    "↓ 20/10 ou PAS < 90"
+   ],
+   [
+    "Capnografia",
+    "< 10 mmHg = RCP ruim"
+   ]
+  ],
+  "doses": [
+   [
+    "Adrenalina PCR",
+    "1 mg 3–5 min"
+   ],
+   [
+    "Amiodarona PCR",
+    "300 → 150 mg"
+   ],
+   [
+    "Lidocaína PCR",
+    "1–1,5 → 0,5–0,75 mg/kg"
+   ],
+   [
+    "Atropina",
+    "1 mg 3–5 min (máx. 3 mg)"
+   ],
+   [
+    "Dopamina",
+    "5–20 µg/kg/min"
+   ],
+   [
+    "Adrenalina infusão",
+    "2–10 µg/min"
+   ],
+   [
+    "Adenosina",
+    "6 → 12 mg"
+   ],
+   [
+    "Amiodarona com pulso",
+    "150 mg em 10 min → 1 mg/min 6 h"
+   ]
+  ]
+ },
+ "fixe": {
+  "arrit-pcr": [
+   [
+    "Assistolia é ritmo chocável.",
+    false,
+    "Só FV e TV sem pulso."
+   ],
+   [
+    "Na AESP, a adrenalina é dada o quanto antes.",
+    true,
+    "Ritmo não chocável."
+   ],
+   [
+    "Bicarbonato é rotina na PCR.",
+    false,
+    "Não é recomendado de rotina."
+   ]
+  ],
+  "arrit-bradi": [
+   [
+    "A dose máxima de atropina é 3 mg.",
+    true,
+    "1 mg a cada 3–5 min."
+   ],
+   [
+    "Sem resposta à atropina, usa-se adenosina.",
+    false,
+    "Marcapasso ou dopamina/adrenalina."
+   ]
+  ],
+  "arrit-taqui": [
+   [
+    "Taquicardia instável é tratada com cardioversão sincronizada.",
+    true,
+    "Qualquer QRS."
+   ],
+   [
+    "Adenosina é infundida lentamente.",
+    false,
+    "Bolus rápido com flush."
+   ]
+  ],
+  "arrit-fa": [
+   [
+    "O CHA₂DS₂-VA não pontua sexo feminino.",
+    true,
+    "Diretriz 2025."
+   ],
+   [
+    "HAS-BLED ≥ 3 contraindica anticoagulação.",
+    false,
+    "Corrigir fatores."
+   ]
+  ],
+  "arrit-sincope": [
+   [
+    "Síncope ao esforço é de alto risco.",
+    true,
+    "Pensar em causa cardíaca."
+   ],
+   [
+    "A PA deitado e em pé faz parte da avaliação inicial.",
+    true,
+    "Junto com história e ECG."
+   ]
+  ]
+ },
+ "mapa": {
+  "PCR": "arrit-pcr",
+  "Bradicardia": "arrit-bradi",
+  "Taquicardia": "arrit-taqui",
+  "Fibrilação atrial": "arrit-fa",
+  "Síncope": "arrit-sincope"
+ },
+ "mudancas": [
+  "AHA 2025: energia ≥ 200 J na cardioversão de FA/flutter; acesso IO aceito; POCUS sem interromper compressões.",
+  "AHA 2025: cálcio, bicarbonato e vasopressina não são rotina.",
+  "Diretriz Brasileira de FA 2025: CHA₂DS₂-VA (sem sexo feminino); anticoagular ≥ 2; DOAC preferido."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  TEM PULSO?                   │\n└───────────────────────────────┘\nNÃO → RCP 100–120, 5 cm, 30:2\n  FV/TV → choque → adrenalina → amio 300/150\n  AESP/assist → adrenalina já · 5H 5T\nSIM → instável?\n  bradi → atropina 1 mg (até 3) → marcapasso\n  taqui → cardioversão sincronizada\nestável:\n  estreita regular → vagal → adenosina 6/12\n  larga → amiodarona 150 mg/10 min\nFA: CHA2DS2-VA ≥2 → DOAC\nsíncope esforço/deitado/palpitação = cardíaca"
+}

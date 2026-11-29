@@ -574,5 +574,47 @@
    "Observação mínima de 6 horas",
    "Sem antidiarreicos"
   ]
+ },
+ {
+  "id": "parto-hpp",
+  "tema": "parto",
+  "sec": "parto-hpp",
+  "titulo": "Hemorragia pós-parto por atonia",
+  "cenario": "Sala de parto",
+  "quando": "≥ 500 mL ou ≥ 300 mL com instabilidade; útero amolecido",
+  "blocos": [
+   {
+    "titulo": "Imediato",
+    "escolha": false,
+    "itens": [
+     "Chamar ajuda; 2 acessos calibrosos; O₂; sonda vesical",
+     "<button class=\"vb\" data-v=\"indchoque\">Índice de choque</button>; tipagem e reserva",
+     "Massagem uterina"
+    ]
+   },
+   {
+    "titulo": "Medicamentos",
+    "escolha": false,
+    "itens": [
+     "Ocitocina EV (1ª linha)",
+     "<button class=\"vb\" data-v=\"atx\">Ácido tranexâmico</button> 1 g EV em 10 min (até 3 h do parto); repetir se persistir após 30 min",
+     "Se falhar: ergometrina EV ou misoprostol 800 µg SL"
+    ]
+   },
+   {
+    "titulo": "Refratária",
+    "escolha": false,
+    "itens": [
+     "Balão de tamponamento intrauterino",
+     "Pontes: compressão bimanual, compressão da aorta, traje antichoque não pneumático",
+     "Cirurgia"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Hora de ouro: controlar a fonte em 1 h",
+   "Cristaloides isotônicos; fibrinogênio > 200 mg/dL",
+   "Ergot evitado em hipertensas"
+  ]
  }
 ]

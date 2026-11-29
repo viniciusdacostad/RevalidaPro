@@ -1,0 +1,538 @@
+{
+ "id": "humor",
+ "diretriz": "TeleCondutas Depressão (TelessaúdeRS) e PCDT TAB I (MS 2016)",
+ "revisado": "2026-11",
+ "referencias": [
+  "teledep2017",
+  "pcdttab2016"
+ ],
+ "questoes": [
+  {
+   "id": "humor1",
+   "tema": "humor",
+   "sub": "Depressão",
+   "enun": "Mulher de 42 anos com tristeza, perda de prazer, insônia, cansaço, culpa e dificuldade de concentração há 3 semanas, com prejuízo no trabalho. Nega mania prévia. Qual o critério diagnóstico de episódio depressivo pelo DSM-5?",
+   "ops": [
+    "≥ 5 de 9 sintomas por ≥ 2 semanas, incluindo humor deprimido ou anedonia",
+    "≥ 3 sintomas por 1 semana",
+    "Tristeza por ≥ 6 meses",
+    "≥ 5 sintomas por 1 mês, sem necessidade de humor deprimido"
+   ],
+   "certa": 0,
+   "exp": "Episódio depressivo: pelo menos 5 de 9 critérios por 2 semanas ou mais, sendo humor deprimido ou perda de interesse/prazer obrigatório.",
+   "erradas": [
+    "",
+    "Número e tempo insuficientes.",
+    "Critério de outro quadro (distimia exige 2 anos).",
+    "Humor deprimido ou anedonia é obrigatório."
+   ]
+  },
+  {
+   "id": "humor2",
+   "tema": "humor",
+   "sub": "Depressão",
+   "enun": "Homem de 50 anos com depressão moderada iniciou fluoxetina 20 mg há 3 semanas, com boa adesão e sem efeitos adversos importantes, ainda sem melhora significativa. Qual a conduta?",
+   "ops": [
+    "Trocar para amitriptilina",
+    "Manter e reavaliar: a resposta pode levar 4–8 semanas; depois, aumentar a dose se necessário",
+    "Suspender por ineficácia",
+    "Associar lítio"
+   ],
+   "certa": 1,
+   "exp": "Antes de 4–8 semanas não se conclui falha. Confirmados diagnóstico e adesão, sem resposta nesse prazo, o primeiro passo é aumentar a dose.",
+   "erradas": [
+    "Cedo para trocar.",
+    "",
+    "Cedo para concluir ineficácia.",
+    "Potencialização é para resistência."
+   ]
+  },
+  {
+   "id": "humor3",
+   "tema": "humor",
+   "sub": "Depressão",
+   "enun": "Mulher de 35 anos, primeiro episódio depressivo, em remissão após 3 meses de sertralina 100 mg. Pergunta quando pode parar. Qual a orientação?",
+   "ops": [
+    "Parar agora, pois está bem",
+    "Manter por 2 semanas e suspender",
+    "Manter a dose eficaz por 6–9 meses após a resposta e depois retirar gradualmente",
+    "Manter por toda a vida"
+   ],
+   "certa": 2,
+   "exp": "Manter a dose eficaz por 6–9 meses após a resposta reduz pela metade o risco de recaída. Uso por ≥ 2 anos é para quem tem ≥ 3 episódios.",
+   "erradas": [
+    "Alto risco de recaída.",
+    "Insuficiente.",
+    "",
+    "Uso prolongado é para recorrentes."
+   ]
+  },
+  {
+   "id": "humor4",
+   "tema": "humor",
+   "sub": "Depressão",
+   "enun": "Homem de 60 anos com depressão grave, agora no terceiro episódio ao longo da vida, está em remissão com sertralina 150 mg há 4 meses. Pergunta por quanto tempo precisará manter o tratamento. Qual a orientação?",
+   "ops": [
+    "6 semanas",
+    "3 meses",
+    "6 meses",
+    "Pelo menos 2 anos antes de reavaliar"
+   ],
+   "certa": 3,
+   "exp": "Com alto risco de recorrência (3 ou mais episódios), mantém-se o antidepressivo por pelo menos 2 anos antes de reavaliar.",
+   "erradas": [
+    "Muito curto.",
+    "Muito curto.",
+    "Prazo do primeiro episódio.",
+    ""
+   ]
+  },
+  {
+   "id": "humor5",
+   "tema": "humor",
+   "sub": "Risco de suicídio",
+   "enun": "Durante consulta por depressão, a médica pensa em perguntar sobre ideação suicida, mas teme induzir a ideia. Qual a conduta correta?",
+   "ops": [
+    "Perguntar diretamente sobre ideação, plano e acesso a meios, como parte obrigatória da avaliação",
+    "Não perguntar, para não induzir a ideia",
+    "Perguntar apenas se o paciente trouxer o tema",
+    "Encaminhar ao psiquiatra sem perguntar"
+   ],
+   "certa": 0,
+   "exp": "A avaliação do risco de suicídio é etapa obrigatória na depressão; perguntar diretamente não aumenta o risco e permite agir.",
+   "erradas": [
+    "",
+    "É um mito; perguntar protege.",
+    "Pode perder risco importante.",
+    "A avaliação inicial cabe ao médico que atende."
+   ]
+  },
+  {
+   "id": "humor6",
+   "tema": "humor",
+   "sub": "Risco de suicídio",
+   "enun": "Paciente com depressão e ideação suicida, com histórico de tentativa por ingestão de medicamentos. Qual antidepressivo é mais seguro para iniciar?",
+   "ops": [
+    "Amitriptilina em caixa para 3 meses",
+    "ISRS (ex.: sertralina), em pequenas quantidades, com retornos frequentes",
+    "Nortriptilina em dose alta",
+    "Nenhum antidepressivo pode ser usado"
+   ],
+   "certa": 1,
+   "exp": "Tricíclicos são mais perigosos em superdosagem; com risco de suicídio, preferir ISRS e prescrever pequenas quantidades, com acompanhamento próximo e encaminhamento se ideação persistente.",
+   "erradas": [
+    "Grande quantidade de tricíclico aumenta o risco.",
+    "",
+    "Tricíclico em dose alta é arriscado.",
+    "O tratamento é indicado, com cuidados."
+   ]
+  },
+  {
+   "id": "humor7",
+   "tema": "humor",
+   "sub": "Bipolar",
+   "enun": "Homem de 28 anos procura a UBS com tristeza há 3 semanas. Relata que, há 1 ano, ficou 9 dias sem dormir, \"cheio de energia\", fez dívidas e brigou no trabalho. Qual o diagnóstico mais provável e a conduta?",
+   "ops": [
+    "Depressão unipolar: fluoxetina",
+    "Distimia: psicoterapia isolada",
+    "Transtorno bipolar tipo I em fase depressiva: evitar antidepressivo isolado; lítio (ou quetiapina, lamotrigina)",
+    "Transtorno de ansiedade: benzodiazepínico"
+   ],
+   "certa": 2,
+   "exp": "Um episódio maníaco (≥ 7 dias) prévio fecha o diagnóstico de bipolar tipo I. Na depressão bipolar, antidepressivo em monoterapia não é recomendado; o PCDT indica lítio, depois quetiapina e lamotrigina.",
+   "erradas": [
+    "Antidepressivo isolado pode induzir mania.",
+    "Não explica o episódio maníaco.",
+    "",
+    "Não explica o quadro."
+   ]
+  },
+  {
+   "id": "humor8",
+   "tema": "humor",
+   "sub": "Bipolar",
+   "enun": "Mulher de 30 anos em mania: sem dormir há 8 dias, fala acelerada, gastos excessivos, grandiosidade, sem sintomas psicóticos graves. Segundo o PCDT de TAB I, qual a primeira linha?",
+   "ops": [
+    "Fluoxetina + clonazepam",
+    "Haloperidol isolado",
+    "Clozapina",
+    "Lítio + risperidona"
+   ],
+   "certa": 3,
+   "exp": "Na mania aguda, o PCDT prefere estabilizador + antipsicótico; o nível 1 é lítio + risperidona. Clozapina só após falha de duas combinações.",
+   "erradas": [
+    "Antidepressivo piora a mania.",
+    "O PCDT prefere a combinação com estabilizador.",
+    "Reservada à refratariedade.",
+    ""
+   ]
+  },
+  {
+   "id": "humor9",
+   "tema": "humor",
+   "sub": "Lítio",
+   "enun": "Mulher de 40 anos com transtorno bipolar iniciou carbonato de lítio 300 mg à noite há 6 dias, sem mudanças de dose desde então. Está bem e quer saber quando colher o exame do nível do remédio. Qual a orientação?",
+   "ops": [
+    "12 horas após a última dose, após pelo menos 5–7 dias de dose estável; alvo 0,6–1,2 mEq/L",
+    "2 horas após a dose da manhã",
+    "Em qualquer horário",
+    "Somente se houver sintomas"
+   ],
+   "certa": 0,
+   "exp": "A litemia é dosada após 5–7 dias na mesma dose, 12 horas após a última tomada, com alvo de 0,6 a 1,2 mEq/L.",
+   "erradas": [
+    "",
+    "No pico, superestima o nível.",
+    "O horário importa.",
+    "A monitorização é rotineira."
+   ]
+  },
+  {
+   "id": "humor10",
+   "tema": "humor",
+   "sub": "Lítio",
+   "enun": "Homem de 45 anos em uso de lítio, estável há 2 anos, iniciou hidroclorotiazida para hipertensão e ibuprofeno para lombalgia. Há 2 dias com tremor grosseiro, diarreia, vômitos e desequilíbrio. Qual a hipótese?",
+   "ops": [
+    "Gastroenterite viral",
+    "Intoxicação por lítio, favorecida por diurético e AINE",
+    "Efeito colateral esperado do lítio em dose terapêutica",
+    "Hipotireoidismo induzido pelo lítio"
+   ],
+   "certa": 1,
+   "exp": "Diuréticos, IECA e AINE aumentam a litemia. Tremor grosseiro, diarreia, vômitos e ataxia são sinais de toxicidade (risco acima de 1,5 mEq/L).",
+   "erradas": [
+    "Não explica o tremor grosseiro e a ataxia.",
+    "",
+    "Esses sinais indicam toxicidade.",
+    "Hipotireoidismo não causa esse quadro agudo."
+   ]
+  },
+  {
+   "id": "humor11",
+   "tema": "humor",
+   "sub": "Lítio",
+   "enun": "Homem de 32 anos com transtorno bipolar tipo I, após episódio maníaco tratado, vai iniciar carbonato de lítio para manutenção na UBS, em parceria com o CAPS. Antes de iniciar, quais exames devem ser solicitados segundo o PCDT?",
+   "ops": [
+    "Apenas hemograma",
+    "Eletroencefalograma e tomografia",
+    "TSH, creatinina e ureia",
+    "Somente litemia basal"
+   ],
+   "certa": 2,
+   "exp": "Antes do lítio: TSH, creatinina e ureia (o lítio afeta tireoide e rim). Depois, creatinina e ureia mensais; TSH, cálcio e litemia trimestrais.",
+   "erradas": [
+    "Insuficiente.",
+    "Não são exames de rotina.",
+    "",
+    "Não há litemia antes de iniciar."
+   ]
+  },
+  {
+   "id": "humor12",
+   "tema": "humor",
+   "sub": "Lítio",
+   "enun": "Mulher de 26 anos com transtorno bipolar, em uso de ácido valproico, refere desejo de engravidar no próximo ano. Qual a orientação?",
+   "ops": [
+    "Manter o valproato, pois é seguro",
+    "Trocar por carbamazepina no 1º trimestre",
+    "Suspender todo tratamento ao engravidar",
+    "Valproato é contraindicação absoluta na gestação: planejar a troca antes e manter contracepção até lá"
+   ],
+   "certa": 3,
+   "exp": "O ácido valproico é teratogênico (contraindicação absoluta). A carbamazepina é contraindicada no 1º trimestre e o lítio é contraindicação relativa. Planejar com o psiquiatra.",
+   "erradas": [
+    "É teratogênico.",
+    "Também contraindicada no 1º trimestre.",
+    "Suspender sem plano aumenta o risco de recaída.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Carla tem humor deprimido, anedonia, insônia, sem apetite, culpa, dificuldade de concentração há 1 mês.",
+   "perg": "Fecha critérios de episódio depressivo?",
+   "ops": [
+    "Sim: ≥ 5 sintomas por ≥ 2 semanas com humor deprimido/anedonia",
+    "Não, precisa de 6 meses",
+    "Não, falta sintoma psicótico"
+   ],
+   "certa": 0,
+   "fb": "Seis sintomas por 1 mês, incluindo humor deprimido e anedonia.",
+   "errado": [
+    "",
+    "Duração exigida é 2 semanas.",
+    "Não é exigido."
+   ]
+  },
+  {
+   "texto": "Ela diz que \"seria melhor não acordar\", sem plano.",
+   "perg": "Conduta?",
+   "ops": [
+    "Ignorar, é desabafo",
+    "Avaliar risco (plano, meios, tentativas, apoio) e montar plano de segurança",
+    "Internar compulsoriamente"
+   ],
+   "certa": 1,
+   "fb": "Ideação passiva exige avaliação estruturada do risco e plano de segurança, com retorno próximo.",
+   "errado": [
+    "Risco subestimado.",
+    "",
+    "Sem critérios de risco alto até aqui."
+   ]
+  },
+  {
+   "texto": "Há 3 anos teve 10 dias 'a mil', sem dormir, gastos excessivos.",
+   "perg": "Qual o diagnóstico?",
+   "ops": [
+    "Depressão unipolar",
+    "Transtorno bipolar tipo I em fase depressiva",
+    "Hipomania isolada"
+   ],
+   "certa": 1,
+   "fb": "Episódio maníaco ≥ 7 dias: bipolar I.",
+   "errado": [
+    "Ignora a mania.",
+    "",
+    "Hipomania é mais curta e sem prejuízo grave."
+   ]
+  },
+  {
+   "texto": "O residente sugere fluoxetina.",
+   "perg": "Concorda?",
+   "ops": [
+    "Sim",
+    "Não: antidepressivo isolado não é recomendado; lítio é nível 1 na depressão bipolar",
+    "Sim, com dose baixa"
+   ],
+   "certa": 1,
+   "fb": "Antidepressivo em monoterapia pode induzir mania; PCDT: lítio, depois quetiapina, lamotrigina.",
+   "errado": [
+    "Contraindicado isolado.",
+    "",
+    "A dose não resolve o problema."
+   ]
+  },
+  {
+   "texto": "Vai iniciar lítio.",
+   "perg": "Exames antes e alvo?",
+   "ops": [
+    "TSH, creatinina, ureia; alvo 0,6–1,2 mEq/L",
+    "Nenhum; alvo 2,0",
+    "Só hemograma"
+   ],
+   "certa": 0,
+   "fb": "Base: TSH, creatinina e ureia; litemia 0,6–1,2, 12 h após a dose.",
+   "errado": [
+    "",
+    "Alvo tóxico.",
+    "Insuficiente."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "humor1",
+   "Episódio depressivo (DSM-5)",
+   "≥ 5 de 9 sintomas, ≥ 2 semanas, com humor deprimido ou anedonia"
+  ],
+  [
+   "humor2",
+   "Depressão leve",
+   "Não farmacológico ≥ 6 semanas; antidepressivo se persistir"
+  ],
+  [
+   "humor3",
+   "Depressão moderada/grave",
+   "Antidepressivo (+ psicoterapia se possível)"
+  ],
+  [
+   "humor4",
+   "Primeira linha",
+   "ISRS (fluoxetina, sertralina) ou tricíclicos (amitriptilina, nortriptilina)"
+  ],
+  [
+   "humor5",
+   "Sem resposta",
+   "Após 4–8 semanas: aumentar a dose"
+  ],
+  [
+   "humor6",
+   "Duração",
+   "6–9 meses após resposta · ≥ 3 episódios: ≥ 2 anos"
+  ],
+  [
+   "humor7",
+   "Depressão resistente",
+   "Sem resposta a 2 estratégias de ≥ 8 semanas: encaminhar"
+  ],
+  [
+   "humor8",
+   "Risco de suicídio",
+   "Avaliação obrigatória; perguntar diretamente"
+  ],
+  [
+   "humor9",
+   "Tricíclico e suicídio",
+   "Perigoso em superdosagem: preferir ISRS"
+  ],
+  [
+   "humor10",
+   "Mania",
+   "≥ 7 dias (ou qualquer duração se internação)"
+  ],
+  [
+   "humor11",
+   "Mania aguda (PCDT nível 1)",
+   "Lítio + risperidona"
+  ],
+  [
+   "humor12",
+   "Depressão bipolar",
+   "Lítio → quetiapina → lamotrigina; sem antidepressivo isolado"
+  ],
+  [
+   "humor13",
+   "Litemia",
+   "0,6–1,2 mEq/L · 12 h após a dose · após 5–7 dias"
+  ],
+  [
+   "humor14",
+   "Exames do lítio",
+   "Base: TSH, creatinina, ureia · mensal: creatinina/ureia · trimestral: TSH, cálcio, litemia"
+  ],
+  [
+   "humor15",
+   "Toxicidade do lítio",
+   "> 1,5 mEq/L: tremor grosseiro, diarreia, vômitos, ataxia; ↑ com diurético, IECA, AINE"
+  ],
+  [
+   "humor16",
+   "Gestação no bipolar",
+   "Valproato: contraindicação absoluta · carbamazepina: 1º tri · lítio: relativa"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Depressão",
+    "≥ 5/9 sintomas, ≥ 2 semanas"
+   ],
+   [
+    "Avaliar resposta",
+    "4–8 semanas"
+   ],
+   [
+    "Manter",
+    "6–9 meses (≥ 3 episódios: ≥ 2 anos)"
+   ],
+   [
+    "Leve",
+    "não farmacológico ≥ 6 sem"
+   ],
+   [
+    "Mania",
+    "≥ 7 dias"
+   ],
+   [
+    "Reavaliar mania",
+    "2 semanas"
+   ],
+   [
+    "Reavaliar depressão bipolar",
+    "4–6 semanas"
+   ],
+   [
+    "Litemia",
+    "0,6–1,2 mEq/L"
+   ],
+   [
+    "Tóxico",
+    "> 1,5 · fatal > 3,5"
+   ],
+   [
+    "Colher litemia",
+    "12 h após, 5–7 dias"
+   ]
+  ],
+  "doses": [
+   [
+    "Fluoxetina",
+    "10–20 → 20–80 mg"
+   ],
+   [
+    "Sertralina",
+    "25 → 50–200 mg"
+   ],
+   [
+    "Amitriptilina",
+    "25 → 75–300 mg"
+   ],
+   [
+    "Lítio",
+    "300 mg/dia à noite (máx. 1.800)"
+   ]
+  ]
+ },
+ "fixe": {
+  "humor-dep": [
+   [
+    "A resposta ao antidepressivo deve ser avaliada após 4–8 semanas.",
+    true,
+    "Antes disso é cedo."
+   ],
+   [
+    "Após responder, pode-se suspender o antidepressivo.",
+    false,
+    "Manter 6–9 meses."
+   ]
+  ],
+  "humor-risco": [
+   [
+    "Perguntar sobre suicídio pode induzir a ideia.",
+    false,
+    "Perguntar protege."
+   ],
+   [
+    "Tricíclicos são mais perigosos em superdosagem.",
+    true,
+    "Preferir ISRS se risco."
+   ]
+  ],
+  "humor-tab": [
+   [
+    "Um episódio maníaco basta para diagnosticar bipolar tipo I.",
+    true,
+    "Depressão não é obrigatória."
+   ],
+   [
+    "Depressão bipolar se trata com antidepressivo isolado.",
+    false,
+    "Não recomendado."
+   ]
+  ],
+  "humor-litio": [
+   [
+    "A litemia alvo é 0,6–1,2 mEq/L.",
+    true,
+    "Colher 12 h após a dose."
+   ],
+   [
+    "AINE é seguro com lítio.",
+    false,
+    "Aumenta a litemia."
+   ]
+  ]
+ },
+ "mapa": {
+  "Depressão": "humor-dep",
+  "Risco de suicídio": "humor-risco",
+  "Bipolar": "humor-tab",
+  "Lítio": "humor-litio"
+ },
+ "mudancas": [
+  "PCDT TAB I: mania com estabilizador + antipsicótico (lítio + risperidona no nível 1).",
+  "Depressão bipolar: lítio, quetiapina, lamotrigina; sem antidepressivo isolado."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  HUMOR                        │\n└───────────────────────────────┘\ndeprimido → JÁ TEVE MANIA?\n não → depressão: 5/9 por 2 sem\n   leve: psicoterapia 6 sem\n   mod/grave: ISRS ou tricíclico\n   espera 4–8 sem → ↑ dose\n   mantém 6–9 m (≥3 ep: 2 anos)\n sim → bipolar: sem AD isolado\n   mania: lítio + risperidona\n   depressão: lítio → quetiapina\nsuicídio: perguntar sempre\nlítio 0,6–1,2 · 12 h · TSH/creat\n evitar diurético, IECA, AINE"
+}

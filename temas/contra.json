@@ -1,0 +1,539 @@
+{
+ "id": "contra",
+ "diretriz": "Critérios de elegibilidade da OMS · Lei 14.443/2022 · NT MS 51 e 52/2026",
+ "revisado": "2026-11",
+ "referencias": [
+  "lei14443",
+  "nt51_2026",
+  "einsteinmec",
+  "ce2025",
+  "nt52_2026"
+ ],
+ "questoes": [
+  {
+   "id": "contra1",
+   "tema": "contra",
+   "sub": "Elegibilidade",
+   "enun": "Mulher de 27 anos, nulípara, procura a UBS desejando iniciar anticoncepcional oral combinado. Relata crises de enxaqueca precedidas de escotomas cintilantes que duram 20 minutos. PA 118/76, não fuma. Qual a orientação?",
+   "ops": [
+    "Contraindicar métodos com estrogênio e oferecer progestagênio isolado ou DIU",
+    "Liberar pílula combinada de baixa dose",
+    "Liberar injetável mensal",
+    "Liberar pílula combinada se a enxaqueca for controlada"
+   ],
+   "certa": 0,
+   "exp": "Enxaqueca com aura, em qualquer idade, é categoria 4 da OMS para contraceptivos combinados (risco de AVC).",
+   "erradas": [
+    "",
+    "A dose baixa não muda a categoria.",
+    "O injetável mensal também contém estrogênio.",
+    "A aura, não o controle, define a categoria."
+   ]
+  },
+  {
+   "id": "contra2",
+   "tema": "contra",
+   "sub": "Elegibilidade",
+   "enun": "Mulher de 38 anos, tabagista de 20 cigarros por dia, PA 124/80, deseja pílula combinada. Qual a classificação da OMS para esse uso?",
+   "ops": [
+    "Categoria 2",
+    "Categoria 4",
+    "Categoria 3",
+    "Categoria 1"
+   ],
+   "certa": 1,
+   "exp": "Idade ≥ 35 anos com tabagismo ≥ 15 cigarros/dia é categoria 4 (risco inaceitável) para métodos combinados.",
+   "erradas": [
+    "Subestima o risco.",
+    "",
+    "Seria com < 15 cigarros/dia.",
+    "Subestima o risco."
+   ]
+  },
+  {
+   "id": "contra3",
+   "tema": "contra",
+   "sub": "Elegibilidade",
+   "enun": "Mulher de 32 anos, hipertensa, em uso de anlodipino, com PA de 164/102 mmHg em duas medidas. Deseja contracepção hormonal oral. Qual a melhor opção?",
+   "ops": [
+    "Pílula combinada com 20 µg de etinilestradiol",
+    "Anel vaginal combinado",
+    "Pílula de progestagênio isolado",
+    "Injetável mensal"
+   ],
+   "certa": 2,
+   "exp": "PA ≥ 160/100 é categoria 4 para estrogênio. Progestagênio isolado (ou DIU) é a opção segura.",
+   "erradas": [
+    "Contém estrogênio.",
+    "Contém estrogênio.",
+    "",
+    "Contém estrogênio."
+   ]
+  },
+  {
+   "id": "contra4",
+   "tema": "contra",
+   "sub": "Pós-parto",
+   "enun": "Puérpera de 25 dias, em aleitamento materno exclusivo, deseja iniciar contracepção oral. Não tem doenças. Qual a melhor escolha?",
+   "ops": [
+    "Pílula combinada",
+    "Injetável mensal",
+    "Adesivo combinado",
+    "Pílula de progestagênio isolado"
+   ],
+   "certa": 3,
+   "exp": "Na lactante com menos de 6 semanas pós-parto, métodos com estrogênio são categoria 4. Progestagênio isolado é adequado.",
+   "erradas": [
+    "Estrogênio contraindicado.",
+    "Contém estrogênio.",
+    "Contém estrogênio.",
+    ""
+   ]
+  },
+  {
+   "id": "contra5",
+   "tema": "contra",
+   "sub": "Pós-parto",
+   "enun": "Puérpera de 15 dias após parto vaginal sem intercorrências, em aleitamento exclusivo, assintomática, comparece à consulta de revisão pós-parto na UBS e pede a inserção de DIU de cobre. Qual a orientação?",
+   "ops": [
+    "Inserir após 4 semanas do parto",
+    "Inserir hoje",
+    "Inserir somente após 6 meses",
+    "DIU é contraindicado após parto"
+   ],
+   "certa": 0,
+   "exp": "O DIU pode ser inserido até 48 horas pós-parto ou a partir de 4 semanas; entre 48 h e 4 semanas, evita-se (maior risco de expulsão/perfuração).",
+   "erradas": [
+    "",
+    "Está na janela a evitar.",
+    "Espera desnecessária.",
+    "Não é contraindicado."
+   ]
+  },
+  {
+   "id": "contra6",
+   "tema": "contra",
+   "sub": "Pós-parto",
+   "enun": "Puérpera de 4 meses, em aleitamento materno exclusivo, ainda sem menstruar, pergunta se a amamentação a protege de gravidez. Qual a orientação?",
+   "ops": [
+    "Não protege em nenhuma situação",
+    "Protege (LAM) enquanto mantiver amenorreia, aleitamento exclusivo e até 6 meses",
+    "Protege até 1 ano",
+    "Protege apenas se amamentar à noite"
+   ],
+   "certa": 1,
+   "exp": "O LAM exige três condições juntas: amenorreia, amamentação exclusiva e menos de 6 meses pós-parto.",
+   "erradas": [
+    "O LAM é eficaz com os três critérios.",
+    "",
+    "O limite é 6 meses.",
+    "Critério inexistente."
+   ]
+  },
+  {
+   "id": "contra7",
+   "tema": "contra",
+   "sub": "Emergência",
+   "enun": "Mulher de 22 anos procura a UBS 96 horas após relação sexual com rompimento do preservativo. Não usa outro método. Qual a orientação?",
+   "ops": [
+    "Já não há o que fazer após 72 horas",
+    "Teste de gravidez em 2 semanas e aguardar",
+    "Levonorgestrel 1,5 mg ou DIU de cobre ainda podem ser usados",
+    "Misoprostol"
+   ],
+   "certa": 2,
+   "exp": "A contracepção de emergência pode ser usada até 5 dias (120 h): levonorgestrel ou DIU de cobre (o mais eficaz).",
+   "erradas": [
+    "A janela é de até 120 h.",
+    "Perde a oportunidade.",
+    "",
+    "Não é contraceptivo de emergência."
+   ]
+  },
+  {
+   "id": "contra8",
+   "tema": "contra",
+   "sub": "Emergência",
+   "enun": "Adolescente de 17 anos usou levonorgestrel de emergência após relação desprotegida e volta à UBS preocupada. Pergunta à enfermeira se a pílula do dia seguinte \"causa aborto\". Qual a resposta correta?",
+   "ops": [
+    "Sim, interrompe a gravidez implantada",
+    "Sim, se tomada após 72 horas",
+    "Depende da dose",
+    "Não; atua principalmente impedindo ou atrasando a ovulação e não interrompe gravidez estabelecida"
+   ],
+   "certa": 3,
+   "exp": "O levonorgestrel de emergência não é abortivo; seu principal mecanismo é impedir ou atrasar a ovulação.",
+   "erradas": [
+    "Incorreto.",
+    "Incorreto.",
+    "Incorreto.",
+    ""
+   ]
+  },
+  {
+   "id": "contra9",
+   "tema": "contra",
+   "sub": "Esterilização",
+   "enun": "Mulher de 23 anos, sem filhos, casada, solicita laqueadura tubária. O marido discorda. Segundo a Lei 9.263/1996 com a redação da Lei 14.443/2022, qual a conduta?",
+   "ops": [
+    "É possível, respeitando o prazo de 60 dias e com aconselhamento, sem necessidade de consentimento do cônjuge",
+    "Negar por não ter filhos",
+    "Exigir consentimento do marido",
+    "Exigir idade mínima de 25 anos"
+   ],
+   "certa": 0,
+   "exp": "Maiores de 21 anos (ou com ≥ 2 filhos vivos) podem; prazo de 60 dias; consentimento do cônjuge revogado.",
+   "erradas": [
+    "",
+    "O critério é 21 anos OU 2 filhos.",
+    "Revogado.",
+    "Regra antiga."
+   ]
+  },
+  {
+   "id": "contra10",
+   "tema": "contra",
+   "sub": "Esterilização",
+   "enun": "Gestante de 30 anos, G3P2, com 22 semanas de idade gestacional, em acompanhamento pré-natal na UBS, manifesta por escrito o desejo de realizar laqueadura tubária no momento do parto. Qual a orientação correta?",
+   "ops": [
+    "É proibida durante o parto",
+    "É garantida, desde que o pedido seja feito com pelo menos 60 dias de antecedência do parto e haja condições médicas",
+    "Só é possível em cesárea iterativa",
+    "Só com autorização judicial"
+   ],
+   "certa": 1,
+   "exp": "Desde a Lei 14.443/2022, a laqueadura no parto é garantida se respeitado o prazo de 60 dias entre a manifestação e o parto.",
+   "erradas": [
+    "Regra antiga.",
+    "",
+    "Não é mais exigido.",
+    "Não é exigido."
+   ]
+  },
+  {
+   "id": "contra11",
+   "tema": "contra",
+   "sub": "Escolha",
+   "enun": "Adolescente de 16 anos, com vida sexual ativa, já engravidou uma vez e relata esquecer a pílula com frequência. Deseja método eficaz. Qual a melhor oferta no SUS?",
+   "ops": [
+    "Tabelinha",
+    "Coito interrompido",
+    "Implante subdérmico de etonogestrel",
+    "Pílula combinada com alarme"
+   ],
+   "certa": 2,
+   "exp": "Métodos de longa duração (implante, DIU) não dependem da usuária; o implante está incorporado ao SUS para 14–49 anos.",
+   "erradas": [
+    "Baixa eficácia.",
+    "Baixa eficácia.",
+    "",
+    "Mantém dependência da usuária."
+   ]
+  },
+  {
+   "id": "contra12",
+   "tema": "contra",
+   "sub": "Elegibilidade",
+   "enun": "Mulher de 29 anos com DIU de cobre há 2 anos é diagnosticada com doença inflamatória pélvica leve, sem abscesso. Qual a conduta em relação ao DIU?",
+   "ops": [
+    "Retirar imediatamente o DIU antes do antibiótico",
+    "Retirar e trocar por implante",
+    "Retirar apenas se gestar",
+    "Tratar com antibiótico sem necessidade de retirar o DIU"
+   ],
+   "certa": 3,
+   "exp": "Na DIP com DIU já inserido, trata-se com antibiótico sem retirar o dispositivo; reavalia-se se não houver melhora.",
+   "erradas": [
+    "Retirada não é necessária.",
+    "Desnecessário.",
+    "Sem relação.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Juliana, 36 anos, 20 cigarros/dia, enxaqueca com aura, usa pílula combinada.",
+   "perg": "E a pílula?",
+   "ops": [
+    "Suspender: dois critérios 4",
+    "Manter",
+    "Trocar por combinada de baixa dose"
+   ],
+   "certa": 0,
+   "fb": "Enxaqueca com aura e ≥ 35 anos com ≥ 15 cigarros/dia: categoria 4.",
+   "errado": [
+    "",
+    "Risco inaceitável.",
+    "A dose não muda."
+   ]
+  },
+  {
+   "texto": "Ela quer laqueadura. Tem 3 filhos vivos.",
+   "perg": "Pode?",
+   "ops": [
+    "Sim, respeitando 60 dias e aconselhamento",
+    "Precisa da assinatura do marido",
+    "Só após 40 anos"
+   ],
+   "certa": 0,
+   "fb": "> 21 anos ou ≥ 2 filhos; 60 dias; sem consentimento do cônjuge.",
+   "errado": [
+    "",
+    "Revogado.",
+    "Inexistente."
+   ]
+  },
+  {
+   "texto": "Até a cirurgia, precisa de contracepção.",
+   "perg": "Qual?",
+   "ops": [
+    "Injetável mensal",
+    "Progestagênio isolado, DIU ou implante",
+    "Nenhum"
+   ],
+   "certa": 1,
+   "fb": "Sem estrogênio.",
+   "errado": [
+    "Contém estrogênio.",
+    "",
+    "Risco de gravidez."
+   ]
+  },
+  {
+   "texto": "Ela relata relação desprotegida há 2 dias, entre a parada da pílula e o novo método.",
+   "perg": "O que fazer?",
+   "ops": [
+    "Nada",
+    "Levonorgestrel 1,5 mg agora",
+    "Esperar atraso menstrual"
+   ],
+   "certa": 1,
+   "fb": "Emergência até 5 dias; quanto antes, melhor.",
+   "errado": [
+    "Risco de gravidez.",
+    "",
+    "Perde a janela."
+   ]
+  },
+  {
+   "texto": "Ela pergunta se precisa de camisinha.",
+   "perg": "Resposta?",
+   "ops": [
+    "Não, se usar DIU",
+    "Sim, para proteção contra IST",
+    "Só se tiver sintomas"
+   ],
+   "certa": 1,
+   "fb": "Dupla proteção.",
+   "errado": [
+    "DIU não protege de IST.",
+    "",
+    "IST podem ser assintomáticas."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "contra1",
+   "Combinado cat. 4: enxaqueca",
+   "Com aura, qualquer idade"
+  ],
+  [
+   "contra2",
+   "Combinado cat. 4: tabagismo",
+   "≥ 35 anos e ≥ 15 cigarros/dia"
+  ],
+  [
+   "contra3",
+   "Combinado cat. 4: PA",
+   "≥ 160/100"
+  ],
+  [
+   "contra4",
+   "Combinado cat. 4: trombose",
+   "TEV prévio, trombofilia conhecida"
+  ],
+  [
+   "contra5",
+   "Combinado: pós-parto",
+   "Lactante < 6 semanas; não lactante < 21 dias: cat. 4"
+  ],
+  [
+   "contra6",
+   "Progestagênio isolado: cat. 4",
+   "Câncer de mama atual"
+  ],
+  [
+   "contra7",
+   "DIU no pós-parto",
+   "Até 48 h ou ≥ 4 semanas"
+  ],
+  [
+   "contra8",
+   "DIU com DIP",
+   "Tratar sem retirar"
+  ],
+  [
+   "contra9",
+   "LAM",
+   "Amenorreia + aleitamento exclusivo + < 6 meses"
+  ],
+  [
+   "contra10",
+   "Emergência: levonorgestrel",
+   "1,5 mg dose única (ou 0,75 mg 12/12 h), até 5 dias"
+  ],
+  [
+   "contra11",
+   "Emergência mais eficaz",
+   "DIU de cobre até 5 dias"
+  ],
+  [
+   "contra12",
+   "Laqueadura/vasectomia: quem",
+   "> 21 anos OU ≥ 2 filhos vivos"
+  ],
+  [
+   "contra13",
+   "Esterilização: prazo",
+   "60 dias entre pedido e cirurgia"
+  ],
+  [
+   "contra14",
+   "Consentimento do cônjuge",
+   "Revogado (Lei 14.443/2022)"
+  ],
+  [
+   "contra15",
+   "Prazo para oferecer método",
+   "Até 30 dias"
+  ],
+  [
+   "contra16",
+   "Implante no SUS",
+   "14–49 anos; médico ou enfermeiro treinado"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Combinado: tabagismo",
+    "≥ 35 a + ≥ 15 cig/dia"
+   ],
+   [
+    "Combinado: PA",
+    "≥ 160/100"
+   ],
+   [
+    "Combinado: lactante",
+    "< 6 semanas"
+   ],
+   [
+    "Combinado: não lactante",
+    "< 21 dias"
+   ],
+   [
+    "DIU pós-parto",
+    "≤ 48 h ou ≥ 4 sem"
+   ],
+   [
+    "LAM",
+    "< 6 meses"
+   ],
+   [
+    "Emergência",
+    "até 120 h"
+   ],
+   [
+    "Esterilização",
+    "21 a OU 2 filhos · 60 dias"
+   ]
+  ],
+  "doses": [
+   [
+    "Levonorgestrel",
+    "1,5 mg dose única"
+   ],
+   [
+    "Levonorgestrel",
+    "0,75 mg 12/12 h × 2"
+   ],
+   [
+    "Yuzpe",
+    "alternativa com pílula combinada"
+   ],
+   [
+    "DIU de cobre",
+    "emergência + método"
+   ],
+   [
+    "Prazo do SUS",
+    "método em até 30 dias"
+   ]
+  ]
+ },
+ "fixe": {
+  "contra-esc": [
+   [
+    "Implante foi incorporado ao SUS para 14–49 anos.",
+    true,
+    "Adolescentes e adultas."
+   ],
+   [
+    "Só médicos inserem DIU.",
+    false,
+    "Enfermeiros capacitados também."
+   ]
+  ],
+  "contra-eleg": [
+   [
+    "Enxaqueca com aura é cat. 4 para combinado.",
+    true,
+    "Qualquer idade."
+   ],
+   [
+    "Fumante de 30 anos não pode usar combinado.",
+    false,
+    "Cat. 4 é ≥ 35 anos e ≥ 15 cigarros."
+   ]
+  ],
+  "contra-pos": [
+   [
+    "DIU pode ser inserido até 48 h pós-parto.",
+    true,
+    "Ou após 4 semanas."
+   ],
+   [
+    "Levonorgestrel só funciona até 72 h.",
+    false,
+    "Até 120 h."
+   ]
+  ],
+  "contra-ester": [
+   [
+    "Esterilização: > 21 anos ou ≥ 2 filhos vivos.",
+    true,
+    "Lei 14.443/2022."
+   ],
+   [
+    "Exige consentimento do cônjuge.",
+    false,
+    "Revogado."
+   ]
+  ]
+ },
+ "mapa": {
+  "Elegibilidade": "contra-eleg",
+  "Pós-parto": "contra-pos",
+  "Emergência": "contra-pos",
+  "Esterilização": "contra-ester",
+  "Escolha": "contra-esc"
+ },
+ "mudancas": [
+  "Lei 14.443/2022 (vigente desde 2023): 21 anos ou 2 filhos; sem consentimento do cônjuge; laqueadura no parto garantida; método em 30 dias.",
+  "Implante de etonogestrel no SUS (2025): 14–49 anos; distribuição ampliada em 2026 (NT 51/2026).",
+  "COFEN 802/2026: enfermeiros capacitados inserem DIU e implante."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  CONTRACEPÇÃO                 │\n└───────────────────────────────┘\nESTROGÊNIO PROIBIDO (OMS 4):\n aura · ≥35a + ≥15 cig · PA≥160/100\n TEV/trombofilia · AVC/IAM\n mama · fígado · lactante <6 sem\nDIU pós-parto: ≤48h ou ≥4 sem\nLAM: amenorreia+exclusiva+<6m\nEMERGÊNCIA: LNG 1,5 mg ≤5 dias\n  DIU cobre ≤5 dias (o melhor)\nLEI: 21a OU 2 filhos · 60 dias\n  sem cônjuge · parto OK"
+}

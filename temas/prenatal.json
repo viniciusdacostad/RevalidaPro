@@ -1,0 +1,548 @@
+{
+ "id": "prenatal",
+ "diretriz": "Caderneta da Gestante 2026, NT 251/2024 e protocolos de DMG (OPAS)",
+ "revisado": "2026-11",
+ "referencias": [
+  "cadgest2026",
+  "ntcalcio2024",
+  "aparecidapn2024",
+  "goiasdmg2025",
+  "spdmg2021"
+ ],
+ "questoes": [
+  {
+   "id": "prenatal1",
+   "tema": "prenatal",
+   "sub": "Consultas",
+   "enun": "Gestante de 9 semanas inicia o pré-natal na UBS. Pergunta quantas consultas terá. Segundo a Caderneta da Gestante (MS, 2026), qual a recomendação mínima e o ritmo?",
+   "ops": [
+    "No mínimo 7 consultas: mensais até 28 semanas, quinzenais de 28 a 36 e semanais de 37 a 42",
+    "No mínimo 4 consultas, uma por trimestre",
+    "6 consultas mensais e alta com 36 semanas",
+    "Consultas mensais até o parto"
+   ],
+   "certa": 0,
+   "exp": "A Caderneta 2026 recomenda no mínimo 7 consultas, alternando médico e enfermeiro: mensais até 28 semanas, quinzenais de 28 a 36 e semanais de 37 a 42.",
+   "erradas": [
+    "",
+    "Abaixo do mínimo.",
+    "Não há alta do pré-natal.",
+    "Ritmo incorreto no 3º trimestre."
+   ]
+  },
+  {
+   "id": "prenatal2",
+   "tema": "prenatal",
+   "sub": "Consultas",
+   "enun": "Gestante de 26 anos, primigesta, com ciclos menstruais regulares de 28 dias, informa que a data da última menstruação foi 15 de agosto. Pela regra de Naegele, qual a data provável do parto?",
+   "ops": [
+    "15 de maio",
+    "22 de maio",
+    "8 de maio",
+    "22 de junho"
+   ],
+   "certa": 1,
+   "exp": "Naegele: DUM + 7 dias e − 3 meses (ou + 9 meses): 15 + 7 = 22; agosto − 3 = maio.",
+   "erradas": [
+    "Faltou somar 7 dias.",
+    "",
+    "Subtraiu dias em vez de somar.",
+    "Mês errado."
+   ]
+  },
+  {
+   "id": "prenatal3",
+   "tema": "prenatal",
+   "sub": "Exames",
+   "enun": "Gestante de 24 anos, 10 semanas, primeira consulta de pré-natal na UBS, sem comorbidades e sem exames prévios. Qual conjunto de exames é recomendado pela Caderneta da Gestante no 1º trimestre?",
+   "ops": [
+    "Apenas hemograma e tipagem sanguínea",
+    "TOTG 75 g e Coombs direto",
+    "Hemograma, ABO/Rh, glicemia de jejum, sífilis, HIV, hepatites B e C, toxoplasmose, HTLV, urina tipo 1 e urocultura, e ultrassom",
+    "Somente ultrassom morfológico"
+   ],
+   "certa": 2,
+   "exp": "No 1º trimestre: hemograma, tipagem, eletroforese de Hb, glicemia, sífilis, HIV, hepatites B/C, toxoplasmose, HTLV, urina e urocultura, e USG entre 7 e 12 semanas.",
+   "erradas": [
+    "Insuficiente.",
+    "TOTG é para 24–28 semanas.",
+    "",
+    "Insuficiente e fora de época."
+   ]
+  },
+  {
+   "id": "prenatal4",
+   "tema": "prenatal",
+   "sub": "Exames",
+   "enun": "Gestante de 28 semanas, O negativo, parceiro A positivo, Coombs indireto negativo até agora. Qual a conduta?",
+   "ops": [
+    "Nada, pois o Coombs é negativo",
+    "Encaminhar ao alto risco",
+    "Imunoglobulina anti-D apenas após o parto",
+    "Administrar imunoglobulina anti-Rh entre 28 e 34 semanas e manter a vigilância"
+   ],
+   "certa": 3,
+   "exp": "Rh negativo não sensibilizada (Coombs indireto negativo) com parceiro Rh positivo: imunoglobulina anti-Rh entre 28 e 34 semanas, além da dose pós-parto se o RN for Rh positivo.",
+   "erradas": [
+    "A profilaxia na gestação reduz a sensibilização.",
+    "Não há sensibilização.",
+    "A profilaxia também é indicada na gestação.",
+    ""
+   ]
+  },
+  {
+   "id": "prenatal5",
+   "tema": "prenatal",
+   "sub": "Suplementação",
+   "enun": "Gestante de 13 semanas, sem fatores de risco para pré-eclâmpsia. Segundo a Nota Técnica 251/2024 do Ministério da Saúde, qual a recomendação sobre cálcio?",
+   "ops": [
+    "Carbonato de cálcio 1.250 mg, 2 comprimidos ao dia (1.000 mg de cálcio), da 12ª semana até o parto, 2 horas longe do ferro",
+    "Cálcio apenas se houver risco de pré-eclâmpsia",
+    "Cálcio 500 mg/dia a partir de 20 semanas",
+    "Cálcio junto com o ferro, no mesmo horário"
+   ],
+   "certa": 0,
+   "exp": "A NT 251/2024 recomenda a todas as gestantes 1.000 mg/dia de cálcio elementar (2 cp de carbonato 1.250 mg) da 12ª semana até o parto, com intervalo de 2 h do ferro.",
+   "erradas": [
+    "",
+    "A recomendação é universal.",
+    "Dose e início incorretos.",
+    "Devem ser separados por 2 h."
+   ]
+  },
+  {
+   "id": "prenatal6",
+   "tema": "prenatal",
+   "sub": "Suplementação",
+   "enun": "Mulher de 29 anos planeja engravidar nos próximos 3 meses. Qual a orientação sobre ácido fólico?",
+   "ops": [
+    "Iniciar apenas após o teste de gravidez positivo",
+    "Iniciar 400 µg/dia pelo menos 1 mês antes da concepção e manter durante a gestação",
+    "Iniciar 5 mg/dia somente no 2º trimestre",
+    "Ácido fólico não é necessário com alimentação adequada"
+   ],
+   "certa": 1,
+   "exp": "O ácido fólico 400 µg/dia deve começar idealmente 1 mês antes da concepção, porque o tubo neural fecha nas primeiras semanas.",
+   "erradas": [
+    "Começa tarde para proteger o tubo neural.",
+    "",
+    "Tarde e dose não padronizada para rotina.",
+    "A suplementação é recomendada a todas."
+   ]
+  },
+  {
+   "id": "prenatal7",
+   "tema": "prenatal",
+   "sub": "Vacinas",
+   "enun": "Gestante de 30 semanas, 31 anos, em consulta de rotina na UBS, recebeu dTpa na gestação anterior, há 2 anos. É julho, período de circulação de vírus respiratórios. Quais vacinas são indicadas agora?",
+   "ops": [
+    "Nenhuma, pois já vacinou",
+    "Tríplice viral e febre amarela",
+    "dTpa (toda gestação), vacina contra VSR (≥ 28 semanas) e influenza se em temporada",
+    "Apenas hepatite B"
+   ],
+   "certa": 2,
+   "exp": "A dTpa é repetida em toda gestação a partir de 20 semanas; a vacina contra VSR é feita em dose única a partir de 28 semanas; influenza conforme a temporada.",
+   "erradas": [
+    "As vacinas da gestação são repetidas.",
+    "Vacinas vivas não são feitas de rotina.",
+    "",
+    "Insuficiente."
+   ]
+  },
+  {
+   "id": "prenatal8",
+   "tema": "prenatal",
+   "sub": "DMG",
+   "enun": "Gestante de 11 semanas, primeira consulta, glicemia de jejum de 98 mg/dL. Qual a interpretação?",
+   "ops": [
+    "Normal; fazer TOTG com 24–28 semanas",
+    "Diabetes prévio franco",
+    "Repetir a glicemia em 3 meses",
+    "Diabetes mellitus gestacional"
+   ],
+   "certa": 3,
+   "exp": "Glicemia de jejum entre 92 e 125 mg/dL na primeira consulta já é DMG; ≥ 126 é diabetes diagnosticado na gestação.",
+   "erradas": [
+    "≥ 92 já é DMG.",
+    "Franco é ≥ 126.",
+    "Não há motivo para esperar.",
+    ""
+   ]
+  },
+  {
+   "id": "prenatal9",
+   "tema": "prenatal",
+   "sub": "DMG",
+   "enun": "Gestante de 26 semanas com jejum de 84 mg/dL no início do pré-natal. TOTG 75 g: jejum 88, 1 hora 176, 2 horas 160 mg/dL. Qual o diagnóstico?",
+   "ops": [
+    "Diabetes mellitus gestacional",
+    "TOTG normal",
+    "Diabetes franco",
+    "Intolerância à glicose, repetir em 4 semanas"
+   ],
+   "certa": 0,
+   "exp": "Cortes do TOTG: jejum ≥ 92, 1 h ≥ 180, 2 h ≥ 153. O valor de 2 h (160) está alterado; um valor basta para DMG.",
+   "erradas": [
+    "",
+    "O valor de 2 h está alterado.",
+    "Franco exige 2 h ≥ 200 ou jejum ≥ 126.",
+    "Não se repete: um valor basta."
+   ]
+  },
+  {
+   "id": "prenatal10",
+   "tema": "prenatal",
+   "sub": "DMG",
+   "enun": "Gestante com DMG em dieta e atividade física há 2 semanas mantém glicemias de jejum entre 100 e 108 mg/dL. Qual a conduta?",
+   "ops": [
+    "Manter só a dieta até 36 semanas",
+    "Iniciar insulina (0,5 UI/kg/dia em 2–3 doses)",
+    "Iniciar glibenclamida",
+    "Antecipar o parto"
+   ],
+   "certa": 1,
+   "exp": "Fora da meta (jejum < 95, 1 h < 140, 2 h < 120) após 2 semanas de dieta e atividade: insulina é o tratamento de escolha, começando com 0,5 UI/kg/dia.",
+   "erradas": [
+    "Expõe o feto à hiperglicemia.",
+    "",
+    "Sulfonilureia não é recomendada.",
+    "Não há indicação."
+   ]
+  },
+  {
+   "id": "prenatal11",
+   "tema": "prenatal",
+   "sub": "Exames",
+   "enun": "Gestante de 12 semanas, assintomática, com urocultura mostrando > 100.000 UFC/mL de E. coli. Qual a conduta?",
+   "ops": [
+    "Não tratar, pois é assintomática",
+    "Repetir a urocultura no 3º trimestre",
+    "Tratar a bacteriúria assintomática com antibiótico seguro na gestação e repetir a urocultura de controle",
+    "Iniciar profilaxia contínua sem tratar"
+   ],
+   "certa": 2,
+   "exp": "A bacteriúria assintomática na gestação deve ser tratada (risco de pielonefrite e parto prematuro), com urocultura de controle.",
+   "erradas": [
+    "Na gestação, trata-se.",
+    "Atrasa o tratamento.",
+    "",
+    "Primeiro trata-se o episódio."
+   ]
+  },
+  {
+   "id": "prenatal12",
+   "tema": "prenatal",
+   "sub": "Consultas",
+   "enun": "Gestante de 32 semanas liga para a UBS dizendo que o bebê \"parou de mexer\" desde a manhã (há 6 horas) e que tem dor de cabeça forte. Qual a orientação?",
+   "ops": [
+    "Aguardar a consulta agendada para a próxima semana",
+    "Tomar analgésico e observar até o dia seguinte",
+    "Deitar de lado e contar movimentos por 24 horas",
+    "Procurar atendimento imediato: redução dos movimentos fetais por mais de 4 horas e cefaleia intensa são sinais de alerta"
+   ],
+   "certa": 3,
+   "exp": "Redução ou ausência de movimentos fetais por mais de 4 horas após 20 semanas e cefaleia intensa são sinais de alerta da Caderneta: procurar atendimento imediatamente.",
+   "erradas": [
+    "Atraso perigoso.",
+    "Pode mascarar pré-eclâmpsia e sofrimento fetal.",
+    "Atraso perigoso.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Juliana, 10 semanas, glicemia de jejum 94 mg/dL.",
+   "perg": "Interpretação?",
+   "ops": [
+    "DMG",
+    "Normal",
+    "Diabetes franco"
+   ],
+   "certa": 0,
+   "fb": "92–125 na primeira consulta: DMG. Iniciar orientação nutricional e atividade física.",
+   "errado": [
+    "",
+    "≥ 92 já é DMG.",
+    "Franco ≥ 126."
+   ]
+  },
+  {
+   "texto": "Ela é O negativo e o parceiro A positivo.",
+   "perg": "Seguimento Rh?",
+   "ops": [
+    "Nada a fazer",
+    "Coombs indireto mensal e imunoglobulina anti-D entre 28 e 34 semanas",
+    "Imunoglobulina já"
+   ],
+   "certa": 1,
+   "fb": "Rh− com parceiro Rh+: Coombs indireto seriado e anti-D entre 28 e 34 semanas (e pós-parto se RN Rh+).",
+   "errado": [
+    "Há risco de sensibilização.",
+    "",
+    "A profilaxia é no 3º trimestre."
+   ]
+  },
+  {
+   "texto": "Ela pergunta o que tomar agora (10 semanas).",
+   "perg": "Suplementos agora?",
+   "ops": [
+    "Ácido fólico 400 µg + ferro 30–60 mg; cálcio a partir de 12 semanas",
+    "Só cálcio",
+    "Nada"
+   ],
+   "certa": 0,
+   "fb": "Ácido fólico e ferro já; cálcio 1.000 mg/dia a partir da 12ª semana, longe do ferro.",
+   "errado": [
+    "",
+    "O cálcio começa em 12 semanas.",
+    "A suplementação é recomendada."
+   ]
+  },
+  {
+   "texto": "Com 22 semanas.",
+   "perg": "Vacina do momento?",
+   "ops": [
+    "dTpa",
+    "VSR",
+    "Febre amarela"
+   ],
+   "certa": 0,
+   "fb": "dTpa a partir de 20 semanas; VSR a partir de 28.",
+   "errado": [
+    "",
+    "Ainda cedo para VSR.",
+    "Vacina viva, não de rotina."
+   ]
+  },
+  {
+   "texto": "Após 2 semanas de dieta, jejum 102 e pós-prandiais altos.",
+   "perg": "Conduta?",
+   "ops": [
+    "Insulina 0,5 UI/kg/dia",
+    "Manter dieta",
+    "Glibenclamida"
+   ],
+   "certa": 0,
+   "fb": "Fora das metas após 2 semanas: insulina.",
+   "errado": [
+    "",
+    "Persistência expõe o feto.",
+    "Não recomendada."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "prenatal1",
+   "Consultas (Caderneta 2026)",
+   "≥ 7 · início até 12 sem · mensal até 28 · quinzenal 28–36 · semanal 37–42"
+  ],
+  [
+   "prenatal2",
+   "Naegele",
+   "DUM + 7 dias − 3 meses"
+  ],
+  [
+   "prenatal3",
+   "Exames 1º tri",
+   "Hemograma, ABO/Rh, glicemia, sífilis, HIV, hep B/C, toxo, HTLV, urina/urocultura, USG 7–12 sem"
+  ],
+  [
+   "prenatal4",
+   "Exames 2º tri",
+   "TOTG 75 g 24–28 sem · Coombs (Rh−)"
+  ],
+  [
+   "prenatal5",
+   "Exames 3º tri",
+   "Hemograma, glicemia, sífilis, HIV, toxo, urina, Coombs (Rh−)"
+  ],
+  [
+   "prenatal6",
+   "Rh negativo",
+   "Coombs indireto mensal · anti-D 28–34 sem · Coombs + → alto risco"
+  ],
+  [
+   "prenatal7",
+   "Ácido fólico",
+   "400 µg/dia, 1 mês antes da concepção até o fim"
+  ],
+  [
+   "prenatal8",
+   "Ferro",
+   "30–60 mg elementar/dia até 3 meses pós-parto"
+  ],
+  [
+   "prenatal9",
+   "Cálcio (NT 251/2024)",
+   "1.000 mg/dia, 12 sem até o parto, 2 h longe do ferro"
+  ],
+  [
+   "prenatal10",
+   "Vacinas da gestante",
+   "dTpa ≥ 20 sem · VSR ≥ 28 sem · influenza · covid · hepatite B"
+  ],
+  [
+   "prenatal11",
+   "Glicemia de jejum na 1ª consulta",
+   "< 92 normal · 92–125 DMG · ≥ 126 DM franco"
+  ],
+  [
+   "prenatal12",
+   "TOTG 75 g (24–28 sem)",
+   "Jejum ≥ 92 · 1 h ≥ 180 · 2 h ≥ 153 · 1 valor basta"
+  ],
+  [
+   "prenatal13",
+   "Metas no DMG",
+   "Jejum < 95 · 1 h < 140 · 2 h < 120"
+  ],
+  [
+   "prenatal14",
+   "DMG fora da meta",
+   "Após 2 sem de dieta: insulina 0,5 UI/kg/dia"
+  ],
+  [
+   "prenatal15",
+   "Sinais de alerta",
+   "PA ≥ 140×90, sangramento, dor forte, febre, cefaleia, visão, edema súbito, ↓ movimentos > 4 h"
+  ],
+  [
+   "prenatal16",
+   "Puerpério",
+   "Consulta na 1ª semana e por volta de 30 dias"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Consultas",
+    "≥ 7"
+   ],
+   [
+    "1ª consulta",
+    "até 12 semanas"
+   ],
+   [
+    "Ritmo",
+    "mensal ≤ 28 · quinzenal 28–36 · semanal ≥ 37"
+   ],
+   [
+    "Jejum 1ª consulta",
+    "92–125 DMG · ≥ 126 DM"
+   ],
+   [
+    "TOTG",
+    "92 / 180 / 153"
+   ],
+   [
+    "Metas DMG",
+    "95 / 140 / 120"
+   ],
+   [
+    "Anti-D",
+    "28–34 semanas"
+   ],
+   [
+    "dTpa",
+    "≥ 20 sem"
+   ],
+   [
+    "VSR",
+    "≥ 28 sem"
+   ],
+   [
+    "Cálcio",
+    "≥ 12 sem"
+   ],
+   [
+    "Movimentos fetais",
+    "↓ > 4 h após 20 sem"
+   ]
+  ],
+  "doses": [
+   [
+    "Ácido fólico",
+    "400 µg/dia"
+   ],
+   [
+    "Ferro",
+    "30–60 mg elementar"
+   ],
+   [
+    "Cálcio",
+    "2 × carbonato 1.250 mg (1 g Ca)"
+   ],
+   [
+    "Insulina DMG",
+    "0,5 UI/kg/dia"
+   ]
+  ]
+ },
+ "fixe": {
+  "prenatal-cons": [
+   [
+    "O mínimo de consultas é 7.",
+    true,
+    "Caderneta 2026."
+   ],
+   [
+    "A partir de 28 semanas as consultas são semanais.",
+    false,
+    "Quinzenais até 36; semanais depois."
+   ]
+  ],
+  "prenatal-exames": [
+   [
+    "Sífilis e HIV são testados no 1º tri, 3º tri e parto.",
+    true,
+    "Três momentos."
+   ],
+   [
+    "Rh− com Coombs positivo recebe anti-D.",
+    false,
+    "Já sensibilizada: alto risco."
+   ]
+  ],
+  "prenatal-supl": [
+   [
+    "Cálcio é recomendado a todas as gestantes a partir de 12 semanas.",
+    true,
+    "NT 251/2024."
+   ],
+   [
+    "Cálcio e ferro podem ser tomados juntos.",
+    false,
+    "2 h de intervalo."
+   ]
+  ],
+  "prenatal-dmg": [
+   [
+    "Jejum de 92–125 na 1ª consulta é DMG.",
+    true,
+    "≥ 126 é franco."
+   ],
+   [
+    "No TOTG, são necessários 2 valores alterados.",
+    false,
+    "Um basta."
+   ]
+  ]
+ },
+ "mapa": {
+  "Consultas": "prenatal-cons",
+  "Exames": "prenatal-exames",
+  "Suplementação": "prenatal-supl",
+  "Vacinas": "prenatal-supl",
+  "DMG": "prenatal-dmg"
+ },
+ "mudancas": [
+  "Caderneta da Gestante 2026: no mínimo 7 consultas.",
+  "NT 251/2024 (Rede Alyne): cálcio 1 g/dia para todas as gestantes a partir de 12 semanas.",
+  "Vacina contra VSR na gestante a partir de 28 semanas.",
+  "HTLV incluído nos exames do 1º trimestre."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PRÉ-NATAL                    │\n└───────────────────────────────┘\n≥7 consultas · início ≤ 12 sem\nmensal → 28 · quinzenal → 36 · semanal\n1º tri: sangue, sorologias, urina, USG\n24–28: TOTG 75 g (92/180/153)\nRh−: Coombs mensal · anti-D 28–34\nfólico 400 µg · ferro 30–60 mg\ncálcio 1 g ≥ 12 sem (2 h do ferro)\ndTpa ≥ 20 · VSR ≥ 28\njejum 92–125 = DMG · ≥126 = DM\ndieta 2 sem → insulina 0,5 UI/kg"
+}

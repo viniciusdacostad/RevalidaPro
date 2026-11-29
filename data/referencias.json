@@ -418,5 +418,165 @@
   "texto": "Sociedade Brasileira de Pediatria, Departamento Científico de Reumatologia. Doença de Kawasaki. Documento Científico nº 06; novembro de 2019.",
   "url": "https://www.sbp.com.br/fileadmin/user_upload/_22196c-DocCient_-_Doenca_de_Kawasaki.pdf",
   "conferida": true
+ },
+ "sbpt2018pac": {
+  "texto": "Corrêa RA, Costa AN, Lundgren F, et al. 2018 recommendations for the management of community acquired pneumonia. J Bras Pneumol. 2018;44(5):405-423.",
+  "url": "https://doi.org/10.1590/S1806-37562018000000130",
+  "conferida": true
+ },
+ "msinfluenza2023": {
+  "texto": "Brasil. Ministério da Saúde. Guia de manejo e tratamento de influenza 2023. Brasília: Ministério da Saúde; 2023.",
+  "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/2012/06/guia_tratamento-influenza-2023-d45.pdf",
+  "conferida": true
+ },
+ "sbppac2022": {
+  "texto": "Sociedade Brasileira de Pediatria, Departamento Científico de Pneumologia. Abordagem diagnóstica e terapêutica das pneumonias adquiridas na comunidade não complicadas. Documento Científico nº 08; 2022 (atualizado em julho de 2022).",
+  "url": "https://www.sbp.com.br/fileadmin/user_upload/sbp/2022/agosto/03/23358e-DC-Pneumonias_Adquiridas_Nao_Complicadas.pdf",
+  "conferida": true
+ },
+ "aha2025als": {
+  "texto": "American Heart Association. Part 9: Adult Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025.",
+  "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+  "conferida": true
+ },
+ "aclsposter2025": {
+  "texto": "American Heart Association. ACLS algorithms (2025 Guidelines), international posters: cardiac arrest, bradycardia and tachycardia with a pulse. 2026.",
+  "url": "https://irishheart.ie/wp-content/uploads/2026/02/JN-2788_ACLS-Posters-International-English.pdf",
+  "conferida": true
+ },
+ "sbcfa2025": {
+  "texto": "Cintra FD, Pisani CF, et al. Diretriz Brasileira de Fibrilação Atrial – 2025. Arq Bras Cardiol. 2025;122(9):e20250618.",
+  "url": "https://www.scielo.br/j/abc/a/jWrKHyPRYYh7dXZR94nJcGp/?lang=en",
+  "conferida": true
+ },
+ "esc2018sincope": {
+  "texto": "Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-1948.",
+  "url": "https://academic.oup.com/eurheartj/article/39/21/1883/4939241",
+  "conferida": true
+ },
+ "telehipo2017": {
+  "texto": "Rados DRV, Brenner JK, Agostinho MR, et al. TeleCondutas: Hipotireoidismo. TelessaúdeRS-UFRGS; Porto Alegre, 2017.",
+  "url": "https://ares.unasus.gov.br/acervo/html/ARES/10078/1/Telecondutas_hipotireoidismo.pdf",
+  "conferida": true
+ },
+ "sbemhiper2013": {
+  "texto": "Maia AL, Scheffel RS, Meyer ELS, et al. The Brazilian consensus for the diagnosis and treatment of hyperthyroidism: recommendations by the Thyroid Department of the Brazilian Society of Endocrinology and Metabolism. Arq Bras Endocrinol Metab. 2013;57(3):205-232.",
+  "url": "https://scielo.br/j/abem/a/k5s3N3nf4gs8DxDsnPWBQ3r/?lang=en",
+  "conferida": true
+ },
+ "spnodulo2024": {
+  "texto": "Rossi BRA. Protocolo de tireoide (nódulos, hipotireoidismo e hipertireoidismo) para a atenção primária. Secretaria Municipal da Saúde de São Paulo; 2023-2024.",
+  "url": "https://prefeitura.sp.gov.br/documents/d/saude/nodulos-tireoideanos-2024-pdf",
+  "conferida": true
+ },
+ "teledep2017": {
+  "texto": "TelessaúdeRS-UFRGS. TeleCondutas: Depressão. Porto Alegre: UFRGS; 2017.",
+  "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/hotsites/sms/bvaps-biblioteca-virtual-de-atencao-primaria-saude/TeleCondutas%20-%20Depress%C3%A3o%20-%202017.pdf",
+  "conferida": true
+ },
+ "pcdttab2016": {
+  "texto": "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas do Transtorno Afetivo Bipolar do tipo I. Portaria SAS/MS nº 315, de 30 de março de 2016.",
+  "url": "https://saude.campinas.sp.gov.br/saude/lista_legislacoes/legis_2016/U_PT-MS-SAS-315_300316.pdf",
+  "conferida": true
+ },
+ "cadgest2026": {
+  "texto": "Brasil. Ministério da Saúde, Secretaria de Atenção Primária à Saúde. Caderneta Brasileira da Gestante. Brasília: Ministério da Saúde; 2026.",
+  "url": "https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/cadernetas-e-cartoes/caderneta-brasileira-da-gestante.pdf",
+  "conferida": true
+ },
+ "ntcalcio2024": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica Conjunta nº 251/2024-COEMM/CGESMU/DGCI/SAPS/MS e CGAN/DEPPROS/SAPS/MS: suplementação de cálcio na gestação para prevenção dos distúrbios hipertensivos. Fevereiro de 2025.",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/02/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf",
+  "conferida": true
+ },
+ "aparecidapn2024": {
+  "texto": "Aparecida de Goiânia (GO). Secretaria Municipal de Saúde. Protocolo de Assistência ao Pré-Natal de Risco Habitual. Novembro de 2024.",
+  "url": "https://saude.aparecida.go.gov.br/wp-content/uploads/sites/6/2024/11/Protocolo-de-Assistencia-Pre-Natal-de-Risco-Habitual.pdf",
+  "conferida": true
+ },
+ "goiasdmg2025": {
+  "texto": "Goiás. Secretaria de Estado da Saúde. Protocolo Diabetes Gestacional. Outubro de 2025.",
+  "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/atencao-a-saude/notas-tecnicas-informativas/2025/PROTOCOLO%20DIABETES%20GESTACIONAL.pdf",
+  "conferida": true
+ },
+ "spdmg2021": {
+  "texto": "São Paulo (Município). Secretaria Municipal da Saúde. Protocolo Diabetes Mellitus Gestacional: diagnóstico, tratamento e monitoramento (adaptado de OPAS 2016 e 2019). Janeiro de 2021.",
+  "url": "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/saude/PROTOCOLO_DIABETES_MELLITUS_GESTACIONAL_DIAGNOSTICO_TRATAMENTO_E_MONITORAMENTO_11_1_2021.pdf",
+  "conferida": true
+ },
+ "dnparto2022": {
+  "texto": "Brasil. Ministério da Saúde. Diretriz Nacional de Assistência ao Parto Normal. Versão preliminar, 2022 (atualização da diretriz de 2017).",
+  "url": "https://febrasgo.org.br/images/pec/vitamina-d/diretriz_assistencia_parto_normal.pdf",
+  "conferida": true
+ },
+ "iffhpp2025": {
+  "texto": "Fiocruz/IFF, Portal de Boas Práticas. Hemorragia pós-parto (revisado em novembro de 2025).",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/12/HEMORRAGIA_POSPARTO_-REVISADO_2025-2.pdf",
+  "conferida": true
+ },
+ "inca2025colo": {
+  "texto": "Instituto Nacional de Câncer (INCA). Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero. 3ª ed., Parte I: rastreamento organizado utilizando testes moleculares para detecção de DNA-HPV oncogênico. Rio de Janeiro: INCA; 2025.",
+  "url": "https://ninho.inca.gov.br/jspui/bitstream/123456789/17858/3/Diretrizes%20para%20o%20Rastreamento%20do%20c%c3%a2ncer%20do%20colo%20do%20%c3%batero_2025_completo.pdf",
+  "conferida": true
+ },
+ "cofencolo2025": {
+  "texto": "Brasil. Ministério da Saúde. Portaria Conjunta SAES/SECTICS nº 13, de 29 de julho de 2025: Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, Parte I (recomendações).",
+  "url": "https://www.cofen.gov.br/wp-content/uploads/2025/08/Rastreamento-Cancer-do-Colo-do-Utero.pdf",
+  "conferida": true
+ },
+ "lei14443": {
+  "texto": "Brasil. Lei nº 14.443, de 2 de setembro de 2022. Altera a Lei nº 9.263/1996 (planejamento familiar): prazo para oferecimento de métodos e condições para esterilização.",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14443.htm",
+  "conferida": true
+ },
+ "nt51_2026": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica Conjunta nº 51/2026-CGESMU/DGCI/SAPS e CGAFB/DAF/SECTICS/MS: distribuição do implante subdérmico de etonogestrel no SUS.",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-51-2026-cgesmu-dgci-saps-e-cgafb-daf-sctie-ms.pdf",
+  "conferida": true
+ },
+ "einsteinmec": {
+  "texto": "Hospital Israelita Albert Einstein. Pathway: Planejamento reprodutivo (síntese dos Critérios Médicos de Elegibilidade da OMS para uso de anticoncepcionais).",
+  "url": "https://medicalsuite.einstein.br/pratica-medica/Pathways/planejamento-reprodutivo-cia.pdf",
+  "conferida": true
+ },
+ "ce2025": {
+  "texto": "Centro de Saúde Escola Samuel Barnsley Pessoa (FMUSP). Orientação técnica: contracepção de emergência. São Paulo; 2025 (baseada em Ministério da Saúde e Febrasgo).",
+  "url": "https://sites.usp.br/guiacseb/wp-content/uploads/sites/943/2025/05/Orientacao-tecnica-Contracepcao-de-emergencia.pdf",
+  "conferida": true
+ },
+ "nt52_2026": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica Conjunta nº 52/2026-CGESMU/CGCRIAJ/DGCI/SAPS e DAHUD/SAES/MS: ampliação do acesso a DIU de cobre e implante contraceptivo.",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-52-2026-cgesmu-cgcriaj-dgci-saps-e-dahud-saes-ms.pdf/@@download/file",
+  "conferida": true
+ },
+ "msaltorisco2022": {
+  "texto": "Brasil. Ministério da Saúde. Manual de Gestação de Alto Risco. Brasília: Ministério da Saúde; 2022. (Síndromes hemorrágicas da primeira e da segunda metade da gestação.)",
+  "url": "https://projetomellyssa.mpmg.mp.br/wp-content/uploads/2022/08/MS-MANUAL-DE-GESTACAO-DE-ALTO-RISCO-2022-1.pdf",
+  "conferida": true
+ },
+ "nt14_2023": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica nº 14/2023-DATHI/SVSA/MS: atualização das recomendações do tratamento da sífilis em gestantes (intervalo entre doses de benzilpenicilina benzatina).",
+  "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/hotsites/sms/bvaps-biblioteca-virtual-de-atencao-primaria-saude/Nota%20T%C3%A9cnica%20-%2014-2023%20-%20DATHI-SVSA-MS%20-%20S%C3%ADfilis%20em%20Gestante.pdf",
+  "conferida": true
+ },
+ "febrasgo2025hiv": {
+  "texto": "FEBRASGO. Posicionamento nº 10/2025: HIV na gestação (segue o PCDT de Prevenção da Transmissão Vertical do HIV, Sífilis e Hepatites Virais do MS).",
+  "url": "https://www.febrasgo.org.br/images/pec/posicionamentos-febrasgo/2025/novo/FPS---2025---N10---portugues.pdf",
+  "conferida": true
+ },
+ "nt3_2026hbv": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica nº 3/2026-CGIST/DATHI/SVSA/MS: prevenção da transmissão vertical da hepatite B (vacina e imunoglobulina na maternidade).",
+  "url": "https://www.gov.br/aids/pt-br/central-de-conteudo/notas-tecnicas/2026/nota-tecnica-no-3_2026_cgist_dathi_svsa_ms.pdf/@@display-file/file",
+  "conferida": true
+ },
+ "iffhbv": {
+  "texto": "Portal de Boas Práticas IFF/Fiocruz. Hepatite B na gestação (baseado no PCDT de Transmissão Vertical do MS).",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2021/07/hepatitebgestacao.pdf",
+  "conferida": true
+ },
+ "iffhcv": {
+  "texto": "Portal de Boas Práticas IFF/Fiocruz. Hepatite C na gestação (baseado no PCDT de Transmissão Vertical do MS).",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2021/07/hepatitecgestacao.pdf",
+  "conferida": true
  }
 }

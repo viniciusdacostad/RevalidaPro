@@ -1,0 +1,532 @@
+{
+ "id": "sang",
+ "diretriz": "Manual de Gestação de Alto Risco (MS 2022)",
+ "revisado": "2026-11",
+ "referencias": [
+  "msaltorisco2022"
+ ],
+ "questoes": [
+  {
+   "id": "sang1",
+   "tema": "sang",
+   "sub": "Abortamento",
+   "enun": "Gestante de 9 semanas procura a UBS por pequeno sangramento vaginal e cólica leve há 1 dia. Exame especular: colo fechado, sangramento discreto. Ultrassom transvaginal: embrião com batimentos cardíacos, compatível com 9 semanas. Qual o diagnóstico?",
+   "ops": [
+    "Ameaça de abortamento",
+    "Abortamento inevitável",
+    "Abortamento incompleto",
+    "Abortamento retido"
+   ],
+   "certa": 0,
+   "exp": "Colo fechado com gestação viável caracteriza ameaça de abortamento; conduta expectante.",
+   "erradas": [
+    "",
+    "O inevitável tem colo aberto.",
+    "O incompleto tem restos e colo aberto.",
+    "O retido não tem vitalidade."
+   ]
+  },
+  {
+   "id": "sang2",
+   "tema": "sang",
+   "sub": "Abortamento",
+   "enun": "Mulher de 24 anos, 3 dias após manipulação uterina para interromper gestação de 10 semanas, chega com febre de 39 °C, dor pélvica, secreção vaginal fétida e útero amolecido e doloroso. PA 100/60, FC 112. Qual a conduta inicial?",
+   "ops": [
+    "Curetagem imediata sem antibiótico",
+    "Antibiótico venoso de amplo espectro com cobertura anaeróbia, estabilização e esvaziamento uterino",
+    "Antibiótico oral e retorno em 72 h",
+    "Histerectomia imediata"
+   ],
+   "certa": 1,
+   "exp": "Abortamento infectado: ATB venoso (ex.: gentamicina + ampicilina + clindamicina), estabilização e esvaziamento após o início do antibiótico.",
+   "erradas": [
+    "O ATB vem antes.",
+    "",
+    "Quadro grave exige ATB venoso.",
+    "Reservada para falha ou complicações."
+   ]
+  },
+  {
+   "id": "sang3",
+   "tema": "sang",
+   "sub": "Abortamento",
+   "enun": "Mulher de 30 anos, tipagem O Rh negativo, Coombs indireto negativo, teve abortamento completo com 8 semanas. Qual a conduta em relação à aloimunização?",
+   "ops": [
+    "Não é necessário antes de 12 semanas",
+    "Repetir Coombs em 28 semanas",
+    "Imunoglobulina anti-D 300 µg",
+    "Anti-D apenas se o parceiro for Rh positivo comprovado em 2 exames"
+   ],
+   "certa": 2,
+   "exp": "O manual recomenda anti-D 300 µg no abortamento em Rh negativo não sensibilizada, independentemente da idade gestacional.",
+   "erradas": [
+    "Indicada em qualquer IG.",
+    "Não há gestação em curso.",
+    "",
+    "Não é condição exigida."
+   ]
+  },
+  {
+   "id": "sang4",
+   "tema": "sang",
+   "sub": "Ectópica",
+   "enun": "Mulher de 28 anos, atraso menstrual de 6 semanas, dor pélvica leve. Beta-hCG 4.100 mUI/mL. Ultrassom transvaginal: útero vazio, sem massas anexiais visíveis. Qual a interpretação mais provável?",
+   "ops": [
+    "Gestação intrauterina inicial, repetir USG em 2 semanas",
+    "Abortamento completo certo",
+    "Mola hidatiforme",
+    "Gravidez ectópica, pois o hCG está acima da zona discriminatória"
+   ],
+   "certa": 3,
+   "exp": "Acima de 3.500 mUI/mL, uma gestação intrauterina deveria ser visível ao USG transvaginal; útero vazio sugere ectópica.",
+   "erradas": [
+    "Acima da zona discriminatória isso é improvável.",
+    "Não pode ser afirmado sem seguimento.",
+    "Mola teria imagem característica.",
+    ""
+   ]
+  },
+  {
+   "id": "sang5",
+   "tema": "sang",
+   "sub": "Ectópica",
+   "enun": "Mulher de 30 anos, hemodinamicamente estável, sem dor abdominal, com gravidez tubária íntegra de 2,8 cm, sem embrião vivo, beta-hCG 3.200 mUI/mL. Deseja gestar no futuro. Qual a conduta mais adequada?",
+   "ops": [
+    "Metotrexato 50 mg/m² IM em dose única, com beta-hCG nos dias 4 e 7",
+    "Laparotomia com salpingectomia",
+    "Conduta expectante isolada",
+    "Misoprostol"
+   ],
+   "certa": 0,
+   "exp": "Preenche os critérios para MTX: estável, massa < 3,5 cm, hCG < 5.000, sem dor; queda > 15% entre D4 e D7 indica sucesso.",
+   "erradas": [
+    "",
+    "Não há instabilidade.",
+    "Expectante exige hCG < 2.000.",
+    "Sem papel na ectópica."
+   ]
+  },
+  {
+   "id": "sang6",
+   "tema": "sang",
+   "sub": "Ectópica",
+   "enun": "Mulher de 25 anos com atraso menstrual, dor abdominal súbita intensa, PA 80/50, FC 128, abdome com descompressão dolorosa. Beta-hCG positivo. FAST com líquido livre volumoso. Qual a conduta?",
+   "ops": [
+    "Metotrexato",
+    "Laparotomia de urgência",
+    "Laparoscopia eletiva em 24 h",
+    "Conduta expectante com hCG seriado"
+   ],
+   "certa": 1,
+   "exp": "Ectópica rota com instabilidade hemodinâmica: laparotomia de urgência.",
+   "erradas": [
+    "Contraindicado na instabilidade.",
+    "",
+    "Atraso inaceitável.",
+    "Contraindicado."
+   ]
+  },
+  {
+   "id": "sang7",
+   "tema": "sang",
+   "sub": "Mola",
+   "enun": "Gestante de 12 semanas com sangramento escuro, náuseas e vômitos intensos, útero compatível com 18 semanas e PA 152/100 mmHg. Beta-hCG 480.000 mUI/mL. USG: múltiplas imagens anecoicas em \"cacho de uva\", sem embrião. Qual o tratamento?",
+   "ops": [
+    "Misoprostol para expulsão",
+    "Histerectomia",
+    "Aspiração a vácuo",
+    "Metotrexato"
+   ],
+   "certa": 2,
+   "exp": "Mola hidatiforme: esvaziamento por aspiração a vácuo; misoprostol só para preparo do colo.",
+   "erradas": [
+    "Não usar para expulsar a mola.",
+    "Não é a primeira escolha.",
+    "",
+    "Para neoplasia trofoblástica."
+   ]
+  },
+  {
+   "id": "sang8",
+   "tema": "sang",
+   "sub": "Mola",
+   "enun": "Mulher de 22 anos, após esvaziamento de mola hidatiforme completa, pergunta como será o acompanhamento e qual método contraceptivo usar. Qual a orientação correta?",
+   "ops": [
+    "USG mensal e DIU de cobre",
+    "Nenhum seguimento se a histologia confirmar mola",
+    "hCG trimestral e laqueadura",
+    "hCG sérico semanal até 3 valores normais, depois mensal; contracepção hormonal, sem DIU"
+   ],
+   "certa": 3,
+   "exp": "Seguimento com hCG semanal até 3 normais e depois mensal; DIU é contraindicado no seguimento.",
+   "erradas": [
+    "Seguimento é com hCG; DIU contraindicado.",
+    "Todas precisam de seguimento.",
+    "Intervalo errado e laqueadura desnecessária.",
+    ""
+   ]
+  },
+  {
+   "id": "sang9",
+   "tema": "sang",
+   "sub": "Prévia",
+   "enun": "Gestante de 31 semanas chega ao pronto-socorro com sangramento vaginal vermelho vivo em moderada quantidade, sem dor, após acordar. Útero com tônus normal, BCF 140 bpm, PA 116/72. Qual a conduta inicial correta?",
+   "ops": [
+    "Evitar toque vaginal e realizar ultrassom para localizar a placenta",
+    "Toque vaginal para avaliar dilatação",
+    "Amniotomia",
+    "Cesárea imediata"
+   ],
+   "certa": 0,
+   "exp": "Sangramento indolor com útero relaxado sugere placenta prévia: não tocar; USG para localizar a placenta. Estável e pré-termo: internar, corticoide antes de 34 semanas.",
+   "erradas": [
+    "",
+    "Pode agravar a hemorragia.",
+    "Conduta do DPP.",
+    "Só com hemorragia grave."
+   ]
+  },
+  {
+   "id": "sang10",
+   "tema": "sang",
+   "sub": "DPP",
+   "enun": "Gestante de 34 semanas com pré-eclâmpsia grave apresenta dor abdominal súbita, sangramento vaginal escuro, útero hipertônico e BCF 90 bpm. PA 170/110. Qual a conduta?",
+   "ops": [
+    "Ultrassom para confirmar antes de agir",
+    "Interrupção imediata pela via mais rápida (cesárea se o parto vaginal não for iminente), com estabilização materna",
+    "Tocólise e corticoide",
+    "Conduta expectante até 37 semanas"
+   ],
+   "certa": 1,
+   "exp": "DPP com feto vivo e sofrimento: parto imediato, preferindo cesárea se o vaginal levar mais de 20 minutos; amniotomia, acessos e avaliação de coagulopatia.",
+   "erradas": [
+    "O diagnóstico é clínico; USG atrasa.",
+    "",
+    "Contraindicada.",
+    "Inaceitável."
+   ]
+  },
+  {
+   "id": "sang11",
+   "tema": "sang",
+   "sub": "DPP",
+   "enun": "Gestante de 36 semanas com DPP, feto sem batimentos ao ultrassom, mãe hemodinamicamente estável, com coagulograma normal e colo com 4 cm de dilatação. Qual a via de parto preferida?",
+   "ops": [
+    "Cesárea imediata",
+    "Histerectomia",
+    "Parto vaginal, com amniotomia e monitorização materna",
+    "Aguardar trabalho de parto espontâneo por 1 semana"
+   ],
+   "certa": 2,
+   "exp": "Com feto morto e mãe estável, prefere-se o parto vaginal (esperado em 4–6 h), com amniotomia e vigilância de coagulopatia.",
+   "erradas": [
+    "Acrescenta risco sem benefício fetal.",
+    "Sem indicação.",
+    "",
+    "Aumenta risco de coagulopatia."
+   ]
+  },
+  {
+   "id": "sang12",
+   "tema": "sang",
+   "sub": "Vasa prévia",
+   "enun": "Gestante de 39 semanas em trabalho de parto apresenta, logo após a rotura espontânea das membranas, sangramento vaginal súbito e bradicardia fetal persistente. A mãe está hemodinamicamente estável e sem dor contínua. Qual o diagnóstico mais provável?",
+   "ops": [
+    "Placenta prévia",
+    "DPP",
+    "Rotura uterina",
+    "Vasa prévia rota"
+   ],
+   "certa": 3,
+   "exp": "Sangramento logo após a rotura das membranas com sofrimento fetal agudo e mãe estável: vasa prévia (sangue fetal). Cesárea de emergência.",
+   "erradas": [
+    "Sangramento indolor sem relação com a amniorrexe.",
+    "Teria dor e hipertonia.",
+    "Teria dor e instabilidade materna.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Ana, 26 anos, beta-hCG 2.800, útero vazio, massa anexial 3 cm sem BCF, estável.",
+   "perg": "Diagnóstico?",
+   "ops": [
+    "Gravidez ectópica",
+    "Ameaça de aborto",
+    "Mola"
+   ],
+   "certa": 0,
+   "fb": "Útero vazio + massa anexial + hCG positivo.",
+   "errado": [
+    "",
+    "Haveria saco intrauterino.",
+    "Imagem em cacho de uva."
+   ]
+  },
+  {
+   "texto": "Estável, sem dor importante, massa 3 cm, hCG 2.800.",
+   "perg": "Conduta?",
+   "ops": [
+    "Laparotomia",
+    "Metotrexato 50 mg/m² IM",
+    "Misoprostol"
+   ],
+   "certa": 1,
+   "fb": "Critérios de MTX: estável, < 3,5 cm, hCG < 5.000, sem dor.",
+   "errado": [
+    "Sem instabilidade.",
+    "",
+    "Sem papel."
+   ]
+  },
+  {
+   "texto": "Ela é O negativo, Coombs indireto negativo.",
+   "perg": "E o Rh?",
+   "ops": [
+    "Anti-D 300 µg",
+    "Nada antes de 12 semanas",
+    "Repetir Coombs em 1 mês"
+   ],
+   "certa": 0,
+   "fb": "Anti-D na Rh negativo não sensibilizada.",
+   "errado": [
+    "",
+    "Indicada.",
+    "Não previne."
+   ]
+  },
+  {
+   "texto": "hCG: D4 3.000; D7 2.300.",
+   "perg": "Interpretação?",
+   "ops": [
+    "Falha: cirurgia",
+    "Queda > 15%: sucesso, seguir hCG semanal",
+    "Repetir MTX"
+   ],
+   "certa": 1,
+   "fb": "Queda de 23%: boa resposta.",
+   "errado": [
+    "Houve queda adequada.",
+    "",
+    "Desnecessário."
+   ]
+  },
+  {
+   "texto": "Na semana seguinte, dor súbita, PA 80/50.",
+   "perg": "Conduta?",
+   "ops": [
+    "Nova dose de MTX",
+    "Laparotomia de urgência",
+    "Observar"
+   ],
+   "certa": 1,
+   "fb": "Rotura com instabilidade: laparotomia.",
+   "errado": [
+    "Contraindicado.",
+    "",
+    "Risco de morte."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "sang1",
+   "Ameaça de aborto",
+   "Colo fechado + embrião vivo: expectante"
+  ],
+  [
+   "sang2",
+   "Aborto inevitável",
+   "Colo aberto"
+  ],
+  [
+   "sang3",
+   "Esvaziamento preferido",
+   "Aspiração"
+  ],
+  [
+   "sang4",
+   "Aborto infectado",
+   "ATB venoso (genta + ampi + clinda) + esvaziamento"
+  ],
+  [
+   "sang5",
+   "Anti-D no aborto",
+   "300 µg, qualquer IG"
+  ],
+  [
+   "sang6",
+   "Zona discriminatória",
+   "3.500 mUI/mL (MS 2022)"
+  ],
+  [
+   "sang7",
+   "Ectópica: expectante",
+   "Estável, hCG < 2.000, massa < 5 cm, sem embrião vivo"
+  ],
+  [
+   "sang8",
+   "Ectópica: metotrexato",
+   "Estável, massa < 3,5 cm, hCG < 5.000, sem dor"
+  ],
+  [
+   "sang9",
+   "MTX dose e controle",
+   "50 mg/m² IM; hCG D4 e D7, queda > 15%"
+  ],
+  [
+   "sang10",
+   "Ectópica rota instável",
+   "Laparotomia"
+  ],
+  [
+   "sang11",
+   "Mola: quadro",
+   "Útero grande, hCG altíssimo, hiperêmese, PE precoce, cistos tecaluteínicos"
+  ],
+  [
+   "sang12",
+   "Mola: tratamento e seguimento",
+   "Aspiração a vácuo; hCG semanal até 3 normais, depois mensal; sem DIU"
+  ],
+  [
+   "sang13",
+   "Placenta prévia",
+   "Indolor, vermelho vivo, sem toque; parto com 36 sem se estável"
+  ],
+  [
+   "sang14",
+   "DPP",
+   "Dor, hipertonia, sangue escuro; amniotomia; via rápida se feto vivo"
+  ],
+  [
+   "sang15",
+   "Teste do coágulo",
+   "Sem coágulo firme em 7 min = coagulopatia"
+  ],
+  [
+   "sang16",
+   "Vasa prévia",
+   "Vasos fetais < 2 cm do OI; internar 34, cesárea 36 sem"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Zona discriminatória",
+    "3.500 mUI/mL"
+   ],
+   [
+    "Ectópica expectante",
+    "hCG < 2.000 · < 5 cm"
+   ],
+   [
+    "Ectópica MTX",
+    "hCG < 5.000 · < 3,5 cm"
+   ],
+   [
+    "MTX resposta",
+    "queda > 15% D4→D7"
+   ],
+   [
+    "Mola remissão",
+    "3 hCG normais semanais"
+   ],
+   [
+    "Placenta prévia",
+    "diagnóstico após 26 sem · parto 36 sem"
+   ],
+   [
+    "Vasa prévia",
+    "internar 34 · cesárea 36"
+   ],
+   [
+    "Teste do coágulo",
+    "7 minutos"
+   ]
+  ],
+  "doses": [
+   [
+    "Metotrexato",
+    "50 mg/m² IM dose única"
+   ],
+   [
+    "Anti-D",
+    "300 µg"
+   ],
+   [
+    "Aborto infectado",
+    "gentamicina + ampicilina + clindamicina"
+   ],
+   [
+    "Prévia < 34 sem",
+    "corticoide, sem tocólise"
+   ]
+  ]
+ },
+ "fixe": {
+  "sang-abort": [
+   [
+    "Ameaça de aborto tem colo fechado.",
+    true,
+    "E embrião vivo."
+   ],
+   [
+    "No aborto infectado, esvazia-se antes do antibiótico.",
+    false,
+    "ATB primeiro."
+   ]
+  ],
+  "sang-ecto": [
+   [
+    "Zona discriminatória no MS é 3.500.",
+    true,
+    "USG transvaginal."
+   ],
+   [
+    "MTX pode ser usado com hCG de 8.000.",
+    false,
+    "Limite 5.000."
+   ]
+  ],
+  "sang-mola": [
+   [
+    "Mola é esvaziada por aspiração a vácuo.",
+    true,
+    "Misoprostol só prepara o colo."
+   ],
+   [
+    "DIU é o método ideal no seguimento.",
+    false,
+    "Contraindicado."
+   ]
+  ],
+  "sang-seg": [
+   [
+    "Na placenta prévia não se faz toque.",
+    true,
+    "Risco de hemorragia."
+   ],
+   [
+    "DPP exige confirmação por USG antes da conduta.",
+    false,
+    "É clínico."
+   ]
+  ]
+ },
+ "mapa": {
+  "Abortamento": "sang-abort",
+  "Ectópica": "sang-ecto",
+  "Mola": "sang-mola",
+  "Prévia": "sang-seg",
+  "DPP": "sang-seg",
+  "Vasa prévia": "sang-seg"
+ },
+ "mudancas": [
+  "MS 2022: preferência pela aspiração no esvaziamento, sem corte rígido de IG.",
+  "Zona discriminatória adotada: 3.500 mUI/mL.",
+  "Anti-D 300 µg no abortamento em qualquer IG."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  SANGRAMENTOS DA GESTAÇÃO     │\n└───────────────────────────────┘\n1ª METADE: hCG + USG TV + Rh\n ameaça: colo fechado + BCF\n infectado: ATB → esvaziar\n Rh−: anti-D 300 µg\nECTÓPICA: útero vazio + hCG≥3.500\n espera: <2.000 · <5 cm\n MTX: <5.000 · <3,5 cm · sem dor\n instável: LAPAROTOMIA\nMOLA: cacho de uva · aspiração\n hCG semanal → 3 normais → mensal\n2ª METADE: sem toque!\n prévia: indolor · 36 sem\n DPP: dor+hipertonia · amniotomia\n vasa prévia: 34 interna · 36 cesárea"
+}

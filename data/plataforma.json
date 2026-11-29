@@ -61,25 +61,29 @@
    "id": "pneumo",
    "area": "CM",
    "nome": "Pneumonias e síndromes gripais",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "arrit",
    "area": "CM",
    "nome": "Arritmias, síncope e PCR",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "tireo",
    "area": "CM",
    "nome": "Tireoide",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "humor",
    "area": "CM",
    "nome": "Transtornos de humor",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "ap",
@@ -151,37 +155,43 @@
    "id": "prenatal",
    "area": "GO",
    "nome": "Pré-natal",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "parto",
    "area": "GO",
    "nome": "Assistência ao parto",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "colo",
    "area": "GO",
    "nome": "Rastreamento do câncer de colo",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "contra",
    "area": "GO",
    "nome": "Planejamento familiar e contracepção",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "sang",
    "area": "GO",
    "nome": "Sangramentos da gestação",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "infgest",
    "area": "GO",
    "nome": "Infecções na gestação (HIV, sífilis, hepatites)",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "vacinas",

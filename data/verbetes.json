@@ -2836,5 +2836,669 @@
   ],
   "sec": "exant-varicela",
   "sus": true
+ },
+ "curb65": {
+  "tipo": "Escore",
+  "nome": "CURB-65",
+  "resumo": "Gravidade da pneumonia adquirida na comunidade no adulto, para decidir o local de tratamento.",
+  "campos": [
+   [
+    "C",
+    "Confusão mental"
+   ],
+   [
+    "U",
+    "Ureia > 50 mg/dL"
+   ],
+   [
+    "R",
+    "FR ≥ 30 irpm"
+   ],
+   [
+    "B",
+    "PAS < 90 ou PAD ≤ 60 mmHg"
+   ],
+   [
+    "65",
+    "Idade ≥ 65 anos"
+   ],
+   [
+    "CRB-65",
+    "Sem ureia: 0 = ambulatorial"
+   ]
+  ],
+  "sec": "pneumo-pacdx",
+  "calc": [
+   [
+    "Confusão mental",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Ureia > 50 mg/dL",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "FR ≥ 30",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "PAS < 90 ou PAD ≤ 60",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Idade ≥ 65",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    1,
+    "Ambulatorial (se SpO₂ ≥ 92% e via oral ok)"
+   ],
+   [
+    2,
+    2,
+    "Avaliar internação"
+   ],
+   [
+    3,
+    5,
+    "Internar; avaliar UTI"
+   ]
+  ]
+ },
+ "oseltamivir": {
+  "tipo": "Bulário",
+  "nome": "Oseltamivir",
+  "resumo": "Antiviral contra influenza. No SUS, para SRAG e síndrome gripal de risco, sem esperar exame.",
+  "campos": [
+   [
+    "Adulto",
+    "75 mg VO 12/12 h por 5 dias"
+   ],
+   [
+    "> 1 ano",
+    "≤ 15 kg 30 mg · 15–23 kg 45 · 23–40 kg 60 · > 40 kg 75 (12/12 h)"
+   ],
+   [
+    "< 1 ano",
+    "0–8 m 3 mg/kg · 9–11 m 3,5 mg/kg (12/12 h)"
+   ],
+   [
+    "Renal",
+    "ClCr 30–60: 30 mg 12/12 h · 10–30: 30 mg/dia"
+   ],
+   [
+    "Quimioprofilaxia",
+    "Não de rotina; casos selecionados até 48 h"
+   ],
+   [
+    "Efeitos",
+    "Náuseas, vômitos"
+   ]
+  ],
+  "sec": "pneumo-sg",
+  "sus": true
+ },
+ "cha2ds2va": {
+  "tipo": "Escore",
+  "nome": "CHA₂DS₂-VA",
+  "resumo": "Risco de AVC na fibrilação atrial (Diretriz Brasileira 2025, sem ponto para sexo feminino).",
+  "campos": [
+   [
+    "C",
+    "Insuficiência cardíaca (1)"
+   ],
+   [
+    "H",
+    "Hipertensão (1)"
+   ],
+   [
+    "A₂",
+    "Idade ≥ 75 (2)"
+   ],
+   [
+    "D",
+    "Diabetes (1)"
+   ],
+   [
+    "S₂",
+    "AVC/AIT/tromboembolismo (2)"
+   ],
+   [
+    "V",
+    "Doença vascular (1)"
+   ],
+   [
+    "A",
+    "Idade 65–74 (1)"
+   ]
+  ],
+  "sec": "arrit-fa",
+  "calc": [
+   [
+    "Insuficiência cardíaca",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Hipertensão",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "Idade",
+    [
+     [
+      "< 65",
+      0
+     ],
+     [
+      "65–74",
+      1
+     ],
+     [
+      "≥ 75",
+      2
+     ]
+    ]
+   ],
+   [
+    "Diabetes",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ],
+   [
+    "AVC, AIT ou embolia prévia",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      2
+     ]
+    ]
+   ],
+   [
+    "Doença vascular (IAM, DAP, placa aórtica)",
+    [
+     [
+      "Não",
+      0
+     ],
+     [
+      "Sim",
+      1
+     ]
+    ]
+   ]
+  ],
+  "faixas": [
+   [
+    0,
+    0,
+    "Sem anticoagulação"
+   ],
+   [
+    1,
+    1,
+    "Risco baixo: decisão individualizada"
+   ],
+   [
+    2,
+    8,
+    "Anticoagulação oral recomendada (DOAC preferido)"
+   ]
+  ]
+ },
+ "adenosina": {
+  "tipo": "Bulário",
+  "nome": "Adenosina",
+  "resumo": "Antiarrítmico de ação ultracurta para taquicardia regular de QRS estreito.",
+  "campos": [
+   [
+    "Dose",
+    "6 mg EV em bolus rápido + flush de SF; depois 12 mg"
+   ],
+   [
+    "Indicação",
+    "Taquicardia supraventricular regular estável, após manobra vagal"
+   ],
+   [
+    "Acesso central/transplante",
+    "1 mg pode bastar"
+   ],
+   [
+    "Efeitos",
+    "Rubor, dispneia, dor torácica, pausa breve (segundos)"
+   ],
+   [
+    "Cuidado",
+    "Asma grave (broncoespasmo)"
+   ]
+  ],
+  "sec": "arrit-taqui",
+  "sus": true
+ },
+ "levotiroxina": {
+  "tipo": "Bulário",
+  "nome": "Levotiroxina",
+  "resumo": "Reposição de hormônio tireoidiano (T4) no hipotireoidismo.",
+  "campos": [
+   [
+    "Adulto < 60 a",
+    "1,6 µg/kg/dia, dose plena"
+   ],
+   [
+    "Idoso/cardiopata",
+    "25 µg/dia, ↑ 12,5–25 µg a cada 2 semanas"
+   ],
+   [
+    "Como tomar",
+    "Jejum, 30 min antes do café"
+   ],
+   [
+    "Controle",
+    "TSH 8 semanas após início/ajuste; depois 6/6 meses no 1º ano e anual"
+   ],
+   [
+    "Gestação",
+    "↑ 30–50% ao confirmar"
+   ],
+   [
+    "Interferem",
+    "Ferro, cálcio, omeprazol, anticonvulsivantes"
+   ]
+  ],
+  "sec": "tireo-hipo",
+  "sus": true
+ },
+ "tirads": {
+  "tipo": "Classificação",
+  "nome": "TI-RADS (ACR) e indicação de PAAF",
+  "resumo": "Classifica o risco do nódulo tireoidiano pelo ultrassom e define quando puncionar.",
+  "campos": [
+   [
+    "TR1 · TR2",
+    "Benigno / não suspeito: sem PAAF"
+   ],
+   [
+    "TR3",
+    "PAAF ≥ 2,5 cm · seguir ≥ 1,5 cm"
+   ],
+   [
+    "TR4",
+    "PAAF ≥ 1,5 cm · seguir ≥ 1 cm"
+   ],
+   [
+    "TR5",
+    "PAAF ≥ 1 cm · seguir ≥ 0,5 cm"
+   ],
+   [
+    "Antes",
+    "TSH; se suprimido, cintilografia (quente: sem PAAF)"
+   ]
+  ],
+  "sec": "tireo-nodulo"
+ },
+ "litio": {
+  "tipo": "Bulário",
+  "nome": "Carbonato de lítio",
+  "resumo": "Estabilizador do humor, primeira escolha na manutenção do transtorno bipolar.",
+  "campos": [
+   [
+    "Início",
+    "300 mg/dia à noite (máx. 1.800 mg/dia)"
+   ],
+   [
+    "Litemia",
+    "0,6–1,2 mEq/L, 12 h após a dose, após 5–7 dias"
+   ],
+   [
+    "Base",
+    "TSH, creatinina, ureia"
+   ],
+   [
+    "Seguimento",
+    "Creatinina/ureia mensal; TSH, cálcio, litemia trimestral"
+   ],
+   [
+    "Toxicidade",
+    "> 1,5 mEq/L: tremor grosseiro, diarreia, vômitos, ataxia, confusão"
+   ],
+   [
+    "Interações",
+    "Diuréticos, IECA, AINE ↑ litemia"
+   ],
+   [
+    "Gestação",
+    "Contraindicação relativa"
+   ]
+  ],
+  "sec": "humor-litio",
+  "sus": true
+ },
+ "calciogest": {
+  "tipo": "Bulário",
+  "nome": "Cálcio na gestação",
+  "resumo": "Suplementação universal para prevenir distúrbios hipertensivos (NT 251/2024, Rede Alyne).",
+  "campos": [
+   [
+    "Quem",
+    "Todas as gestantes"
+   ],
+   [
+    "Dose",
+    "Carbonato de cálcio 1.250 mg (500 mg Ca), 2 cp/dia = 1.000 mg"
+   ],
+   [
+    "Quando",
+    "Da 12ª semana até o parto"
+   ],
+   [
+    "Cuidado",
+    "Intervalo mínimo de 2 h do ferro"
+   ],
+   [
+    "Quem prescreve",
+    "Médico, enfermeiro ou nutricionista da APS"
+   ]
+  ],
+  "sec": "prenatal-supl",
+  "sus": true
+ },
+ "totg": {
+  "tipo": "Exame",
+  "nome": "TOTG 75 g na gestação",
+  "resumo": "Rastreamento do diabetes gestacional entre 24 e 28 semanas em quem teve jejum < 92 na 1ª consulta.",
+  "campos": [
+   [
+    "Quando",
+    "24–28 semanas (ou após 20 se iniciou tarde)"
+   ],
+   [
+    "Jejum",
+    "≥ 92 mg/dL = DMG"
+   ],
+   [
+    "1 hora",
+    "≥ 180 mg/dL = DMG"
+   ],
+   [
+    "2 horas",
+    "≥ 153 mg/dL = DMG"
+   ],
+   [
+    "Regra",
+    "Um valor alterado basta"
+   ],
+   [
+    "DM franco",
+    "2 h ≥ 200 ou jejum ≥ 126"
+   ]
+  ],
+  "sec": "prenatal-dmg"
+ },
+ "indchoque": {
+  "tipo": "Fórmula",
+  "nome": "Índice de choque obstétrico",
+  "resumo": "Frequência cardíaca dividida pela pressão sistólica; detecta instabilidade na hemorragia pós-parto antes dos sinais vitais isolados.",
+  "campos": [
+   [
+    "Cálculo",
+    "FC ÷ PAS"
+   ],
+   [
+    "Normal",
+    "< 0,9"
+   ],
+   [
+    "≥ 0,9",
+    "Risco de transfusão maciça"
+   ],
+   [
+    "> 1",
+    "Instabilidade: compõe a definição de HPP"
+   ],
+   [
+    "Exemplo",
+    "FC 120 / PAS 90 = 1,33"
+   ]
+  ],
+  "sec": "parto-hpp"
+ },
+ "dnahpv": {
+  "tipo": "Exame",
+  "nome": "Teste de DNA-HPV oncogênico",
+  "resumo": "Teste primário de rastreamento do câncer de colo desde 2025 (PCR com genotipagem).",
+  "campos": [
+   [
+    "Quem",
+    "25–64 anos com colo do útero"
+   ],
+   [
+    "Intervalo",
+    "5 anos se negativo (imunossuprimida: 3)"
+   ],
+   [
+    "HPV 16/18",
+    "Colposcopia direta"
+   ],
+   [
+    "Outros tipos",
+    "Citologia reflexa: ASC-US+ → colposcopia; normal → repetir em 12 m"
+   ],
+   [
+    "Persistência",
+    "≥ 24 m → colposcopia"
+   ],
+   [
+    "Coleta",
+    "Profissional ou autocoleta (autocoleta não permite citologia reflexa)"
+   ]
+  ],
+  "sec": "colo-alg",
+  "sus": true
+ },
+ "aco": {
+  "tipo": "Medicamento",
+  "nome": "Anticoncepcional hormonal combinado",
+  "resumo": "Estrogênio + progestagênio (pílula, injetável mensal, adesivo, anel). Critério 4 da OMS define quem não pode usar.",
+  "campos": [
+   [
+    "Cat. 4",
+    "Enxaqueca com aura; ≥ 35 a + ≥ 15 cig/dia; PA ≥ 160/100; TEV/trombofilia; AVC/IAM; câncer de mama atual; hepatopatia grave/tumor; cirurgia com imobilização"
+   ],
+   [
+    "Pós-parto",
+    "Lactante < 6 semanas e não lactante < 21 dias: cat. 4"
+   ],
+   [
+    "Alternativa",
+    "Progestagênio isolado, implante, SIU, DIU de cobre"
+   ]
+  ],
+  "sec": "contra-eleg",
+  "sus": true
+ },
+ "implante": {
+  "tipo": "Medicamento",
+  "nome": "Implante de etonogestrel",
+  "resumo": "Bastão subdérmico de progestagênio, método de longa duração.",
+  "campos": [
+   [
+    "SUS",
+    "Adolescentes 14–17 e mulheres 18–49 anos"
+   ],
+   [
+    "Quem insere",
+    "Médico ou enfermeiro capacitado"
+   ],
+   [
+    "Onde",
+    "UBS e maternidades (pós-parto)"
+   ],
+   [
+    "Contraindicação absoluta",
+    "Câncer de mama atual"
+   ]
+  ],
+  "sec": "contra-esc",
+  "sus": true
+ },
+ "contraemerg": {
+  "tipo": "Medicamento",
+  "nome": "Contracepção de emergência",
+  "resumo": "Uso após relação desprotegida; não é abortiva.",
+  "campos": [
+   [
+    "Levonorgestrel",
+    "1,5 mg dose única ou 0,75 mg 12/12 h"
+   ],
+   [
+    "Janela",
+    "Até 120 h, maior eficácia quanto antes"
+   ],
+   [
+    "Mais eficaz",
+    "DIU de cobre até 5 dias"
+   ],
+   [
+    "Yuzpe",
+    "Pílula combinada, alternativa"
+   ],
+   [
+    "Depois",
+    "Preservativo até a menstruação e método regular"
+   ]
+  ],
+  "sec": "contra-pos",
+  "sus": true
+ },
+ "metotrexato": {
+  "tipo": "Medicamento",
+  "nome": "Metotrexato (gravidez ectópica)",
+  "resumo": "Antifolato usado no tratamento clínico da gravidez ectópica íntegra.",
+  "campos": [
+   [
+    "Critérios",
+    "Estável, massa < 3,5 cm, beta-hCG < 5.000, sem dor, consentimento"
+   ],
+   [
+    "Dose",
+    "50 mg/m² IM, dose única"
+   ],
+   [
+    "Controle",
+    "Beta-hCG D4 e D7: queda > 15% = sucesso"
+   ],
+   [
+    "Falha",
+    "Queda < 15%: nova dose; sem queda: cirurgia"
+   ]
+  ],
+  "sec": "sang-ecto",
+  "sus": true
+ },
+ "benzatina": {
+  "tipo": "Medicamento",
+  "nome": "Benzilpenicilina benzatina",
+  "resumo": "Único tratamento indicado para sífilis na gestação.",
+  "campos": [
+   [
+    "Gestante assintomática",
+    "2,4 mi UI IM semanal × 3 (7,2 mi UI)"
+   ],
+   [
+    "Intervalo",
+    "7 dias, máximo 9; fora disso, reiniciar"
+   ],
+   [
+    "Parceria TR não reagente",
+    "2,4 mi UI dose única"
+   ],
+   [
+    "Alergia",
+    "Dessensibilização hospitalar"
+   ],
+   [
+    "Seguimento",
+    "VDRL mensal"
+   ]
+  ],
+  "sec": "infgest-sif",
+  "sus": true
  }
 }

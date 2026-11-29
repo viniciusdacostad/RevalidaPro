@@ -1,0 +1,543 @@
+{
+ "id": "parto",
+ "diretriz": "Diretriz Nacional de Assistência ao Parto Normal (2022) e HPP (IFF 2025)",
+ "revisado": "2026-11",
+ "referencias": [
+  "dnparto2022",
+  "iffhpp2025"
+ ],
+ "questoes": [
+  {
+   "id": "parto1",
+   "tema": "parto",
+   "sub": "Fases",
+   "enun": "Primigesta de 39 semanas chega à maternidade com contrações dolorosas irregulares há 10 horas. Ao toque, colo com 3 cm, bolsa íntegra, BCF normal, sem outras queixas. Segundo a Diretriz Nacional de Assistência ao Parto Normal (2022), em que fase ela está?",
+   "ops": [
+    "Fase latente, que vai até 5 cm e não tem duração padrão",
+    "Fase ativa prolongada",
+    "Segundo período",
+    "Parada de progressão: indicar cesárea"
+   ],
+   "certa": 0,
+   "exp": "A fase latente vai até 5 cm e não tem duração padronizada; a fase ativa começa em 5 cm.",
+   "erradas": [
+    "",
+    "A fase ativa começa em 5 cm.",
+    "O expulsivo começa com dilatação completa.",
+    "Não há parada: ela nem entrou na fase ativa."
+   ]
+  },
+  {
+   "id": "parto2",
+   "tema": "parto",
+   "sub": "Fases",
+   "enun": "Multípara de 30 anos em trabalho de parto, com 5 cm de dilatação às 8h, pergunta quanto tempo deve demorar até a dilatação completa. Segundo a Diretriz Nacional de Assistência ao Parto Normal, qual a duração esperada da fase ativa?",
+   "ops": [
+    "Até 6 horas em nulíparas e 4 horas em multíparas",
+    "Em geral não mais que 12 horas em nulíparas e 10 horas em multíparas",
+    "Exatamente 1 cm por hora em todas",
+    "Até 24 horas em qualquer paridade"
+   ],
+   "certa": 1,
+   "exp": "A fase ativa (5 cm até a dilatação completa) geralmente não ultrapassa 12 horas na nulípara e 10 horas na multípara.",
+   "erradas": [
+    "Durações curtas demais.",
+    "",
+    "A regra de 1 cm/h (Friedman) não é o critério atual.",
+    "Muito longo."
+   ]
+  },
+  {
+   "id": "parto3",
+   "tema": "parto",
+   "sub": "Fases",
+   "enun": "Nulípara com dilatação completa há 40 minutos, sem analgesia, com puxos espontâneos eficazes e BCF normal. Qual a conduta?",
+   "ops": [
+    "Indicar fórceps por expulsivo prolongado",
+    "Episiotomia para abreviar o período",
+    "Manter a assistência com puxos espontâneos: o expulsivo na nulípara costuma durar menos de 1 hora",
+    "Manobra de Kristeller"
+   ],
+   "certa": 2,
+   "exp": "O 2º período costuma durar menos de 1 hora na nulípara (menos de 30 min na multípara). Com boa evolução, mantém-se a assistência apoiando os puxos espontâneos.",
+   "erradas": [
+    "Ainda dentro do esperado.",
+    "Episiotomia não é de rotina.",
+    "",
+    "Não é recomendada."
+   ]
+  },
+  {
+   "id": "parto4",
+   "tema": "parto",
+   "sub": "Monitorização",
+   "enun": "Gestante de 27 anos, 40 semanas, risco habitual, em trabalho de parto espontâneo com 6 cm de dilatação, bolsa íntegra e sem intercorrências. Como deve ser feita a monitorização fetal segundo a Diretriz Nacional?",
+   "ops": [
+    "Cardiotocografia contínua até o parto",
+    "Ausculta a cada 2 horas",
+    "Somente ao final da dilatação",
+    "Ausculta intermitente a cada 30 minutos, durante e após uma contração, por pelo menos 1 minuto"
+   ],
+   "certa": 3,
+   "exp": "No risco habitual, a CTG contínua não é recomendada; registra-se a FCF a cada 30 minutos no 1º período, durante e após uma contração, por pelo menos 1 minuto.",
+   "erradas": [
+    "Não é recomendada no risco habitual.",
+    "Intervalo muito longo.",
+    "Inadequado.",
+    ""
+   ]
+  },
+  {
+   "id": "parto5",
+   "tema": "parto",
+   "sub": "Monitorização",
+   "enun": "Parturiente de 25 anos, 5 cm, pede analgesia. O plantonista diz que só fará a partir de 7 cm. Segundo a Diretriz, qual a conduta correta?",
+   "ops": [
+    "Realizar a analgesia: o pedido materno é motivo suficiente, respeitadas as contraindicações",
+    "Aguardar 7 cm",
+    "Oferecer só métodos não farmacológicos até o expulsivo",
+    "Recusar, pois prolonga o parto"
+   ],
+   "certa": 0,
+   "exp": "A solicitação materna por analgesia é motivo suficiente para sua realização, respeitadas as contraindicações médicas; não há dilatação mínima.",
+   "erradas": [
+    "",
+    "Não há dilatação mínima.",
+    "A analgesia farmacológica é direito.",
+    "Não é motivo para recusar."
+   ]
+  },
+  {
+   "id": "parto6",
+   "tema": "parto",
+   "sub": "Intervenções",
+   "enun": "Primípara em fase ativa com evolução normal. A residente sugere amniotomia e episiotomia de rotina \"para agilizar\". Qual a orientação?",
+   "ops": [
+    "Ambas são recomendadas em primíparas",
+    "Nenhuma das duas é recomendada de rotina",
+    "Só a episiotomia é recomendada",
+    "Só a amniotomia é recomendada"
+   ],
+   "certa": 1,
+   "exp": "A Diretriz não recomenda amniotomia isolada para prevenir demora nem episiotomia de rotina.",
+   "erradas": [
+    "Não são rotina.",
+    "",
+    "Episiotomia não é rotina.",
+    "Amniotomia isolada não é rotina."
+   ]
+  },
+  {
+   "id": "parto7",
+   "tema": "parto",
+   "sub": "Terceiro período",
+   "enun": "Parto vaginal de gestante de 28 anos, 39 semanas, sem intercorrências. RN nasce chorando, com bom tônus. Qual a conduta recomendada para a mãe e o cordão no 3º período?",
+   "ops": [
+    "Aguardar a dequitação espontânea sem medicação",
+    "Ocitocina 20 UI EV em bolus rápido",
+    "Ocitocina 10 UI IM (manejo ativo) e clampeamento do cordão após pelo menos 60 segundos",
+    "Misoprostol 800 µg sublingual de rotina"
+   ],
+   "certa": 2,
+   "exp": "Manejo ativo do 3º período para todos os partos institucionais: ocitocina 10 UI IM; clampeamento após pelo menos 60 segundos no RN que não precisa de reanimação.",
+   "erradas": [
+    "O manejo ativo é recomendado.",
+    "Bolus EV rápido não é a recomendação profilática.",
+    "",
+    "Dose de tratamento, não de profilaxia."
+   ]
+  },
+  {
+   "id": "parto8",
+   "tema": "parto",
+   "sub": "Terceiro período",
+   "enun": "Puérpera de 22 anos e RN a termo, saudáveis, após parto vaginal sem intercorrências. A técnica de enfermagem quer levar o bebê para o banho e as medicações antes de entregá-lo à mãe. Quando deve ocorrer o contato pele a pele e a primeira mamada?",
+   "ops": [
+    "Após o banho e a vitamina K, na enfermaria",
+    "Após 6 horas",
+    "Somente após avaliação do pediatra",
+    "Contato pele a pele imediato e amamentação na primeira hora"
+   ],
+   "certa": 3,
+   "exp": "Na ausência de complicações, deve ser garantido o contato pele a pele, com amamentação na primeira hora; os procedimentos de rotina do RN podem esperar.",
+   "erradas": [
+    "Os procedimentos podem esperar.",
+    "Tarde demais.",
+    "Não deve atrasar o contato.",
+    ""
+   ]
+  },
+  {
+   "id": "parto9",
+   "tema": "parto",
+   "sub": "HPP",
+   "enun": "Puérpera, 15 minutos após parto vaginal, com sangramento estimado de 400 mL, FC 118 e PAS 92 mmHg. Qual a interpretação?",
+   "ops": [
+    "Hemorragia pós-parto: perda ≥ 300 mL com instabilidade (índice de choque ≈ 1,3)",
+    "Sangramento normal, pois é menor que 500 mL",
+    "Sangramento normal, pois é menor que 1.000 mL",
+    "Só é HPP se houver perda > 1.500 mL"
+   ],
+   "certa": 0,
+   "exp": "HPP é perda ≥ 500 mL ou ≥ 300 mL com qualquer sinal de instabilidade. Índice de choque = 118/92 ≈ 1,28 (> 1).",
+   "erradas": [
+    "",
+    "Com instabilidade, ≥ 300 mL já é HPP.",
+    "Critério antigo para cesárea, não o atual.",
+    "Critério de hemorragia maciça, não de HPP."
+   ]
+  },
+  {
+   "id": "parto10",
+   "tema": "parto",
+   "sub": "HPP",
+   "enun": "Puérpera com HPP: útero amolecido, sem lacerações, placenta íntegra. Qual a causa e a conduta inicial?",
+   "ops": [
+    "Restos placentários: curetagem imediata",
+    "Atonia uterina: ocitocina EV, massagem uterina e ácido tranexâmico 1 g EV em 10 minutos",
+    "Coagulopatia: plasma fresco isolado",
+    "Rotura uterina: histerectomia imediata"
+   ],
+   "certa": 1,
+   "exp": "Útero amolecido é atonia (Tônus, ~70% das HPP). Primeira linha: ocitocina EV, massagem uterina e ácido tranexâmico 1 g EV em 10 min, em até 3 h do parto.",
+   "erradas": [
+    "A placenta está íntegra.",
+    "",
+    "Não é o primeiro diagnóstico.",
+    "Útero amolecido sem sinais de rotura."
+   ]
+  },
+  {
+   "id": "parto11",
+   "tema": "parto",
+   "sub": "HPP",
+   "enun": "Puérpera com HPP por atonia, 1 hora após o parto. Já recebeu ocitocina EV e massagem. O ácido tranexâmico ainda não foi feito. Qual a orientação sobre ele?",
+   "ops": [
+    "Não fazer, pois já passou 1 hora",
+    "Fazer só se houver coagulopatia laboratorial",
+    "Fazer 1 g EV em 10 minutos, pois está dentro de 3 horas do parto; repetir se o sangramento persistir após 30 minutos",
+    "Fazer 4 g em bolus"
+   ],
+   "certa": 2,
+   "exp": "O ácido tranexâmico é 1 g EV em 10 min, dentro de 3 h do parto, com repetição se o sangramento persistir após 30 min ou voltar em 24 h.",
+   "erradas": [
+    "Ainda dentro da janela.",
+    "Não se espera exame.",
+    "",
+    "Dose incorreta."
+   ]
+  },
+  {
+   "id": "parto12",
+   "tema": "parto",
+   "sub": "HPP",
+   "enun": "Puérpera com HPP por atonia refratária a ocitocina, misoprostol e ácido tranexâmico, aguardando a equipe cirúrgica. Qual medida temporária é indicada?",
+   "ops": [
+    "Aguardar sem intervenção",
+    "Ocitocina IM repetida",
+    "Metilergometrina em gestante hipertensa grave",
+    "Balão de tamponamento intrauterino e, como ponte, compressão bimanual ou traje antichoque não pneumático"
+   ],
+   "certa": 3,
+   "exp": "Sem resposta aos uterotônicos: balão de tamponamento (reduz em mais de 60% a necessidade de cirurgia). Compressão bimanual, compressão da aorta e traje antichoque são pontes até o tratamento definitivo.",
+   "erradas": [
+    "Atraso perigoso.",
+    "Não resolve a refratariedade.",
+    "Ergot é evitado na hipertensão.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Ana, primigesta, 3 cm, contrações regulares.",
+   "perg": "Fase?",
+   "ops": [
+    "Latente",
+    "Ativa",
+    "Expulsivo"
+   ],
+   "certa": 0,
+   "fb": "Até 5 cm é fase latente; sem duração padrão.",
+   "errado": [
+    "",
+    "Ativa a partir de 5 cm.",
+    "Expulsivo só com dilatação completa."
+   ]
+  },
+  {
+   "texto": "Após 5 h, 6 cm, evoluindo. Pede analgesia.",
+   "perg": "Conduta?",
+   "ops": [
+    "Analgesia (pedido basta)",
+    "Esperar 8 cm",
+    "Negar"
+   ],
+   "certa": 0,
+   "fb": "O pedido materno é motivo suficiente, respeitadas as contraindicações.",
+   "errado": [
+    "",
+    "Não há dilatação mínima.",
+    "É direito."
+   ]
+  },
+  {
+   "texto": "Monitorização na fase ativa.",
+   "perg": "Como?",
+   "ops": [
+    "CTG contínua",
+    "Ausculta a cada 30 min e toque a cada 4 h",
+    "Ausculta a cada 2 h"
+   ],
+   "certa": 1,
+   "fb": "Risco habitual: ausculta intermitente 30/30 min (durante e após contração, ≥ 1 min) e toque de 4/4 h.",
+   "errado": [
+    "Não recomendada de rotina.",
+    "",
+    "Intervalo longo demais."
+   ]
+  },
+  {
+   "texto": "Nasce o bebê, vigoroso.",
+   "perg": "Agora?",
+   "ops": [
+    "Ocitocina 10 UI IM, cordão após ≥ 60 s, pele a pele",
+    "Clampear já e levar ao berço",
+    "Aguardar placenta sem medicação"
+   ],
+   "certa": 0,
+   "fb": "Manejo ativo com ocitocina IM, clampeamento tardio e pele a pele.",
+   "errado": [
+    "",
+    "Contraria as recomendações.",
+    "Manejo ativo é recomendado."
+   ]
+  },
+  {
+   "texto": "30 min depois: sangramento 600 mL, útero amolecido, FC 115, PAS 95.",
+   "perg": "Conduta?",
+   "ops": [
+    "Ocitocina EV + massagem + ATX 1 g EV em 10 min",
+    "Observar",
+    "Curetagem"
+   ],
+   "certa": 0,
+   "fb": "HPP por atonia com índice de choque > 1: primeira linha imediata (hora de ouro).",
+   "errado": [
+    "",
+    "Perigoso.",
+    "Não há restos (placenta íntegra)."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "parto1",
+   "Fase latente",
+   "Até 5 cm · duração variável (sem padrão)"
+  ],
+  [
+   "parto2",
+   "Fase ativa",
+   "5 cm → completa · ≤ 12 h nulípara · ≤ 10 h multípara"
+  ],
+  [
+   "parto3",
+   "2º período",
+   "< 1 h nulípara · < 30 min multípara"
+  ],
+  [
+   "parto4",
+   "Ausculta fetal (1º período)",
+   "A cada 30 min, durante e após contração, ≥ 1 min"
+  ],
+  [
+   "parto5",
+   "Toque vaginal",
+   "A cada 4 h na fase ativa"
+  ],
+  [
+   "parto6",
+   "CTG contínua",
+   "Não recomendada no risco habitual"
+  ],
+  [
+   "parto7",
+   "Não de rotina",
+   "Amniotomia · episiotomia · puxos dirigidos (sem analgesia)"
+  ],
+  [
+   "parto8",
+   "Analgesia",
+   "Pedido materno é motivo suficiente"
+  ],
+  [
+   "parto9",
+   "Ocitocina no trabalho de parto",
+   "Dose baixa, aumentos ≥ 30 min"
+  ],
+  [
+   "parto10",
+   "3º período",
+   "Ocitocina 10 UI IM · tração controlada (treinado)"
+  ],
+  [
+   "parto11",
+   "Cordão",
+   "Clampear após ≥ 60 s (RN ≥ 34 sem sem reanimação)"
+  ],
+  [
+   "parto12",
+   "HPP",
+   "≥ 500 mL ou ≥ 300 mL com instabilidade (24 h)"
+  ],
+  [
+   "parto13",
+   "4 Ts",
+   "Tônus (~70%) · Trauma · Tecido · Trombina"
+  ],
+  [
+   "parto14",
+   "Índice de choque",
+   "FC ÷ PAS · > 1 HPP · ≥ 0,9 risco de transfusão maciça"
+  ],
+  [
+   "parto15",
+   "Ácido tranexâmico na HPP",
+   "1 g EV em 10 min, até 3 h; repetir após 30 min se persistir"
+  ],
+  [
+   "parto16",
+   "HPP refratária",
+   "Balão de tamponamento · compressão bimanual/aorta · traje antichoque → cirurgia"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Ativa",
+    "≥ 5 cm"
+   ],
+   [
+    "Ativa nulípara",
+    "≤ 12 h"
+   ],
+   [
+    "Ativa multípara",
+    "≤ 10 h"
+   ],
+   [
+    "Expulsivo",
+    "< 1 h / < 30 min"
+   ],
+   [
+    "Ausculta",
+    "30/30 min, ≥ 1 min"
+   ],
+   [
+    "Toque",
+    "4/4 h"
+   ],
+   [
+    "Cordão",
+    "≥ 60 s"
+   ],
+   [
+    "HPP",
+    "≥ 500 ou ≥ 300 + instabilidade"
+   ],
+   [
+    "Índice de choque",
+    "> 1 (≥ 0,9 transfusão)"
+   ],
+   [
+    "ATX",
+    "≤ 3 h"
+   ],
+   [
+    "Fibrinogênio",
+    "> 200 mg/dL"
+   ]
+  ],
+  "doses": [
+   [
+    "Ocitocina profilática",
+    "10 UI IM"
+   ],
+   [
+    "Misoprostol profilático",
+    "400 µg VO (600 µg retal BR)"
+   ],
+   [
+    "Misoprostol tratamento",
+    "800 µg SL"
+   ],
+   [
+    "Ácido tranexâmico",
+    "1 g EV em 10 min"
+   ]
+  ]
+ },
+ "fixe": {
+  "parto-fases": [
+   [
+    "A fase ativa começa em 5 cm.",
+    true,
+    "Diretriz 2022."
+   ],
+   [
+    "A fase latente tem duração máxima de 12 horas.",
+    false,
+    "Sem duração padrão."
+   ]
+  ],
+  "parto-monit": [
+   [
+    "No risco habitual, usa-se ausculta intermitente.",
+    true,
+    "30/30 min."
+   ],
+   [
+    "Episiotomia é rotina na primípara.",
+    false,
+    "Não de rotina."
+   ]
+  ],
+  "parto-terceiro": [
+   [
+    "A profilaxia da HPP é ocitocina 10 UI IM.",
+    true,
+    "Manejo ativo."
+   ],
+   [
+    "O cordão do RN vigoroso é clampeado imediatamente.",
+    false,
+    "≥ 60 s."
+   ]
+  ],
+  "parto-hpp": [
+   [
+    "A atonia responde por cerca de 70% das HPP.",
+    true,
+    "Tônus."
+   ],
+   [
+    "O ácido tranexâmico pode ser dado até 24 h.",
+    false,
+    "Até 3 h."
+   ]
+  ]
+ },
+ "mapa": {
+  "Fases": "parto-fases",
+  "Monitorização": "parto-monit",
+  "Intervenções": "parto-monit",
+  "Terceiro período": "parto-terceiro",
+  "HPP": "parto-hpp"
+ },
+ "mudancas": [
+  "Diretriz Nacional (versão 2022): fase ativa a partir de 5 cm; duração ≤ 12/10 h.",
+  "HPP (IFF/Fiocruz 2025): ≥ 500 mL ou ≥ 300 mL com instabilidade; índice de choque > 1."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PARTO                        │\n└───────────────────────────────┘\nlatente ≤5 cm (sem prazo)\nativa 5→10 cm · ≤12 h nul / ≤10 h mult\nexpulsivo <1 h nul / <30 min mult\nausculta 30/30 min · toque 4/4 h\nNÃO rotina: CTG, amniotomia, episio\nanalgesia: pedido basta\nnasceu → ocitocina 10 UI IM\ncordão ≥ 60 s · pele a pele\nHPP ≥500 (ou ≥300 + instável)\n 4 Ts (tônus 70%) · IC > 1\n ocitocina EV + massagem + ATX 1 g\n → balão → cirurgia"
+}

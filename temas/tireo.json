@@ -1,0 +1,533 @@
+{
+ "id": "tireo",
+ "diretriz": "TelessaúdeRS 2017, Consenso SBEM 2013 e protocolo SMS-SP 2024",
+ "revisado": "2026-11",
+ "referencias": [
+  "telehipo2017",
+  "sbemhiper2013",
+  "spnodulo2024"
+ ],
+ "questoes": [
+  {
+   "id": "tireo1",
+   "tema": "tireo",
+   "sub": "Hipotireoidismo",
+   "enun": "Mulher de 45 anos, assintomática, fez exames de check-up: TSH 6,2 mUI/L e T4 livre normal. Anti-TPO negativo, sem bócio. Exame repetido 2 meses depois com TSH 6,0. Qual a conduta segundo o TelessaúdeRS?",
+   "ops": [
+    "Não tratar; repetir TSH em 6–12 meses",
+    "Iniciar levotiroxina 1,6 µg/kg",
+    "Iniciar levotiroxina 25 µg",
+    "Pedir cintilografia"
+   ],
+   "certa": 0,
+   "exp": "Hipotireoidismo subclínico com TSH < 7, sem anti-TPO alto, bócio ou sintomas: não tratar e repetir o TSH em 6–12 meses.",
+   "erradas": [
+    "",
+    "Não há indicação de tratamento.",
+    "Não há indicação de tratamento.",
+    "Cintilografia é para TSH baixo/nódulo."
+   ]
+  },
+  {
+   "id": "tireo2",
+   "tema": "tireo",
+   "sub": "Hipotireoidismo",
+   "enun": "Mulher de 38 anos com cansaço e TSH de 14 mUI/L (confirmado em 2 dosagens) e T4 livre baixo. Peso 60 kg, sem cardiopatia. Qual a prescrição inicial?",
+   "ops": [
+    "Levotiroxina 25 µg/dia e subir a cada 2 semanas",
+    "Levotiroxina cerca de 100 µg/dia (1,6 µg/kg), em jejum, e TSH em 8 semanas",
+    "Liotironina (T3)",
+    "Levotiroxina 300 µg/dia"
+   ],
+   "certa": 1,
+   "exp": "Adulto < 60 anos sem cardiopatia: dose plena de 1,6 µg/kg/dia (≈ 96 µg), em jejum 30 min antes do café; TSH em 8 semanas.",
+   "erradas": [
+    "Início lento é para idosos e cardiopatas.",
+    "",
+    "T3 não é o tratamento de reposição.",
+    "Dose excessiva."
+   ]
+  },
+  {
+   "id": "tireo3",
+   "tema": "tireo",
+   "sub": "Hipotireoidismo",
+   "enun": "Homem de 78 anos, com angina estável em uso de AAS e betabloqueador, refere cansaço e frio. Exames: TSH 22 mUI/L e T4 livre baixo, confirmados. Qual a conduta para a reposição hormonal?",
+   "ops": [
+    "Levotiroxina 1,6 µg/kg/dia",
+    "Não tratar pela idade",
+    "Levotiroxina 25 µg/dia, aumentando 12,5–25 µg a cada 2 semanas",
+    "Encaminhar para radioiodo"
+   ],
+   "certa": 2,
+   "exp": "Idoso e cardiopata: começar com 25 µg/dia e aumentar gradualmente, para não precipitar isquemia ou arritmia.",
+   "erradas": [
+    "Dose plena pode desencadear angina.",
+    "Hipotireoidismo franco deve ser tratado.",
+    "",
+    "Radioiodo é para hipertireoidismo."
+   ]
+  },
+  {
+   "id": "tireo4",
+   "tema": "tireo",
+   "sub": "Hipotireoidismo",
+   "enun": "Mulher de 30 anos com hipotireoidismo de Hashimoto, em uso de levotiroxina 100 µg/dia com TSH normal, descobre gestação de 6 semanas. Qual a conduta?",
+   "ops": [
+    "Manter a mesma dose e repetir TSH no 3º trimestre",
+    "Suspender a levotiroxina na gestação",
+    "Trocar por propiltiouracil",
+    "Aumentar a dose em 30–50% e controlar TSH a cada 4 semanas"
+   ],
+   "certa": 3,
+   "exp": "Na gestação, a necessidade de levotiroxina aumenta: eleva-se a dose em 30–50% assim que a gravidez é confirmada, com metas de TSH por trimestre.",
+   "erradas": [
+    "A dose precisa aumentar já no início.",
+    "Suspender é perigoso para o feto.",
+    "PTU é para hipertireoidismo.",
+    ""
+   ]
+  },
+  {
+   "id": "tireo5",
+   "tema": "tireo",
+   "sub": "Hipertireoidismo",
+   "enun": "Mulher de 28 anos com palpitações, perda de peso, bócio difuso e exoftalmia. TSH < 0,01 e T4 livre elevado. Não está grávida. Qual a droga antitireoidiana de primeira escolha?",
+   "ops": [
+    "Metimazol",
+    "Propiltiouracil",
+    "Levotiroxina",
+    "Iodeto de potássio isolado"
+   ],
+   "certa": 0,
+   "exp": "Doença de Graves: metimazol é a droga antitireoidiana de primeira escolha; PTU fica para o 1º trimestre da gestação e a crise tireotóxica.",
+   "erradas": [
+    "",
+    "Reservado para situações específicas.",
+    "Pioraria a tireotoxicose.",
+    "Não é tratamento isolado de manutenção."
+   ]
+  },
+  {
+   "id": "tireo6",
+   "tema": "tireo",
+   "sub": "Hipertireoidismo",
+   "enun": "Gestante de 9 semanas com doença de Graves recém-diagnosticada, T4 livre elevado e taquicardia. Qual o tratamento recomendado?",
+   "ops": [
+    "Metimazol",
+    "Propiltiouracil, mantendo o T4 livre no limite superior do normal",
+    "Iodo radioativo",
+    "Tireoidectomia imediata"
+   ],
+   "certa": 1,
+   "exp": "No 1º trimestre, PTU é a droga recomendada; depois, pode-se passar ao metimazol. Radioiodo é contraindicado na gestação.",
+   "erradas": [
+    "Metimazol no 1º trimestre tem risco de malformações.",
+    "",
+    "Contraindicado na gestação.",
+    "Não é a primeira opção."
+   ]
+  },
+  {
+   "id": "tireo7",
+   "tema": "tireo",
+   "sub": "Hipertireoidismo",
+   "enun": "Mulher de 35 anos, 3 semanas após quadro gripal, com dor na região anterior do pescoço, tireoide dolorosa, palpitações, TSH suprimido, T4 livre alto, VHS elevada e captação de iodo muito baixa. Qual a conduta?",
+   "ops": [
+    "Metimazol",
+    "Iodo radioativo",
+    "Betabloqueador e anti-inflamatório; sem antitireoidiano",
+    "Tireoidectomia"
+   ],
+   "certa": 2,
+   "exp": "Tireoidite (subaguda) com tireotoxicose e captação baixa: o hormônio é liberado, não produzido. Antitireoidianos não funcionam; trata-se sintomático (betabloqueador e anti-inflamatório).",
+   "erradas": [
+    "Antitireoidianos não agem em tireoidite.",
+    "Com captação baixa, o radioiodo não age.",
+    "",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "tireo8",
+   "tema": "tireo",
+   "sub": "Hipertireoidismo",
+   "enun": "Paciente em uso de metimazol há 5 semanas procura a UBS com febre de 39 °C e dor de garganta. Qual a conduta?",
+   "ops": [
+    "Amoxicilina por 10 dias e manter o metimazol",
+    "Reduzir a dose do metimazol",
+    "Trocar por PTU",
+    "Suspender o metimazol e fazer hemograma urgente pela suspeita de agranulocitose"
+   ],
+   "certa": 3,
+   "exp": "Febre e dor de garganta em uso de antitireoidiano: suspeita de agranulocitose. Suspender e fazer hemograma imediatamente.",
+   "erradas": [
+    "Manter o metimazol é perigoso.",
+    "Reduzir não é seguro.",
+    "Há reação cruzada entre as drogas.",
+    ""
+   ]
+  },
+  {
+   "id": "tireo9",
+   "tema": "tireo",
+   "sub": "Nódulo",
+   "enun": "Mulher de 50 anos com nódulo tireoidiano de 2 cm palpável. TSH 0,05 mUI/L (suprimido) com T4 livre normal. Qual o próximo exame?",
+   "ops": [
+    "Cintilografia de tireoide",
+    "PAAF imediata",
+    "Tomografia de pescoço",
+    "Calcitonina"
+   ],
+   "certa": 0,
+   "exp": "Com TSH suprimido, a cintilografia verifica se o nódulo é quente (hiperfuncionante). Nódulo quente raramente é maligno e não precisa de PAAF.",
+   "erradas": [
+    "",
+    "A cintilografia vem antes com TSH baixo.",
+    "Não é exame inicial.",
+    "Não é de rotina."
+   ]
+  },
+  {
+   "id": "tireo10",
+   "tema": "tireo",
+   "sub": "Nódulo",
+   "enun": "Homem de 40 anos com nódulo sólido, hipoecoico, mais alto que largo, de 1,2 cm, classificado como TI-RADS 5 (TR5). TSH normal. Qual a conduta?",
+   "ops": [
+    "Repetir ultrassom em 2 anos",
+    "PAAF, pois TR5 punciona a partir de 1 cm",
+    "Cintilografia",
+    "Tireoidectomia total direta"
+   ],
+   "certa": 1,
+   "exp": "TR5 (altamente suspeito): PAAF a partir de 1 cm. Sexo masculino ainda é fator de risco.",
+   "erradas": [
+    "Atrasa o diagnóstico.",
+    "",
+    "Com TSH normal, a cintilografia não é necessária.",
+    "A cirurgia depende do resultado da PAAF."
+   ]
+  },
+  {
+   "id": "tireo11",
+   "tema": "tireo",
+   "sub": "Nódulo",
+   "enun": "Mulher de 46 anos, nódulo TR3 de 2,8 cm, PAAF com resultado Bethesda II. Qual a conduta?",
+   "ops": [
+    "Tireoidectomia total",
+    "Repetir PAAF imediatamente",
+    "Seguimento com ultrassom em 12 meses",
+    "Iodo radioativo"
+   ],
+   "certa": 2,
+   "exp": "Bethesda II é benigno (risco ~4%): seguimento com ultrassom em 12 meses; se estável, a cada 3–5 anos.",
+   "erradas": [
+    "Sem indicação cirúrgica.",
+    "Não precisa repetir.",
+    "",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "tireo12",
+   "tema": "tireo",
+   "sub": "Nódulo",
+   "enun": "Homem de 52 anos encaminhado com nódulo de 2,2 cm em lobo direito, TI-RADS 4, TSH normal. A PAAF guiada por ultrassom teve como resultado citológico Bethesda VI (maligno). Qual a conduta?",
+   "ops": [
+    "Repetir PAAF em 6 meses",
+    "Ultrassom anual",
+    "Painel molecular e observação",
+    "Encaminhar para cirurgia"
+   ],
+   "certa": 3,
+   "exp": "Bethesda VI (maligno, risco ~97%) e V (suspeito, ~74%) têm indicação cirúrgica.",
+   "erradas": [
+    "Atrasa o tratamento.",
+    "Inadequado para malignidade.",
+    "Desnecessário em Bethesda VI.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Dona Marta: TSH 18 mUI/L, T4 livre baixo, anti-TPO positivo.",
+   "perg": "Diagnóstico?",
+   "ops": [
+    "Hipotireoidismo primário (provável Hashimoto)",
+    "Hipotireoidismo central",
+    "Subclínico"
+   ],
+   "certa": 0,
+   "fb": "TSH alto com T4 livre baixo: hipotireoidismo primário; anti-TPO positivo sugere Hashimoto.",
+   "errado": [
+    "",
+    "No central, o TSH não sobe.",
+    "T4 livre está baixo: é franco."
+   ]
+  },
+  {
+   "texto": "70 kg, 52 anos, sem cardiopatia.",
+   "perg": "Dose inicial?",
+   "ops": [
+    "25 µg",
+    "≈ 112 µg (1,6 µg/kg)",
+    "300 µg"
+   ],
+   "certa": 1,
+   "fb": "< 60 anos sem cardiopatia: dose plena 1,6 µg/kg ≈ 112 µg/dia.",
+   "errado": [
+    "Início lento só para idosos/cardiopatas.",
+    "",
+    "Excessiva."
+   ]
+  },
+  {
+   "texto": "Ela toma omeprazol todo dia.",
+   "perg": "Orientação?",
+   "ops": [
+    "Tomar junto com o omeprazol",
+    "LT4 em jejum, 30 min antes do café; o omeprazol pode reduzir a absorção",
+    "Tomar à noite com o jantar"
+   ],
+   "certa": 1,
+   "fb": "Levotiroxina em jejum. Omeprazol, ferro e cálcio atrapalham a absorção.",
+   "errado": [
+    "Atrapalha a absorção.",
+    "",
+    "Com alimento absorve menos."
+   ]
+  },
+  {
+   "texto": "Retorno.",
+   "perg": "Quando repetir o TSH?",
+   "ops": [
+    "Em 2 semanas",
+    "Em 8 semanas",
+    "Em 1 ano"
+   ],
+   "certa": 1,
+   "fb": "TSH 8 semanas após início ou ajuste.",
+   "errado": [
+    "Cedo demais.",
+    "",
+    "Tarde demais."
+   ]
+  },
+  {
+   "texto": "Após 1 ano, TSH normal com 112 µg. Precisa de 250 µg para manter? Não: estável.",
+   "perg": "Seguimento?",
+   "ops": [
+    "TSH anual",
+    "T4 livre mensal",
+    "Suspender"
+   ],
+   "certa": 0,
+   "fb": "Estável: TSH a cada 6 meses no 1º ano e depois anual.",
+   "errado": [
+    "",
+    "Não é necessário.",
+    "O tratamento é contínuo."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "tireo1",
+   "TSH ↑ + T4L ↓",
+   "Hipotireoidismo primário"
+  ],
+  [
+   "tireo2",
+   "TSH ↑ + T4L normal",
+   "Hipotireoidismo subclínico"
+  ],
+  [
+   "tireo3",
+   "TSH normal/↓ + T4L ↓",
+   "Hipotireoidismo central (seguir pelo T4L)"
+  ],
+  [
+   "tireo4",
+   "Subclínico: tratar",
+   "TSH > 10 · 7–10 se < 65 a · < 7 se < 65 a com anti-TPO alto/bócio/sintomas"
+  ],
+  [
+   "tireo5",
+   "Levotiroxina adulto",
+   "1,6 µg/kg/dia (< 60 anos sem cardiopatia)"
+  ],
+  [
+   "tireo6",
+   "Levotiroxina idoso/cardiopata",
+   "25 µg/dia, ↑ 12,5–25 µg a cada 2 semanas"
+  ],
+  [
+   "tireo7",
+   "Como tomar a LT4",
+   "Jejum, 30 min antes do café"
+  ],
+  [
+   "tireo8",
+   "Repetir TSH",
+   "8 semanas após início ou ajuste"
+  ],
+  [
+   "tireo9",
+   "Gestante em LT4",
+   "↑ 30–50% ao confirmar gestação"
+  ],
+  [
+   "tireo10",
+   "Causa mais comum de tireotoxicose",
+   "Doença de Graves (TRAb)"
+  ],
+  [
+   "tireo11",
+   "Captação baixa",
+   "Tireoidite ou tireotoxicose factícia"
+  ],
+  [
+   "tireo12",
+   "PTU",
+   "1º trimestre e crise tireotóxica"
+  ],
+  [
+   "tireo13",
+   "Agranulocitose",
+   "Febre/dor de garganta: suspender e hemograma"
+  ],
+  [
+   "tireo14",
+   "Radioiodo contraindicado",
+   "Gestação, amamentação, suspeita de câncer"
+  ],
+  [
+   "tireo15",
+   "PAAF por TI-RADS",
+   "TR3 ≥ 2,5 · TR4 ≥ 1,5 · TR5 ≥ 1 cm"
+  ],
+  [
+   "tireo16",
+   "Bethesda",
+   "I repetir · II seguir · III/IV molecular/cirurgia · V/VI cirurgia"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Subclínico tratar",
+    "TSH > 10 (7–10 se < 65 a)"
+   ],
+   [
+    "Dose LT4 > 2,5 µg/kg",
+    "investigar adesão/absorção"
+   ],
+   [
+    "TSH após ajuste",
+    "8 semanas"
+   ],
+   [
+    "Gestação TSH 1º tri",
+    "0,1–2,5"
+   ],
+   [
+    "TI-RADS 3",
+    "PAAF ≥ 2,5 cm"
+   ],
+   [
+    "TI-RADS 4",
+    "PAAF ≥ 1,5 cm"
+   ],
+   [
+    "TI-RADS 5",
+    "PAAF ≥ 1 cm"
+   ],
+   [
+    "Bethesda V",
+    "~74% maligno"
+   ],
+   [
+    "Remissão Graves",
+    "30–50%"
+   ]
+  ],
+  "doses": [
+   [
+    "Levotiroxina",
+    "1,6 µg/kg/dia"
+   ],
+   [
+    "Idoso/cardiopata",
+    "25 µg → +12,5–25 a cada 2 sem"
+   ],
+   [
+    "Gestante",
+    "↑ 30–50%"
+   ],
+   [
+    "Nova na gestação",
+    "100–150 µg ou 1,6 µg/kg"
+   ]
+  ]
+ },
+ "fixe": {
+  "tireo-hipo": [
+   [
+    "O TSH é repetido 8 semanas após ajuste da levotiroxina.",
+    true,
+    "Tempo de equilíbrio."
+   ],
+   [
+    "Idoso cardiopata inicia levotiroxina em dose plena.",
+    false,
+    "25 µg e subir."
+   ],
+   [
+    "Todo subclínico deve ser tratado.",
+    false,
+    "Depende do TSH e da idade."
+   ]
+  ],
+  "tireo-hiper": [
+   [
+    "PTU é a escolha no 1º trimestre da gestação.",
+    true,
+    "Depois, metimazol."
+   ],
+   [
+    "Tireoidite subaguda é tratada com metimazol.",
+    false,
+    "Sintomático."
+   ]
+  ],
+  "tireo-nodulo": [
+   [
+    "Nódulo quente deve ser puncionado.",
+    false,
+    "Raramente maligno."
+   ],
+   [
+    "TR5 é puncionado a partir de 1 cm.",
+    true,
+    "Alto risco."
+   ],
+   [
+    "Bethesda II indica cirurgia.",
+    false,
+    "Seguimento."
+   ]
+  ]
+ },
+ "mapa": {
+  "Hipotireoidismo": "tireo-hipo",
+  "Hipertireoidismo": "tireo-hiper",
+  "Nódulo": "tireo-nodulo"
+ },
+ "mudancas": [
+  "Uso do ACR TI-RADS para decidir PAAF pelo tamanho.",
+  "Bethesda com riscos de malignidade atualizados.",
+  "Subclínico: tratar conforme TSH, idade e anti-TPO."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  TIREOIDE                     │\n└───────────────────────────────┘\nTSH↑ T4L↓ hipo · TSH↑ T4L= subclínico\n  tratar se >10 (7–10 se <65 a)\n  LT4 1,6 µg/kg · idoso 25 µg\n  jejum 30 min · TSH em 8 sem\n  gestante ↑ 30–50%\nTSH↓ T4L↑ tireotoxicose\n  captação alta → Graves: metimazol\n     PTU = 1º trimestre / crise\n  captação baixa → tireoidite: β-bloq\n  febre + garganta → para e hemograma\nNÓDULO: TSH↓ → cintilo (quente não fura)\n  TR3 2,5 · TR4 1,5 · TR5 1 cm\n  Bethesda II segue · V/VI opera"
+}

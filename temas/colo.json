@@ -1,0 +1,537 @@
+{
+ "id": "colo",
+ "diretriz": "Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero (INCA/MS 2025)",
+ "revisado": "2026-11",
+ "referencias": [
+  "inca2025colo",
+  "cofencolo2025"
+ ],
+ "questoes": [
+  {
+   "id": "colo1",
+   "tema": "colo",
+   "sub": "Quem rastrear",
+   "enun": "Mulher de 23 anos, com vida sexual ativa desde os 15 anos, imunocompetente, sem queixas, solicita o \"preventivo\" na UBS que já usa o teste de DNA-HPV. Qual a orientação segundo as Diretrizes de 2025?",
+   "ops": [
+    "Não rastrear agora: o rastreamento começa aos 25 anos",
+    "Fazer DNA-HPV agora, pois iniciou vida sexual há mais de 3 anos",
+    "Fazer citologia anual até os 25",
+    "Fazer coteste (HPV + citologia)"
+   ],
+   "certa": 0,
+   "exp": "O rastreamento não deve começar antes dos 25 anos; a infecção pelo HPV nessa idade costuma ser transitória.",
+   "erradas": [
+    "",
+    "O início da vida sexual não define o início na imunocompetente.",
+    "A citologia antes dos 25 não é recomendada.",
+    "Coteste não é recomendado."
+   ]
+  },
+  {
+   "id": "colo2",
+   "tema": "colo",
+   "sub": "Quem rastrear",
+   "enun": "Mulher de 35 anos, imunocompetente, realizou na UBS o teste de DNA-HPV oncogênico, com resultado negativo para todos os tipos pesquisados. Quando deve repetir o rastreamento?",
+   "ops": [
+    "Em 1 ano",
+    "Em 5 anos",
+    "Em 3 anos",
+    "Não precisa repetir"
+   ],
+   "certa": 1,
+   "exp": "Após DNA-HPV negativo, o intervalo é de 5 anos (3 anos em imunossuprimidas).",
+   "erradas": [
+    "Intervalo curto demais.",
+    "",
+    "Intervalo da citologia ou da imunossuprimida.",
+    "O rastreamento continua até 64 anos."
+   ]
+  },
+  {
+   "id": "colo3",
+   "tema": "colo",
+   "sub": "Resultado",
+   "enun": "Mulher de 40 anos, assintomática, realizou teste de DNA-HPV oncogênico com genotipagem na UBS. Resultado: positivo para HPV 18. Qual a conduta segundo as Diretrizes Brasileiras de 2025?",
+   "ops": [
+    "Repetir o teste em 12 meses",
+    "Citologia reflexa e, se normal, repetir em 1 ano",
+    "Encaminhar diretamente para colposcopia",
+    "Tratar com imiquimode"
+   ],
+   "certa": 2,
+   "exp": "HPV 16 e/ou 18 positivos: encaminhamento direto para colposcopia, sem triagem citológica.",
+   "erradas": [
+    "16/18 não esperam.",
+    "A citologia reflexa é para outros tipos.",
+    "",
+    "Não há indicação."
+   ]
+  },
+  {
+   "id": "colo4",
+   "tema": "colo",
+   "sub": "Resultado",
+   "enun": "Mulher de 45 anos, DNA-HPV positivo para outros tipos oncogênicos (não 16/18), citologia reflexa negativa. Qual a conduta?",
+   "ops": [
+    "Colposcopia imediata",
+    "Biópsia do colo",
+    "Retornar ao rastreamento de 5 anos",
+    "Repetir o DNA-HPV em 12 meses"
+   ],
+   "certa": 3,
+   "exp": "Outros tipos com citologia reflexa normal: repetir o DNA-HPV em 12 meses. Se negativo, volta a 5 anos; se persistir ≥ 24 meses, colposcopia.",
+   "erradas": [
+    "Só se citologia ≥ ASC-US ou persistência.",
+    "Sem indicação.",
+    "O HPV positivo exige seguimento mais próximo.",
+    ""
+   ]
+  },
+  {
+   "id": "colo5",
+   "tema": "colo",
+   "sub": "Resultado",
+   "enun": "Mulher de 33 anos, assintomática, realiza rastreamento na UBS com teste de DNA-HPV oncogênico: positivo para outros tipos oncogênicos (não 16/18). A citologia reflexa, feita na mesma amostra, mostra ASC-US. Qual a conduta?",
+   "ops": [
+    "Colposcopia",
+    "Repetir a citologia em 6 meses",
+    "Repetir o DNA-HPV em 12 meses",
+    "Rastreamento em 5 anos"
+   ],
+   "certa": 0,
+   "exp": "Na triagem com citologia reflexa, ASC-US ou pior (ou amostra insatisfatória) indica colposcopia.",
+   "erradas": [
+    "",
+    "Conduta do modelo citológico antigo.",
+    "Só se a citologia fosse normal.",
+    "Inadequado."
+   ]
+  },
+  {
+   "id": "colo6",
+   "tema": "colo",
+   "sub": "Especiais",
+   "enun": "Mulher de 24 anos vivendo com HIV, em uso regular de terapia antirretroviral, com vida sexual ativa desde os 17 anos, comparece à UBS. Nunca fez rastreamento do câncer de colo. Qual a orientação segundo as Diretrizes de 2025?",
+   "ops": [
+    "Aguardar os 25 anos",
+    "Iniciar o rastreamento agora (após início da vida sexual), repetir a cada 3 anos se negativo e encaminhar à colposcopia se qualquer HPV for detectado",
+    "Rastrear a cada 5 anos",
+    "Citologia apenas se houver sintomas"
+   ],
+   "certa": 1,
+   "exp": "Imunossuprimidas: início após a vida sexual, a cada 3 anos se negativo, sem idade para parar; qualquer HPV detectado → colposcopia.",
+   "erradas": [
+    "A regra dos 25 não vale para imunossuprimidas.",
+    "",
+    "Intervalo de 3 anos.",
+    "O rastreamento é indicado."
+   ]
+  },
+  {
+   "id": "colo7",
+   "tema": "colo",
+   "sub": "Especiais",
+   "enun": "Mulher de 52 anos submetida a histerectomia total há 8 anos por miomatose, sem história de lesão de alto grau e com exames prévios normais. Qual a orientação?",
+   "ops": [
+    "Rastreamento vaginal anual",
+    "DNA-HPV a cada 5 anos na cúpula vaginal",
+    "Pode ser excluída do rastreamento",
+    "Citologia a cada 3 anos"
+   ],
+   "certa": 2,
+   "exp": "Histerectomia total por doença benigna, sem lesão de alto grau prévia e com exames normais, permite excluir do rastreamento.",
+   "erradas": [
+    "Desnecessário.",
+    "Desnecessário nessa situação.",
+    "",
+    "Desnecessário."
+   ]
+  },
+  {
+   "id": "colo8",
+   "tema": "colo",
+   "sub": "Especiais",
+   "enun": "Mulher de 30 anos, solteira, sem queixas ginecológicas, vai à UBS para consulta de rotina e relata nunca ter tido nenhum tipo de atividade sexual. Pergunta se precisa fazer o teste de rastreamento do câncer de colo. Qual a orientação?",
+   "ops": [
+    "Fazer DNA-HPV a cada 5 anos",
+    "Fazer citologia a cada 3 anos",
+    "Fazer um teste aos 30 e parar",
+    "Não é recomendado rastrear mulheres sem atividade sexual"
+   ],
+   "certa": 3,
+   "exp": "As diretrizes não recomendam rastrear quem nunca teve atividade sexual.",
+   "erradas": [
+    "Não indicado.",
+    "Não indicado.",
+    "Não indicado.",
+    ""
+   ]
+  },
+  {
+   "id": "colo9",
+   "tema": "colo",
+   "sub": "Parar",
+   "enun": "Mulher de 65 anos, viúva, com vida sexual prévia, vai à UBS e conta que nunca fez nenhum exame de prevenção do câncer de colo. Está assintomática. Qual a conduta?",
+   "ops": [
+    "Fazer um teste de DNA-HPV; se negativo, encerrar o rastreamento",
+    "Não rastrear após 64 anos",
+    "Fazer dois testes anuais",
+    "Colposcopia direta"
+   ],
+   "certa": 0,
+   "exp": "Mulheres com mais de 60 anos que nunca foram testadas fazem um teste; se negativo, encerra-se o rastreamento.",
+   "erradas": [
+    "",
+    "Quem nunca fez precisa de ao menos um teste.",
+    "Desnecessário.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "colo10",
+   "tema": "colo",
+   "sub": "Transição",
+   "enun": "Município ainda sem teste de DNA-HPV. Mulher de 30 anos, com dois exames citopatológicos anuais normais consecutivos. Quando repetir?",
+   "ops": [
+    "Em 1 ano",
+    "Em 3 anos",
+    "Em 5 anos",
+    "Não repetir"
+   ],
+   "certa": 1,
+   "exp": "Onde o DNA-HPV não está disponível, mantém-se a citologia a cada 3 anos após dois exames anuais consecutivos normais.",
+   "erradas": [
+    "Já tem dois anuais normais.",
+    "",
+    "Intervalo do DNA-HPV.",
+    "O rastreamento continua."
+   ]
+  },
+  {
+   "id": "colo11",
+   "tema": "colo",
+   "sub": "Transição",
+   "enun": "Mulher com citologia de HSIL, colhida antes da implantação do DNA-HPV no município. A UBS agora tem o teste molecular. Qual a conduta?",
+   "ops": [
+    "Fazer DNA-HPV para decidir",
+    "Repetir a citologia",
+    "Encaminhar à colposcopia, sem refazer o teste de HPV",
+    "Aguardar 6 meses"
+   ],
+   "certa": 2,
+   "exp": "Quem já tem colposcopia indicada pela citologia deve ir à colposcopia; não se usa o HPV para reavaliar a indicação.",
+   "erradas": [
+    "Não se usa HPV para rever indicação.",
+    "Atrasa o diagnóstico.",
+    "",
+    "Atrasa o diagnóstico."
+   ]
+  },
+  {
+   "id": "colo12",
+   "tema": "colo",
+   "sub": "Quem rastrear",
+   "enun": "Mulher de 42 anos com dificuldade de ir à UBS no horário de coleta e constrangimento com o exame especular. Qual estratégia as Diretrizes de 2025 recomendam para ampliar o acesso?",
+   "ops": [
+    "Dispensar o rastreamento",
+    "Citologia no domicílio",
+    "Esperar até os 50 anos",
+    "Autocoleta para teste de DNA-HPV"
+   ],
+   "certa": 3,
+   "exp": "A autocoleta é recomendada para ampliar o acesso, especialmente para quem tem barreiras. Se a triagem precisar de citologia, uma nova coleta por profissional será necessária.",
+   "erradas": [
+    "O rastreamento é indicado.",
+    "A citologia exige coleta por profissional.",
+    "Atrasa o rastreamento.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Rosa, 38 anos, último exame há 6 anos.",
+   "perg": "Qual teste?",
+   "ops": [
+    "DNA-HPV oncogênico",
+    "Coteste",
+    "Citologia anual"
+   ],
+   "certa": 0,
+   "fb": "Com o teste disponível, DNA-HPV é o rastreamento primário.",
+   "errado": [
+    "",
+    "Não recomendado.",
+    "Modelo antigo, não onde há DNA-HPV."
+   ]
+  },
+  {
+   "texto": "Resultado: positivo para outros tipos; citologia reflexa normal.",
+   "perg": "Conduta?",
+   "ops": [
+    "Colposcopia",
+    "Repetir DNA-HPV em 12 meses",
+    "Rastrear em 5 anos"
+   ],
+   "certa": 1,
+   "fb": "Outros tipos com citologia normal: novo DNA-HPV em 12 meses.",
+   "errado": [
+    "Só com citologia alterada ou persistência.",
+    "",
+    "Precisa de seguimento mais curto."
+   ]
+  },
+  {
+   "texto": "Após 12 meses: positivo para outros tipos de novo, citologia normal.",
+   "perg": "E agora?",
+   "ops": [
+    "Repetir em mais 12 meses (persistência ≥ 24 m → colposcopia)",
+    "Encerrar",
+    "Biópsia"
+   ],
+   "certa": 0,
+   "fb": "Persistência de outros tipos por 24 meses ou mais leva à colposcopia; aos 12 meses, repete-se.",
+   "errado": [
+    "",
+    "Ainda positivo.",
+    "Sem indicação direta."
+   ]
+  },
+  {
+   "texto": "Aos 24 meses: ainda positivo, citologia normal.",
+   "perg": "Conduta?",
+   "ops": [
+    "Colposcopia",
+    "Repetir em 5 anos",
+    "Nada"
+   ],
+   "certa": 0,
+   "fb": "Persistência ≥ 24 meses de outros tipos: colposcopia, independentemente da citologia.",
+   "errado": [
+    "",
+    "Inadequado.",
+    "Inadequado."
+   ]
+  },
+  {
+   "texto": "A irmã dela, 29 anos, tem HIV.",
+   "perg": "Regra para ela?",
+   "ops": [
+    "Igual a Rosa",
+    "A cada 3 anos, sem parar; qualquer HPV → colposcopia",
+    "Só aos 30"
+   ],
+   "certa": 1,
+   "fb": "Imunossuprimida: início após vida sexual, 3 em 3 anos, sem limite de idade; qualquer HPV → colposcopia.",
+   "errado": [
+    "Regra diferente.",
+    "",
+    "Não espera os 30."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "colo1",
+   "Teste de rastreio (2025)",
+   "DNA-HPV oncogênico com genotipagem"
+  ],
+  [
+   "colo2",
+   "Faixa etária",
+   "25–64 anos (nunca antes de 25)"
+  ],
+  [
+   "colo3",
+   "Intervalo após negativo",
+   "5 anos (imunossuprimida: 3)"
+  ],
+  [
+   "colo4",
+   "HPV 16/18",
+   "Colposcopia direta"
+  ],
+  [
+   "colo5",
+   "Outros tipos",
+   "Citologia reflexa: ASC-US+ → colposcopia; normal → HPV em 12 m"
+  ],
+  [
+   "colo6",
+   "Persistência de outros tipos",
+   "≥ 24 meses → colposcopia"
+  ],
+  [
+   "colo7",
+   "Coteste",
+   "Não recomendado"
+  ],
+  [
+   "colo8",
+   "Autocoleta",
+   "Recomendada para ampliar acesso; não serve para citologia reflexa"
+  ],
+  [
+   "colo9",
+   "Imunossuprimida/HIV",
+   "Após início da vida sexual · 3/3 anos · sem parar · HPV+ → colposcopia"
+  ],
+  [
+   "colo10",
+   "Parar",
+   "Após teste negativo aos 60+"
+  ],
+  [
+   "colo11",
+   "> 60 nunca testada",
+   "Um teste; negativo encerra"
+  ],
+  [
+   "colo12",
+   "Histerectomia benigna",
+   "Excluir (sem lesão prévia de alto grau)"
+  ],
+  [
+   "colo13",
+   "Histerectomia por lesão/câncer",
+   "Rastreio vaginal ≥ 25 anos ou indefinido"
+  ],
+  [
+   "colo14",
+   "Sem vida sexual",
+   "Não rastrear"
+  ],
+  [
+   "colo15",
+   "Sem DNA-HPV (transição)",
+   "Citologia 25–64, a cada 3 anos após 2 anuais normais"
+  ],
+  [
+   "colo16",
+   "Pós-tratamento NIC 2/3 ou AIS",
+   "Rastrear por 25 anos após o tratamento"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Início",
+    "25 anos"
+   ],
+   [
+    "Fim",
+    "64 (ou negativo aos 60+)"
+   ],
+   [
+    "DNA-HPV negativo",
+    "5 anos"
+   ],
+   [
+    "Imunossuprimida",
+    "3 anos, sem parar"
+   ],
+   [
+    "Outros tipos + citologia normal",
+    "HPV em 12 m"
+   ],
+   [
+    "Persistência",
+    "≥ 24 m → colposcopia"
+   ],
+   [
+    "Pós-NIC2/3",
+    "25 anos de seguimento"
+   ],
+   [
+    "Citologia (transição)",
+    "1, 1, depois 3/3 anos"
+   ]
+  ],
+  "doses": [
+   [
+    "16/18",
+    "colposcopia direta"
+   ],
+   [
+    "Outros + ASC-US+",
+    "colposcopia"
+   ],
+   [
+    "Inválido",
+    "nova coleta"
+   ],
+   [
+    "Imunossuprimida + qualquer HPV",
+    "colposcopia"
+   ],
+   [
+    "Histerectomia benigna",
+    "sai do rastreio"
+   ]
+  ]
+ },
+ "fixe": {
+  "colo-quem": [
+   [
+    "O rastreamento começa aos 25 anos.",
+    true,
+    "Na imunocompetente."
+   ],
+   [
+    "Coteste é recomendado.",
+    false,
+    "Não."
+   ]
+  ],
+  "colo-alg": [
+   [
+    "HPV 16/18 vai direto à colposcopia.",
+    true,
+    "Sem triagem."
+   ],
+   [
+    "Outros tipos com citologia normal: colposcopia.",
+    false,
+    "HPV em 12 meses."
+   ]
+  ],
+  "colo-esp": [
+   [
+    "Imunossuprimida rastreia a cada 3 anos e não para.",
+    true,
+    "Qualquer HPV → colposcopia."
+   ],
+   [
+    "Histerectomia por mioma exige rastreio vaginal.",
+    false,
+    "Pode ser excluída."
+   ]
+  ],
+  "colo-trans": [
+   [
+    "Sem DNA-HPV, citologia a cada 3 anos após 2 anuais normais.",
+    true,
+    "Regra da transição."
+   ],
+   [
+    "Com HSIL na citologia, faz-se DNA-HPV antes da colposcopia.",
+    false,
+    "Vai direto à colposcopia."
+   ]
+  ]
+ },
+ "mapa": {
+  "Quem rastrear": "colo-quem",
+  "Resultado": "colo-alg",
+  "Especiais": "colo-esp",
+  "Parar": "colo-esp",
+  "Transição": "colo-trans"
+ },
+ "mudancas": [
+  "Diretrizes 2025 (Portaria SAES/SECTICS nº 13): DNA-HPV com genotipagem substitui a citologia como teste primário.",
+  "Intervalo de 5 anos; autocoleta recomendada.",
+  "Imunossuprimidas: a cada 3 anos, sem parar; qualquer HPV → colposcopia.",
+  "Citologia só como triagem reflexa."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  COLO: DNA-HPV (2025)         │\n└───────────────────────────────┘\n25–64 a · 5 em 5 anos · sem coteste\n16/18 → COLPOSCOPIA\noutros → citologia reflexa\n  ASC-US+ → colpo\n  normal → HPV 12 m (≥24 m → colpo)\nHIV: após vida sexual · 3/3 a · não para\n  qualquer HPV → colpo\nsem vida sexual: não rastreia\nhisterectomia benigna: sai\n>60 nunca fez: 1 teste\nsem DNA-HPV: citologia 1,1 → 3/3"
+}

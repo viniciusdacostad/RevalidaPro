@@ -1,0 +1,553 @@
+{
+ "id": "pneumo",
+ "diretriz": "SBPT 2018 (PAC), Guia de Influenza MS 2023 e SBP 2022",
+ "revisado": "2026-11",
+ "referencias": [
+  "sbpt2018pac",
+  "msinfluenza2023",
+  "sbppac2022"
+ ],
+ "questoes": [
+  {
+   "id": "pneumo1",
+   "tema": "pneumo",
+   "sub": "Síndrome gripal",
+   "enun": "Gestante de 26 semanas procura a UBS com febre de 38,5 °C, tosse e mialgia há 3 dias, sem dispneia. SpO₂ 97%. Qual a conduta em relação ao antiviral, segundo o Ministério da Saúde?",
+   "ops": [
+    "Iniciar oseltamivir 75 mg de 12/12 h por 5 dias, sem aguardar exame",
+    "Não prescrever, pois já passaram 48 horas",
+    "Prescrever só se o teste rápido for positivo",
+    "Prescrever apenas se surgir dispneia"
+   ],
+   "certa": 0,
+   "exp": "Gestantes e puérperas com síndrome gripal recebem oseltamivir independentemente da gravidade e do tempo de sintomas, sem esperar exame.",
+   "erradas": [
+    "",
+    "Nos grupos de risco, a indicação não depende de 48 h.",
+    "Não se espera exame.",
+    "Não se espera agravar."
+   ]
+  },
+  {
+   "id": "pneumo2",
+   "tema": "pneumo",
+   "sub": "Síndrome gripal",
+   "enun": "Homem de 45 anos com febre, tosse e mialgia há 2 dias, refere falta de ar. FR 26, SpO₂ 93% em ar ambiente. Qual a classificação e conduta?",
+   "ops": [
+    "Síndrome gripal sem risco: sintomáticos",
+    "SRAG: oseltamivir, internação e notificação",
+    "Resfriado comum: alta",
+    "Pneumonia bacteriana: amoxicilina em casa"
+   ],
+   "certa": 1,
+   "exp": "SG com dispneia e SpO₂ ≤ 94% é SRAG: oseltamivir para todos, internação, notificação e coleta de exame; avaliar antibiótico se houver suspeita de pneumonia bacteriana.",
+   "erradas": [
+    "Há sinais de gravidade.",
+    "",
+    "Quadro grave, não resfriado.",
+    "SRAG não se trata em casa."
+   ]
+  },
+  {
+   "id": "pneumo3",
+   "tema": "pneumo",
+   "sub": "Síndrome gripal",
+   "enun": "Durante campanha de vacinação, a equipe da UBS revisa a lista de pacientes com indicação prioritária de oseltamivir em caso de síndrome gripal. Segundo o Guia de Influenza do Ministério da Saúde, qual das condições abaixo NÃO é considerada fator de risco para complicações?",
+   "ops": [
+    "Gestação em qualquer idade gestacional",
+    "Idade ≥ 60 anos",
+    "Hipertensão arterial isolada",
+    "Obesidade com IMC ≥ 40"
+   ],
+   "certa": 2,
+   "exp": "A cardiopatia é fator de risco, mas a hipertensão arterial isolada não. Gestação, ≥ 60 anos, < 5 anos e obesidade grave (IMC ≥ 40) são.",
+   "erradas": [
+    "É fator de risco.",
+    "É fator de risco.",
+    "",
+    "É fator de risco."
+   ]
+  },
+  {
+   "id": "pneumo4",
+   "tema": "pneumo",
+   "sub": "Síndrome gripal",
+   "enun": "Menina de 3 anos, 14 kg, previamente saudável, levada à UBS com febre de 38,8 °C, tosse e coriza iniciadas há 1 dia, sem dispneia e com SpO₂ de 97%. Por ser menor de 5 anos, tem indicação de oseltamivir. Qual a dose?",
+   "ops": [
+    "75 mg de 12/12 h por 5 dias",
+    "45 mg de 12/12 h por 5 dias",
+    "3 mg/kg de 12/12 h por 10 dias",
+    "30 mg de 12/12 h por 5 dias"
+   ],
+   "certa": 3,
+   "exp": "Acima de 1 ano, a dose é por peso: ≤ 15 kg, 30 mg de 12/12 h por 5 dias.",
+   "erradas": [
+    "Dose do adulto (> 40 kg).",
+    "Dose de 15–23 kg.",
+    "Dose por kg é para < 1 ano, e o tempo é 5 dias.",
+    ""
+   ]
+  },
+  {
+   "id": "pneumo5",
+   "tema": "pneumo",
+   "sub": "PAC: gravidade",
+   "enun": "Mulher de 68 anos com pneumonia, lúcida, FR 22, PA 128/76, ureia 38 mg/dL, SpO₂ 95%, aceitando via oral, sem comorbidades descompensadas. Qual o CURB-65 e o local de tratamento?",
+   "ops": [
+    "1 ponto: tratamento ambulatorial",
+    "2 pontos: internação obrigatória",
+    "0 pontos: alta sem antibiótico",
+    "3 pontos: UTI"
+   ],
+   "certa": 0,
+   "exp": "Só a idade (≥ 65) pontua: CURB-65 = 1. Com SpO₂ ≥ 92% e via oral possível, tratamento ambulatorial.",
+   "erradas": [
+    "",
+    "Ureia, FR, PA e consciência estão normais.",
+    "Ela tem pneumonia e precisa de antibiótico.",
+    "Não há critérios de gravidade."
+   ]
+  },
+  {
+   "id": "pneumo6",
+   "tema": "pneumo",
+   "sub": "PAC: gravidade",
+   "enun": "Homem de 72 anos, trazido pela família com febre e tosse há 4 dias, hoje confuso. Ao exame: FR 32 irpm, PA 95/58 mmHg, crepitações em base esquerda. Ureia 64 mg/dL. Qual o CURB-65 e a conduta?",
+   "ops": [
+    "2: tratamento ambulatorial",
+    "5: internação com avaliação de UTI",
+    "3: tratamento ambulatorial com quinolona",
+    "4: alta com retorno em 24 h"
+   ],
+   "certa": 1,
+   "exp": "Confusão (1) + ureia > 50 (1) + FR ≥ 30 (1) + PAD ≤ 60 (1) + idade ≥ 65 (1) = 5. Internação, avaliar UTI.",
+   "erradas": [
+    "Pontuação subestimada.",
+    "",
+    "≥ 3 indica internação.",
+    "Contagem e conduta erradas."
+   ]
+  },
+  {
+   "id": "pneumo7",
+   "tema": "pneumo",
+   "sub": "PAC: tratamento",
+   "enun": "Mulher de 35 anos, professora, sem comorbidades e sem uso de antibiótico nos últimos 3 meses, com febre, tosse produtiva e consolidação em lobo inferior direito na radiografia. CURB-65 = 0, SpO₂ 97%, tolerando via oral. Qual o tratamento recomendado pela SBPT?",
+   "ops": [
+    "Ciprofloxacino por 7 dias",
+    "Ceftriaxona IM diária",
+    "Amoxicilina (ou macrolídeo) por cerca de 5 dias",
+    "Levofloxacino + azitromicina"
+   ],
+   "certa": 2,
+   "exp": "Ambulatorial sem comorbidades nem risco de resistência: amoxicilina, amoxicilina-clavulanato ou macrolídeo; cerca de 5 dias se boa resposta.",
+   "erradas": [
+    "Ciprofloxacino não é indicado para PAC.",
+    "Não há indicação de antibiótico parenteral.",
+    "",
+    "Combinação desnecessária."
+   ]
+  },
+  {
+   "id": "pneumo8",
+   "tema": "pneumo",
+   "sub": "PAC: tratamento",
+   "enun": "Homem de 60 anos com DPOC e diabetes, usou amoxicilina há 1 mês. Agora com PAC, CURB-65 = 1, SpO₂ 93%, tolerando via oral. Qual o tratamento ambulatorial recomendado?",
+   "ops": [
+    "Amoxicilina isolada",
+    "Azitromicina isolada",
+    "Ciprofloxacino",
+    "Amoxicilina-clavulanato + macrolídeo, ou quinolona respiratória isolada"
+   ],
+   "certa": 3,
+   "exp": "Comorbidades e antibiótico recente: β-lactâmico + macrolídeo, ou quinolona respiratória (levofloxacino, moxifloxacino) isolada.",
+   "erradas": [
+    "Insuficiente com comorbidade e ATB recente.",
+    "Macrolídeo isolado não cobre o risco de resistência.",
+    "Não é quinolona respiratória.",
+    ""
+   ]
+  },
+  {
+   "id": "pneumo9",
+   "tema": "pneumo",
+   "sub": "PAC: tratamento",
+   "enun": "Homem de 55 anos, tabagista, internado em UTI por PAC grave com choque séptico, necessitando de noradrenalina, sem fatores de risco para Pseudomonas ou MRSA. Qual o esquema antibiótico empírico recomendado?",
+   "ops": [
+    "β-lactâmico EV (ex.: ceftriaxona) + macrolídeo, iniciados o mais cedo possível",
+    "Azitromicina isolada",
+    "Amoxicilina oral",
+    "Vancomicina isolada"
+   ],
+   "certa": 0,
+   "exp": "Na UTI, terapia combinada: β-lactâmico EV + macrolídeo (alternativa: + quinolona respiratória), o mais cedo possível. Corticoide pode ser associado na PAC grave.",
+   "erradas": [
+    "",
+    "Monoterapia com macrolídeo não é indicada.",
+    "Via e espectro inadequados.",
+    "Sem cobertura para pneumococo e atípicos."
+   ]
+  },
+  {
+   "id": "pneumo10",
+   "tema": "pneumo",
+   "sub": "Criança",
+   "enun": "Lactente de 7 semanas com tosse e febre há 2 dias, FR 64, sem tiragem subcostal, SpO₂ 95%, mamando. Qual a conduta?",
+   "ops": [
+    "Amoxicilina em casa e retorno em 48 h",
+    "Internação: abaixo de 2 meses, FR ≥ 60 é pneumonia grave",
+    "Nebulização e alta",
+    "Azitromicina oral"
+   ],
+   "certa": 1,
+   "exp": "Abaixo de 2 meses, taquipneia (≥ 60), com ou sem tiragem, já é pneumonia grave e indica internação (ampicilina ou penicilina + gentamicina).",
+   "erradas": [
+    "Abaixo de 2 meses não se trata em casa.",
+    "",
+    "Não trata pneumonia.",
+    "Não é o tratamento de escolha."
+   ]
+  },
+  {
+   "id": "pneumo11",
+   "tema": "pneumo",
+   "sub": "Criança",
+   "enun": "Menino de 2 anos, 12 kg, com febre e tosse há 3 dias, FR 46, sem tiragem, SpO₂ 96%, ativo. Qual a conduta?",
+   "ops": [
+    "Radiografia de tórax antes de qualquer antibiótico",
+    "Internação para penicilina cristalina",
+    "Amoxicilina 50 mg/kg/dia (600 mg/dia) por 7 dias e reavaliação em 48–72 h",
+    "Azitromicina por 5 dias"
+   ],
+   "certa": 2,
+   "exp": "Taquipneia (≥ 40 entre 1 e 4 anos) sem sinais de gravidade: pneumonia não grave, amoxicilina 50 mg/kg/dia por 7 dias, com retorno em 48–72 h. RX não é rotina.",
+   "erradas": [
+    "RX não é necessário no caso ambulatorial.",
+    "Não há critério de internação.",
+    "",
+    "Macrolídeo só se suspeita de atípico."
+   ]
+  },
+  {
+   "id": "pneumo12",
+   "tema": "pneumo",
+   "sub": "Criança",
+   "enun": "Criança de 3 anos em uso de amoxicilina há 72 horas por pneumonia, sem melhora: febre persistente e piora do esforço respiratório. Qual a conduta?",
+   "ops": [
+    "Trocar por azitromicina por telefone",
+    "Manter e reavaliar em 7 dias",
+    "Associar corticoide oral",
+    "Reavaliar como falha terapêutica: exame, radiografia (derrame, empiema), considerar internação"
+   ],
+   "certa": 3,
+   "exp": "Sem melhora em 48–72 h é falha: investigar complicações (derrame, empiema, abscesso), atípicos, tuberculose, adesão e corpo estranho, com radiografia e avaliação de internação.",
+   "erradas": [
+    "Trocar sem reavaliar ignora complicações.",
+    "Esperar é perigoso.",
+    "Não trata a causa.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Sr. Antônio: confuso, ureia 62, FR 32, PA 100/58, 72 anos.",
+   "perg": "CURB-65?",
+   "ops": [
+    "5",
+    "3",
+    "2"
+   ],
+   "certa": 0,
+   "fb": "C + U + R + B (PAD ≤ 60) + 65 = 5 pontos.",
+   "errado": [
+    "",
+    "Faltou contar ureia e PA.",
+    "Pontuação muito baixa."
+   ]
+  },
+  {
+   "texto": "SpO₂ 90%, CURB-65 5.",
+   "perg": "Onde tratar?",
+   "ops": [
+    "Casa com antibiótico oral",
+    "Internação, avaliar UTI",
+    "Observação de 6 h e alta"
+   ],
+   "certa": 1,
+   "fb": "Escore ≥ 3 e hipoxemia: internar e avaliar critérios de UTI (ATS/IDSA).",
+   "errado": [
+    "Inadequado.",
+    "",
+    "Inadequado."
+   ]
+  },
+  {
+   "texto": "Na enfermaria, sem choque, sem ventilação.",
+   "perg": "Antibiótico?",
+   "ops": [
+    "Ceftriaxona + azitromicina (ou quinolona respiratória)",
+    "Azitromicina isolada",
+    "Ciprofloxacino"
+   ],
+   "certa": 0,
+   "fb": "Enfermaria: β-lactâmico + macrolídeo ou quinolona respiratória isolada.",
+   "errado": [
+    "",
+    "Macrolídeo isolado não é recomendado no internado.",
+    "Não é indicado para PAC."
+   ]
+  },
+  {
+   "texto": "É junho, e ele teve febre e mialgia antes da tosse produtiva. Diabético.",
+   "perg": "Antiviral?",
+   "ops": [
+    "Oseltamivir 75 mg 12/12 h (ajustar se renal)",
+    "Não, só se teste positivo",
+    "Aciclovir"
+   ],
+   "certa": 0,
+   "fb": "Quadro grave em período de influenza, com fatores de risco (≥ 60 anos, diabetes): oseltamivir sem esperar exame.",
+   "errado": [
+    "",
+    "Não se espera exame.",
+    "Não age em influenza."
+   ]
+  },
+  {
+   "texto": "Ele melhora em 72 h.",
+   "perg": "Duração total?",
+   "ops": [
+    "3 dias",
+    "7–10 dias (moderada a grave)",
+    "21 dias"
+   ],
+   "certa": 1,
+   "fb": "PAC moderada a grave: 7–10 dias.",
+   "errado": [
+    "Curto demais.",
+    "",
+    "Desnecessário."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "pneumo1",
+   "Síndrome gripal",
+   "Febre súbita + tosse ou garganta + cefaleia, mialgia ou artralgia"
+  ],
+  [
+   "pneumo2",
+   "SRAG",
+   "SG + dispneia ou SpO₂ ≤ 94%, desconforto, hipotensão"
+  ],
+  [
+   "pneumo3",
+   "Oseltamivir: quem",
+   "Toda SRAG · SG com fator de risco · gestante/puérpera · sem esperar exame"
+  ],
+  [
+   "pneumo4",
+   "Fatores de risco (influenza)",
+   "≥ 60 · < 5 · gestante/puérpera · crônicos · imunodeprimidos · IMC ≥ 40"
+  ],
+  [
+   "pneumo5",
+   "Oseltamivir adulto",
+   "75 mg 12/12 h por 5 dias"
+  ],
+  [
+   "pneumo6",
+   "Oseltamivir > 1 ano",
+   "≤ 15 kg 30 · 15–23 kg 45 · 23–40 kg 60 · > 40 kg 75 mg 12/12 h"
+  ],
+  [
+   "pneumo7",
+   "CURB-65",
+   "Confusão · Ureia > 50 · FR ≥ 30 · PAS < 90 ou PAD ≤ 60 · ≥ 65 anos"
+  ],
+  [
+   "pneumo8",
+   "CURB-65: conduta",
+   "0–1 casa · 2 avaliar · ≥ 3 internar/UTI"
+  ],
+  [
+   "pneumo9",
+   "PAC: internar mesmo com escore baixo",
+   "SpO₂ < 92% · não tolera VO"
+  ],
+  [
+   "pneumo10",
+   "PAC ambulatorial sem comorbidade",
+   "Amoxicilina (ou amox-clav) ou macrolídeo"
+  ],
+  [
+   "pneumo11",
+   "PAC com comorbidade",
+   "β-lactâmico + macrolídeo ou quinolona respiratória"
+  ],
+  [
+   "pneumo12",
+   "PAC na UTI",
+   "β-lactâmico EV + macrolídeo"
+  ],
+  [
+   "pneumo13",
+   "Taquipneia na criança",
+   "< 2 m ≥ 60 · 2–11 m ≥ 50 · 1–4 a ≥ 40"
+  ],
+  [
+   "pneumo14",
+   "Pneumonia na criança: internar",
+   "Tiragem subcostal · < 2 m com FR ≥ 60 · SpO₂ < 92%"
+  ],
+  [
+   "pneumo15",
+   "Amoxicilina (criança)",
+   "50 mg/kg/dia 8/8 ou 12/12 h, 7 dias (máx. 4 g/dia)"
+  ],
+  [
+   "pneumo16",
+   "Falha na criança",
+   "Sem melhora em 48–72 h: derrame, empiema, atípico, TB, corpo estranho"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "SRAG",
+    "SpO₂ ≤ 94%"
+   ],
+   [
+    "Oseltamivir ideal",
+    "≤ 48 h (risco: sempre)"
+   ],
+   [
+    "Agravamento",
+    "FR ≥ 20 · febre > 3 d ou volta após 48 h"
+   ],
+   [
+    "CURB-65 ureia",
+    "> 50 mg/dL"
+   ],
+   [
+    "CURB-65 FR",
+    "≥ 30"
+   ],
+   [
+    "CURB-65 PA",
+    "PAS < 90 ou PAD ≤ 60"
+   ],
+   [
+    "PAC internar",
+    "CURB ≥ 2–3 · SpO₂ < 92%"
+   ],
+   [
+    "UTI",
+    "1 maior ou ≥ 3 menores"
+   ],
+   [
+    "Taquipneia",
+    "60 · 50 · 40"
+   ],
+   [
+    "Reavaliar",
+    "48–72 h"
+   ]
+  ],
+  "doses": [
+   [
+    "Oseltamivir adulto",
+    "75 mg 12/12 h 5 d"
+   ],
+   [
+    "Oseltamivir renal 30–60",
+    "30 mg 12/12 h"
+   ],
+   [
+    "Amoxicilina criança",
+    "50 mg/kg/dia, 7 d"
+   ],
+   [
+    "Ampicilina criança",
+    "50 mg/kg/dose 6/6 h"
+   ],
+   [
+    "Penicilina cristalina",
+    "150.000 UI/kg/dia"
+   ],
+   [
+    "Azitromicina criança",
+    "10 mg/kg/dia 5 d"
+   ]
+  ]
+ },
+ "fixe": {
+  "pneumo-sg": [
+   [
+    "SRAG inclui SpO₂ ≤ 94% em ar ambiente.",
+    true,
+    "Ou dispneia, desconforto, hipotensão."
+   ],
+   [
+    "Gestante com SG leve não recebe oseltamivir.",
+    false,
+    "Recebe sempre."
+   ],
+   [
+    "É preciso confirmar influenza antes do oseltamivir.",
+    false,
+    "Iniciar sem esperar exame."
+   ]
+  ],
+  "pneumo-pacdx": [
+   [
+    "CURB-65 0–1 permite tratamento ambulatorial se SpO₂ ≥ 92%.",
+    true,
+    "E via oral possível."
+   ],
+   [
+    "Ureia > 50 mg/dL soma 1 ponto no CURB-65.",
+    true,
+    "U de ureia."
+   ]
+  ],
+  "pneumo-pactrat": [
+   [
+    "Ciprofloxacino é opção para PAC.",
+    false,
+    "Não é quinolona respiratória."
+   ],
+   [
+    "Na UTI, usa-se terapia combinada.",
+    true,
+    "β-lactâmico + macrolídeo."
+   ]
+  ],
+  "pneumo-ped": [
+   [
+    "Na criança de 1 a 4 anos, taquipneia é FR ≥ 40.",
+    true,
+    "60–50–40."
+   ],
+   [
+    "Toda pneumonia na criança exige RX para tratar.",
+    false,
+    "Não é rotina ambulatorial."
+   ]
+  ]
+ },
+ "mapa": {
+  "Síndrome gripal": "pneumo-sg",
+  "PAC: gravidade": "pneumo-pacdx",
+  "PAC: tratamento": "pneumo-pactrat",
+  "Criança": "pneumo-ped"
+ },
+ "mudancas": [
+  "Guia de Influenza MS 2023: oseltamivir em toda SRAG e SG de risco, sem esperar exame.",
+  "SBPT 2018: ciprofloxacino não é indicado; macrolídeo isolado não no internado; corticoide na PAC grave.",
+  "SBP 2022: RX não é rotina na pneumonia ambulatorial da criança; amoxicilina 50 mg/kg/dia por 7 dias."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  GRIPE E PNEUMONIA            │\n└───────────────────────────────┘\nSG + risco ou SRAG → OSELTAMIVIR\n  75 mg 12/12 h 5 d · sem esperar exame\n  SRAG = dispneia ou SpO₂ ≤ 94\nPAC adulto: CURB-65\n  0–1 casa · 2 avaliar · ≥3 internar\n  sem comorb: amox ou macrolídeo\n  com comorb: βlac+macro ou quinolona\n  UTI: βlac EV + macrolídeo\ncriança: FR 60/50/40\n  tiragem ou <2 m → interna\n  amox 50 mg/kg/dia 7 d · rever 48–72 h"
+}

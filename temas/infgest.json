@@ -1,0 +1,527 @@
+{
+ "id": "infgest",
+ "diretriz": "NT MS 14/2023 (sífilis) · PCDT de Transmissão Vertical · NT MS 3/2026 (hepatite B)",
+ "revisado": "2026-11",
+ "referencias": [
+  "nt14_2023",
+  "febrasgo2025hiv",
+  "nt3_2026hbv",
+  "iffhbv",
+  "iffhcv"
+ ],
+ "questoes": [
+  {
+   "id": "infgest1",
+   "tema": "infgest",
+   "sub": "Sífilis",
+   "enun": "Gestante de 20 anos, 10 semanas, primeira consulta de pré-natal na UBS. Teste rápido para sífilis reagente. Sem lesões ou sinais clínicos, sem tratamento prévio, sem alergias. Qual a conduta?",
+   "ops": [
+    "Benzilpenicilina benzatina 2,4 milhões UI IM semanal por 3 semanas, iniciando hoje, e coleta de VDRL",
+    "Aguardar o VDRL para iniciar o tratamento",
+    "Benzilpenicilina benzatina 2,4 milhões UI dose única",
+    "Amoxicilina por 14 dias"
+   ],
+   "certa": 0,
+   "exp": "Gestante com TR reagente sem sinais clínicos: tratar como sífilis latente tardia (7,2 milhões UI em 3 doses semanais), iniciando imediatamente.",
+   "erradas": [
+    "",
+    "Atrasa o tratamento.",
+    "Esquema da sífilis recente, não da gestante assintomática.",
+    "Penicilina benzatina é o único tratamento indicado."
+   ]
+  },
+  {
+   "id": "infgest2",
+   "tema": "infgest",
+   "sub": "Sífilis",
+   "enun": "Gestante em tratamento para sífilis com benzatina recebeu a 1ª dose e retornou para a 2ª dose 11 dias depois, por ter viajado. Qual a conduta?",
+   "ops": [
+    "Aplicar a 2ª dose e manter o esquema",
+    "Reiniciar o esquema completo de 3 doses",
+    "Aplicar a 2ª e a 3ª doses juntas",
+    "Considerar tratada"
+   ],
+   "certa": 1,
+   "exp": "O intervalo deve ser de 7 dias, tolerando até 9; acima disso o tratamento é inadequado e o esquema é reiniciado.",
+   "erradas": [
+    "Intervalo > 9 dias invalida.",
+    "",
+    "Não se aplicam doses juntas.",
+    "Tratamento incompleto."
+   ]
+  },
+  {
+   "id": "infgest3",
+   "tema": "infgest",
+   "sub": "Sífilis",
+   "enun": "Gestante de 19 anos em tratamento para sífilis com benzilpenicilina benzatina. O parceiro sexual comparece à UBS a convite da equipe, assintomático, e faz teste rápido para sífilis, com resultado não reagente. Qual a conduta para o parceiro?",
+   "ops": [
+    "Nenhuma, pois o teste é não reagente",
+    "Repetir o teste em 30 dias antes de tratar",
+    "Benzilpenicilina benzatina 2,4 milhões UI IM dose única",
+    "Benzatina 7,2 milhões UI em 3 doses"
+   ],
+   "certa": 2,
+   "exp": "Parceria de gestante com sífilis recebe tratamento presuntivo: com TR não reagente, 2,4 milhões UI dose única.",
+   "erradas": [
+    "Pode estar em janela.",
+    "Atrasa e permite reinfecção.",
+    "",
+    "Esquema para parceria com TR reagente."
+   ]
+  },
+  {
+   "id": "infgest4",
+   "tema": "infgest",
+   "sub": "Sífilis",
+   "enun": "Gestante tratada adequadamente para sífilis, com VDRL 1:8 após o tratamento. No seguimento mensal, o VDRL passa a 1:32. Qual a interpretação e conduta?",
+   "ops": [
+    "Cicatriz sorológica; manter seguimento",
+    "Falso positivo; solicitar teste treponêmico",
+    "Resposta adequada; alta",
+    "Reinfecção ou reativação: retratar a gestante e as parcerias"
+   ],
+   "certa": 3,
+   "exp": "Aumento de 2 diluições indica reinfecção ou reativação e exige retratamento.",
+   "erradas": [
+    "Cicatriz não sobe 2 diluições.",
+    "Já tem diagnóstico.",
+    "Aumento não é resposta.",
+    ""
+   ]
+  },
+  {
+   "id": "infgest5",
+   "tema": "infgest",
+   "sub": "HIV",
+   "enun": "Gestante com HIV em uso de TDF + 3TC + dolutegravir. Carga viral com 35 semanas: 3.200 cópias/mL. Qual o planejamento do parto?",
+   "ops": [
+    "Cesárea eletiva a partir de 38 semanas, com AZT intravenoso",
+    "Parto vaginal com AZT IV",
+    "Indução do parto com 37 semanas",
+    "Via obstétrica, sem AZT"
+   ],
+   "certa": 0,
+   "exp": "CV ≥ 1.000 cópias/mL (ou desconhecida) após 34 semanas: cesárea eletiva a partir de 38 semanas, com AZT IV iniciado 3 h antes.",
+   "erradas": [
+    "",
+    "Indicado só com CV < 1.000.",
+    "Não reduz risco.",
+    "CV não suprimida exige AZT."
+   ]
+  },
+  {
+   "id": "infgest6",
+   "tema": "infgest",
+   "sub": "HIV",
+   "enun": "Gestante com HIV, adesão regular à TARV, carga viral de 34 semanas indetectável, entra em trabalho de parto espontâneo com 39 semanas, sem contraindicação obstétrica. Qual a via de parto?",
+   "ops": [
+    "Cesárea eletiva",
+    "Via obstétrica, podendo ser parto vaginal",
+    "Cesárea após AZT por 3 h",
+    "Fórceps de alívio obrigatório"
+   ],
+   "certa": 1,
+   "exp": "Com CV < 1.000 cópias/mL, a via é de indicação obstétrica.",
+   "erradas": [
+    "Sem benefício com CV suprimida.",
+    "",
+    "Sem indicação.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "infgest7",
+   "tema": "infgest",
+   "sub": "HIV",
+   "enun": "Puérpera de 25 anos vivendo com HIV, em TARV regular com carga viral indetectável durante toda a gestação, teve parto vaginal sem intercorrências. Pergunta se pode amamentar o recém-nascido. Qual a orientação segundo o protocolo brasileiro?",
+   "ops": [
+    "Pode amamentar exclusivamente até 6 meses",
+    "Pode amamentar se mantiver TARV",
+    "Não amamentar; inibir lactação com cabergolina e oferecer fórmula",
+    "Amamentação cruzada com outra puérpera"
+   ],
+   "certa": 2,
+   "exp": "No Brasil, a amamentação é contraindicada; inibe-se com cabergolina 1 mg dose única e garante-se fórmula.",
+   "erradas": [
+    "Contraindicado no Brasil.",
+    "Contraindicado no Brasil.",
+    "",
+    "Contraindicada."
+   ]
+  },
+  {
+   "id": "infgest8",
+   "tema": "infgest",
+   "sub": "HIV",
+   "enun": "Gestante de 39 semanas chega à maternidade em trabalho de parto ativo, sem pré-natal. Teste rápido de HIV reagente. Qual a conduta imediata?",
+   "ops": [
+    "Aguardar exame confirmatório antes de qualquer conduta",
+    "Cesárea de emergência sem AZT",
+    "Iniciar AZT apenas no RN",
+    "Iniciar AZT intravenoso, dose de ataque de 2 mg/kg seguida de 1 mg/kg/h até o clampeamento"
+   ],
+   "certa": 3,
+   "exp": "Carga viral desconhecida: AZT IV intraparto, além de não amamentar e profilaxia do RN.",
+   "erradas": [
+    "Atrasa a prevenção.",
+    "AZT IV é indicado.",
+    "A mãe também recebe.",
+    ""
+   ]
+  },
+  {
+   "id": "infgest9",
+   "tema": "infgest",
+   "sub": "Hepatite B",
+   "enun": "Gestante HBsAg reagente, HBeAg reagente, carga viral do HBV de 2.000.000 UI/mL, com 26 semanas. Qual a conduta para reduzir a transmissão vertical?",
+   "ops": [
+    "Tenofovir 300 mg/dia a partir de 28–32 semanas, vacina e imunoglobulina no RN",
+    "Cesárea eletiva",
+    "Interferon na gestação",
+    "Apenas vacina no RN"
+   ],
+   "certa": 0,
+   "exp": "Gestante com HBeAg+ ou carga > 200.000 UI/mL recebe TDF no 3º trimestre; o RN recebe vacina (≤ 12 h) e IGHAHB (12–24 h).",
+   "erradas": [
+    "",
+    "Cesárea não protege.",
+    "Contraindicado.",
+    "Falta IGHAHB e TDF."
+   ]
+  },
+  {
+   "id": "infgest10",
+   "tema": "infgest",
+   "sub": "Hepatite B",
+   "enun": "Recém-nascido de mãe HBsAg reagente, peso de nascimento 2.100 g, idade gestacional de 35 semanas, estável em alojamento conjunto, com 2 horas de vida. Qual a conduta em relação à hepatite B?",
+   "ops": [
+    "Vacina só ao atingir 2.000 g de forma estável",
+    "Vacina contra hepatite B nas primeiras 12 horas e imunoglobulina anti-hepatite B em 12–24 horas, em locais diferentes",
+    "Imunoglobulina apenas se a mãe tiver carga viral alta",
+    "Suspender a amamentação"
+   ],
+   "certa": 1,
+   "exp": "Todo RN de mãe HBsAg+ recebe vacina e IGHAHB, independentemente do peso ou da idade gestacional.",
+   "erradas": [
+    "Não depende do peso.",
+    "",
+    "Indicada a todos os filhos de HBsAg+.",
+    "Amamentação permitida."
+   ]
+  },
+  {
+   "id": "infgest11",
+   "tema": "infgest",
+   "sub": "Hepatite C",
+   "enun": "Gestante de 30 anos, 14 semanas, anti-HCV reagente e HCV-RNA detectável no pré-natal. Sem cirrose. Qual a conduta adequada?",
+   "ops": [
+    "Iniciar sofosbuvir imediatamente",
+    "Cesárea eletiva para evitar transmissão",
+    "Acompanhar na gestação, tratar após o parto e permitir a amamentação",
+    "Contraindicar a amamentação"
+   ],
+   "certa": 2,
+   "exp": "Antivirais de ação direta não são usados na gestação; não há via de parto preferencial e a amamentação é permitida.",
+   "erradas": [
+    "Não usados na gestação.",
+    "Sem benefício comprovado.",
+    "",
+    "Permitida (exceto fissura com sangramento)."
+   ]
+  },
+  {
+   "id": "infgest12",
+   "tema": "infgest",
+   "sub": "Rastreio",
+   "enun": "Gestante de 24 anos, com primeiro pré-natal sem intercorrências e todos os testes rápidos não reagentes no 1º trimestre, comparece à consulta com 29 semanas. Qual a recomendação sobre o teste de HIV?",
+   "ops": [
+    "Não repetir, pois o primeiro foi negativo",
+    "Repetir só se houver sintomas",
+    "Repetir apenas no puerpério",
+    "Repetir no 3º trimestre e novamente na admissão para o parto"
+   ],
+   "certa": 3,
+   "exp": "O HIV é testado na primeira consulta, no 3º trimestre, no parto e após exposição de risco.",
+   "erradas": [
+    "Pode ter infecção nova.",
+    "A infecção pode ser assintomática.",
+    "Perde a chance de prevenir.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Bruna, 12 semanas, TR sífilis reagente, assintomática.",
+   "perg": "Conduta hoje?",
+   "ops": [
+    "Benzatina 2,4 mi UI hoje + VDRL",
+    "Esperar VDRL",
+    "Encaminhar ao infectologista"
+   ],
+   "certa": 0,
+   "fb": "Tratar na hora; esquema de 3 doses semanais.",
+   "errado": [
+    "",
+    "Atraso aumenta risco fetal.",
+    "Tratamento é na APS."
+   ]
+  },
+  {
+   "texto": "O parceiro vem e faz TR: não reagente.",
+   "perg": "E ele?",
+   "ops": [
+    "Nada",
+    "Benzatina 2,4 mi UI dose única",
+    "Repetir em 3 meses"
+   ],
+   "certa": 1,
+   "fb": "Tratamento presuntivo.",
+   "errado": [
+    "Risco de reinfecção.",
+    "",
+    "Atrasa."
+   ]
+  },
+  {
+   "texto": "Ela tomou a 2ª dose no dia 8 após a 1ª.",
+   "perg": "Válida?",
+   "ops": [
+    "Sim (até 9 dias); 3ª dose 7 dias depois",
+    "Não, reiniciar",
+    "Só se VDRL cair"
+   ],
+   "certa": 0,
+   "fb": "Intervalo de 7 a 9 dias é adequado.",
+   "errado": [
+    "",
+    "Dentro da tolerância.",
+    "Sem relação."
+   ]
+  },
+  {
+   "texto": "VDRL de controle mensal: 1:16 → 1:8 → 1:4.",
+   "perg": "Interpretação?",
+   "ops": [
+    "Reinfecção",
+    "Queda esperada; manter seguimento",
+    "Falha"
+   ],
+   "certa": 1,
+   "fb": "Títulos em queda.",
+   "errado": [
+    "Seria aumento de 2 diluições.",
+    "",
+    "Não há aumento."
+   ]
+  },
+  {
+   "texto": "Com 30 semanas, novo TR de HIV.",
+   "perg": "Por que repetir?",
+   "ops": [
+    "Rotina no 3º trimestre",
+    "Só por suspeita",
+    "Não deveria"
+   ],
+   "certa": 0,
+   "fb": "HIV: 1ª consulta, 3º trimestre e parto.",
+   "errado": [
+    "",
+    "É rotina.",
+    "Faz parte do protocolo."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "infgest1",
+   "Sífilis na gestante assintomática",
+   "Benzatina 2,4 mi UI × 3 (7,2 mi), semanal"
+  ],
+  [
+   "infgest2",
+   "Intervalo entre doses",
+   "7 dias, máximo 9; fora disso reiniciar"
+  ],
+  [
+   "infgest3",
+   "TR de sífilis reagente",
+   "Tratar no mesmo dia; colher VDRL"
+  ],
+  [
+   "infgest4",
+   "Parceria com TR não reagente",
+   "2,4 mi UI dose única (presuntivo)"
+  ],
+  [
+   "infgest5",
+   "Alergia à penicilina na gestante",
+   "Dessensibilização hospitalar"
+  ],
+  [
+   "infgest6",
+   "VDRL sobe 2 diluições",
+   "Reinfecção/reativação: retratar mãe e parcerias"
+  ],
+  [
+   "infgest7",
+   "TARV preferencial na gestante",
+   "TDF + 3TC + dolutegravir"
+  ],
+  [
+   "infgest8",
+   "Quando medir a CV",
+   "Início, 2–4 sem após TARV, ≥ 34 sem"
+  ],
+  [
+   "infgest9",
+   "CV < 1.000",
+   "Via obstétrica"
+  ],
+  [
+   "infgest10",
+   "CV ≥ 1.000 ou desconhecida",
+   "Cesárea eletiva ≥ 38 sem + AZT IV"
+  ],
+  [
+   "infgest11",
+   "AZT IV",
+   "2 mg/kg na 1ª h, depois 1 mg/kg/h até o clampeamento"
+  ],
+  [
+   "infgest12",
+   "HIV e amamentação",
+   "Contraindicada; cabergolina 1 mg dose única"
+  ],
+  [
+   "infgest13",
+   "Hepatite B: TDF materno",
+   "HBeAg+ ou DNA > 200.000 UI/mL, a partir de 28–32 sem"
+  ],
+  [
+   "infgest14",
+   "RN de mãe HBsAg+",
+   "Vacina ≤ 12 h + IGHAHB 12–24 h"
+  ],
+  [
+   "infgest15",
+   "Hepatite B/C e amamentação",
+   "Permitida"
+  ],
+  [
+   "infgest16",
+   "Hepatite C na gestação",
+   "Rastreio universal; tratar após o parto"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Benzatina: intervalo",
+    "7 a 9 dias"
+   ],
+   [
+    "VDRL",
+    "sobe 2 diluições → retratar"
+   ],
+   [
+    "HIV: CV",
+    "< 1.000 via obstétrica"
+   ],
+   [
+    "HIV: cesárea",
+    "≥ 38 sem"
+   ],
+   [
+    "HBV: TDF",
+    "DNA > 200.000 · 28–32 sem"
+   ],
+   [
+    "RN HBV: vacina",
+    "≤ 12 h"
+   ],
+   [
+    "RN HBV: IGHAHB",
+    "12–24 h"
+   ],
+   [
+    "HCV no RN",
+    "anti-HCV vale após 18 m"
+   ]
+  ],
+  "doses": [
+   [
+    "Benzatina gestante",
+    "2,4 mi UI × 3"
+   ],
+   [
+    "Benzatina parceria TR−",
+    "2,4 mi UI dose única"
+   ],
+   [
+    "AZT IV",
+    "2 mg/kg + 1 mg/kg/h"
+   ],
+   [
+    "Cabergolina",
+    "1 mg dose única"
+   ],
+   [
+    "TDF",
+    "300 mg/dia"
+   ]
+  ]
+ },
+ "fixe": {
+  "infgest-sif": [
+   [
+    "Intervalo máximo entre doses na gestante: 9 dias.",
+    true,
+    "Acima disso, reiniciar."
+   ],
+   [
+    "Parceiro com TR negativo não precisa tratar.",
+    false,
+    "Tratamento presuntivo."
+   ]
+  ],
+  "infgest-hiv": [
+   [
+    "CV ≥ 1.000 após 34 semanas indica cesárea eletiva.",
+    true,
+    "A partir de 38 semanas."
+   ],
+   [
+    "Com CV indetectável, a mãe com HIV pode amamentar no Brasil.",
+    false,
+    "Contraindicado."
+   ]
+  ],
+  "infgest-hep": [
+   [
+    "RN de mãe HBsAg+ recebe vacina e IGHAHB.",
+    true,
+    "Qualquer peso."
+   ],
+   [
+    "Hepatite C é tratada durante a gestação.",
+    false,
+    "Após o parto."
+   ]
+  ]
+ },
+ "mapa": {
+  "Sífilis": "infgest-sif",
+  "HIV": "infgest-hiv",
+  "Hepatite B": "infgest-hep",
+  "Hepatite C": "infgest-hep",
+  "Rastreio": "infgest-hiv"
+ },
+ "mudancas": [
+  "NT 14/2023: intervalo entre doses de benzatina na gestante de 7 a 9 dias; fora disso, reiniciar.",
+  "NT 3/2026: reforço da vacina ≤ 12 h e IGHAHB 12–24 h na maternidade.",
+  "TARV preferencial com dolutegravir também na gestação."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  INFECÇÕES NA GESTAÇÃO        │\n└───────────────────────────────┘\nTR: 1ª consulta · 3º tri · parto\nSÍFILIS: benzatina 2,4 × 3\n  7–9 dias · passou → reinicia\n  parceria TR−: 2,4 dose única\n  VDRL mensal · +2 diluições → retrata\nHIV: TDF+3TC+DTG\n  CV 34 sem: <1.000 → obstétrica\n  ≥1.000/? → cesárea 38 + AZT IV\n  NÃO amamenta · cabergolina\nHBV: TDF se DNA>200 mil\n  RN vacina ≤12h + IGHAHB 12–24h\nHCV: trata depois · amamenta"
+}
