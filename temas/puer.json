@@ -1,0 +1,579 @@
+{
+ "id": "puer",
+ "diretriz": "SBP 2026 (ferro), SBP 2024 (vitamina D) e Ministério da Saúde",
+ "revisado": "2026-11",
+ "referencias": [
+  "cab33",
+  "caderneta6",
+  "guia2019",
+  "sbpferro2026",
+  "sbpvitd2024"
+ ],
+ "questoes": [
+  {
+   "id": "puer1",
+   "tema": "puer",
+   "sub": "Consultas",
+   "enun": "Segundo o Ministério da Saúde, qual o calendário mínimo de consultas de puericultura no primeiro ano de vida de uma criança sem fatores de risco?",
+   "ops": [
+    "1ª semana, 1, 2, 4, 6, 9 e 12 meses",
+    "1, 3, 6, 9 e 12 meses",
+    "Mensal do 1º ao 12º mês",
+    "1ª semana, 2, 6 e 12 meses"
+   ],
+   "certa": 0,
+   "exp": "O MS recomenda sete consultas no 1º ano: 1ª semana e 1, 2, 4, 6, 9 e 12 meses; no 2º ano, 18 e 24 meses; depois, anuais.",
+   "erradas": [
+    "",
+    "Faltam a 1ª semana e os 2 e 4 meses.",
+    "Consultas mensais não são o calendário mínimo.",
+    "Faltam consultas importantes (1, 4 e 9 meses)."
+   ]
+  },
+  {
+   "id": "puer2",
+   "tema": "puer",
+   "sub": "Consultas",
+   "enun": "RN de 6 dias, a termo, peso de nascimento 3.500 g, hoje com 3.220 g. Em aleitamento exclusivo, mamando 8 a 10 vezes ao dia, com diurese e evacuações adequadas. Qual a interpretação e conduta?",
+   "ops": [
+    "Perda excessiva: iniciar complemento com fórmula",
+    "Perda dentro do esperado: manter aleitamento exclusivo e reavaliar o peso",
+    "Perda excessiva: internar para investigação",
+    "Ganho insuficiente: oferecer água entre as mamadas"
+   ],
+   "certa": 1,
+   "exp": "Perdeu 280 g (8%). Perda de até 10% nos primeiros dias é normal, com recuperação até o 15º dia. Mantém-se o aleitamento exclusivo, com avaliação da pega e do peso.",
+   "erradas": [
+    "A perda está dentro do normal; fórmula atrapalharia a amamentação.",
+    "",
+    "Não há sinal de doença.",
+    "Água é desnecessária e prejudica a amamentação."
+   ]
+  },
+  {
+   "id": "puer3",
+   "tema": "puer",
+   "sub": "Crescimento",
+   "enun": "Menina de 3 anos, saudável, tem IMC para idade no escore z +2,5 na curva da OMS. Qual a classificação do estado nutricional?",
+   "ops": [
+    "Eutrofia",
+    "Risco de sobrepeso",
+    "Sobrepeso",
+    "Obesidade"
+   ],
+   "certa": 2,
+   "exp": "Abaixo de 5 anos: z > +1 risco de sobrepeso; > +2 sobrepeso; > +3 obesidade. Com +2,5, sobrepeso.",
+   "erradas": [
+    "Eutrofia vai até +1.",
+    "Risco de sobrepeso é entre +1 e +2.",
+    "",
+    "Obesidade abaixo de 5 anos é acima de +3."
+   ]
+  },
+  {
+   "id": "puer4",
+   "tema": "puer",
+   "sub": "Crescimento",
+   "enun": "Menino de 8 anos, levado à UBS pela mãe para consulta de rotina, sem queixas. Peso e estatura plotados na curva da OMS; o IMC para idade está no escore z +2,2. Estatura para idade no escore z +0,5. Qual a classificação do estado nutricional pelo IMC?",
+   "ops": [
+    "Sobrepeso",
+    "Risco de sobrepeso",
+    "Obesidade grave",
+    "Obesidade"
+   ],
+   "certa": 3,
+   "exp": "Acima de 5 anos, as faixas sobem um degrau: > +1 sobrepeso, > +2 obesidade, > +3 obesidade grave. Com +2,2, obesidade.",
+   "erradas": [
+    "Sobrepeso acima de 5 anos é entre +1 e +2.",
+    "Risco de sobrepeso é termo usado só abaixo de 5 anos.",
+    "Obesidade grave é acima de +3.",
+    ""
+   ]
+  },
+  {
+   "id": "puer5",
+   "tema": "puer",
+   "sub": "Desenvolvimento",
+   "enun": "Lactente de 8 meses, nascido a termo, apresenta reflexo de Moro completo e preensão palmar intensa e persistente ao exame. Ainda não senta sem apoio. Qual a interpretação mais adequada?",
+   "ops": [
+    "Sinal de alerta: reflexos primitivos que deveriam ter desaparecido até os 6 meses, com atraso motor; avaliar e encaminhar",
+    "Achado normal para a idade",
+    "Normal; reavaliar apenas aos 18 meses",
+    "Indica apenas hipotonia benigna"
+   ],
+   "certa": 0,
+   "exp": "Moro e preensão palmar desaparecem até o 6º mês. Persistência aos 8 meses, junto com não sentar sem apoio (esperado a partir do 7º mês), é sinal de alerta neurológico.",
+   "erradas": [
+    "",
+    "Não é normal nessa idade.",
+    "Esperar até 18 meses atrasa a intervenção.",
+    "Persistência de reflexos não é achado de hipotonia benigna."
+   ]
+  },
+  {
+   "id": "puer6",
+   "tema": "puer",
+   "sub": "Desenvolvimento",
+   "enun": "Criança de 10 meses apresenta extensão do hálux ao estímulo da borda lateral da planta do pé (sinal de Babinski). Demais marcos adequados. Qual a interpretação?",
+   "ops": [
+    "Patológico em qualquer idade: investigar lesão do trato piramidal",
+    "Pode ser normal nessa idade; só passa a ser patológico a partir dos 13 meses",
+    "Indica paralisia cerebral",
+    "Indica hipertensão intracraniana"
+   ],
+   "certa": 1,
+   "exp": "A extensão do hálux é normal no lactente e só passa a ser patológica a partir do 13º mês, quando deve haver flexão.",
+   "erradas": [
+    "Não é patológico antes de 1 ano.",
+    "",
+    "Achado isolado e normal para a idade.",
+    "Achado isolado e normal para a idade."
+   ]
+  },
+  {
+   "id": "puer7",
+   "tema": "puer",
+   "sub": "Alimentação",
+   "enun": "Mãe de lactente de 5 meses em aleitamento materno exclusivo pergunta se deve oferecer água ou chá nos dias quentes. Qual a orientação?",
+   "ops": [
+    "Oferecer água fervida entre as mamadas",
+    "Oferecer chá de camomila para cólicas e calor",
+    "Não oferecer água nem chás: o leite materno supre toda a necessidade de água",
+    "Oferecer suco natural de fruta sem açúcar"
+   ],
+   "certa": 2,
+   "exp": "Na amamentação exclusiva, o leite materno fornece toda a água necessária. Outros líquidos são desnecessários e reduzem a amamentação.",
+   "erradas": [
+    "Água é desnecessária antes da alimentação complementar.",
+    "Chás não são recomendados.",
+    "",
+    "Sucos não são oferecidos antes da alimentação complementar."
+   ]
+  },
+  {
+   "id": "puer8",
+   "tema": "puer",
+   "sub": "Alimentação",
+   "enun": "Na consulta dos 6 meses, a mãe pergunta como iniciar a alimentação. Qual orientação está de acordo com o Guia Alimentar para crianças menores de 2 anos?",
+   "ops": [
+    "Sopa batida no liquidificador para evitar engasgos",
+    "Papinha industrializada de frutas",
+    "Mingau com açúcar e mel para melhorar a aceitação",
+    "Comida amassada com garfo, sem açúcar, mantendo o leite materno e oferecendo água em copo"
+   ],
+   "certa": 3,
+   "exp": "A partir dos 6 meses: comida amassada com garfo (não liquidificada), sem açúcar ou mel, sem ultraprocessados, mantendo o leite materno; água em copo.",
+   "erradas": [
+    "O Guia contraindica preparações liquidificadas.",
+    "Produtos industrializados e ultraprocessados não são recomendados.",
+    "Açúcar e mel não devem ser oferecidos antes dos 2 anos.",
+    ""
+   ]
+  },
+  {
+   "id": "puer9",
+   "tema": "puer",
+   "sub": "Suplementação",
+   "enun": "Lactente de 6 meses, nascido a termo com 3.300 g, em aleitamento materno, saudável. Segundo a atualização de 2026 da Sociedade Brasileira de Pediatria, qual a suplementação de ferro indicada?",
+   "ops": [
+    "Ferro elementar 10 a 12,5 mg/dia, em ciclos de 3 meses com pausa de 3 meses, até 24 meses",
+    "Ferro elementar 1 mg/kg/dia contínuo desde os 3 meses",
+    "Não suplementar enquanto estiver em aleitamento materno",
+    "Ferro elementar 3 mg/kg/dia por 6 meses"
+   ],
+   "certa": 0,
+   "exp": "A SBP 2026 unificou a conduta com o PNSF: dose fixa de 10–12,5 mg/dia de ferro elementar dos 6 aos 24 meses, em dois ciclos de 3 meses com pausa, independentemente do aleitamento.",
+   "erradas": [
+    "",
+    "Esquema anterior, substituído em 2026.",
+    "A suplementação independe do aleitamento.",
+    "3 mg/kg/dia é dose de prematuro de 1.000–1.500 g (ou tratamento)."
+   ]
+  },
+  {
+   "id": "puer10",
+   "tema": "puer",
+   "sub": "Suplementação",
+   "enun": "RN pré-termo, peso de nascimento 1.350 g, com 30 dias de vida, em aleitamento materno. Qual a suplementação de ferro indicada?",
+   "ops": [
+    "10–12,5 mg/dia a partir dos 6 meses",
+    "3 mg/kg/dia a partir de agora, durante o 1º ano",
+    "2 mg/kg/dia a partir dos 3 meses",
+    "4 mg/kg/dia apenas após a alta"
+   ],
+   "certa": 1,
+   "exp": "Pré-termo/baixo peso: início aos 30 dias, por peso de nascimento. 1.000–1.500 g: 3 mg/kg/dia no 1º ano; depois, 1 mg/kg/dia até 24 meses.",
+   "erradas": [
+    "Essa é a dose do termo com peso adequado.",
+    "",
+    "2 mg/kg/dia é para 1.500–2.500 g, e começa aos 30 dias.",
+    "4 mg/kg/dia é para < 1.000 g."
+   ]
+  },
+  {
+   "id": "puer11",
+   "tema": "puer",
+   "sub": "Suplementação",
+   "enun": "Qual a dose profilática de vitamina D recomendada pela SBP (2024) para um lactente de 3 meses, a termo, em aleitamento materno exclusivo?",
+   "ops": [
+    "Não é necessária em aleitamento exclusivo",
+    "1.000 UI/dia",
+    "400 UI/dia",
+    "50.000 UI por semana"
+   ],
+   "certa": 2,
+   "exp": "Profilaxia: 400 UI/dia no 1º ano e 600 UI/dia a partir de 1 ano. O leite materno tem pouca vitamina D.",
+   "erradas": [
+    "O aleitamento exclusivo é fator de risco, não motivo para dispensar.",
+    "Dose de risco/tratamento, não de profilaxia de rotina.",
+    "",
+    "Esquema de tratamento de deficiência em alguns protocolos."
+   ]
+  },
+  {
+   "id": "puer12",
+   "tema": "puer",
+   "sub": "Suplementação",
+   "enun": "Lactente de 11 meses, a termo, toma cerca de 1 litro de leite de vaca integral por dia e come pouco. Hemoglobina 9,4 g/dL, VCM baixo e ferritina baixa. Qual a conduta?",
+   "ops": [
+    "Transfusão de concentrado de hemácias",
+    "Profilaxia com 10 mg/dia de ferro",
+    "Apenas orientar alimentação e repetir exame em 6 meses",
+    "Ferro elementar 3 a 6 mg/kg/dia por 3 a 6 meses, corrigir a alimentação e repetir a hemoglobina em 30–45 dias"
+   ],
+   "certa": 3,
+   "exp": "Anemia ferropriva (Hb < 10,5 g/dL entre 6 e 23 meses): tratamento com 3–6 mg/kg/dia de ferro elementar, por 3–6 meses ou até repor estoques, e controle em 30–45 dias (subida ≥ 1 g/dL).",
+   "erradas": [
+    "Não há instabilidade que indique transfusão.",
+    "Dose profilática não trata anemia.",
+    "A anemia precisa ser tratada, não só observada.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Ana pesa 8,1 kg, com peso/idade entre −2 e 0. Senta sem apoio e fica em pé com apoio.",
+   "perg": "Como está o desenvolvimento?",
+   "ops": [
+    "Adequado para 9 meses",
+    "Provável atraso: deveria andar",
+    "Alerta: deveria ficar em pé sozinha"
+   ],
+   "certa": 0,
+   "fb": "Senta sem apoio desde o 7º mês e fica em pé com apoio: adequado. Ficar em pé sozinha é esperado por volta dos 10 meses.",
+   "errado": [
+    "",
+    "Andar sozinha é esperado entre 12 e 18 meses.",
+    "Ainda está dentro do esperado."
+   ]
+  },
+  {
+   "texto": "Ela toma cerca de 900 mL/dia de leite de vaca integral e tem mucosas descoradas.",
+   "perg": "Que exame pedir?",
+   "ops": [
+    "Nenhum",
+    "Hemograma e ferritina (e PCR)",
+    "Eletroforese de hemoglobina apenas"
+   ],
+   "certa": 1,
+   "fb": "Criança de risco (sem suplementação, leite de vaca em excesso, palidez): hemograma, ferritina e PCR, de preferência entre 9 e 12 meses.",
+   "errado": [
+    "Há fatores de risco e palidez.",
+    "",
+    "A causa mais provável é carencial."
+   ]
+  },
+  {
+   "texto": "Hb 9,8 g/dL, VCM baixo, ferritina baixa.",
+   "perg": "Conduta?",
+   "ops": [
+    "Ferro profilático 10 mg/dia",
+    "Ferro elementar 3–6 mg/kg/dia e corrigir alimentação",
+    "Transfusão"
+   ],
+   "certa": 1,
+   "fb": "Anemia ferropriva (< 10,5 g/dL nessa idade): tratamento com 3–6 mg/kg/dia, reduzir o leite de vaca e aumentar carnes e feijão.",
+   "errado": [
+    "Dose de profilaxia não trata.",
+    "",
+    "Sem indicação de transfusão."
+   ]
+  },
+  {
+   "texto": "A mãe pergunta se pode adoçar a papa com mel para Ana comer melhor.",
+   "perg": "Orientação?",
+   "ops": [
+    "Pode, mel é natural",
+    "Não: sem açúcar nem mel antes dos 2 anos",
+    "Só açúcar mascavo"
+   ],
+   "certa": 1,
+   "fb": "O Guia Alimentar contraindica açúcar de qualquer tipo e mel antes dos 2 anos (mel: risco de botulismo).",
+   "errado": [
+    "Mel não é recomendado antes dos 2 anos.",
+    "",
+    "Nenhum tipo de açúcar."
+   ]
+  },
+  {
+   "texto": "Ana também não recebe vitamina D.",
+   "perg": "Qual dose iniciar?",
+   "ops": [
+    "400 UI/dia até 1 ano, depois 600 UI/dia",
+    "50.000 UI/semana",
+    "Não precisa, toma sol"
+   ],
+   "certa": 0,
+   "fb": "Profilaxia: 400 UI/dia no 1º ano e 600 UI/dia depois.",
+   "errado": [
+    "",
+    "Dose de tratamento, sem deficiência comprovada.",
+    "A exposição solar não substitui a profilaxia recomendada."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "puer1",
+   "Consultas no 1º ano",
+   "1ª semana · 1 · 2 · 4 · 6 · 9 · 12 meses (2º ano: 18 e 24)"
+  ],
+  [
+   "puer2",
+   "Perda de peso do RN",
+   "Até 10% · recupera até o 15º dia"
+  ],
+  [
+   "puer3",
+   "Peso/idade (escore z)",
+   "< −3 muito baixo · −3 a −2 baixo · −2 a +2 adequado · > +2 elevado"
+  ],
+  [
+   "puer4",
+   "IMC/idade < 5 anos",
+   "> +1 risco de sobrepeso · > +2 sobrepeso · > +3 obesidade"
+  ],
+  [
+   "puer5",
+   "IMC/idade 5–10 anos",
+   "> +1 sobrepeso · > +2 obesidade · > +3 obesidade grave"
+  ],
+  [
+   "puer6",
+   "Sorriso social",
+   "2–3 meses"
+  ],
+  [
+   "puer7",
+   "Senta sem apoio · anda sozinho",
+   "~7 meses · 12–18 meses"
+  ],
+  [
+   "puer8",
+   "Moro",
+   "Incompleto aos 3 m · some aos 6 m"
+  ],
+  [
+   "puer9",
+   "Babinski",
+   "Patológico a partir de 13 meses"
+  ],
+  [
+   "puer10",
+   "Aleitamento",
+   "Exclusivo até 6 m · continuado até 2 anos ou mais"
+  ],
+  [
+   "puer11",
+   "Alimentação complementar",
+   "6 m · amassada com garfo · sem açúcar/mel < 2 a"
+  ],
+  [
+   "puer12",
+   "Ferro no termo (SBP 2026)",
+   "10–12,5 mg/dia · 6–24 m · 2 ciclos de 3 meses"
+  ],
+  [
+   "puer13",
+   "Ferro no prematuro",
+   "Desde 30 dias: 2 (1.500–2.500 g) · 3 (1.000–1.500 g) · 4 mg/kg (< 1.000 g)"
+  ],
+  [
+   "puer14",
+   "Vitamina D",
+   "400 UI/dia < 1 ano · 600 UI/dia ≥ 1 ano"
+  ],
+  [
+   "puer15",
+   "Anemia 6–23 meses (OMS 2024)",
+   "Hb < 10,5 g/dL"
+  ],
+  [
+   "puer16",
+   "Tratamento da anemia ferropriva",
+   "3–6 mg/kg/dia · 3–6 meses · Hb em 30–45 dias"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Consultas 1º ano",
+    "1ª sem · 1 · 2 · 4 · 6 · 9 · 12 m"
+   ],
+   [
+    "Perda de peso RN",
+    "até 10% · recupera até 15 dias"
+   ],
+   [
+    "Escore z adequado",
+    "−2 a +2"
+   ],
+   [
+    "IMC < 5 a",
+    "+1 risco · +2 sobrepeso · +3 obesidade"
+   ],
+   [
+    "IMC 5–10 a",
+    "+1 sobrepeso · +2 obesidade · +3 grave"
+   ],
+   [
+    "Sorriso social",
+    "2–3 m"
+   ],
+   [
+    "Senta sem apoio",
+    "~7 m"
+   ],
+   [
+    "Anda sozinho",
+    "12–18 m"
+   ],
+   [
+    "Moro",
+    "some aos 6 m"
+   ],
+   [
+    "Babinski",
+    "patológico ≥ 13 m"
+   ],
+   [
+    "Anemia 6–23 m",
+    "Hb < 10,5"
+   ],
+   [
+    "Anemia 24–59 m",
+    "Hb < 11"
+   ]
+  ],
+  "doses": [
+   [
+    "Ferro termo",
+    "10–12,5 mg/dia · 6–24 m em ciclos"
+   ],
+   [
+    "Ferro pré-termo",
+    "2 / 3 / 4 mg/kg/dia desde 30 dias"
+   ],
+   [
+    "Tratamento anemia",
+    "3–6 mg/kg/dia"
+   ],
+   [
+    "Vitamina D",
+    "400 UI < 1 a · 600 UI ≥ 1 a"
+   ],
+   [
+    "Vitamina D (risco)",
+    "1.200–1.800 UI/dia"
+   ]
+  ]
+ },
+ "fixe": {
+  "puer-cons": [
+   [
+    "O MS recomenda 7 consultas no 1º ano.",
+    true,
+    "1ª sem, 1, 2, 4, 6, 9, 12 m."
+   ],
+   [
+    "Perda de 9% no 5º dia exige fórmula.",
+    false,
+    "Até 10% é normal."
+   ]
+  ],
+  "puer-cresc": [
+   [
+    "Abaixo de 5 anos, IMC z entre +2 e +3 é obesidade.",
+    false,
+    "É sobrepeso; obesidade > +3."
+   ],
+   [
+    "Estatura/idade abaixo de −2 é baixa estatura.",
+    true,
+    "Abaixo de −3, muito baixa."
+   ]
+  ],
+  "puer-dnpm": [
+   [
+    "O Moro desaparece aos 6 meses.",
+    true,
+    "Incompleto aos 3 m."
+   ],
+   [
+    "Babinski aos 8 meses é sempre patológico.",
+    false,
+    "Patológico só a partir de 13 m."
+   ],
+   [
+    "Andar sozinho até 18 meses está dentro do esperado.",
+    true,
+    "Entre 12 e 18 meses."
+   ]
+  ],
+  "puer-alim": [
+   [
+    "A papa do bebê de 6 meses deve ser liquidificada.",
+    false,
+    "Amassada com garfo."
+   ],
+   [
+    "Mel não deve ser dado antes dos 2 anos.",
+    true,
+    "Risco de botulismo, maior < 1 ano."
+   ]
+  ],
+  "puer-supl": [
+   [
+    "SBP 2026: ferro do termo é 10–12,5 mg/dia dos 6 aos 24 meses.",
+    true,
+    "Em dois ciclos de 3 meses."
+   ],
+   [
+    "Vitamina D profilática no 1º ano é 400 UI/dia.",
+    true,
+    "600 UI/dia depois."
+   ],
+   [
+    "O ferro do prematuro começa aos 6 meses.",
+    false,
+    "Aos 30 dias de vida."
+   ]
+  ]
+ },
+ "mapa": {
+  "Consultas": "puer-cons",
+  "Crescimento": "puer-cresc",
+  "Desenvolvimento": "puer-dnpm",
+  "Alimentação": "puer-alim",
+  "Suplementação": "puer-supl"
+ },
+ "mudancas": [
+  "SBP 2026: ferro profilático do termo passou a 10–12,5 mg/dia dos 6 aos 24 meses, em ciclos (igual ao PNSF), substituindo 1 mg/kg/dia desde os 3 meses.",
+  "Pré-termo: ferro por peso desde 30 dias (2, 3 ou 4 mg/kg/dia).",
+  "Anemia por critérios da OMS 2024 (6–23 meses: Hb < 10,5 g/dL).",
+  "SBP 2024: vitamina D 400 UI (< 1 ano) e 600 UI (≥ 1 ano).",
+  "Guia Alimentar 2019: sem açúcar e mel antes dos 2 anos; sem ultraprocessados; comida amassada, não liquidificada."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PUERICULTURA                 │\n└───────────────────────────────┘\nconsultas: 1ªs·1·2·4·6·9·12·18·24\nRN: perde até 10% → recupera 15 d\nescore z: −2 a +2 = ok\nIMC <5a: +1 risco · +2 sobre · +3 obeso\nIMC ≥5a: sobe um degrau\nmarcos: sorri 2–3m · senta 7m · anda 12–18m\nMoro some 6m · Babinski ≥13m = patológico\nLM exclusivo 6m → amassado (garfo)\nsem açúcar/mel < 2 anos\nferro: 10–12,5 mg 6–24m (ciclos)\nvit D: 400 UI → 600 UI"
+}

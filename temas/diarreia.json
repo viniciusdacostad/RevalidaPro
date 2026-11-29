@@ -1,0 +1,545 @@
+{
+ "id": "diarreia",
+ "diretriz": "Manejo do paciente com diarreia (MS/AIDPI)",
+ "revisado": "2026-11",
+ "referencias": [
+  "iffaidpi2026",
+  "caltec2026"
+ ],
+ "questoes": [
+  {
+   "id": "diarreia1",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Menino de 2 anos com diarreia aquosa há 2 dias. Está alerta, olhos normais, bebe normalmente, sinal da prega desaparece rapidamente. Sem sangue nas fezes. Qual a conduta?",
+   "ops": [
+    "Plano A: líquidos após cada evacuação, manter alimentação, zinco por 10–14 dias e sinais de alerta",
+    "Plano B: SRO 75 mL/kg na unidade",
+    "Plano C: hidratação venosa",
+    "Antibiótico oral e dieta sem lactose"
+   ],
+   "certa": 0,
+   "exp": "Sem sinais suficientes de desidratação: Plano A, em casa, com líquidos após cada evacuação (100–200 mL de 1 a 10 anos), alimentação habitual, zinco e orientação dos sinais de alerta.",
+   "erradas": [
+    "",
+    "Não há desidratação.",
+    "Sem sinais de gravidade.",
+    "Antibiótico não é indicado; a dieta habitual deve ser mantida."
+   ]
+  },
+  {
+   "id": "diarreia2",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Lactente de 10 meses, 8 kg, com diarreia há 3 dias, irritado, olhos fundos, bebe com avidez e sinal da prega desaparece lentamente. Pulso rápido e cheio. Qual a conduta?",
+   "ops": [
+    "Plano A com zinco",
+    "Plano B: SRO 400–800 mL (50–100 mL/kg) em 4–6 horas na unidade, com reavaliação em 4 horas",
+    "Plano C: SF 30 mL/kg em 30 minutos",
+    "Hidratação venosa de manutenção apenas"
+   ],
+   "certa": 1,
+   "exp": "Dois ou mais sinais (irritado, olhos fundos, sede, prega lenta), sem sinal de gravidade: com desidratação, Plano B. SRO 50–100 mL/kg (média 75) em 4–6 h; para 8 kg, cerca de 400–800 mL.",
+   "erradas": [
+    "Há desidratação.",
+    "",
+    "Não há sinal de gravidade; o tempo de 30 minutos é para ≥ 1 ano.",
+    "A via oral é a escolha no Plano B."
+   ]
+  },
+  {
+   "id": "diarreia3",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Criança de 3 anos, 14 kg, com diarreia e vômitos há 2 dias, letárgica, não consegue beber, olhos muito fundos, prega desaparece em 3 segundos, pulso fino. Qual a fase inicial de hidratação?",
+   "ops": [
+    "SRO 100 mL/kg em 4 horas",
+    "SF 0,9% 20 mL/kg em 1 hora",
+    "SF 0,9% ou Ringer: 420 mL (30 mL/kg) em 30 minutos e depois 980 mL (70 mL/kg) em 2 h 30 min",
+    "Soro glicosado 5% 100 mL/kg em 24 horas"
+   ],
+   "certa": 2,
+   "exp": "Desidratação grave em ≥ 1 ano: Plano C com expansão em duas etapas, 30 mL/kg em 30 min e 70 mL/kg em 2 h 30 min, com SF 0,9% ou Ringer lactato.",
+   "erradas": [
+    "Desidratação grave exige via venosa.",
+    "Volume e tempo não seguem o protocolo atual.",
+    "",
+    "Soro glicosado não é solução de expansão."
+   ]
+  },
+  {
+   "id": "diarreia4",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Lactente de 6 meses, 6 kg, com diarreia aquosa há 3 dias, chega hipoativo, sem conseguir mamar, com olhos muito fundos, prega que desaparece em 3 segundos e pulso fino. Após punção venosa, qual a expansão volêmica do Plano C?",
+   "ops": [
+    "SF 180 mL em 30 minutos e 420 mL em 2 h 30 min",
+    "SF 600 mL em 2 horas",
+    "Ringer 120 mL em 15 minutos, repetir até 3 vezes",
+    "SF 0,9% ou Ringer: 180 mL (30 mL/kg) em 1 hora e depois 420 mL (70 mL/kg) em 5 horas"
+   ],
+   "certa": 3,
+   "exp": "Em menores de 1 ano, a expansão é mais lenta: 30 mL/kg em 1 hora e 70 mL/kg em 5 horas.",
+   "erradas": [
+    "Esses tempos são para ≥ 1 ano.",
+    "Não segue as etapas do protocolo.",
+    "Esquema não preconizado pelo MS.",
+    ""
+   ]
+  },
+  {
+   "id": "diarreia5",
+   "tema": "diarreia",
+   "sub": "Medicamentos",
+   "enun": "Menina de 2 anos, 12 kg, com 5 evacuações líquidas por dia há 2 dias, sem sangue, alerta, bebendo normalmente e sem sinais de desidratação ao exame. Vai para casa em Plano A. Qual a prescrição de zinco?",
+   "ops": [
+    "20 mg/dia, 1 vez ao dia, por 10 a 14 dias",
+    "10 mg/dia por 5 dias",
+    "Zinco não é indicado sem desnutrição",
+    "40 mg/dia por 7 dias"
+   ],
+   "certa": 0,
+   "exp": "Zinco para toda criança < 5 anos com diarreia: 10 mg/dia até 6 meses e 20 mg/dia de 6 meses a menos de 5 anos, por 10 a 14 dias.",
+   "erradas": [
+    "",
+    "Dose e duração inadequadas para 2 anos.",
+    "O zinco é indicado independentemente do estado nutricional.",
+    "Dose acima da recomendada."
+   ]
+  },
+  {
+   "id": "diarreia6",
+   "tema": "diarreia",
+   "sub": "Medicamentos",
+   "enun": "Criança de 4 anos em Plano B vomita a cada tentativa de oferecer SRO nas últimas 2 horas. Hemodinamicamente estável. Qual a conduta?",
+   "ops": [
+    "Passar direto para hidratação venosa de manutenção por 24 h",
+    "Ondansetrona 4 mg e retomar o SRO em pequenos volumes frequentes",
+    "Metoclopramida e jejum de 6 horas",
+    "Loperamida para reduzir as perdas"
+   ],
+   "certa": 1,
+   "exp": "Vômitos persistentes que impedem a reidratação oral são a indicação de ondansetrona (2 a 10 anos: 4 mg), retomando o SRO em pequenos volumes.",
+   "erradas": [
+    "Primeiro tenta-se viabilizar a via oral.",
+    "",
+    "Jejum não é recomendado e a metoclopramida não é a droga indicada.",
+    "Antidiarreicos não devem ser usados."
+   ]
+  },
+  {
+   "id": "diarreia7",
+   "tema": "diarreia",
+   "sub": "Medicamentos",
+   "enun": "Mãe de menino de 3 anos com diarreia aquosa há 1 dia, sem sangue, sem febre e sem desidratação, pede ao médico da UBS um remédio para \"prender o intestino\", porque precisa levá-lo à creche. Qual a orientação correta?",
+   "ops": [
+    "Prescrever loperamida em dose pediátrica",
+    "Prescrever antibiótico de amplo espectro",
+    "Explicar que antidiarreicos não devem ser usados; tratar com reidratação, alimentação e zinco",
+    "Suspender a alimentação até a diarreia parar"
+   ],
+   "certa": 2,
+   "exp": "Antidiarreicos não devem ser usados na criança. O tratamento é reidratação, manutenção da alimentação e zinco.",
+   "erradas": [
+    "Antidiarreicos são contraindicados.",
+    "Diarreia aquosa sem complicação não precisa de antibiótico.",
+    "",
+    "A alimentação deve ser mantida."
+   ]
+  },
+  {
+   "id": "diarreia8",
+   "tema": "diarreia",
+   "sub": "Disenteria",
+   "enun": "Criança de 5 anos, 18 kg, com diarreia com sangue há 2 dias, febre de 39 °C, prostrada, mas sem sinais de desidratação grave. Qual o antibiótico recomendado?",
+   "ops": [
+    "Ciprofloxacino 500 mg de 12/12 h por 3 dias",
+    "Amoxicilina 50 mg/kg/dia por 7 dias",
+    "Metronidazol 15 mg/kg/dia por 5 dias",
+    "Azitromicina 10 mg/kg no 1º dia e 5 mg/kg/dia por mais 4 dias"
+   ],
+   "certa": 3,
+   "exp": "Disenteria com comprometimento do estado geral, de 3 meses a 10 anos: azitromicina 10 mg/kg no D1 e 5 mg/kg/dia do D2 ao D5 (alternativa: ceftriaxona IM).",
+   "erradas": [
+    "Ciprofloxacino é a opção acima de 10 anos.",
+    "Amoxicilina não é a escolha para disenteria.",
+    "Metronidazol é para amebíase ou giardíase.",
+    ""
+   ]
+  },
+  {
+   "id": "diarreia9",
+   "tema": "diarreia",
+   "sub": "Disenteria",
+   "enun": "Lactente de 2 meses, em aleitamento materno, trazido ao pronto-socorro com diarreia com sangue e muco há 1 dia, febre de 38,5 °C e irritabilidade, sem sinais de desidratação grave. Qual a conduta?",
+   "ops": [
+    "Ceftriaxona 50–100 mg/kg EV e encaminhamento ao hospital",
+    "Azitromicina oral e retorno em 48 h",
+    "Plano A e observação",
+    "Metronidazol oral"
+   ],
+   "certa": 0,
+   "exp": "Menores de 3 meses (ou imunodeprimidos) com disenteria: ceftriaxona EV e encaminhamento hospitalar.",
+   "erradas": [
+    "",
+    "A azitromicina oral é a escolha a partir de 3 meses.",
+    "Lactente < 3 meses com disenteria e febre precisa de antibiótico e hospital.",
+    "Metronidazol não trata disenteria bacteriana."
+   ]
+  },
+  {
+   "id": "diarreia10",
+   "tema": "diarreia",
+   "sub": "Parasitas",
+   "enun": "Criança de 6 anos com diarreia há 18 dias, fezes amolecidas e fétidas, distensão abdominal e perda de peso. Exame de fezes com cistos de Giardia. Qual o tratamento recomendado?",
+   "ops": [
+    "Albendazol dose única",
+    "Metronidazol 15 mg/kg/dia, 3 vezes ao dia, por 5 dias",
+    "Metronidazol 50 mg/kg/dia por 10 dias",
+    "Azitromicina por 5 dias"
+   ],
+   "certa": 1,
+   "exp": "Giardíase com diarreia ≥ 14 dias: metronidazol 15 mg/kg/dia dividido 3×/dia por 5 dias. A dose de 50 mg/kg/dia por 10 dias é para amebíase.",
+   "erradas": [
+    "Não é o esquema do protocolo para giardíase.",
+    "",
+    "Esquema da amebíase.",
+    "Azitromicina é para disenteria bacteriana."
+   ]
+  },
+  {
+   "id": "diarreia11",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Criança em Plano C há 2 horas, agora alerta, pede água e bebe bem. Qual a conduta em relação à via oral?",
+   "ops": [
+    "Manter jejum até completar 24 horas de soro",
+    "Liberar apenas água",
+    "Iniciar SRO por via oral, mantendo a observação por pelo menos 6 horas",
+    "Dar alta imediata com Plano A"
+   ],
+   "certa": 2,
+   "exp": "Assim que a criança consegue beber (geralmente 2–3 horas após o início), inicia-se o SRO, mantendo observação por pelo menos 6 horas.",
+   "erradas": [
+    "O jejum prolongado não é recomendado.",
+    "Água sozinha não repõe eletrólitos.",
+    "",
+    "Ainda precisa de observação e reavaliação."
+   ]
+  },
+  {
+   "id": "diarreia12",
+   "tema": "diarreia",
+   "sub": "Hidratação",
+   "enun": "Na avaliação de uma criança com diarreia, qual achado isolado já indica a presença de desidratação grave quando associado a outro sinal de desidratação?",
+   "ops": [
+    "Olhos fundos",
+    "Sede aumentada",
+    "Irritabilidade",
+    "Incapacidade de beber ou beber muito mal"
+   ],
+   "certa": 3,
+   "exp": "Os sinais de gravidade são: letargia ou inconsciência, incapacidade de beber, prega que desaparece muito lentamente (> 2 s) e pulso muito fraco ou ausente. Dois ou mais sinais, com pelo menos um desses, classificam como desidratação grave.",
+   "erradas": [
+    "Olhos fundos é sinal de desidratação, não de gravidade.",
+    "Sede aumentada indica desidratação (a criança ainda bebe).",
+    "Irritabilidade é sinal de desidratação, não de gravidade.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Pedro: irritado, olhos fundos, bebe com avidez, prega lenta, pulso rápido.",
+   "perg": "Classificação?",
+   "ops": [
+    "Sem desidratação",
+    "Com desidratação (Plano B)",
+    "Desidratação grave (Plano C)"
+   ],
+   "certa": 1,
+   "fb": "Dois ou mais sinais, nenhum de gravidade: com desidratação, Plano B.",
+   "errado": [
+    "Há vários sinais.",
+    "",
+    "Não há sinal de gravidade (ele bebe, está irritado e não letárgico)."
+   ]
+  },
+  {
+   "texto": "Ele pesa 11 kg.",
+   "perg": "Volume de SRO?",
+   "ops": [
+    "550–1.100 mL em 4–6 h",
+    "110 mL a cada evacuação",
+    "330 mL em 30 min"
+   ],
+   "certa": 0,
+   "fb": "50–100 mL/kg (média 75 mL/kg ≈ 825 mL) em 4–6 horas.",
+   "errado": [
+    "",
+    "Esse é o volume do Plano A.",
+    "Esse é o raciocínio do Plano C."
+   ]
+  },
+  {
+   "texto": "Vomita tudo nas primeiras 2 horas.",
+   "perg": "O que fazer?",
+   "ops": [
+    "Ondansetrona 2 mg e retomar o SRO devagar",
+    "Jejum de 6 horas",
+    "Loperamida"
+   ],
+   "certa": 0,
+   "fb": "Vômitos persistentes: ondansetrona (6 meses a 2 anos: 2 mg) e SRO em pequenos volumes.",
+   "errado": [
+    "",
+    "Jejum não é recomendado.",
+    "Antidiarreico não deve ser usado."
+   ]
+  },
+  {
+   "texto": "Após 4 h, está alerta, sem sinais de desidratação.",
+   "perg": "Conduta?",
+   "ops": [
+    "Plano A com zinco 20 mg/dia por 10–14 dias e sinais de alerta",
+    "Manter na unidade por 24 h",
+    "Antibiótico"
+   ],
+   "certa": 0,
+   "fb": "Reidratado: Plano A em casa, zinco (> 6 meses: 20 mg/dia) e sinais de alerta.",
+   "errado": [
+    "",
+    "Sem necessidade.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "texto": "A mãe pergunta o que fazer com a alimentação.",
+   "perg": "Orientação?",
+   "ops": [
+    "Manter a alimentação habitual e o leite",
+    "Só chá e torradas por 3 dias",
+    "Leite diluído"
+   ],
+   "certa": 0,
+   "fb": "Manter a alimentação habitual, com refeições mais frequentes.",
+   "errado": [
+    "",
+    "Dieta restritiva atrasa a recuperação.",
+    "Diluir o leite não é recomendado."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "diarreia1",
+   "Com desidratação",
+   "≥ 2 sinais: irritado, olhos fundos, sede, prega lenta → Plano B"
+  ],
+  [
+   "diarreia2",
+   "Desidratação grave",
+   "≥ 2 sinais com ≥ 1 grave: letargia, não bebe, prega > 2 s, pulso fraco → Plano C"
+  ],
+  [
+   "diarreia3",
+   "Plano A: volume",
+   "< 1 a: 50–100 mL · 1–10 a: 100–200 mL por evacuação"
+  ],
+  [
+   "diarreia4",
+   "Plano B",
+   "SRO 50–100 mL/kg (média 75) em 4–6 h; reavaliar em 4 h"
+  ],
+  [
+   "diarreia5",
+   "Plano C < 1 ano",
+   "30 mL/kg em 1 h + 70 mL/kg em 5 h"
+  ],
+  [
+   "diarreia6",
+   "Plano C ≥ 1 ano",
+   "30 mL/kg em 30 min + 70 mL/kg em 2 h 30 min"
+  ],
+  [
+   "diarreia7",
+   "Plano C: soluções",
+   "Expansão SF 0,9% ou Ringer · manutenção SG5%:SF 4:1 · reposição 1:1"
+  ],
+  [
+   "diarreia8",
+   "Zinco",
+   "10 mg (≤ 6 m) · 20 mg (6 m–5 a) · 1×/dia · 10–14 dias"
+  ],
+  [
+   "diarreia9",
+   "Ondansetrona",
+   "Só vômitos persistentes · 2 mg (6 m–2 a) · 4 mg (2–10 a) · 8 mg (> 10 a)"
+  ],
+  [
+   "diarreia10",
+   "Antibiótico na diarreia",
+   "Disenteria com estado geral ruim · cólera grave"
+  ],
+  [
+   "diarreia11",
+   "Disenteria 3 m–10 a",
+   "Azitromicina 10 mg/kg D1 + 5 mg/kg D2–D5"
+  ],
+  [
+   "diarreia12",
+   "Disenteria < 3 m",
+   "Ceftriaxona EV + hospital"
+  ],
+  [
+   "diarreia13",
+   "Disenteria > 10 a",
+   "Ciprofloxacino 500 mg 12/12 h por 3 dias"
+  ],
+  [
+   "diarreia14",
+   "Giardíase (≥ 14 dias)",
+   "Metronidazol 15 mg/kg/dia 3×/dia por 5 dias"
+  ],
+  [
+   "diarreia15",
+   "Amebíase",
+   "Metronidazol 50 mg/kg/dia 3×/dia por 10 dias"
+  ],
+  [
+   "diarreia16",
+   "Antidiarreicos",
+   "Nunca"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Com desidratação",
+    "≥ 2 sinais"
+   ],
+   [
+    "Grave",
+    "≥ 2 sinais, ≥ 1 grave"
+   ],
+   [
+    "Prega grave",
+    "> 2 segundos"
+   ],
+   [
+    "Perda de peso grave",
+    "> 10%"
+   ],
+   [
+    "Persistente",
+    "≥ 14 dias"
+   ],
+   [
+    "Reavaliar Plano B",
+    "4 horas"
+   ]
+  ],
+  "doses": [
+   [
+    "Plano A",
+    "50–100 mL (< 1 a) · 100–200 mL (1–10 a) por evacuação"
+   ],
+   [
+    "Plano B",
+    "SRO 50–100 mL/kg em 4–6 h"
+   ],
+   [
+    "Plano C < 1 a",
+    "30 mL/kg 1 h + 70 mL/kg 5 h"
+   ],
+   [
+    "Plano C ≥ 1 a",
+    "30 mL/kg 30 min + 70 mL/kg 2,5 h"
+   ],
+   [
+    "Zinco",
+    "10 mg (≤ 6 m) · 20 mg, 10–14 dias"
+   ],
+   [
+    "Ondansetrona",
+    "2 / 4 / 8 mg"
+   ],
+   [
+    "Azitromicina",
+    "10 mg/kg D1 + 5 mg/kg D2–D5"
+   ],
+   [
+    "Metronidazol",
+    "giárdia 15 · ameba 50 mg/kg/dia"
+   ]
+  ]
+ },
+ "fixe": {
+  "diarreia-aval": [
+   [
+    "Um sinal isolado de desidratação já indica Plano B.",
+    false,
+    "Dois ou mais."
+   ],
+   [
+    "Não conseguir beber é sinal de gravidade.",
+    true,
+    "Com outro sinal → Plano C."
+   ]
+  ],
+  "diarreia-planos": [
+   [
+    "No Plano B, SRO 50–100 mL/kg em 4–6 horas.",
+    true,
+    "Média 75 mL/kg."
+   ],
+   [
+    "No lactente, a 1ª etapa do Plano C é feita em 30 minutos.",
+    false,
+    "< 1 ano: em 1 hora."
+   ],
+   [
+    "Inicia-se SRO assim que a criança consegue beber.",
+    true,
+    "Geralmente 2–3 h."
+   ]
+  ],
+  "diarreia-remed": [
+   [
+    "Zinco é indicado para toda criança < 5 anos com diarreia.",
+    true,
+    "10–14 dias."
+   ],
+   [
+    "Loperamida pode ser usada acima de 2 anos.",
+    false,
+    "Antidiarreicos não."
+   ]
+  ],
+  "diarreia-disent": [
+   [
+    "Toda diarreia com sangue precisa de antibiótico.",
+    false,
+    "Disenteria com estado geral ruim."
+   ],
+   [
+    "Na disenteria de 5 anos, a escolha é azitromicina.",
+    true,
+    "Até 10 anos."
+   ]
+  ]
+ },
+ "mapa": {
+  "Hidratação": "diarreia-planos",
+  "Medicamentos": "diarreia-remed",
+  "Disenteria": "diarreia-disent",
+  "Parasitas": "diarreia-disent"
+ },
+ "mudancas": [
+  "Plano C em duas etapas de expansão (30 + 70 mL/kg), com tempos diferentes para < 1 ano e ≥ 1 ano.",
+  "Zinco para toda criança < 5 anos com diarreia.",
+  "Ondansetrona permitida para vômitos persistentes.",
+  "Azitromicina como escolha na disenteria até 10 anos."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  DIARREIA: QUAL PLANO?        │\n└───────────────────────────────┘\n0 sinais        → A (casa)\n≥2 sinais       → B (SRO 50–100 mL/kg 4–6 h)\n≥2 + 1 grave*   → C (veia)\n *letárgico · não bebe · prega>2s · pulso fraco\nPLANO C: 30 + 70 mL/kg\n <1a: 1 h + 5 h · ≥1a: 30 min + 2,5 h\nzinco 10–14 d (10 ou 20 mg)\nondansetrona só vômito persistente\nsangue + criança caída → azitro 5 d\nNUNCA antidiarreico"
+}

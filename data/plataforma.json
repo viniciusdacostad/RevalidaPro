@@ -187,37 +187,43 @@
    "id": "vacinas",
    "area": "PED",
    "nome": "Imunizações",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "puer",
    "area": "PED",
    "nome": "Puericultura",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "neo",
    "area": "PED",
    "nome": "Neonatologia",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "asma",
    "area": "PED",
    "nome": "Asma, sibilância e bronquiolite",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "diarreia",
    "area": "PED",
    "nome": "Diarreia aguda e desidratação",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "exant",
    "area": "PED",
    "nome": "Doenças exantemáticas",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "epi",

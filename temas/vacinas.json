@@ -1,0 +1,583 @@
+{
+ "id": "vacinas",
+ "diretriz": "Calendário Nacional de Vacinação 2026 (PNI)",
+ "revisado": "2026-11",
+ "referencias": [
+  "cnv2026",
+  "caltec2026",
+  "normas2024",
+  "crie2023",
+  "bcgnt2019",
+  "spsarampo"
+ ],
+ "questoes": [
+  {
+   "id": "vacinas1",
+   "tema": "vacinas",
+   "sub": "Calendário",
+   "enun": "Lactente de 2 meses comparece à UBS para a consulta de puericultura. Recebeu BCG e hepatite B na maternidade. Está em bom estado geral, afebril. Segundo o Calendário Nacional de Vacinação vigente, quais vacinas devem ser aplicadas hoje?",
+   "ops": [
+    "Pentavalente, VIP, rotavírus e pneumocócica",
+    "Pentavalente, VOP, rotavírus e meningocócica C",
+    "Pentavalente, VIP e meningocócica C",
+    "Hexavalente, rotavírus e pneumocócica"
+   ],
+   "certa": 0,
+   "exp": "Aos 2 meses: penta, VIP (pólio inativada), rotavírus e pneumocócica (20-valente no calendário atual). A meningocócica C é aos 3 e 5 meses, e a VOP foi substituída pela VIP.",
+   "erradas": [
+    "",
+    "A VOP saiu do calendário; a meningo C é aos 3 meses.",
+    "Faltam rotavírus e pneumocócica; a meningo C é aos 3 meses.",
+    "A hexavalente não é a vacina do calendário de rotina do SUS (é do CRIE em situações especiais)."
+   ]
+  },
+  {
+   "id": "vacinas2",
+   "tema": "vacinas",
+   "sub": "Calendário",
+   "enun": "Mãe traz criança de 1 ano e 1 mês que nunca recebeu a vacina oral contra rotavírus porque esteve internada várias vezes. Está bem hoje. Qual a orientação correta sobre essa vacina?",
+   "ops": [
+    "Aplicar a 1ª dose hoje e a 2ª em 30 dias",
+    "A criança não deve mais receber a vacina, pois passou do limite de idade para a 1ª dose",
+    "Aplicar dose única hoje",
+    "Encaminhar ao CRIE para receber a vacina"
+   ],
+   "certa": 1,
+   "exp": "A 1ª dose do rotavírus só pode ser dada até 11 meses e 29 dias. Quem perde essa janela não recebe a vacina, pelo risco aumentado de invaginação intestinal em idades maiores.",
+   "erradas": [
+    "A 1ª dose está fora da janela.",
+    "",
+    "Não existe dose única de resgate.",
+    "O CRIE não amplia a janela do rotavírus."
+   ]
+  },
+  {
+   "id": "vacinas3",
+   "tema": "vacinas",
+   "sub": "Regras",
+   "enun": "Criança de 12 meses chega para a tríplice viral. Não recebeu a febre amarela aos 9 meses. Mora em área com recomendação de vacina contra febre amarela, sem surto ativo. Qual a conduta?",
+   "ops": [
+    "Aplicar as duas vacinas no mesmo dia, em braços diferentes",
+    "Aplicar só a febre amarela e nunca mais a tríplice viral",
+    "Aplicar uma das duas hoje e a outra com intervalo de 30 dias",
+    "Aguardar até os 2 anos para aplicar ambas juntas"
+   ],
+   "certa": 2,
+   "exp": "Em menores de 2 anos, a tríplice viral (ou tetraviral) e a febre amarela não devem ser aplicadas no mesmo dia: exige-se intervalo de 30 dias. As demais vacinas do dia podem ser feitas normalmente.",
+   "erradas": [
+    "Abaixo de 2 anos, a coadministração dessas duas é evitada.",
+    "Ambas devem ser feitas, com intervalo.",
+    "",
+    "Não há motivo para atrasar até os 2 anos."
+   ]
+  },
+  {
+   "id": "vacinas4",
+   "tema": "vacinas",
+   "sub": "Regras",
+   "enun": "Lactente de 4 meses apresenta coriza e tosse leve há 2 dias, temperatura axilar de 37,2 °C, está mamando bem e usa amoxicilina por otite média. A mãe pergunta se pode vacinar hoje. Qual a orientação?",
+   "ops": [
+    "Adiar todas as vacinas até terminar o antibiótico",
+    "Adiar apenas as vacinas vivas",
+    "Adiar até a coriza desaparecer",
+    "Vacinar normalmente, pois doença leve sem febre e uso de antibiótico não contraindicam"
+   ],
+   "certa": 3,
+   "exp": "Doença aguda benigna sem febre (temperatura abaixo de 37,8 °C) e uso de antibiótico são falsas contraindicações. Adiar gera oportunidade perdida.",
+   "erradas": [
+    "Antibiótico não interfere nas vacinas do calendário.",
+    "Não há motivo para adiar nenhuma vacina.",
+    "Coriza leve sem febre não é motivo de adiamento.",
+    ""
+   ]
+  },
+  {
+   "id": "vacinas5",
+   "tema": "vacinas",
+   "sub": "Especiais",
+   "enun": "RN a termo, peso 3.100 g, filho de mãe com HBsAg reagente no pré-natal. Nasceu há 3 horas, em bom estado. Qual a conduta para prevenção da hepatite B?",
+   "ops": [
+    "Vacina contra hepatite B e imunoglobulina anti-hepatite B, de preferência nas primeiras 12 horas, em locais diferentes",
+    "Apenas a vacina, nas primeiras 12 horas",
+    "Apenas a imunoglobulina; a vacina aos 2 meses com a penta",
+    "Contraindicar o aleitamento materno e vacinar com 1 mês"
+   ],
+   "certa": 0,
+   "exp": "RN de mãe HBsAg positiva recebe vacina e imunoglobulina (IGHAHB), idealmente nas primeiras 12 horas, em grupos musculares diferentes. A amamentação não é contraindicada.",
+   "erradas": [
+    "",
+    "Só a vacina protege menos; a imunoglobulina é indicada.",
+    "A vacina ao nascer é essencial e não deve esperar a penta.",
+    "A hepatite B não contraindica a amamentação."
+   ]
+  },
+  {
+   "id": "vacinas6",
+   "tema": "vacinas",
+   "sub": "Especiais",
+   "enun": "RN pré-termo de 32 semanas, peso de nascimento 1.650 g, recebe alta com 1.900 g. Agora tem 2 meses de idade cronológica e pesa 2.900 g. Ainda não recebeu nenhuma vacina além da hepatite B. Qual a conduta?",
+   "ops": [
+    "Aplicar só a BCG hoje e iniciar as demais em 30 dias",
+    "Aplicar a BCG e as vacinas dos 2 meses hoje, pela idade cronológica",
+    "Aguardar a idade corrigida de 2 meses para iniciar as vacinas",
+    "Aplicar as vacinas dos 2 meses e adiar a BCG até 6 meses"
+   ],
+   "certa": 1,
+   "exp": "O prematuro é vacinado pela idade cronológica. A BCG, adiada pelo peso < 2 kg, pode ser feita agora que ele passou de 2 kg, no mesmo dia das vacinas dos 2 meses.",
+   "erradas": [
+    "Não há motivo para separar a BCG das demais.",
+    "",
+    "Usa-se a idade cronológica, não a corrigida.",
+    "Com peso ≥ 2 kg, a BCG não precisa esperar."
+   ]
+  },
+  {
+   "id": "vacinas7",
+   "tema": "vacinas",
+   "sub": "Especiais",
+   "enun": "Criança de 2 anos, com BCG registrada na caderneta ao nascer, não apresenta cicatriz vacinal no braço direito. A mãe pergunta se precisa repetir a vacina. Qual a orientação?",
+   "ops": [
+    "Repetir a BCG imediatamente",
+    "Fazer prova tuberculínica e revacinar se negativa",
+    "Considerar a criança vacinada; não revacinar",
+    "Repetir a BCG aos 6 anos"
+   ],
+   "certa": 2,
+   "exp": "Desde 2019, o Ministério da Saúde não recomenda revacinar crianças com dose registrada que não desenvolveram cicatriz: a ausência de cicatriz não indica falta de proteção.",
+   "erradas": [
+    "A revacinação foi suspensa.",
+    "A prova tuberculínica não guia a revacinação.",
+    "",
+    "Não existe reforço de BCG."
+   ]
+  },
+  {
+   "id": "vacinas8",
+   "tema": "vacinas",
+   "sub": "Eventos adversos",
+   "enun": "Lactente de 4 meses apresentou, 5 horas após a 2ª dose da pentavalente, palidez, hipotonia e diminuição da resposta a estímulos por 20 minutos, com recuperação completa. Qual a conduta para as próximas doses?",
+   "ops": [
+    "Suspender definitivamente a vacinação contra coqueluche",
+    "Manter a pentavalente de células inteiras com antitérmico profilático",
+    "Aplicar apenas dupla infantil (DT) nas próximas doses",
+    "Completar o esquema com vacina acelular (DTPa) disponível no CRIE"
+   ],
+   "certa": 3,
+   "exp": "Episódio hipotônico-hiporresponsivo nas 48 horas após DTP/penta é indicação de DTPa (acelular) no CRIE para as próximas doses. Não se abandona a proteção contra coqueluche.",
+   "erradas": [
+    "A proteção contra coqueluche deve ser mantida, com vacina acelular.",
+    "Repetir a vacina de células inteiras não é recomendado após EHH.",
+    "A DT tira a proteção contra coqueluche sem necessidade.",
+    ""
+   ]
+  },
+  {
+   "id": "vacinas9",
+   "tema": "vacinas",
+   "sub": "Adolescente e gestante",
+   "enun": "Gestante de 24 semanas, 28 anos, vacinada com dTpa na gestação anterior há 2 anos e com esquema completo de dT. Qual a recomendação sobre a dTpa nesta gestação?",
+   "ops": [
+    "Aplicar uma dose de dTpa agora",
+    "Não aplicar, pois já recebeu na gestação anterior",
+    "Aplicar apenas dT",
+    "Aplicar dTpa somente após o parto"
+   ],
+   "certa": 0,
+   "exp": "A dTpa é recomendada em toda gestação, a partir da 20ª semana, para transferir anticorpos contra coqueluche ao bebê daquela gestação, independentemente de doses anteriores.",
+   "erradas": [
+    "",
+    "A proteção transferida é específica de cada gestação.",
+    "A dT não protege contra coqueluche.",
+    "Após o parto, a transferência de anticorpos pela placenta já não ocorre."
+   ]
+  },
+  {
+   "id": "vacinas10",
+   "tema": "vacinas",
+   "sub": "Adolescente e gestante",
+   "enun": "Menina de 11 anos vai à UBS. Caderneta completa até os 4 anos. Nunca recebeu HPV nem meningocócica ACWY. Segundo o calendário vigente, quais vacinas são indicadas?",
+   "ops": [
+    "HPV em 2 doses (0 e 6 meses) e meningocócica C",
+    "HPV em dose única e meningocócica ACWY em dose única",
+    "Apenas HPV em 3 doses",
+    "Apenas meningocócica ACWY; HPV só aos 15 anos"
+   ],
+   "certa": 1,
+   "exp": "Dos 9 aos 14 anos, a HPV é dose única; dos 11 aos 14 anos, dose única da meningocócica ACWY. Esquemas de 2 ou 3 doses de HPV ficaram para grupos especiais.",
+   "erradas": [
+    "O esquema de 2 doses foi substituído pela dose única na rotina.",
+    "",
+    "3 doses são para imunodeprimidos e outros grupos especiais.",
+    "A HPV é indicada a partir dos 9 anos."
+   ]
+  },
+  {
+   "id": "vacinas11",
+   "tema": "vacinas",
+   "sub": "Pós-exposição",
+   "enun": "Menino de 3 anos, saudável, nunca teve varicela e não recebeu nenhuma dose da vacina porque a família recusou. O irmão iniciou varicela há 48 horas. Os pais agora aceitam vacinar. Qual a conduta mais adequada?",
+   "ops": [
+    "Imunoglobulina antivaricela-zóster no CRIE",
+    "Aciclovir profilático por 7 dias",
+    "Vacina contra varicela agora, pois está dentro de 120 horas do contato",
+    "Não há medida eficaz; apenas observar"
+   ],
+   "certa": 2,
+   "exp": "Contato suscetível imunocompetente a partir de 9 meses pode receber a vacina contra varicela em até 120 horas (5 dias) após a exposição. A imunoglobulina é reservada a suscetíveis de risco.",
+   "erradas": [
+    "A imunoglobulina é para imunodeprimidos, gestantes e alguns RN.",
+    "Antiviral profilático não é a recomendação do PNI.",
+    "",
+    "Existe medida eficaz: a vacina pós-exposição."
+   ]
+  },
+  {
+   "id": "vacinas12",
+   "tema": "vacinas",
+   "sub": "Regras",
+   "enun": "Mãe de lactente de 6 meses pergunta se pode receber a vacina tríplice viral, já que é suscetível e a irmã, que mora com ela, está grávida. A mãe amamenta. Qual a orientação?",
+   "ops": [
+    "Não pode vacinar porque amamenta",
+    "Não pode vacinar porque convive com gestante",
+    "Pode vacinar só após o parto da irmã",
+    "Pode vacinar: amamentação e contato com gestante não contraindicam a tríplice viral"
+   ],
+   "certa": 3,
+   "exp": "Amamentação (exceto para febre amarela em mães de bebês com menos de 6 meses) e contato domiciliar com gestante são falsas contraindicações: os vacinados não transmitem os vírus vacinais do sarampo, caxumba e rubéola.",
+   "erradas": [
+    "A amamentação não contraindica a tríplice viral.",
+    "Vacinados não transmitem o vírus vacinal.",
+    "Não há motivo para esperar.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Lucas está com coriza clara, sem febre (36,8 °C), usando amoxicilina.",
+   "perg": "Pode vacinar hoje?",
+   "ops": [
+    "Sim: doença leve sem febre e antibiótico não contraindicam",
+    "Não: adiar até terminar o antibiótico",
+    "Só as vacinas inativadas"
+   ],
+   "certa": 0,
+   "fb": "Falsas contraindicações. Adiar seria oportunidade perdida.",
+   "errado": [
+    "",
+    "Antibiótico não interfere.",
+    "As vivas também podem ser feitas."
+   ]
+  },
+  {
+   "texto": "Ele não recebeu a febre amarela aos 9 meses e tem hoje 12 meses.",
+   "perg": "Quais vacinas dos 12 meses são feitas?",
+   "ops": [
+    "Tríplice viral, pneumocócica 20 e meningocócica ACWY",
+    "Só a febre amarela",
+    "Tríplice viral e febre amarela juntas"
+   ],
+   "certa": 0,
+   "fb": "As do aniversário: tríplice viral, pneumo 20 (reforço) e meningo ACWY. A febre amarela, atrasada, precisa de 30 dias de intervalo da tríplice abaixo de 2 anos.",
+   "errado": [
+    "",
+    "As vacinas dos 12 meses também estão indicadas.",
+    "Abaixo de 2 anos, tríplice e febre amarela não são dadas juntas."
+   ]
+  },
+  {
+   "texto": "A mãe quer saber quando volta para a febre amarela.",
+   "perg": "Qual o intervalo?",
+   "ops": [
+    "7 dias",
+    "30 dias",
+    "6 meses"
+   ],
+   "certa": 1,
+   "fb": "Abaixo de 2 anos, 30 dias entre tríplice viral e febre amarela.",
+   "errado": [
+    "Curto demais.",
+    "",
+    "Desnecessariamente longo."
+   ]
+  },
+  {
+   "texto": "Na volta, aos 13 meses, a mãe conta que Lucas teve febre de 38 °C e dor no local da vacina por 1 dia.",
+   "perg": "Isso muda o esquema?",
+   "ops": [
+    "Sim, contraindica a tríplice viral",
+    "Não; reação leve não contraindica novas doses",
+    "Sim, encaminhar ao CRIE"
+   ],
+   "certa": 1,
+   "fb": "Febre baixa e dor local são reações comuns e falsas contraindicações. Faz-se a febre amarela.",
+   "errado": [
+    "Não há contraindicação.",
+    "",
+    "Não há indicação de CRIE."
+   ]
+  },
+  {
+   "texto": "Ela pergunta o que vem aos 15 meses.",
+   "perg": "Quais vacinas?",
+   "ops": [
+    "DTP, VIP, hepatite A, tríplice viral (2ª dose) e varicela (ou tetraviral)",
+    "Apenas DTP",
+    "Febre amarela e HPV"
+   ],
+   "certa": 0,
+   "fb": "Aos 15 meses: reforços de DTP e VIP, hepatite A e a 2ª dose da tríplice com a 1ª da varicela (ou tetraviral).",
+   "errado": [
+    "",
+    "Há outras vacinas aos 15 meses.",
+    "Não é a idade dessas vacinas."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "vacinas1",
+   "Ao nascer",
+   "BCG (≥ 2 kg) + hepatite B (ideal em 12 h; até 30 dias)"
+  ],
+  [
+   "vacinas2",
+   "2, 4 e 6 meses",
+   "Penta + VIP (rotavírus e pneumo aos 2 e 4 m)"
+  ],
+  [
+   "vacinas3",
+   "3 e 5 meses",
+   "Meningocócica C"
+  ],
+  [
+   "vacinas4",
+   "9 meses",
+   "Febre amarela (reforço aos 4 anos)"
+  ],
+  [
+   "vacinas5",
+   "12 meses",
+   "Tríplice viral · pneumo 20 (reforço) · meningo ACWY"
+  ],
+  [
+   "vacinas6",
+   "15 meses",
+   "DTP · VIP · hepatite A · tríplice viral + varicela (ou tetraviral)"
+  ],
+  [
+   "vacinas7",
+   "4 anos",
+   "DTP · varicela · febre amarela"
+  ],
+  [
+   "vacinas8",
+   "Limites do rotavírus",
+   "1ª: até 11 m 29 d · 2ª: até 23 m 29 d"
+  ],
+  [
+   "vacinas9",
+   "Vacinas vivas",
+   "BCG, rotavírus, febre amarela, tríplice/tetraviral, varicela, dengue"
+  ],
+  [
+   "vacinas10",
+   "Tríplice viral + febre amarela < 2 anos",
+   "Intervalo de 30 dias"
+  ],
+  [
+   "vacinas11",
+   "Febre que adia vacina",
+   "≥ 37,8 °C axilar ou doença febril grave"
+  ],
+  [
+   "vacinas12",
+   "RN de mãe HBsAg+",
+   "Vacina + IGHAHB nas primeiras 12 h"
+  ],
+  [
+   "vacinas13",
+   "EHH (48 h) ou convulsão (72 h) após DTP",
+   "DTPa no CRIE"
+  ],
+  [
+   "vacinas14",
+   "HPV",
+   "Dose única 9–14 anos (meninas e meninos)"
+  ],
+  [
+   "vacinas15",
+   "Gestante",
+   "dTpa ≥ 20 sem (toda gestação) · VSR ≥ 28 sem · influenza · covid · hepatite B"
+  ],
+  [
+   "vacinas16",
+   "Varicela pós-exposição",
+   "Vacina até 120 h (≥ 9 meses) · IGHVZ até 96 h (risco)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "BCG",
+    "≥ 2 kg · até 4 a 11 m 29 d"
+   ],
+   [
+    "Hepatite B ao nascer",
+    "ideal 12 h · até 30 dias"
+   ],
+   [
+    "Rotavírus 1ª dose",
+    "até 11 m 29 d"
+   ],
+   [
+    "Rotavírus 2ª dose",
+    "até 23 m 29 d"
+   ],
+   [
+    "Febre que adia",
+    "≥ 37,8 °C"
+   ],
+   [
+    "SCR + FA (< 2 anos)",
+    "30 dias"
+   ],
+   [
+    "EHH / convulsão",
+    "48 h / 72 h → DTPa"
+   ],
+   [
+    "HPV",
+    "9–14 anos, dose única"
+   ],
+   [
+    "Dengue",
+    "10–14 anos, 2 doses (3 meses)"
+   ],
+   [
+    "dTpa gestante",
+    "≥ 20 semanas"
+   ],
+   [
+    "VSR gestante",
+    "≥ 28 semanas"
+   ],
+   [
+    "Varicela pós-exposição",
+    "vacina 120 h · IGHVZ 96 h"
+   ]
+  ],
+  "doses": [
+   [
+    "Calendário 2 m",
+    "penta · VIP · rota · pneumo 20"
+   ],
+   [
+    "Calendário 12 m",
+    "SCR · pneumo 20 · ACWY"
+   ],
+   [
+    "Calendário 15 m",
+    "DTP · VIP · hep A · SCR + varicela"
+   ],
+   [
+    "Influenza 1ª vez (< 9 anos)",
+    "2 doses com 30 dias"
+   ],
+   [
+    "RN de mãe HBsAg+",
+    "vacina + IGHAHB"
+   ]
+  ]
+ },
+ "fixe": {
+  "vacinas-cal": [
+   [
+    "A 1ª dose do rotavírus pode ser dada até 11 meses e 29 dias.",
+    true,
+    "Depois disso, não se inicia."
+   ],
+   [
+    "A meningocócica C é feita aos 2, 4 e 6 meses.",
+    false,
+    "Aos 3 e 5 meses, reforço ACWY aos 12."
+   ],
+   [
+    "A hepatite B ao nascer pode ser aplicada até 30 dias de vida.",
+    true,
+    "Depois, a proteção vem pela penta."
+   ]
+  ],
+  "vacinas-regras": [
+   [
+    "Uso de antibiótico contraindica a vacinação.",
+    false,
+    "Falsa contraindicação."
+   ],
+   [
+    "Abaixo de 2 anos, tríplice viral e febre amarela exigem 30 dias de intervalo.",
+    true,
+    "Não dar no mesmo dia."
+   ],
+   [
+    "Esquema vacinal atrasado deve ser reiniciado.",
+    false,
+    "Completa-se de onde parou."
+   ]
+  ],
+  "vacinas-esp": [
+   [
+    "O prematuro é vacinado pela idade corrigida.",
+    false,
+    "Pela idade cronológica."
+   ],
+   [
+    "BCG sem cicatriz, com dose registrada, não deve ser repetida.",
+    true,
+    "Revacinação suspensa desde 2019."
+   ]
+  ],
+  "vacinas-adol": [
+   [
+    "A HPV é dose única dos 9 aos 14 anos.",
+    true,
+    "Esquemas maiores só em grupos especiais."
+   ],
+   [
+    "A dTpa só é necessária na primeira gestação.",
+    false,
+    "Em toda gestação, a partir de 20 semanas."
+   ]
+  ],
+  "vacinas-esavi": [
+   [
+    "Episódio hipotônico-hiporresponsivo após a penta indica DTPa nas próximas doses.",
+    true,
+    "Pelo CRIE."
+   ],
+   [
+    "Febre baixa após vacina contraindica novas doses.",
+    false,
+    "Reação comum, falsa contraindicação."
+   ]
+  ]
+ },
+ "mapa": {
+  "Calendário": "vacinas-cal",
+  "Regras": "vacinas-regras",
+  "Especiais": "vacinas-esp",
+  "Adolescente e gestante": "vacinas-adol",
+  "Eventos adversos": "vacinas-esavi",
+  "Pós-exposição": "vacinas-esavi"
+ },
+ "mudancas": [
+  "VIP substituiu a VOP em todas as doses (2024).",
+  "Pneumocócica 20-valente: 2 meses e reforço aos 12 meses (2026).",
+  "Reforço meningocócico aos 12 meses com ACWY.",
+  "HPV em dose única dos 9 aos 14 anos.",
+  "Dengue para 10–14 anos.",
+  "Vacina contra VSR na gestante a partir de 28 semanas.",
+  "BCG sem cicatriz não é mais revacinada (2019)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  CALENDÁRIO DA CRIANÇA        │\n└───────────────────────────────┘\nnascer  BCG (≥2 kg) · HB (12 h)\n2-4-6   PENTA · VIP\n2-4     ROTA · PNEUMO\n3-5     MENINGO C\n9 m     FEBRE AMARELA\n12 m    SCR · PNEUMO 20 · ACWY\n15 m    DTP · VIP · HEP A · SCR+VZ\n4 a     DTP · VZ · FA\n9-14 a  HPV (1 dose)\n   │\n   ├─ rota: 1ª até 11m29d\n   ├─ SCR + FA < 2 a: 30 dias\n   └─ EHH/convulsão → DTPa (CRIE)"
+}

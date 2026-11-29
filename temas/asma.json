@@ -1,0 +1,554 @@
+{
+ "id": "asma",
+ "diretriz": "Guia de Bronquiolite MS 2026, PCDT Asma 2026 e GINA 2025",
+ "revisado": "2026-11",
+ "referencias": [
+  "msbva2026",
+  "iffbva2024",
+  "nt31_2026",
+  "pcdtasma2026",
+  "gina2025"
+ ],
+ "questoes": [
+  {
+   "id": "asma1",
+   "tema": "asma",
+   "sub": "Bronquiolite",
+   "enun": "Lactente de 5 meses, a termo, com coriza e febre baixa há 3 dias, evoluindo há 1 dia com tosse, taquipneia leve e sibilos difusos. Mama bem, SpO₂ 95% em ar ambiente, sem apneia. Qual a conduta?",
+   "ops": [
+    "Tratamento domiciliar com lavagem nasal, hidratação e orientação de sinais de alerta",
+    "Salbutamol inalatório a cada 4 horas e retorno em 48 h",
+    "Prednisolona oral por 5 dias",
+    "Internação para nebulização com salina hipertônica"
+   ],
+   "certa": 0,
+   "exp": "Bronquiolite leve (SpO₂ > 92%, mama bem, sem apneia, > 2 meses): tratamento domiciliar de suporte, com orientação dos sinais de alerta.",
+   "erradas": [
+    "",
+    "Broncodilatador não é recomendado de rotina.",
+    "Corticoide não é recomendado.",
+    "Não há critério de internação, e a salina hipertônica não é recomendada pelo MS."
+   ]
+  },
+  {
+   "id": "asma2",
+   "tema": "asma",
+   "sub": "Bronquiolite",
+   "enun": "Lactente de 7 semanas, nascida a termo, com bronquiolite: coriza, tosse e sibilos. FR 52, SpO₂ 94%, mamando bem, sem apneia. Qual a conduta?",
+   "ops": [
+    "Alta com lavagem nasal",
+    "Internação hospitalar, por ser menor de 2 meses",
+    "Salbutamol e reavaliação em 1 hora",
+    "Radiografia de tórax antes de decidir"
+   ],
+   "certa": 1,
+   "exp": "Idade abaixo de 2 meses é critério absoluto de internação na bronquiolite, pelo risco de apneia, mesmo com quadro leve.",
+   "erradas": [
+    "A idade impede a alta.",
+    "",
+    "Broncodilatador não é recomendado.",
+    "Radiografia não é rotina e não muda a decisão."
+   ]
+  },
+  {
+   "id": "asma3",
+   "tema": "asma",
+   "sub": "Bronquiolite",
+   "enun": "Lactente de 4 meses internado por bronquiolite apresenta SpO₂ de 91% em ar ambiente, persistente, com tiragem moderada. Qual a medida indicada?",
+   "ops": [
+    "Corticoide sistêmico",
+    "Adrenalina inalatória",
+    "Oxigênio suplementar (cateter nasal) e considerar cateter nasal de alto fluxo se o esforço for moderado a grave",
+    "Antibiótico empírico"
+   ],
+   "certa": 2,
+   "exp": "O₂ suplementar é indicado com SpO₂ ≤ 92% persistente e/ou esforço respiratório; o cateter nasal de alto fluxo é opção para casos moderados e graves.",
+   "erradas": [
+    "Corticoide não é recomendado.",
+    "Adrenalina inalatória não é recomendada de rotina.",
+    "",
+    "Antibiótico só com infecção bacteriana confirmada ou muito provável."
+   ]
+  },
+  {
+   "id": "asma4",
+   "tema": "asma",
+   "sub": "Bronquiolite",
+   "enun": "Segundo o Guia de manejo clínico da bronquiolite do Ministério da Saúde (2026), qual das medidas abaixo NÃO é recomendada de rotina?",
+   "ops": [
+    "Lavagem nasal com soro fisiológico 0,9%",
+    "Oxigênio suplementar se SpO₂ ≤ 92% persistente",
+    "Hidratação com solução isotônica quando a via oral falha",
+    "Nebulização com salina hipertônica a 3%"
+   ],
+   "certa": 3,
+   "exp": "O guia não recomenda de rotina broncodilatadores, corticoides, adrenalina inalatória, salina hipertônica, montelucaste nem antibiótico. Lavagem nasal, O₂ e hidratação isotônica são medidas de suporte recomendadas.",
+   "erradas": [
+    "É medida recomendada.",
+    "É medida recomendada.",
+    "É medida recomendada.",
+    ""
+   ]
+  },
+  {
+   "id": "asma5",
+   "tema": "asma",
+   "sub": "Prevenção do VSR",
+   "enun": "RN prematuro de 33 semanas, hoje com 2 meses, nascido em abril, sem comorbidades. A mãe não recebeu vacina contra VSR na gestação. Segundo a estratégia do SUS (NT 31/2026), qual a orientação?",
+   "ops": [
+    "Aplicar nirsevimabe, por ser prematuro ≤ 36s6d, com menos de 6 meses, na 1ª temporada",
+    "Não há indicação, pois não tem comorbidade",
+    "Aplicar palivizumabe mensal até 2 anos",
+    "Vacinar o bebê contra VSR aos 6 meses"
+   ],
+   "certa": 0,
+   "exp": "Prematuros com IG ≤ 36 semanas e 6 dias, com menos de 6 meses na aplicação e na 1ª temporada de VSR (fevereiro a agosto), recebem nirsevimabe.",
+   "erradas": [
+    "",
+    "Prematuridade isolada já é critério.",
+    "O nirsevimabe é a estratégia atual, em dose única por temporada.",
+    "A vacina contra VSR disponível é para a gestante."
+   ]
+  },
+  {
+   "id": "asma6",
+   "tema": "asma",
+   "sub": "Prevenção do VSR",
+   "enun": "Criança de 18 meses com síndrome de Down e cardiopatia congênita com repercussão hemodinâmica, no início da segunda temporada de VSR. Qual a indicação?",
+   "ops": [
+    "Nenhuma, pois tem mais de 6 meses",
+    "Nirsevimabe, pois crianças com comorbidades têm indicação até 24 meses, até a 2ª temporada",
+    "Vacina materna",
+    "Imunoglobulina humana mensal"
+   ],
+   "certa": 1,
+   "exp": "Crianças com comorbidades listadas (incluindo cardiopatia significativa e síndrome de Down) têm indicação de nirsevimabe até 24 meses, válida até a 2ª temporada.",
+   "erradas": [
+    "O limite de 6 meses vale para prematuros sem comorbidade.",
+    "",
+    "A vacina materna é dada durante a gestação.",
+    "Não é a estratégia preconizada."
+   ]
+  },
+  {
+   "id": "asma7",
+   "tema": "asma",
+   "sub": "Asma: diagnóstico",
+   "enun": "Menino de 8 anos com tosse noturna e chiado aos esforços. Espirometria: VEF₁ de 1,60 L antes e 1,82 L após broncodilatador. Qual a interpretação?",
+   "ops": [
+    "Espirometria normal, afasta asma",
+    "Resposta insuficiente, pois o aumento foi menor que 20%",
+    "Reversibilidade positiva (aumento de cerca de 14%), compatível com asma",
+    "Padrão restritivo"
+   ],
+   "certa": 2,
+   "exp": "Aumento do VEF₁ ≥ 12% após broncodilatador indica reversibilidade, que apoia o diagnóstico de asma. Aqui o aumento foi de cerca de 14%.",
+   "erradas": [
+    "Houve reversibilidade significativa.",
+    "O critério é ≥ 12%, não 20%.",
+    "",
+    "A reversibilidade sugere padrão obstrutivo reversível."
+   ]
+  },
+  {
+   "id": "asma8",
+   "tema": "asma",
+   "sub": "Asma: diagnóstico",
+   "enun": "Menina de 3 anos com 4 episódios de sibilância no último ano, inclusive fora de resfriados, com dermatite atópica e mãe asmática. Melhora com salbutamol. Como se faz o diagnóstico de asma nessa idade, segundo o PCDT?",
+   "ops": [
+    "Espirometria com prova broncodilatadora obrigatória",
+    "Dosagem de IgE total",
+    "Radiografia de tórax e teste do suor",
+    "Clinicamente: sibilância recorrente, exclusão de outras causas e resposta ao tratamento"
+   ],
+   "certa": 3,
+   "exp": "Abaixo de 6 anos, o diagnóstico é clínico: episódios recorrentes de sibilância, exclusão de outras causas e boa resposta ao tratamento de asma. A espirometria é recomendada a partir de 6 anos.",
+   "erradas": [
+    "Não é exigida nessa idade.",
+    "IgE total não faz o diagnóstico.",
+    "Exames para excluir outras causas, só se houver suspeita.",
+    ""
+   ]
+  },
+  {
+   "id": "asma9",
+   "tema": "asma",
+   "sub": "Asma: tratamento",
+   "enun": "Menino de 9 anos com asma, sintomas 2 vezes por mês, usa salbutamol quando tem chiado. Nunca usou corticoide inalatório. Segundo a GINA 2025, qual a orientação?",
+   "ops": [
+    "Iniciar tratamento com corticoide inalatório; não manter só o salbutamol",
+    "Manter apenas salbutamol, pois os sintomas são infrequentes",
+    "Iniciar montelucaste como única opção",
+    "Prednisolona oral por 5 dias a cada mês"
+   ],
+   "certa": 0,
+   "exp": "A GINA é explícita: crianças de 6 a 11 anos com asma não devem ser tratadas só com SABA; todas devem receber tratamento com corticoide inalatório (por exemplo, CI junto com cada uso de SABA ou CI diário em baixa dose).",
+   "erradas": [
+    "",
+    "Mesmo com sintomas infrequentes, SABA isolado aumenta o risco de crises graves.",
+    "Montelucaste é alternativa na etapa 2, não única opção.",
+    "Corticoide oral é para crise, não manutenção."
+   ]
+  },
+  {
+   "id": "asma10",
+   "tema": "asma",
+   "sub": "Asma: tratamento",
+   "enun": "Menina de 10 anos com asma usa budesonida 200 mcg/dia há 3 meses, com boa técnica e adesão confirmadas, mas segue com despertares noturnos semanais e uso frequente de salbutamol. Qual a próxima etapa recomendada?",
+   "ops": [
+    "Suspender o corticoide e manter só salbutamol",
+    "Corticoide inalatório + LABA em baixa dose (ou CI dose média, ou MART), conforme a etapa 3",
+    "Prednisolona contínua",
+    "Encaminhar para imunoterapia sem ajustar o tratamento"
+   ],
+   "certa": 1,
+   "exp": "Asma não controlada na etapa 2, com técnica e adesão adequadas: subir para a etapa 3 (CI + LABA baixa dose, CI dose média ou MART com budesonida-formoterol em dose muito baixa).",
+   "erradas": [
+    "Retroceder pioraria o controle.",
+    "",
+    "Corticoide oral contínuo não é etapa de manutenção nessa situação.",
+    "O ajuste do controlador vem primeiro."
+   ]
+  },
+  {
+   "id": "asma11",
+   "tema": "asma",
+   "sub": "Asma: crise",
+   "enun": "Menino de 7 anos, 25 kg, com crise de asma moderada: fala frases, tiragem intercostal, sibilos difusos, SpO₂ 93%. Qual a conduta inicial recomendada pelo PCDT?",
+   "ops": [
+    "Aminofilina endovenosa",
+    "Nebulização com fenoterol isolado e alta",
+    "Salbutamol spray com espaçador, 4–10 jatos a cada 20 minutos na 1ª hora, e prednisolona 1–2 mg/kg/dia (máximo 40 mg) por 3–5 dias",
+    "Antibiótico e corticoide inalatório em dose alta"
+   ],
+   "certa": 2,
+   "exp": "Crise leve a moderada: salbutamol 100 mcg com espaçador, 4–10 jatos a cada 20 min na 1ª hora, e prednisolona oral 1–2 mg/kg/dia, máximo 40 mg, por 3–5 dias.",
+   "erradas": [
+    "Aminofilina não é tratamento inicial.",
+    "O fenoterol no SUS deve ser usado com corticoide inalatório, e a crise moderada precisa de corticoide sistêmico e reavaliação.",
+    "",
+    "Antibiótico não trata crise de asma."
+   ]
+  },
+  {
+   "id": "asma12",
+   "tema": "asma",
+   "sub": "Asma: crise",
+   "enun": "Após a 1ª hora de tratamento de uma crise de asma, criança de 9 anos está sem tiragem, SpO₂ 97%, falando normalmente. Na alta, qual orientação está correta?",
+   "ops": [
+    "Suspender todos os medicamentos",
+    "Manter só o salbutamol, sem corticoide",
+    "Iniciar antibiótico por 7 dias",
+    "Manter prednisolona até completar 3–5 dias, salbutamol se necessário, revisar o tratamento de manutenção e a técnica inalatória, e retorno precoce"
+   ],
+   "certa": 3,
+   "exp": "Após a crise, completa-se o curso curto de prednisolona (3–5 dias), mantém-se o resgate, revisa-se o controlador (crise indica controle inadequado), a técnica e o plano de ação, com retorno precoce.",
+   "erradas": [
+    "A prednisolona deve ser completada.",
+    "Após a crise, o controle precisa ser revisto, incluindo o corticoide inalatório.",
+    "Sem indicação de antibiótico.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Miguel tem 3 meses, coriza há 3 dias, sibilos e crepitações, FR 64, SpO₂ 91%, mama metade.",
+   "perg": "Diagnóstico e gravidade?",
+   "ops": [
+    "Bronquiolite moderada a grave: internar",
+    "Asma: salbutamol e alta",
+    "Pneumonia bacteriana: antibiótico"
+   ],
+   "certa": 0,
+   "fb": "Bronquiolite (< 2 anos, pródromo viral, sibilos e crepitações). SpO₂ < 92% persistente e redução da alimentação são critérios de internação.",
+   "errado": [
+    "",
+    "Asma não se diagnostica no 1º episódio aos 3 meses.",
+    "O quadro é viral; antibiótico não é rotina."
+   ]
+  },
+  {
+   "texto": "Internado. SpO₂ 91% persistente, tiragem moderada.",
+   "perg": "Medida respiratória?",
+   "ops": [
+    "O₂ por cateter nasal; alto fluxo se piorar",
+    "Salbutamol a cada 4 h",
+    "Corticoide EV"
+   ],
+   "certa": 0,
+   "fb": "O₂ se SpO₂ ≤ 92% persistente ou esforço; alto fluxo para moderados/graves.",
+   "errado": [
+    "",
+    "Broncodilatador não é rotina.",
+    "Corticoide não é recomendado."
+   ]
+  },
+  {
+   "texto": "Ele mama pouco e cansa.",
+   "perg": "E a alimentação?",
+   "ops": [
+    "Jejum até melhorar",
+    "Sonda nasogástrica ou hidratação venosa isotônica se a via oral falhar",
+    "Soro hipotônico EV"
+   ],
+   "certa": 1,
+   "fb": "Se a via oral falha, sonda ou venosa com solução isotônica; soro hipotônico não deve ser usado.",
+   "errado": [
+    "Jejum prolongado desidrata.",
+    "",
+    "Soluções hipotônicas são contraindicadas."
+   ]
+  },
+  {
+   "texto": "A residente sugere nebulizar com salina hipertônica 3%.",
+   "perg": "Conduta?",
+   "ops": [
+    "Fazer a cada 4 h",
+    "Não fazer de rotina (Guia MS 2026)",
+    "Fazer com salbutamol junto"
+   ],
+   "certa": 1,
+   "fb": "O guia do MS não recomenda salina hipertônica de rotina.",
+   "errado": [
+    "Não é recomendada.",
+    "",
+    "Também não."
+   ]
+  },
+  {
+   "texto": "Miguel melhora. A mãe está grávida de novo, de 24 semanas.",
+   "perg": "Como proteger o próximo bebê?",
+   "ops": [
+    "Nada a fazer",
+    "Vacina contra VSR para a mãe a partir de 28 semanas",
+    "Nirsevimabe para todo bebê a termo"
+   ],
+   "certa": 1,
+   "fb": "A vacina materna contra VSR, a partir da 28ª semana, protege o bebê nos primeiros meses.",
+   "errado": [
+    "Existe prevenção.",
+    "",
+    "O nirsevimabe no SUS é para prematuros e crianças com comorbidades."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "asma1",
+   "Bronquiolite: definição",
+   "< 2 anos, infecção viral (VSR) das vias aéreas inferiores, diagnóstico clínico"
+  ],
+  [
+   "asma2",
+   "Bronquiolite: internação absoluta",
+   "Apneia · mau estado · SpO₂ < 92% persistente · desidratação · recusa alimentar · < 2 meses"
+  ],
+  [
+   "asma3",
+   "Bronquiolite: O₂",
+   "SpO₂ ≤ 92% persistente ou esforço · alto fluxo se moderada/grave"
+  ],
+  [
+   "asma4",
+   "Bronquiolite: não usar de rotina",
+   "Broncodilatador · corticoide · adrenalina · salina hipertônica · montelucaste · antibiótico"
+  ],
+  [
+   "asma5",
+   "Gravidade da bronquiolite",
+   "Leve > 92% · moderada 90–92% · grave < 90%"
+  ],
+  [
+   "asma6",
+   "Vacina contra VSR",
+   "Gestante a partir de 28 semanas"
+  ],
+  [
+   "asma7",
+   "Nirsevimabe (SUS)",
+   "Prematuro ≤ 36s6d < 6 meses (1ª temporada) · comorbidade < 24 meses"
+  ],
+  [
+   "asma8",
+   "Sazonalidade do VSR",
+   "Fevereiro a agosto"
+  ],
+  [
+   "asma9",
+   "Asma < 6 anos: diagnóstico",
+   "Sibilância recorrente + exclusão de outras causas + resposta ao tratamento"
+  ],
+  [
+   "asma10",
+   "Reversibilidade",
+   "VEF₁ ↑ ≥ 12% (ou PFE ≥ 15%) após broncodilatador"
+  ],
+  [
+   "asma11",
+   "Asma 6–11 anos",
+   "Nunca só SABA; sempre com corticoide inalatório"
+  ],
+  [
+   "asma12",
+   "Etapa 3 (6–11 anos)",
+   "CI + LABA baixa dose · CI dose média · MART dose muito baixa"
+  ],
+  [
+   "asma13",
+   "Budesonida baixa dose (6–11)",
+   "100–200 mcg/dia"
+  ],
+  [
+   "asma14",
+   "Crise: salbutamol",
+   "Spray 100 mcg + espaçador, 4–10 jatos a cada 20 min na 1ª h"
+  ],
+  [
+   "asma15",
+   "Crise: prednisolona",
+   "1–2 mg/kg/dia (máx. 40 mg) por 3–5 dias"
+  ],
+  [
+   "asma16",
+   "Antes de subir a etapa",
+   "Conferir técnica, adesão e gatilhos"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Bronquiolite",
+    "< 2 anos, VSR"
+   ],
+   [
+    "Interna",
+    "apneia · < 2 m · SpO₂ < 92% · recusa"
+   ],
+   [
+    "O₂",
+    "SpO₂ ≤ 92% persistente"
+   ],
+   [
+    "Leve/mod/grave",
+    "> 92 · 90–92 · < 90%"
+   ],
+   [
+    "Vacina VSR",
+    "gestante ≥ 28 sem"
+   ],
+   [
+    "Nirsevimabe",
+    "prematuro < 6 m · comorbidade < 24 m"
+   ],
+   [
+    "VSR",
+    "fev–ago"
+   ],
+   [
+    "Reversibilidade",
+    "VEF₁ ≥ 12%"
+   ],
+   [
+    "Espirometria",
+    "a partir de 6 anos"
+   ],
+   [
+    "6–11 anos",
+    "nunca só SABA"
+   ]
+  ],
+  "doses": [
+   [
+    "Salbutamol na crise",
+    "4–10 jatos/20 min na 1ª h"
+   ],
+   [
+    "Depois",
+    "4–10 jatos a cada 3–4 h ou 6–10 a cada 1–2 h"
+   ],
+   [
+    "Prednisolona",
+    "1–2 mg/kg/dia (máx. 40) · 3–5 dias"
+   ],
+   [
+    "Budesonida baixa (6–11)",
+    "100–200 mcg/dia"
+   ],
+   [
+    "Beclometasona baixa (≤ 5)",
+    "100 mcg (partícula padrão)"
+   ]
+  ]
+ },
+ "fixe": {
+  "asma-bva": [
+   [
+    "Na bronquiolite, o salbutamol deve ser usado de rotina.",
+    false,
+    "Não é recomendado."
+   ],
+   [
+    "Idade < 2 meses é critério absoluto de internação.",
+    true,
+    "Risco de apneia."
+   ],
+   [
+    "O diagnóstico de bronquiolite é clínico.",
+    true,
+    "Sem RX de rotina."
+   ]
+  ],
+  "asma-prev": [
+   [
+    "Nirsevimabe é indicado para prematuros ≤ 36s6d com menos de 6 meses.",
+    true,
+    "Na 1ª temporada."
+   ],
+   [
+    "A vacina materna contra VSR é feita a partir de 20 semanas.",
+    false,
+    "A partir de 28 semanas."
+   ]
+  ],
+  "asma-dx": [
+   [
+    "Asma em menores de 6 anos exige espirometria.",
+    false,
+    "Diagnóstico clínico."
+   ],
+   [
+    "Aumento de 12% no VEF₁ indica reversibilidade.",
+    true,
+    "Apoia o diagnóstico."
+   ]
+  ],
+  "asma-trat": [
+   [
+    "Criança de 8 anos com asma leve pode usar só salbutamol.",
+    false,
+    "Sempre com CI."
+   ],
+   [
+    "Na crise, prednisolona 1–2 mg/kg/dia por 3–5 dias.",
+    true,
+    "Máximo 40 mg."
+   ]
+  ]
+ },
+ "mapa": {
+  "Bronquiolite": "asma-bva",
+  "Prevenção do VSR": "asma-prev",
+  "Asma: diagnóstico": "asma-dx",
+  "Asma: tratamento": "asma-trat",
+  "Asma: crise": "asma-trat"
+ },
+ "mudancas": [
+  "Guia de bronquiolite do MS (2026): sem salina hipertônica, broncodilatador, corticoide, adrenalina ou antibiótico de rotina.",
+  "Nirsevimabe no SUS (NT 31/2026): prematuros ≤ 36s6d < 6 meses e comorbidades até 24 meses.",
+  "Vacina contra VSR na gestante a partir de 28 semanas.",
+  "PCDT Asma 2026 (Portaria Conjunta nº 43).",
+  "GINA: crianças de 6–11 anos não devem usar só SABA; MART a partir da etapa 3."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  CRIANÇA QUE CHIA             │\n└───────────────────────────────┘\n< 2 anos, 1º episódio, coriza antes\n → BRONQUIOLITE (VSR)\n   interna: apneia · <2m · SpO₂<92 · recusa\n   O₂ se ≤92 · lavar nariz · hidratar\n   NÃO: β2 · corticoide · sal 3% · ATB\nrecorrente, atopia, responde ao β2\n → ASMA\n   <6a: clínico · ≥6a: VEF₁ +12%\n   6–11a: nunca só SABA → CI\n   crise: salbutamol 4–10 jatos/20min\n          prednisolona 1–2 mg/kg 3–5 d"
+}

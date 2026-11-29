@@ -1,0 +1,556 @@
+{
+ "id": "exant",
+ "diretriz": "Ministério da Saúde (sarampo 2025/2026, varicela) e SBP (Kawasaki)",
+ "revisado": "2026-11",
+ "referencias": [
+  "cremalexant",
+  "spsarampoinf2025",
+  "nt324_2026",
+  "nt344_2025",
+  "gvsvaricela",
+  "sbpkawasaki2019",
+  "spsarampo"
+ ],
+ "questoes": [
+  {
+   "id": "exant1",
+   "tema": "exant",
+   "sub": "Diagnóstico diferencial",
+   "enun": "Lactente de 11 meses apresentou febre de 39,5–40 °C por 3 dias, mantendo-se ativo e brincando entre os picos. No 4º dia a febre desapareceu e surgiu exantema maculopapular róseo no tronco, que se espalhou para o pescoço. Qual o diagnóstico mais provável?",
+   "ops": [
+    "Exantema súbito (roséola)",
+    "Sarampo",
+    "Escarlatina",
+    "Doença de Kawasaki"
+   ],
+   "certa": 0,
+   "exp": "Febre alta por 3–5 dias com bom estado geral e exantema no tronco quando a febre cede é o quadro clássico do exantema súbito (herpesvírus humano 6).",
+   "erradas": [
+    "",
+    "No sarampo há pródromo catarral intenso, Koplik e exantema craniocaudal com febre.",
+    "A escarlatina tem faringite e exantema áspero, sem esse padrão de febre.",
+    "No Kawasaki a febre persiste ≥ 5 dias com outros critérios."
+   ]
+  },
+  {
+   "id": "exant2",
+   "tema": "exant",
+   "sub": "Diagnóstico diferencial",
+   "enun": "Menina de 7 anos apresenta eritema intenso nas bochechas, como se tivesse levado um tapa, poupando a região perioral, seguido 2 dias depois de exantema rendilhado nos membros, que piora com o calor. Sem febre importante. Qual o agente etiológico?",
+   "ops": [
+    "Herpesvírus humano 6",
+    "Parvovírus B19",
+    "Streptococcus pyogenes",
+    "Vírus da rubéola"
+   ],
+   "certa": 1,
+   "exp": "Face esbofeteada seguida de exantema rendilhado e recorrente nos membros é o eritema infeccioso, causado pelo parvovírus B19.",
+   "erradas": [
+    "Causa o exantema súbito.",
+    "",
+    "Causa a escarlatina.",
+    "A rubéola tem exantema craniocaudal e gânglios retroauriculares/occipitais."
+   ]
+  },
+  {
+   "id": "exant3",
+   "tema": "exant",
+   "sub": "Diagnóstico diferencial",
+   "enun": "Menino de 6 anos com febre e dor de garganta há 1 dia, evoluindo com exantema eritematoso difuso e áspero ao toque, mais intenso nas dobras (linhas), palidez perioral e língua avermelhada com papilas salientes. Qual a conduta?",
+   "ops": [
+    "Sintomáticos apenas, pois é viral",
+    "Imunoglobulina EV 2 g/kg",
+    "Antibiótico como na faringite estreptocócica (penicilina ou amoxicilina)",
+    "Aciclovir oral"
+   ],
+   "certa": 2,
+   "exp": "Exantema em lixa, sinal de Pastia, sinal de Filatov e língua em framboesa com faringite: escarlatina, por estreptococo do grupo A. Trata-se com penicilina ou amoxicilina, prevenindo febre reumática.",
+   "erradas": [
+    "É bacteriana e precisa de antibiótico.",
+    "Tratamento do Kawasaki.",
+    "",
+    "Antiviral não tem indicação."
+   ]
+  },
+  {
+   "id": "exant4",
+   "tema": "exant",
+   "sub": "Sarampo",
+   "enun": "Menino de 4 anos, com 2 doses registradas de tríplice viral, apresenta febre há 4 dias, coriza, tosse, conjuntivite e, há 1 dia, exantema maculopapular que começou atrás das orelhas e na face. Qual a conduta adequada em relação à vigilância?",
+   "ops": [
+    "Não notificar, pois é vacinado",
+    "Notificar apenas se a sorologia vier positiva",
+    "Aguardar a evolução por 7 dias",
+    "Notificar como caso suspeito em até 24 horas e coletar sorologia e RT-PCR no primeiro atendimento"
+   ],
+   "certa": 3,
+   "exp": "Caso suspeito é todo paciente com febre e exantema maculopapular acompanhado de tosse, coriza ou conjuntivite, independentemente da idade e da situação vacinal. Notificação imediata (até 24 h) e coleta no primeiro atendimento.",
+   "erradas": [
+    "A definição independe da vacinação.",
+    "A notificação é feita na suspeita.",
+    "Atrasar prejudica o bloqueio.",
+    ""
+   ]
+  },
+  {
+   "id": "exant5",
+   "tema": "exant",
+   "sub": "Sarampo",
+   "enun": "Lactente de 10 meses, internado com suspeita de sarampo, exantema iniciado há 1 dia. Qual a precaução de isolamento e por quanto tempo, segundo o Ministério da Saúde?",
+   "ops": [
+    "Precaução para aerossóis (N95, quarto privativo) até 4 dias após o início do exantema",
+    "Precaução de contato por 7 dias",
+    "Precaução para gotículas até o fim da febre",
+    "Nenhuma, se a mãe for vacinada"
+   ],
+   "certa": 0,
+   "exp": "O sarampo é transmitido por aerossóis: quarto privativo, porta fechada e N95, até 4 dias após o início do exantema (ou toda a doença no imunodeprimido).",
+   "erradas": [
+    "",
+    "Não é a via principal de transmissão.",
+    "Gotículas não bastam: a transmissão é por aerossol.",
+    "A vacinação da mãe não protege os outros pacientes."
+   ]
+  },
+  {
+   "id": "exant6",
+   "tema": "exant",
+   "sub": "Sarampo",
+   "enun": "Durante investigação de caso suspeito de sarampo, com exantema iniciado há 3 dias, quais amostras devem ser coletadas segundo a Nota Técnica do Ministério da Saúde?",
+   "ops": [
+    "Apenas hemograma",
+    "Sangue para sorologia (IgM) e swab de orofaringe/nasofaringe e urina para RT-PCR, de preferência no primeiro atendimento",
+    "Somente líquor",
+    "Apenas swab, após 15 dias do exantema"
+   ],
+   "certa": 1,
+   "exp": "Sorologia IgM até 30 dias do exantema e RT-PCR em swab (preferencialmente até 7 dias, máximo 14) e urina (até 7, máximo 10 dias). A coleta deve ser feita, de preferência, no primeiro atendimento.",
+   "erradas": [
+    "Hemograma não confirma sarampo.",
+    "",
+    "Líquor não é amostra de rotina.",
+    "Após 14 dias, o swab perde a janela."
+   ]
+  },
+  {
+   "id": "exant7",
+   "tema": "exant",
+   "sub": "Sarampo",
+   "enun": "Durante uma investigação de surto em uma creche, a enfermeira da UBS pergunta ao médico qual é o período de transmissibilidade do sarampo, para definir quais crianças tiveram contato de risco com o caso índice. Qual a resposta correta?",
+   "ops": [
+    "Do início da febre até o desaparecimento do exantema",
+    "Apenas durante o pródromo",
+    "De 6 dias antes até 4 dias após o aparecimento do exantema",
+    "Até 21 dias após o exantema"
+   ],
+   "certa": 2,
+   "exp": "O sarampo é transmitido de 6 dias antes até 4 dias depois do início do exantema (pode ser mais longo em imunodeprimidos).",
+   "erradas": [
+    "Não corresponde ao período definido.",
+    "Também transmite depois do início do exantema.",
+    "",
+    "Período longo demais."
+   ]
+  },
+  {
+   "id": "exant8",
+   "tema": "exant",
+   "sub": "Varicela",
+   "enun": "Menino de 5 anos, previamente saudável, com varicela há 2 dias, febre de 38,5 °C e prurido intenso. A avó sugere dar AAS para a febre. Qual a orientação?",
+   "ops": [
+    "AAS em dose antitérmica está liberado",
+    "Aciclovir EV por 14 dias",
+    "Iniciar antibiótico profilático",
+    "Contraindicar AAS pelo risco de síndrome de Reye; usar paracetamol e cuidados com a pele"
+   ],
+   "certa": 3,
+   "exp": "AAS é contraindicado na varicela pelo risco de síndrome de Reye. Na criança saudável, tratamento sintomático; aciclovir oral só em grupos de risco.",
+   "erradas": [
+    "Risco de síndrome de Reye.",
+    "Aciclovir EV é para imunodeprimidos ou casos graves.",
+    "Antibiótico só se houver infecção bacteriana secundária.",
+    ""
+   ]
+  },
+  {
+   "id": "exant9",
+   "tema": "exant",
+   "sub": "Varicela",
+   "enun": "Criança de 6 anos com varicela iniciada há 6 dias. A mãe quer saber quando pode voltar à escola. Ao exame, todas as lesões estão em fase de crosta, sem febre. Qual a orientação?",
+   "ops": [
+    "Pode voltar, pois todas as lesões estão em crosta",
+    "Só após 21 dias do início",
+    "Só após as crostas caírem totalmente",
+    "Só após exame de PCR negativo"
+   ],
+   "certa": 0,
+   "exp": "A varicela é transmissível de 1–2 dias antes do exantema até todas as lesões virarem crosta; a criança volta à escola quando todas estão em crosta.",
+   "erradas": [
+    "",
+    "Não é necessário esperar 21 dias.",
+    "Não é necessário esperar as crostas caírem.",
+    "Não se usa exame para liberar."
+   ]
+  },
+  {
+   "id": "exant10",
+   "tema": "exant",
+   "sub": "Varicela",
+   "enun": "Criança de 3 anos em quimioterapia para leucemia teve contato com primo com varicela há 3 dias. Nunca teve varicela. Qual a conduta?",
+   "ops": [
+    "Vacina contra varicela imediatamente",
+    "Imunoglobulina antivaricela-zóster no CRIE, pois está dentro de 96 horas",
+    "Observar e tratar se surgir a doença",
+    "Aciclovir EV profilático por 14 dias"
+   ],
+   "certa": 1,
+   "exp": "Imunodeprimido suscetível: imunoglobulina antivaricela-zóster em até 96 horas. A vacina (viva) é contraindicada nele.",
+   "erradas": [
+    "Vacina viva é contraindicada em imunodeprimido grave.",
+    "",
+    "O risco de varicela grave exige profilaxia.",
+    "Não é a profilaxia preconizada."
+   ]
+  },
+  {
+   "id": "exant11",
+   "tema": "exant",
+   "sub": "Kawasaki",
+   "enun": "Menino de 2 anos com febre há 6 dias, hiperemia conjuntival bilateral sem secreção, lábios fissurados, língua em framboesa, edema de mãos e pés e exantema polimorfo no tronco. Sem melhora com amoxicilina. Qual a conduta?",
+   "ops": [
+    "Trocar para amoxicilina-clavulanato",
+    "Prednisolona oral e alta",
+    "Imunoglobulina humana EV 2 g/kg em dose única + AAS, e ecocardiograma",
+    "Aguardar o 10º dia de febre para confirmar"
+   ],
+   "certa": 2,
+   "exp": "Doença de Kawasaki clássica (febre ≥ 5 dias + 4 de 5 critérios). Tratamento: imunoglobulina 2 g/kg até o 10º dia de febre, AAS e ecocardiograma na suspeita.",
+   "erradas": [
+    "Não é infecção bacteriana.",
+    "Corticoide não substitui a imunoglobulina.",
+    "",
+    "O tratamento deve ser feito antes do 10º dia para prevenir aneurismas."
+   ]
+  },
+  {
+   "id": "exant12",
+   "tema": "exant",
+   "sub": "Kawasaki",
+   "enun": "Menina de 3 anos, internada com diagnóstico de doença de Kawasaki no 6º dia de febre, vai receber imunoglobulina humana endovenosa. A mãe pergunta qual o principal objetivo de fazer o tratamento rapidamente. Qual a principal complicação que o tratamento precoce visa prevenir?",
+   "ops": [
+    "Glomerulonefrite",
+    "Febre reumática",
+    "Encefalite",
+    "Aneurismas de artérias coronárias"
+   ],
+   "certa": 3,
+   "exp": "A imunoglobulina até o 10º dia reduz as lesões coronarianas de cerca de 25% para menos de 4%. O seguimento com ecocardiograma busca ectasias e aneurismas.",
+   "erradas": [
+    "Não é complicação típica do Kawasaki.",
+    "Complicação da faringite estreptocócica, não do Kawasaki.",
+    "Não é a complicação-alvo.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Laura: febre há 6 dias, conjuntivite sem secreção, lábios rachados, língua em framboesa, mãos e pés inchados, exantema, linfonodo de 2 cm.",
+   "perg": "Diagnóstico?",
+   "ops": [
+    "Doença de Kawasaki clássica",
+    "Escarlatina resistente à amoxicilina",
+    "Sarampo"
+   ],
+   "certa": 0,
+   "fb": "Febre ≥ 5 dias + 5 de 5 critérios: Kawasaki.",
+   "errado": [
+    "",
+    "Escarlatina responde à amoxicilina e não tem conjuntivite e edema de extremidades.",
+    "Sarampo tem pródromo catarral e exantema craniocaudal; ainda assim, sem tosse/coriza o padrão é de Kawasaki."
+   ]
+  },
+  {
+   "texto": "Exames: PCR 12 mg/dL, VHS 78, plaquetas normais.",
+   "perg": "Qual exame não pode faltar?",
+   "ops": [
+    "Ecocardiograma",
+    "Sorologia para sarampo",
+    "Hemocultura apenas"
+   ],
+   "certa": 0,
+   "fb": "Ecocardiograma na suspeita, e repetir com 1–2 e 6–8 semanas.",
+   "errado": [
+    "",
+    "Não é a hipótese.",
+    "Não define a conduta."
+   ]
+  },
+  {
+   "texto": "Ecocardiograma inicial normal.",
+   "perg": "Tratamento?",
+   "ops": [
+    "Imunoglobulina EV 2 g/kg + AAS",
+    "Aguardar alteração no eco",
+    "Só AAS em dose baixa"
+   ],
+   "certa": 0,
+   "fb": "Trata-se mesmo com eco normal, até o 10º dia de febre.",
+   "errado": [
+    "",
+    "Esperar aumenta o risco de aneurisma.",
+    "AAS isolado não previne as lesões coronarianas."
+   ]
+  },
+  {
+   "texto": "Ela fica sem febre por 2 dias.",
+   "perg": "E o AAS?",
+   "ops": [
+    "Suspender",
+    "Reduzir para 3–5 mg/kg/dia por 6–8 semanas",
+    "Manter dose alta por 1 ano"
+   ],
+   "certa": 1,
+   "fb": "Após 2 dias afebril, AAS em dose baixa (3–5 mg/kg/dia) por 6–8 semanas se não houver lesão coronariana.",
+   "errado": [
+    "Mantém-se a dose antiagregante.",
+    "",
+    "Dose alta prolongada não é indicada."
+   ]
+  },
+  {
+   "texto": "Na alta, a mãe pergunta sobre seguimento.",
+   "perg": "Quando repetir o eco?",
+   "ops": [
+    "Só se tiver dor no peito",
+    "Com 1–2 semanas e 6–8 semanas",
+    "Anualmente"
+   ],
+   "certa": 1,
+   "fb": "Eco na suspeita, com 1–2 e 6–8 semanas; mais vezes se houver aneurisma.",
+   "errado": [
+    "As lesões podem ser silenciosas.",
+    "",
+    "Seguimento inicial é mais próximo."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "exant1",
+   "Sarampo: caso suspeito",
+   "Febre + exantema maculopapular + tosse, coriza ou conjuntivite (qualquer idade/vacina)"
+  ],
+  [
+   "exant2",
+   "Sarampo: transmissão",
+   "6 dias antes até 4 dias após o exantema"
+  ],
+  [
+   "exant3",
+   "Sarampo: notificação",
+   "Imediata, até 24 h · investigação em 48 h · bloqueio em 72 h"
+  ],
+  [
+   "exant4",
+   "Sarampo: exames",
+   "IgM ≤ 30 d · RT-PCR swab ≤ 7 (máx. 14) d · urina ≤ 7 (máx. 10) d"
+  ],
+  [
+   "exant5",
+   "Sarampo: isolamento",
+   "Aerossóis (N95) até 4 dias após o exantema"
+  ],
+  [
+   "exant6",
+   "Sinal de Koplik",
+   "Sarampo"
+  ],
+  [
+   "exant7",
+   "Gânglios retroauriculares/occipitais",
+   "Rubéola"
+  ],
+  [
+   "exant8",
+   "Face esbofeteada + rendilhado",
+   "Eritema infeccioso (parvovírus B19)"
+  ],
+  [
+   "exant9",
+   "Febre alta + bom estado → exantema quando a febre cede",
+   "Exantema súbito"
+  ],
+  [
+   "exant10",
+   "Pastia, Filatov, língua em framboesa, lixa",
+   "Escarlatina (estreptococo A)"
+  ],
+  [
+   "exant11",
+   "Varicela: transmissão",
+   "1–2 dias antes até todas as lesões em crosta"
+  ],
+  [
+   "exant12",
+   "Varicela: AAS",
+   "Proibido (síndrome de Reye)"
+  ],
+  [
+   "exant13",
+   "Varicela: aciclovir",
+   "Grupos de risco VO 5 d · imunodeprimido/grave EV 7–14 d · ideal em 24 h"
+  ],
+  [
+   "exant14",
+   "Kawasaki: critérios",
+   "Febre ≥ 5 d + 4 de 5: conjuntiva, boca, extremidades, exantema, linfonodo ≥ 1,5 cm"
+  ],
+  [
+   "exant15",
+   "Kawasaki: tratamento",
+   "IGIV 2 g/kg até o 10º dia + AAS; depois 3–5 mg/kg/dia por 6–8 semanas"
+  ],
+  [
+   "exant16",
+   "Kawasaki: eco",
+   "Na suspeita, 1–2 e 6–8 semanas"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Sarampo transmite",
+    "6 dias antes → 4 dias depois"
+   ],
+   [
+    "Notificação",
+    "até 24 h"
+   ],
+   [
+    "Bloqueio vacinal",
+    "72 h"
+   ],
+   [
+    "Isolamento sarampo",
+    "até 4 dias após exantema"
+   ],
+   [
+    "IgM",
+    "até 30 dias"
+   ],
+   [
+    "RT-PCR swab",
+    "≤ 7 dias (máx. 14)"
+   ],
+   [
+    "Varicela transmite",
+    "1–2 dias antes → crostas"
+   ],
+   [
+    "Vacina varicela pós-exposição",
+    "120 h"
+   ],
+   [
+    "IGHVZ",
+    "96 h"
+   ],
+   [
+    "Kawasaki",
+    "febre ≥ 5 d + 4/5"
+   ],
+   [
+    "Linfonodo Kawasaki",
+    "≥ 1,5 cm"
+   ],
+   [
+    "IGIV",
+    "até 10º dia"
+   ]
+  ],
+  "doses": [
+   [
+    "Imunoglobulina (Kawasaki)",
+    "2 g/kg EV dose única"
+   ],
+   [
+    "AAS fase aguda",
+    "30–50 ou 50–80 mg/kg/dia"
+   ],
+   [
+    "AAS manutenção",
+    "3–5 mg/kg/dia 6–8 sem"
+   ],
+   [
+    "Aciclovir varicela",
+    "VO 5 d (risco) · EV 7–14 d (grave)"
+   ]
+  ]
+ },
+ "fixe": {
+  "exant-dif": [
+   [
+    "Manchas de Koplik são típicas do sarampo.",
+    true,
+    "Na mucosa oral, no pródromo."
+   ],
+   [
+    "No exantema súbito, o exantema surge no pico da febre.",
+    false,
+    "Quando a febre cede."
+   ]
+  ],
+  "exant-sarampo": [
+   [
+    "Criança vacinada não pode ser caso suspeito de sarampo.",
+    false,
+    "Independe da vacina."
+   ],
+   [
+    "O sarampo é notificado em até 24 horas.",
+    true,
+    "Notificação imediata."
+   ],
+   [
+    "O isolamento do sarampo é por gotículas.",
+    false,
+    "Por aerossóis (N95)."
+   ]
+  ],
+  "exant-varicela": [
+   [
+    "Na varicela, a criança volta à escola quando todas as lesões estão em crosta.",
+    true,
+    "Fim da transmissão."
+   ],
+   [
+    "Todo caso de varicela deve receber aciclovir.",
+    false,
+    "Só grupos de risco e graves."
+   ]
+  ],
+  "exant-kawasaki": [
+   [
+    "Kawasaki clássico: febre ≥ 5 dias + 4 de 5 critérios.",
+    true,
+    "Existem formas incompletas."
+   ],
+   [
+    "A imunoglobulina deve ser dada até o 10º dia de febre.",
+    true,
+    "2 g/kg, dose única."
+   ]
+  ]
+ },
+ "mapa": {
+  "Diagnóstico diferencial": "exant-dif",
+  "Sarampo": "exant-sarampo",
+  "Varicela": "exant-varicela",
+  "Kawasaki": "exant-kawasaki"
+ },
+ "mudancas": [
+  "Notas Técnicas do MS 2025–2026 sobre sarampo: notificação em 24 h, coleta no 1º atendimento, janelas de RT-PCR e isolamento por aerossóis até 4 dias após o exantema.",
+  "Caso suspeito de sarampo independe da situação vacinal."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  FEBRE + MANCHAS              │\n└───────────────────────────────┘\ntosse+coriza+conjuntivite → SARAMPO\n  Koplik · craniocaudal · notificar 24h\n  6 antes / 4 depois · N95 · vit A\ngânglio occipital → RUBÉOLA\ntapa na cara + rendilhado → PARVO B19\nfebre alta, bem, manchas depois → SÚBITO\nvários estágios, prurido → VARICELA\n  sem AAS · volta com crostas\nlixa + Pastia + Filatov → ESCARLATINA\nfebre ≥5d + 4/5 → KAWASAKI\n  IGIV 2 g/kg até 10º dia + AAS · eco"
+}

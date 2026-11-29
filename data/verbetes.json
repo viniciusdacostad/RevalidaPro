@@ -2521,5 +2521,320 @@
    ]
   ],
   "sec": "trauma-adj"
+ },
+ "bcg": {
+  "tipo": "Bulário",
+  "nome": "Vacina BCG",
+  "resumo": "Vacina viva atenuada contra as formas graves da tuberculose (meníngea e miliar) na criança.",
+  "campos": [
+   [
+    "Quando",
+    "Ao nascer, dose única (0,05 mL ID no braço direito, < 1 ano)"
+   ],
+   [
+    "Peso",
+    "Adiar se < 2 kg"
+   ],
+   [
+    "Até",
+    "4 anos, 11 meses e 29 dias, se assintomática e sem imunodepressão"
+   ],
+   [
+    "Sem cicatriz",
+    "Com dose registrada: não revacinar (desde 2019)"
+   ],
+   [
+    "Evolução normal",
+    "Pápula → úlcera → crosta → cicatriz, sem curativo"
+   ],
+   [
+    "Contraindicação",
+    "Imunodepressão grave"
+   ]
+  ],
+  "sec": "vacinas-esp",
+  "sus": true
+ },
+ "vacvivas": {
+  "tipo": "Tabela",
+  "nome": "Vacinas vivas atenuadas",
+  "resumo": "As vacinas do calendário feitas com microrganismo vivo enfraquecido. Exigem mais cuidado.",
+  "campos": [
+   [
+    "Quais",
+    "BCG, rotavírus, febre amarela, tríplice viral, tetraviral, varicela, dengue"
+   ],
+   [
+    "Contraindicadas",
+    "Imunodepressão grave, gestação (rotina)"
+   ],
+   [
+    "Intervalo",
+    "Injetáveis: mesmo dia ou 30 dias"
+   ],
+   [
+    "< 2 anos",
+    "Tríplice/tetraviral e febre amarela: 30 dias entre elas"
+   ],
+   [
+    "Imunossupressor",
+    "Vivas 14–30 dias antes ou 3–6 meses após o fim"
+   ],
+   [
+    "Truque",
+    "BRoTaFeVaDe"
+   ]
+  ],
+  "sec": "vacinas-regras"
+ },
+ "ferroped": {
+  "tipo": "Bulário",
+  "nome": "Ferro na criança (profilaxia e tratamento)",
+  "resumo": "Prevenção e tratamento da deficiência de ferro no lactente, segundo a SBP 2026 (igual ao Programa Nacional de Suplementação de Ferro).",
+  "campos": [
+   [
+    "Termo, peso adequado",
+    "10–12,5 mg/dia de ferro elementar, 6–24 m, 2 ciclos de 3 meses com pausa de 3"
+   ],
+   [
+    "Leite de vaca",
+    "Pode precisar iniciar por volta de 4 meses"
+   ],
+   [
+    "Pré-termo/baixo peso",
+    "Desde 30 dias: 2 mg/kg (1.500–2.500 g), 3 mg/kg (1.000–1.500 g), 4 mg/kg (< 1.000 g); 12–24 m: 1 mg/kg"
+   ],
+   [
+    "Tratamento",
+    "3–6 mg/kg/dia, 3–6 meses; Hb em 30–45 dias (↑ ≥ 1 g/dL)"
+   ],
+   [
+    "Anemia (OMS 2024)",
+    "6–23 m: Hb < 10,5 · 24–59 m: < 11"
+   ],
+   [
+    "Efeitos",
+    "Escurecimento das fezes, dentes, desconforto gástrico"
+   ]
+  ],
+  "sec": "puer-supl",
+  "sus": true
+ },
+ "coracaozinho": {
+  "tipo": "Exame",
+  "nome": "Teste do coraçãozinho (oximetria de pulso)",
+  "resumo": "Triagem de cardiopatia congênita crítica antes da alta, em RN > 34 semanas aparentemente saudável.",
+  "campos": [
+   [
+    "Quando",
+    "24 a 48 horas de vida, antes da alta"
+   ],
+   [
+    "Onde",
+    "Membro superior direito e um membro inferior"
+   ],
+   [
+    "Normal",
+    "SpO₂ ≥ 95% nos dois e diferença < 3%"
+   ],
+   [
+    "Alterado",
+    "< 95% ou diferença ≥ 3% → repetir em 1 h"
+   ],
+   [
+    "Persistiu",
+    "Ecocardiograma em até 24 h"
+   ],
+   [
+    "Limite",
+    "Pode não detectar coarctação; não substitui o exame físico"
+   ]
+  ],
+  "sec": "neo-triagens",
+  "sus": true
+ },
+ "nirsevimabe": {
+  "tipo": "Bulário",
+  "nome": "Nirsevimabe",
+  "resumo": "Anticorpo monoclonal de longa duração contra o VSR, aplicado no bebê em dose única por temporada.",
+  "campos": [
+   [
+    "Prematuro",
+    "IG ≤ 36s6d, < 6 meses, 1ª temporada"
+   ],
+   [
+    "Comorbidade",
+    "< 24 meses, até a 2ª temporada"
+   ],
+   [
+    "Comorbidades",
+    "DPC da prematuridade, cardiopatia significativa, imunodepressão grave, fibrose cística, doença neuromuscular grave, Down, anomalia de via aérea"
+   ],
+   [
+    "Temporada",
+    "Fevereiro a agosto"
+   ],
+   [
+    "Dose",
+    "Por peso, conforme o guia do PNI"
+   ],
+   [
+    "Via",
+    "Intramuscular"
+   ]
+  ],
+  "sec": "asma-prev",
+  "sus": "com critérios"
+ },
+ "salbutamol": {
+  "tipo": "Bulário",
+  "nome": "Salbutamol",
+  "resumo": "Broncodilatador β2-agonista de curta ação (SABA), resgate na asma.",
+  "campos": [
+   [
+    "Apresentação SUS",
+    "Spray 100 mcg/jato; solução 5 mg/mL"
+   ],
+   [
+    "Crise leve/moderada",
+    "4–10 jatos com espaçador a cada 20 min na 1ª h"
+   ],
+   [
+    "Depois",
+    "4–10 jatos a cada 3–4 h ou 6–10 a cada 1–2 h"
+   ],
+   [
+    "6–11 anos",
+    "Nunca isolado na manutenção: sempre com corticoide inalatório"
+   ],
+   [
+    "Bronquiolite",
+    "Não recomendado de rotina"
+   ],
+   [
+    "Efeitos",
+    "Taquicardia, tremor, hipocalemia"
+   ]
+  ],
+  "sec": "asma-trat",
+  "sus": true
+ },
+ "zinco": {
+  "tipo": "Bulário",
+  "nome": "Zinco (diarreia)",
+  "resumo": "Suplemento indicado para toda criança menor de 5 anos com diarreia.",
+  "campos": [
+   [
+    "Até 6 meses",
+    "10 mg/dia"
+   ],
+   [
+    "6 meses a < 5 anos",
+    "20 mg/dia"
+   ],
+   [
+    "Duração",
+    "1 vez ao dia, 10 a 14 dias"
+   ],
+   [
+    "Quando",
+    "Plano A, B ou C, junto com a reidratação"
+   ]
+  ],
+  "sec": "diarreia-remed",
+  "sus": true
+ },
+ "holliday": {
+  "tipo": "Fórmula",
+  "nome": "Holliday-Segar (manutenção hídrica)",
+  "resumo": "Volume diário de manutenção pelo peso, usado na fase de manutenção do Plano C.",
+  "campos": [
+   [
+    "Até 10 kg",
+    "100 mL/kg/dia"
+   ],
+   [
+    "10–20 kg",
+    "1.000 mL + 50 mL/kg acima de 10 kg"
+   ],
+   [
+    "> 20 kg",
+    "1.500 mL + 20 mL/kg acima de 20 kg (máx. 2.000 mL no Plano C)"
+   ],
+   [
+    "Solução (Plano C)",
+    "SG 5% : SF 0,9% = 4:1 + KCl 10% 2 mL/100 mL"
+   ],
+   [
+    "Exemplo",
+    "15 kg = 1.000 + 250 = 1.250 mL/dia"
+   ]
+  ],
+  "sec": "diarreia-planos"
+ },
+ "kawasaki": {
+  "tipo": "Critério",
+  "nome": "Doença de Kawasaki (critérios)",
+  "resumo": "Vasculite da infância; o risco é o aneurisma coronariano. Diagnóstico clínico.",
+  "campos": [
+   [
+    "Obrigatório",
+    "Febre ≥ 5 dias"
+   ],
+   [
+    "+ 4 de 5",
+    "Conjuntivite bilateral sem secreção · lábios/boca · extremidades · exantema polimorfo · linfonodo cervical ≥ 1,5 cm"
+   ],
+   [
+    "Incompleto",
+    "20–30%: VHS > 40, PCR > 3 mg/dL, eco alterado ajudam"
+   ],
+   [
+    "Tratamento",
+    "Imunoglobulina 2 g/kg EV até o 10º dia + AAS"
+   ],
+   [
+    "AAS depois",
+    "3–5 mg/kg/dia por 6–8 semanas após 2 dias afebril"
+   ],
+   [
+    "Eco",
+    "Na suspeita, 1–2 e 6–8 semanas"
+   ]
+  ],
+  "sec": "exant-kawasaki"
+ },
+ "aciclovir": {
+  "tipo": "Bulário",
+  "nome": "Aciclovir (varicela)",
+  "resumo": "Antiviral contra o vírus varicela-zóster; não é para toda criança com catapora.",
+  "campos": [
+   [
+    "Criança saudável",
+    "Só grupos de risco (ex.: < 12 anos com doença crônica): VO por 5 dias"
+   ],
+   [
+    "Imunodeprimido ou grave",
+    "EV por 7–14 dias"
+   ],
+   [
+    "Melhor momento",
+    "Nas primeiras 24 h"
+   ],
+   [
+    "Herpes-zóster",
+    "Até 72 h do exantema reduz neuralgia"
+   ],
+   [
+    "Gestante",
+    "Em geral não; exceto complicações"
+   ],
+   [
+    "Cuidado",
+    "Hidratação, ajuste renal"
+   ]
+  ],
+  "sec": "exant-varicela",
+  "sus": true
  }
 }

@@ -1,0 +1,564 @@
+{
+ "id": "neo",
+ "diretriz": "SBP (Reanimação 2021/2022, Icterícia 2021) e Ministério da Saúde",
+ "revisado": "2026-11",
+ "referencias": [
+  "sbpreanim2021",
+  "hcufmgrn2024",
+  "sbpicter2021",
+  "sbpoxim2011",
+  "tan2012",
+  "mstriagem",
+  "nt11_2024",
+  "popvitk"
+ ],
+ "questoes": [
+  {
+   "id": "neo1",
+   "tema": "neo",
+   "sub": "Reanimação",
+   "enun": "RN a termo nasce de parto cesáreo eletivo, com líquido claro. Após os passos iniciais, apresenta respiração irregular e FC de 80 bpm. Qual a conduta?",
+   "ops": [
+    "Iniciar ventilação com pressão positiva com máscara e ar ambiente, dentro do 1º minuto de vida",
+    "Iniciar massagem cardíaca coordenada com ventilação 3:1",
+    "Oferecer oxigênio inalatório a 100% e observar",
+    "Administrar adrenalina pela veia umbilical"
+   ],
+   "certa": 0,
+   "exp": "Respiração irregular ou FC < 100 bpm após os passos iniciais indicam VPP no minuto de ouro, com ar ambiente no RN ≥ 34 semanas.",
+   "erradas": [
+    "",
+    "Massagem só se FC < 60 após 30 s de VPP efetiva.",
+    "O₂ inalatório não substitui a ventilação de um RN que não respira bem.",
+    "Adrenalina só após ventilação e massagem efetivas sem resposta."
+   ]
+  },
+  {
+   "id": "neo2",
+   "tema": "neo",
+   "sub": "Reanimação",
+   "enun": "RN de 40 semanas recebe VPP com máscara há 30 segundos, com técnica corrigida e intubação realizada. A FC é de 50 bpm. Qual o próximo passo?",
+   "ops": [
+    "Continuar só a ventilação por mais 2 minutos",
+    "Iniciar massagem cardíaca com a técnica dos dois polegares, relação 3:1, e aumentar o O₂ para 100%",
+    "Administrar bicarbonato de sódio",
+    "Iniciar massagem cardíaca na relação 15:2"
+   ],
+   "certa": 1,
+   "exp": "FC < 60 bpm após 30 segundos de ventilação efetiva indica massagem cardíaca: dois polegares, um terço do diâmetro anteroposterior, 3:1 (90 compressões e 30 ventilações/min), com O₂ a 100%.",
+   "erradas": [
+    "Com FC < 60 após VPP efetiva, massagem está indicada.",
+    "",
+    "Bicarbonato não é recomendado na reanimação neonatal.",
+    "15:2 é para crianças maiores com dois socorristas, não para RN."
+   ]
+  },
+  {
+   "id": "neo3",
+   "tema": "neo",
+   "sub": "Reanimação",
+   "enun": "Durante a reanimação de um RN a termo, após 60 segundos de massagem cardíaca coordenada com ventilação por cânula traqueal com O₂ a 100%, a FC permanece em 40 bpm. Cateter venoso umbilical instalado. Qual a medicação e dose?",
+   "ops": [
+    "Atropina 0,02 mg/kg EV",
+    "Naloxona 0,1 mg/kg EV",
+    "Adrenalina 0,02 mg/kg EV (0,2 mL/kg da solução 1:10.000)",
+    "Adrenalina 0,1 mg/kg EV (1 mL/kg da solução 1:10.000)"
+   ],
+   "certa": 2,
+   "exp": "Adrenalina pela veia umbilical é a medicação indicada: 0,02 mg/kg (0,2 mL/kg da solução 1:10.000), repetível a cada 3–5 minutos. A dose de 0,1 mg/kg é a da via traqueal.",
+   "erradas": [
+    "Atropina não é recomendada.",
+    "Naloxona não é recomendada na reanimação.",
+    "",
+    "Essa é a dose traqueal, não a venosa."
+   ]
+  },
+  {
+   "id": "neo4",
+   "tema": "neo",
+   "sub": "Reanimação",
+   "enun": "RN a termo, líquido amniótico meconial espesso, nasce hipotônico e em apneia. Qual a conduta recomendada pela SBP após os passos iniciais?",
+   "ops": [
+    "Intubar e aspirar a traqueia antes de qualquer ventilação",
+    "Aspirar a orofaringe ainda no períneo",
+    "Oferecer O₂ inalatório e aguardar o choro",
+    "Iniciar VPP com máscara e ar ambiente no 1º minuto; aspiração traqueal só se houver obstrução após 30 s de VPP efetiva"
+   ],
+   "certa": 3,
+   "exp": "A presença de mecônio não muda o início: VPP com máscara no minuto de ouro. Não se aspira de rotina (nem no períneo nem na traqueia); aspiração traqueal só se a obstrução persistir após ventilação efetiva.",
+   "erradas": [
+    "A intubação para aspirar atrasa a ventilação e não melhora o desfecho.",
+    "A aspiração intraparto não é recomendada.",
+    "RN em apneia precisa de VPP.",
+    ""
+   ]
+  },
+  {
+   "id": "neo5",
+   "tema": "neo",
+   "sub": "Reanimação",
+   "enun": "Durante a VPP de um RN a termo, aos 4 minutos de vida, a SpO₂ pré-ductal é de 75% e a FC de 140 bpm. Qual a conduta em relação ao oxigênio?",
+   "ops": [
+    "Manter a ventilação sem aumentar o O₂: a SpO₂ está dentro do alvo para a idade",
+    "Aumentar a FiO₂ para 100%",
+    "Aumentar a FiO₂ para atingir SpO₂ de 95%",
+    "Suspender a ventilação imediatamente"
+   ],
+   "certa": 0,
+   "exp": "Metas de SpO₂ pré-ductal: 70–80% até 5 minutos, 80–90% entre 5 e 10 minutos e 85–95% depois. Com 75% aos 4 minutos, está no alvo.",
+   "erradas": [
+    "",
+    "Hiperóxia é prejudicial; não há indicação.",
+    "SpO₂ de 95% não é alvo nos primeiros minutos.",
+    "A decisão de parar depende de respiração espontânea regular e FC > 100."
+   ]
+  },
+  {
+   "id": "neo6",
+   "tema": "neo",
+   "sub": "Rotina",
+   "enun": "RN a termo, vigoroso, chorando e com bom tônus ao nascer, mãe sem intercorrências. Qual a conduta em relação ao cordão umbilical?",
+   "ops": [
+    "Clampear imediatamente para evitar policitemia",
+    "Clampear após pelo menos 60 segundos, com o RN junto à mãe",
+    "Clampear apenas após a dequitação",
+    "Clampear imediatamente e levar à mesa aquecida"
+   ],
+   "certa": 1,
+   "exp": "No RN ≥ 34 semanas com boa vitalidade, recomenda-se clampeamento após pelo menos 60 segundos (1 a 3 minutos), mantendo o contato pele a pele.",
+   "erradas": [
+    "O clampeamento tardio é recomendado no RN vigoroso.",
+    "",
+    "Não há recomendação de esperar a dequitação.",
+    "RN vigoroso fica com a mãe."
+   ]
+  },
+  {
+   "id": "neo7",
+   "tema": "neo",
+   "sub": "Rotina",
+   "enun": "RN a termo, 3.200 g, nasceu bem e está em contato pele a pele, mamando. A técnica de enfermagem pergunta sobre a profilaxia da conjuntivite neonatal. Segundo a Nota Técnica do Ministério da Saúde de 2024, qual a recomendação?",
+   "ops": [
+    "Nitrato de prata 1% como primeira escolha",
+    "Não há mais indicação de profilaxia ocular",
+    "Iodopovidona 2,5%, eritromicina 0,5% ou tetraciclina 1%; nitrato de prata só se não houver as outras",
+    "Colírio de antibiótico de amplo espectro por 7 dias"
+   ],
+   "certa": 2,
+   "exp": "A NT 11/2024 substituiu o nitrato de prata 1% (que causa conjuntivite química) por iodopovidona 2,5%, eritromicina 0,5% ou tetraciclina 1%.",
+   "erradas": [
+    "O nitrato ficou como reserva.",
+    "A profilaxia continua indicada.",
+    "",
+    "É dose única, não tratamento."
+   ]
+  },
+  {
+   "id": "neo8",
+   "tema": "neo",
+   "sub": "Icterícia",
+   "enun": "RN a termo, 20 horas de vida, apresenta icterícia até o umbigo. Mãe O positivo, RN A positivo. Amamentação adequada. Qual a interpretação e conduta inicial?",
+   "ops": [
+    "Icterícia fisiológica: orientar banho de sol",
+    "Icterícia do leite materno: suspender a amamentação por 48 h",
+    "Icterícia por colestase: dosar bilirrubina direta apenas",
+    "Icterícia precoce, patológica até prova em contrário: dosar bilirrubinas, hemograma, reticulócitos e Coombs direto, e avaliar fototerapia pelas horas de vida"
+   ],
+   "certa": 3,
+   "exp": "Icterícia antes de 24–36 horas é patológica até prova em contrário. Com mãe O e RN A, a incompatibilidade ABO é a principal hipótese: investigar hemólise e plotar a bilirrubina na curva por horas de vida.",
+   "erradas": [
+    "Icterícia antes de 24 h não é fisiológica; banho de sol não é tratamento.",
+    "A icterícia do leite materno é tardia e não exige suspender a amamentação.",
+    "Investigar a indireta e a hemólise é a prioridade.",
+    ""
+   ]
+  },
+  {
+   "id": "neo9",
+   "tema": "neo",
+   "sub": "Icterícia",
+   "enun": "RN de 4 semanas, a termo, com icterícia desde a 2ª semana, fezes esbranquiçadas e urina escura. Bom estado geral. Bilirrubina total 9 mg/dL, direta 5 mg/dL. Qual a principal hipótese e conduta?",
+   "ops": [
+    "Colestase neonatal com suspeita de atresia de vias biliares: investigação urgente com encaminhamento para cirurgia pediátrica/hepatologia",
+    "Icterícia do leite materno: tranquilizar",
+    "Icterícia fisiológica prolongada: fototerapia",
+    "Hemólise por incompatibilidade Rh: exsanguineotransfusão"
+   ],
+   "certa": 0,
+   "exp": "Bilirrubina direta > 1 mg/dL é sempre patológica; com acolia e colúria, atresia de vias biliares é a hipótese a afastar com urgência, porque a cirurgia de Kasai funciona melhor quanto mais cedo.",
+   "erradas": [
+    "",
+    "A icterícia do leite materno é de bilirrubina indireta e com fezes coradas.",
+    "Fototerapia não trata colestase e é contraindicada nela.",
+    "O padrão é colestático, não hemolítico."
+   ]
+  },
+  {
+   "id": "neo10",
+   "tema": "neo",
+   "sub": "Triagens",
+   "enun": "RN a termo, 36 horas de vida, assintomático. No teste do coraçãozinho, a SpO₂ é de 97% no membro superior direito e 93% no membro inferior. Qual a conduta?",
+   "ops": [
+    "Resultado normal: alta",
+    "Repetir a oximetria em 1 hora; se persistir alterada, ecocardiograma em até 24 horas",
+    "Repetir o teste somente na consulta do 5º dia",
+    "Iniciar prostaglandina imediatamente"
+   ],
+   "certa": 1,
+   "exp": "Normal: SpO₂ ≥ 95% nos dois locais e diferença < 3%. Aqui há pé < 95% e diferença de 4%: repetir em 1 hora; persistindo, ecocardiograma em até 24 horas, antes da alta.",
+   "erradas": [
+    "O resultado está alterado.",
+    "",
+    "O teste deve ser concluído antes da alta.",
+    "Em RN assintomático, primeiro confirma-se o achado; prostaglandina é para cardiopatia dependente do canal confirmada ou RN instável."
+   ]
+  },
+  {
+   "id": "neo11",
+   "tema": "neo",
+   "sub": "Triagens",
+   "enun": "Mãe pergunta quando deve ser colhido o teste do pezinho do filho, que terá alta com 30 horas de vida. Qual a orientação?",
+   "ops": [
+    "Colher antes da alta, com 30 horas",
+    "Colher apenas após 30 dias",
+    "Colher entre 48 horas de vida e o 5º dia, na UBS ou no local indicado",
+    "Não é necessário se o RN estiver saudável"
+   ],
+   "certa": 2,
+   "exp": "O Ministério da Saúde recomenda colher a primeira amostra entre 48 horas e o 5º dia de vida; antes de 48 h, alguns testes podem dar falso negativo.",
+   "erradas": [
+    "Com 30 horas é cedo demais.",
+    "O ideal é até o 5º dia.",
+    "",
+    "A triagem é universal."
+   ]
+  },
+  {
+   "id": "neo12",
+   "tema": "neo",
+   "sub": "Triagens",
+   "enun": "RN prematuro que ficou 12 dias em UTI neonatal recebeu antibiótico e fototerapia. Antes da alta, qual o exame indicado para a triagem auditiva?",
+   "ops": [
+    "Emissões otoacústicas evocadas",
+    "Audiometria tonal",
+    "Nenhum: a triagem só é feita aos 6 meses",
+    "Potencial evocado auditivo de tronco encefálico (PEATE automático)"
+   ],
+   "certa": 3,
+   "exp": "RN com indicador de risco (UTI > 5 dias, hiperbilirrubinemia, ototóxicos, infecções congênitas) faz triagem com PEATE automático, que avalia também a via neural.",
+   "erradas": [
+    "EOA é o método para RN sem risco.",
+    "Audiometria tonal não é exame de triagem neonatal.",
+    "A triagem é feita até o 1º mês.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Termo, mas em apneia e hipotônico, com líquido meconial.",
+   "perg": "Primeiro passo?",
+   "ops": [
+    "Passos iniciais na mesa aquecida (≈ 30 s)",
+    "Intubar para aspirar mecônio",
+    "Massagem cardíaca"
+   ],
+   "certa": 0,
+   "fb": "Não respira e está hipotônico: passos iniciais (calor, posição, aspirar se preciso, secar).",
+   "errado": [
+    "",
+    "Não se aspira a traqueia de rotina.",
+    "Massagem só com FC < 60 após VPP."
+   ]
+  },
+  {
+   "texto": "Após os passos iniciais, segue em apneia; FC 70 bpm.",
+   "perg": "Conduta?",
+   "ops": [
+    "O₂ inalatório",
+    "VPP com máscara e ar ambiente, oxímetro na mão direita",
+    "Adrenalina"
+   ],
+   "certa": 1,
+   "fb": "Apneia e FC < 100: VPP no minuto de ouro.",
+   "errado": [
+    "Não ventila quem não respira.",
+    "",
+    "Adrenalina não é o próximo passo."
+   ]
+  },
+  {
+   "texto": "Após 30 s de VPP com boa técnica e cânula traqueal, FC 50 bpm.",
+   "perg": "Conduta?",
+   "ops": [
+    "Continuar só VPP",
+    "Massagem 3:1 com O₂ 100%",
+    "Bicarbonato"
+   ],
+   "certa": 1,
+   "fb": "FC < 60 após ventilação efetiva: massagem coordenada 3:1 com O₂ 100%.",
+   "errado": [
+    "Com FC < 60, associa-se massagem.",
+    "",
+    "Bicarbonato não é recomendado."
+   ]
+  },
+  {
+   "texto": "Após 60 s de massagem, FC 45 bpm. Cateter umbilical instalado.",
+   "perg": "Medicação?",
+   "ops": [
+    "Adrenalina 0,02 mg/kg EV",
+    "Atropina",
+    "Naloxona"
+   ],
+   "certa": 0,
+   "fb": "Adrenalina EV 0,02 mg/kg, repetir a cada 3–5 min; volume 10 mL/kg se suspeita de hipovolemia.",
+   "errado": [
+    "",
+    "Atropina não é recomendada.",
+    "Naloxona não é recomendada."
+   ]
+  },
+  {
+   "texto": "Após a adrenalina, a FC sobe para 130 e ele começa a respirar. Vai à UTI.",
+   "perg": "Na alta, que triagem auditiva?",
+   "ops": [
+    "Emissões otoacústicas",
+    "PEATE automático",
+    "Nenhuma"
+   ],
+   "certa": 1,
+   "fb": "Asfixia e UTI > 5 dias são indicadores de risco: PEATE automático.",
+   "errado": [
+    "EOA é para RN sem risco.",
+    "",
+    "A triagem é universal."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "neo1",
+   "Três perguntas ao nascer",
+   "Termo? Respira ou chora? Tônus bom?"
+  ],
+  [
+   "neo2",
+   "Indicação de VPP",
+   "Apneia, respiração irregular ou FC < 100 (no 1º minuto)"
+  ],
+  [
+   "neo3",
+   "VPP",
+   "40–60/min · ar ambiente (≥ 34 sem) · oxímetro na mão direita"
+  ],
+  [
+   "neo4",
+   "Massagem cardíaca",
+   "FC < 60 após 30 s de VPP efetiva · 3:1 · O₂ 100%"
+  ],
+  [
+   "neo5",
+   "Adrenalina",
+   "EV 0,02 mg/kg (0,2 mL/kg 1:10.000) · traqueal 0,1 mg/kg"
+  ],
+  [
+   "neo6",
+   "Volume",
+   "SF 10 mL/kg em 5–10 min se hipovolemia"
+  ],
+  [
+   "neo7",
+   "SpO₂ alvo",
+   "até 5 min 70–80% · 5–10 min 80–90% · > 10 min 85–95%"
+  ],
+  [
+   "neo8",
+   "Mecônio",
+   "Não aspirar de rotina; VPP com máscara se não vigoroso"
+  ],
+  [
+   "neo9",
+   "Clampeamento",
+   "≥ 60 s se vigoroso; imediato se deprimido"
+  ],
+  [
+   "neo10",
+   "Vitamina K",
+   "1 mg IM (0,5 mg se ≤ 1.500 g)"
+  ],
+  [
+   "neo11",
+   "Profilaxia ocular (NT 11/2024)",
+   "Iodopovidona 2,5% · eritromicina 0,5% · tetraciclina 1%"
+  ],
+  [
+   "neo12",
+   "Icterícia patológica",
+   "< 24–36 h · BT ≥ 12 · BD > 1 · > 14 dias"
+  ],
+  [
+   "neo13",
+   "Kramer",
+   "Face 4–8 · umbigo 5–12 · joelhos > 15 mg/dL"
+  ],
+  [
+   "neo14",
+   "Teste do pezinho",
+   "48 h ao 5º dia"
+  ],
+  [
+   "neo15",
+   "Teste do coraçãozinho",
+   "24–48 h · MSD e MI · normal ≥ 95% e dif. < 3%"
+  ],
+  [
+   "neo16",
+   "Teste da orelhinha",
+   "24–48 h (até 1 mês) · EOA sem risco · PEATE com risco"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "VPP",
+    "apneia, irregular ou FC < 100"
+   ],
+   [
+    "Massagem",
+    "FC < 60 após VPP efetiva"
+   ],
+   [
+    "Relação",
+    "3:1 (120 eventos/min)"
+   ],
+   [
+    "SpO₂ 5 min",
+    "70–80%"
+   ],
+   [
+    "SpO₂ 10 min",
+    "80–90%"
+   ],
+   [
+    "Temperatura RN",
+    "36,5–37,5 °C"
+   ],
+   [
+    "Clampeamento",
+    "≥ 60 s"
+   ],
+   [
+    "Icterícia precoce",
+    "< 24–36 h"
+   ],
+   [
+    "BD patológica",
+    "> 1 mg/dL"
+   ],
+   [
+    "Prolongada",
+    "> 14 dias"
+   ],
+   [
+    "Coraçãozinho",
+    "≥ 95% e dif. < 3%"
+   ],
+   [
+    "Pezinho",
+    "48 h–5º dia"
+   ]
+  ],
+  "doses": [
+   [
+    "Adrenalina EV",
+    "0,02 mg/kg (0,2 mL/kg 1:10.000)"
+   ],
+   [
+    "Adrenalina traqueal",
+    "0,1 mg/kg (1 mL/kg 1:10.000)"
+   ],
+   [
+    "Volume",
+    "SF 10 mL/kg"
+   ],
+   [
+    "Vitamina K",
+    "1 mg IM (0,5 mg ≤ 1.500 g)"
+   ],
+   [
+    "Fototerapia ≥ 38 sem sem risco",
+    "≈ 10/13/15/16 mg/dL em 24/48/72/96 h"
+   ]
+  ]
+ },
+ "fixe": {
+  "neo-sala": [
+   [
+    "Com FC de 80 bpm, inicia-se massagem cardíaca.",
+    false,
+    "VPP; massagem só com FC < 60 após VPP efetiva."
+   ],
+   [
+    "A relação compressão:ventilação no RN é 3:1.",
+    true,
+    "90 + 30 por minuto."
+   ],
+   [
+    "No líquido meconial, aspira-se a traqueia de rotina.",
+    false,
+    "VPP com máscara; aspirar só se obstrução."
+   ]
+  ],
+  "neo-rotina": [
+   [
+    "O cordão do RN vigoroso é clampeado após ≥ 60 segundos.",
+    true,
+    "1 a 3 minutos."
+   ],
+   [
+    "O Apgar guia a reanimação.",
+    false,
+    "É registro; a FC e a respiração guiam."
+   ]
+  ],
+  "neo-icter": [
+   [
+    "Icterícia antes de 24 horas é patológica até prova em contrário.",
+    true,
+    "Investigar hemólise."
+   ],
+   [
+    "Bilirrubina direta > 1 mg/dL pode ser fisiológica.",
+    false,
+    "Sempre patológica (colestase)."
+   ]
+  ],
+  "neo-triagens": [
+   [
+    "O teste do pezinho é colhido entre 48 h e o 5º dia.",
+    true,
+    "Antes de 48 h, falso negativo."
+   ],
+   [
+    "No coraçãozinho, SpO₂ 96% e 93% é normal.",
+    false,
+    "< 95% e diferença ≥ 3%: alterado."
+   ]
+  ]
+ },
+ "mapa": {
+  "Reanimação": "neo-sala",
+  "Rotina": "neo-rotina",
+  "Icterícia": "neo-icter",
+  "Triagens": "neo-triagens"
+ },
+ "mudancas": [
+  "Mecônio: sem aspiração traqueal de rotina; VPP com máscara no 1º minuto.",
+  "VPP inicial com ar ambiente no RN ≥ 34 semanas.",
+  "SBP 2022: massagem após VPP com cânula traqueal; adrenalina EV 0,02 mg/kg.",
+  "Clampeamento tardio (≥ 60 s) no RN vigoroso.",
+  "NT 11/2024: iodopovidona 2,5% substitui o nitrato de prata."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  REANIMAÇÃO NEONATAL          │\n└───────────────────────────────┘\ntermo? respira? tônus?\n ├─ sim → mãe (cordão ≥ 60 s)\n └─ não → passos iniciais 30 s\n     apneia/irreg/FC<100 → VPP 60 s\n     FC<60 após VPP → IOT + 3:1 O₂100%\n     FC<60 → adrenalina 0,02 mg/kg EV\nSpO₂: 70–80 · 80–90 · 85–95\nicterícia: <24 h · BD>1 · >14 d = investigar\npezinho 48h–5d · coração 24–48h · orelha ≤1m"
+}

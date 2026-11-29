@@ -496,5 +496,83 @@
    "Evitar Ringer lactato no TCE grave (hipotônico)",
    "Não atrasar transferência por exames"
   ]
+ },
+ {
+  "id": "asma-crise",
+  "tema": "asma",
+  "sec": "asma-trat",
+  "titulo": "Crise de asma leve a moderada (6–11 anos)",
+  "cenario": "UBS / pronto-socorro",
+  "quando": "Fala frases, sem sinais de gravidade",
+  "blocos": [
+   {
+    "titulo": "1ª hora",
+    "escolha": false,
+    "itens": [
+     "<button class=\"vb\" data-v=\"salbutamol\">Salbutamol</button> spray 100 mcg com espaçador: 4–10 jatos a cada 20 min",
+     "O₂ se hipoxemia"
+    ]
+   },
+   {
+    "titulo": "Corticoide",
+    "escolha": false,
+    "itens": [
+     "Prednisolona 1–2 mg/kg/dia VO (máx. 40 mg), pela manhã, por 3–5 dias"
+    ]
+   },
+   {
+    "titulo": "Alta",
+    "escolha": false,
+    "itens": [
+     "Salbutamol conforme necessidade (4–10 jatos a cada 3–4 h nos primeiros dias)",
+     "Revisar corticoide inalatório de manutenção, técnica e plano de ação",
+     "Retorno em poucos dias"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Sinais de gravidade (fala entrecortada, sonolência, tórax silencioso): sala de emergência",
+   "Antibiótico não trata crise de asma",
+   "Fenoterol no SUS só associado a corticoide inalatório"
+  ]
+ },
+ {
+  "id": "diarreia-c",
+  "tema": "diarreia",
+  "sec": "diarreia-planos",
+  "titulo": "Desidratação grave (Plano C)",
+  "cenario": "Pronto-socorro",
+  "quando": "≥ 2 sinais de desidratação com ≥ 1 de gravidade",
+  "blocos": [
+   {
+    "titulo": "Expansão (SF 0,9% ou Ringer lactato)",
+    "escolha": true,
+    "itens": [
+     "< 1 ano: 30 mL/kg em 1 h, depois 70 mL/kg em 5 h",
+     "≥ 1 ano: 30 mL/kg em 30 min, depois 70 mL/kg em 2 h 30 min"
+    ]
+   },
+   {
+    "titulo": "Manutenção e reposição (24 h)",
+    "escolha": false,
+    "itens": [
+     "Manutenção: SG 5% : SF 0,9% 4:1, volume de <button class=\"vb\" data-v=\"holliday\">Holliday-Segar</button>, + KCl 10% 2 mL/100 mL",
+     "Reposição: SG 5% : SF 0,9% 1:1, iniciar 50 mL/kg/dia"
+    ]
+   },
+   {
+    "titulo": "Junto",
+    "escolha": false,
+    "itens": [
+     "SRO assim que conseguir beber (2–3 h)",
+     "<button class=\"vb\" data-v=\"zinco\">Zinco</button> 10 mg (≤ 6 m) ou 20 mg/dia por 10–14 dias"
+    ]
+   }
+  ],
+  "cuidados": [
+   "Reavaliar ao fim de cada etapa",
+   "Observação mínima de 6 horas",
+   "Sem antidiarreicos"
+  ]
  }
 ]

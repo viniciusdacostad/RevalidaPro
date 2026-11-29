@@ -263,5 +263,160 @@
   "texto": "Guyther J, Wiltjer R. Pediatric Trauma. Emerg Med Clin North Am. 2023;41(2):205-222.",
   "url": "https://doi.org/10.1016/j.emc.2022.09.002",
   "conferida": true
+ },
+ "cnv2026": {
+  "texto": "Brasil. Ministério da Saúde. Instrução Normativa que instrui o Calendário Nacional de Vacinação 2026. 4ª ed. Brasília: SVSA/DPNI; atualizada em outubro de 2026.",
+  "url": "https://www.gov.br/saude/pt-br/vacinacao/publicacoes/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026.pdf",
+  "conferida": true
+ },
+ "caltec2026": {
+  "texto": "Brasil. Ministério da Saúde. Calendário Nacional de Vacinação 2026 – Ciclo de Vida: Criança (calendário técnico). Atualizado em 30 de janeiro de 2026.",
+  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/calendario-tecnico-nacional-de-vacinacao-crianca/view",
+  "conferida": true
+ },
+ "normas2024": {
+  "texto": "Brasil. Ministério da Saúde. Manual de Normas e Procedimentos para Vacinação. 2ª ed. revisada. Brasília: Ministério da Saúde; 2024.",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-de-normas-e-procedimentos-para-vacinacao.pdf",
+  "conferida": true
+ },
+ "crie2023": {
+  "texto": "Brasil. Ministério da Saúde. Manual dos Centros de Referência para Imunobiológicos Especiais. 6ª ed. Brasília: Ministério da Saúde; 2023.",
+  "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/2019/12/manual-crie-6-edicao-f97.pdf",
+  "conferida": true
+ },
+ "bcgnt2019": {
+  "texto": "São Paulo (Estado). CVE/Divisão de Imunização. Nota Técnica nº 1/2019: suspensão da revacinação da vacina BCG (segue a posição da OMS de 2018 e o Ministério da Saúde). Abril de 2019.",
+  "url": "https://www.saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/imunizacao/doc/imuni19_nt12019_suspensao-revacinacaobcg.pdf",
+  "conferida": true
+ },
+ "spsarampo": {
+  "texto": "São Paulo (Município). Secretaria Municipal da Saúde, COVISA. Sarampo: orientações para profissionais de saúde. Página consultada em novembro de 2026.",
+  "url": "https://prefeitura.sp.gov.br/web/saude/w/vigilancia_em_saude/doencas_e_agravos/sarampo/profissionais_saude",
+  "conferida": true
+ },
+ "cab33": {
+  "texto": "Brasil. Ministério da Saúde. Saúde da criança: crescimento e desenvolvimento. Cadernos de Atenção Básica nº 33. Brasília: Ministério da Saúde; 2012.",
+  "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/acoes-e-programas/rami/testes-rapidos-de-hiv-e-sifilis-na-atencao-basica/diagnostico/caderno_33.pdf",
+  "conferida": true
+ },
+ "caderneta6": {
+  "texto": "Brasil. Ministério da Saúde. Caderneta da Criança: Passaporte da Cidadania. 6ª ed. Brasília: Ministério da Saúde.",
+  "url": "https://tedi.medicina.ufmg.br/wp-content/uploads/2024/02/caderneta_crianca_menino_6ed.pdf",
+  "conferida": true
+ },
+ "guia2019": {
+  "texto": "Brasil. Ministério da Saúde. Guia alimentar para crianças brasileiras menores de 2 anos. Brasília: Ministério da Saúde; 2019.",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2019/11/guia_da_crianca_2019.pdf",
+  "conferida": true
+ },
+ "sbpferro2026": {
+  "texto": "Sociedade Brasileira de Pediatria. Souza FIS, Braga JAP (coord.). Recomendações para o tratamento e prevenção da deficiência de ferro e anemia ferropriva em lactentes – Atualização 2026. Diretrizes SBP nº 32; 17 mar. 2026.",
+  "url": "https://www.sbp.com.br/wp-content/uploads/2026/03/25239c-Diretrizes-Recom-p-tratam-e-prevencao-da-deficiencia-de-Fe-e-anemia-ferropriva.pdf",
+  "conferida": true
+ },
+ "sbpvitd2024": {
+  "texto": "Sociedade Brasileira de Pediatria, Departamento Científico de Endocrinologia. Hipovitaminose D em pediatria: diagnóstico, tratamento e prevenção – Atualização. Documento Científico nº 181; 4 nov. 2024.",
+  "url": "https://www.sbp.com.br/fileadmin/11/DC_HipovitD_diagn-tratam-prevenc_Atualiz.pdf",
+  "conferida": true
+ },
+ "sbpreanim2021": {
+  "texto": "Almeida MFB, Guinsburg R. Reanimação do recém-nascido ≥34 semanas em sala de parto: Diretrizes 2016 da Sociedade Brasileira de Pediatria (atualização de maio de 2021). Programa de Reanimação Neonatal, SBP.",
+  "url": "https://www.sbp.com.br/fileadmin/user_upload/DiretrizesSBP-ReanimacaoRN_Maior34semanas-MAIO_2021.pdf",
+  "conferida": true
+ },
+ "hcufmgrn2024": {
+  "texto": "HC-UFMG/Ebserh. Protocolo PRT.UTIN.108: Assistência ao recém-nascido quando do seu nascimento, versão 02 (2024), baseado nas Diretrizes SBP 2022 de reanimação neonatal.",
+  "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufmg/saude/protocolos-assistenciais-hc-ufmg-ebserh/PRT_UTIN_108_Assistencia_recemnascido_nascimento_V02.pdf",
+  "conferida": true
+ },
+ "sbpicter2021": {
+  "texto": "Brandão DCB, Draque CM, Almeida MFB. Hiperbilirrubinemia indireta no período neonatal. Manual de Orientação nº 10, Departamento Científico de Neonatologia, SBP; 2021.",
+  "url": "https://www.sbp.com.br/fileadmin/user_upload/23176c-MO_Hiperbilirrubinemia_indireta_periodo_neo.pdf",
+  "conferida": true
+ },
+ "sbpoxim2011": {
+  "texto": "Sociedade Brasileira de Pediatria, Departamentos de Cardiologia e Neonatologia. Diagnóstico precoce de cardiopatia congênita crítica: oximetria de pulso como ferramenta de triagem neonatal. 2011.",
+  "url": "https://www.sbp.com.br/fileadmin/user_upload/pdfs/diagnostico-precoce-oximetria.pdf",
+  "conferida": true
+ },
+ "tan2012": {
+  "texto": "Brasil. Ministério da Saúde. Diretrizes de Atenção da Triagem Auditiva Neonatal. Brasília: Ministério da Saúde; 2012.",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-com-deficiencia/publicacoes/diretrizes-de-atencao-da-triagem-auditiva-neonatal.pdf",
+  "conferida": true
+ },
+ "mstriagem": {
+  "texto": "Brasil. Ministério da Saúde. Triagem Neonatal (Programa Nacional de Triagem Neonatal). Página consultada em novembro de 2026.",
+  "url": "https://www.gov.br/saude/pt-br/composicao/saes/triagem-neonatal",
+  "conferida": true
+ },
+ "nt11_2024": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica nº 11/2024-CACRIAD/CGACI/DGCI/SAPS/MS: substituição do nitrato de prata 1% na prevenção da conjuntivite neonatal. 2024.",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2024/07/Nota-Tecnica-no-11-2024-CACRIAD-CGACI-DGCI-SAPS-MS.pdf",
+  "conferida": true
+ },
+ "popvitk": {
+  "texto": "HU-UFGD/Ebserh. POP UMUL 019: cuidados de enfermagem na administração de vitamina K no RN (referência: Ministério da Saúde, Atenção à saúde do recém-nascido, 2014).",
+  "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/pops-protocolos-e-processos/gad/pop-umul-019-cuidados-de-enfermagem-na-administracao-de-vitamina-k-no-rn.pdf",
+  "conferida": true
+ },
+ "msbva2026": {
+  "texto": "Brasil. Ministério da Saúde, SVSA, Departamento de Doenças Transmissíveis. Guia de manejo clínico: bronquiolite viral aguda. 1ª ed. eletrônica. Brasília: Ministério da Saúde; 2026.",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/b/bronquiolite/publicacoes/guia-de-manejo-clinico-bronquiolite-viral-aguda",
+  "conferida": true
+ },
+ "iffbva2024": {
+  "texto": "Fiocruz/IFF, Portal de Boas Práticas. Manejo clínico da bronquiolite no lactente e na criança (Atenção à Criança). Outubro de 2024.",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2024/10/MANEJO_CLIN_BRONQUIOLITE_LACT_CRIANCA.pdf",
+  "conferida": true
+ },
+ "nt31_2026": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica nº 31/2026-CGICI/DPNI/SVSA/MS: orientações técnicas simplificadas para a estratégia de resgate do nirsevimabe no PNI. Março de 2026.",
+  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/pni/notas-tecnicas/2026/nota-tecnica-no-31-2026-cgici-dpni-svsa-ms",
+  "conferida": true
+ },
+ "pcdtasma2026": {
+  "texto": "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas da Asma. Portaria Conjunta SAES/SCTIE/MS nº 43, de 24 de março de 2026 (versão resumida).",
+  "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt_resumido_asma_f.pdf/@@display-file/file",
+  "conferida": true
+ },
+ "gina2025": {
+  "texto": "Global Initiative for Asthma. Pocket Guide/Summary Guide for asthma management and prevention, 2025 update.",
+  "url": "https://ginasthma.org/wp-content/uploads/2025/11/GINA-Summary-Guide-2025-WEB_FINAL-WMS.pdf",
+  "conferida": true
+ },
+ "iffaidpi2026": {
+  "texto": "Costa APC, Oliveira CDF, Garcia J. AIDPI e diarreia na infância (com base no cartaz \"Manejo do paciente com diarreia\" do Ministério da Saúde). Portal de Boas Práticas, IFF/Fiocruz; 31 ago. 2026.",
+  "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2026/08/AIDPI_e_Diarreia_na_Infancia_leve.pdf",
+  "conferida": true
+ },
+ "cremalexant": {
+  "texto": "Galdino MRB (SBP; UFAL). Doenças exantemáticas na infância. Aula de educação médica continuada, CREMAL; 2025. (Material didático, sem referências próprias: usado para os quadros clínicos clássicos.)",
+  "url": "https://cremal.org.br/wp-content/uploads/2025/02/aula-Doencas-Exantematicas-na-Infancia-2.pdf",
+  "conferida": true
+ },
+ "spsarampoinf2025": {
+  "texto": "São Paulo (Município). NMCIH/DVE/COVISA. Informe Técnico: biossegurança no atendimento de pacientes com sarampo nos estabelecimentos de saúde. Atualização de dezembro de 2025.",
+  "url": "https://prefeitura.sp.gov.br/documents/d/saude/informe-tecnico-sarampo-2025-pdf",
+  "conferida": true
+ },
+ "nt324_2026": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica Conjunta (CGVDI/DPNI/SVSA/MS), agosto de 2026: alerta para intensificação das ações e identificação de casos suspeitos de sarampo.",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-324-2026-cgvdi-dpni-svsa-ms.pdf",
+  "conferida": true
+ },
+ "nt344_2025": {
+  "texto": "Brasil. Ministério da Saúde. Nota Técnica Conjunta nº 344/2025-CGVDI/DPNI/SVSA/MS: atualizações na vigilância do sarampo, rubéola e síndrome da rubéola congênita. Outubro de 2025.",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-344-2025-cgvdi-dpni-svsa-ms.pdf/@@download/file",
+  "conferida": true
+ },
+ "gvsvaricela": {
+  "texto": "Brasil. Ministério da Saúde. Guia de Vigilância em Saúde: capítulo Varicela/Herpes-zóster (pp. 347–362).",
+  "url": "https://web.arapiraca.al.gov.br/wp-content/uploads/2022/11/VaricelaherpeszsterInformaesGuiadeVigilnciaemSadeMinistriodaSade.pdf",
+  "conferida": true
+ },
+ "sbpkawasaki2019": {
+  "texto": "Sociedade Brasileira de Pediatria, Departamento Científico de Reumatologia. Doença de Kawasaki. Documento Científico nº 06; novembro de 2019.",
+  "url": "https://www.sbp.com.br/fileadmin/user_upload/_22196c-DocCient_-_Doenca_de_Kawasaki.pdf",
+  "conferida": true
  }
 }
