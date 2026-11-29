@@ -1,0 +1,523 @@
+{
+ "id": "mfc",
+ "diretriz": "Caderno de Atenção Básica nº 28 (MS) · NESCON/UFMG · MCCP",
+ "revisado": "2026-11",
+ "referencias": [
+  "mccpnps",
+  "nesconfam",
+  "cab28",
+  "p4scielo"
+ ],
+ "questoes": [
+  {
+   "id": "mfc1",
+   "tema": "mfc",
+   "sub": "MCCP",
+   "enun": "Durante a consulta por cefaleia, o médico pergunta: \"O que o senhor acha que está causando essa dor? O que mais o preocupa? O que espera da consulta de hoje?\". Ele está explorando qual aspecto do método clínico centrado na pessoa?",
+   "ops": [
+    "A experiência da doença (sentimentos, ideias, funcionamento e expectativas)",
+    "A pessoa como um todo",
+    "O plano conjunto",
+    "A relação médico-pessoa"
+   ],
+   "certa": 0,
+   "exp": "Ideias, preocupações (sentimentos) e expectativas fazem parte da exploração da experiência da doença (SIFE), no 1º componente.",
+   "erradas": [
+    "",
+    "Contexto de vida e família.",
+    "Decisão compartilhada.",
+    "Vínculo terapêutico."
+   ]
+  },
+  {
+   "id": "mfc2",
+   "tema": "mfc",
+   "sub": "MCCP",
+   "enun": "Médico e paciente hipertenso conversam sobre as opções e decidem juntos iniciar caminhada e redução de sal por 3 meses antes de medicação, definindo metas. Qual componente do MCCP está em foco?",
+   "ops": [
+    "Explorar a doença",
+    "Elaborar um plano conjunto de manejo",
+    "Entender a pessoa como um todo",
+    "Intensificar a relação"
+   ],
+   "certa": 1,
+   "exp": "Decidir junto problemas, metas e papéis é o componente de plano conjunto.",
+   "erradas": [
+    "Já passou dessa fase.",
+    "",
+    "Contexto de vida.",
+    "Vínculo."
+   ]
+  },
+  {
+   "id": "mfc3",
+   "tema": "mfc",
+   "sub": "MCCP",
+   "enun": "Em aula sobre comunicação clínica na atenção primária, o preceptor pede que o residente descreva o método clínico centrado na pessoa. Quantos e quais são os componentes do método na sua formulação atual?",
+   "ops": [
+    "Seis: incluindo prevenção e promoção e ser realista",
+    "Três: anamnese, exame e plano",
+    "Quatro: explorar saúde, doença e experiência; entender a pessoa como um todo; plano conjunto; intensificar a relação",
+    "Cinco: SIFE e plano"
+   ],
+   "certa": 2,
+   "exp": "A formulação atual tem quatro componentes.",
+   "erradas": [
+    "Formulação antiga.",
+    "Não é o MCCP.",
+    "",
+    "Não é o MCCP."
+   ]
+  },
+  {
+   "id": "mfc4",
+   "tema": "mfc",
+   "sub": "Família",
+   "enun": "A equipe quer representar graficamente a família de uma paciente em três gerações, com os padrões de relação e as doenças de cada membro. Qual ferramenta usar?",
+   "ops": [
+    "Ecomapa",
+    "APGAR familiar",
+    "FIRO",
+    "Genograma"
+   ],
+   "certa": 3,
+   "exp": "Genograma: estrutura familiar em ≥ 3 gerações, relações e morbidades.",
+   "erradas": [
+    "Rede social externa.",
+    "Satisfação com a família.",
+    "Dimensões das relações.",
+    ""
+   ]
+  },
+  {
+   "id": "mfc5",
+   "tema": "mfc",
+   "sub": "Família",
+   "enun": "Para planejar apoio a uma cuidadora sobrecarregada, a equipe mapeia os vínculos da família com igreja, vizinhos, trabalho, escola e UBS, marcando vínculos fortes, frágeis e estressantes. Qual ferramenta é essa?",
+   "ops": [
+    "Ecomapa",
+    "Genograma",
+    "PRACTICE",
+    "Ciclo de vida familiar"
+   ],
+   "certa": 0,
+   "exp": "Ecomapa: rede social da família e ligações com a comunidade.",
+   "erradas": [
+    "",
+    "Estrutura interna.",
+    "Casos complexos em reunião.",
+    "Estágios da família."
+   ]
+  },
+  {
+   "id": "mfc6",
+   "tema": "mfc",
+   "sub": "Família",
+   "enun": "Paciente responde ao APGAR familiar: \"quase sempre\" em dois itens, \"às vezes\" em dois itens e \"raramente\" em um item. Qual a interpretação?",
+   "ops": [
+    "Família altamente funcional (8)",
+    "Família moderadamente disfuncional (6)",
+    "Família gravemente disfuncional (3)",
+    "Escore de 10"
+   ],
+   "certa": 1,
+   "exp": "2+2+1+1+0 = 6: moderadamente disfuncional (4–6).",
+   "erradas": [
+    "Conta errada.",
+    "",
+    "Conta errada.",
+    "Conta errada."
+   ]
+  },
+  {
+   "id": "mfc7",
+   "tema": "mfc",
+   "sub": "Família",
+   "enun": "Em reunião sobre uma família com conflitos entre pais e filhos adolescentes, a equipe usa uma ferramenta que avalia como a família se organiza diante do estresse, como o poder é exercido e como os membros compartilham sentimentos (inclusão, controle e intimidade). Qual é essa ferramenta?",
+   "ops": [
+    "APGAR familiar",
+    "PRACTICE",
+    "FIRO",
+    "Ecomapa"
+   ],
+   "certa": 2,
+   "exp": "FIRO: Fundamental Interpersonal Relations Orientations (inclusão, controle, intimidade).",
+   "erradas": [
+    "Satisfação com a família.",
+    "Reunião para casos complexos.",
+    "",
+    "Rede social."
+   ]
+  },
+  {
+   "id": "mfc8",
+   "tema": "mfc",
+   "sub": "Acolhimento",
+   "enun": "A coordenadora de uma UBS reorganiza o fluxo de atendimento e discute com a equipe quem deve fazer o acolhimento e qual o seu objetivo. Segundo o Caderno de Atenção Básica nº 28, sobre o acolhimento à demanda espontânea, assinale a alternativa correta.",
+   "ops": [
+    "É uma triagem feita pelo enfermeiro para a consulta médica",
+    "Deve ser feito apenas pelo médico",
+    "Só ocorre em horário fixo pela manhã",
+    "É prática de toda a equipe, avalia risco e vulnerabilidade e não se restringe à triagem para consulta médica"
+   ],
+   "certa": 3,
+   "exp": "A escuta qualificada é de toda a equipe; acolhimento não é triagem.",
+   "erradas": [
+    "Não é triagem.",
+    "Toda a equipe.",
+    "Não há restrição.",
+    ""
+   ]
+  },
+  {
+   "id": "mfc9",
+   "tema": "mfc",
+   "sub": "Acolhimento",
+   "enun": "Na recepção de uma UBS, um homem de 55 anos, hipertenso e tabagista, chega com dor torácica intensa em aperto há 30 minutos, sudorese fria e palidez. Segundo o Caderno de Atenção Básica nº 28, como classificar e conduzir?",
+   "ops": [
+    "Situação aguda com atendimento imediato, com intervenção no mesmo momento e presença obrigatória do médico",
+    "Atendimento prioritário pela enfermagem",
+    "Atendimento no dia",
+    "Agendar consulta"
+   ],
+   "certa": 0,
+   "exp": "Alto risco de vida: atendimento imediato, obrigatoriamente com o médico.",
+   "erradas": [
+    "",
+    "Subestima o risco.",
+    "Subestima o risco.",
+    "Inadequado."
+   ]
+  },
+  {
+   "id": "mfc10",
+   "tema": "mfc",
+   "sub": "Acolhimento",
+   "enun": "Idosa de 80 anos que mora sozinha, com dificuldade de locomoção, procura a UBS com sintomas urinários leves, sem febre e sem sinais de gravidade. Como classificar?",
+   "ops": [
+    "Atendimento imediato",
+    "Situação aguda com atendimento no dia, pela vulnerabilidade",
+    "Não aguda: agendar para o próximo mês",
+    "Encaminhar à UPA"
+   ],
+   "certa": 1,
+   "exp": "Risco baixo com vulnerabilidade importante: atendimento no dia.",
+   "erradas": [
+    "Sem risco de vida.",
+    "",
+    "Vulnerabilidade exige atendimento no dia.",
+    "Sem necessidade."
+   ]
+  },
+  {
+   "id": "mfc11",
+   "tema": "mfc",
+   "sub": "Prevenção",
+   "enun": "Médico de família decide não solicitar exames laboratoriais e de imagem \"de rotina\" sem indicação para um homem jovem e saudável, explicando os riscos de falsos positivos e de investigações desnecessárias. Que nível de prevenção ele pratica?",
+   "ops": [
+    "Primária",
+    "Secundária",
+    "Quaternária",
+    "Terciária"
+   ],
+   "certa": 2,
+   "exp": "Prevenção quaternária: proteger do excesso de intervenção e do dano iatrogênico.",
+   "erradas": [
+    "Promoção/proteção específica.",
+    "Detecção precoce.",
+    "",
+    "Reabilitação."
+   ]
+  },
+  {
+   "id": "mfc12",
+   "tema": "mfc",
+   "sub": "Prevenção",
+   "enun": "Paciente com sequela motora de AVC inicia fisioterapia e terapia ocupacional para recuperar a funcionalidade. Esse cuidado corresponde a qual nível de prevenção?",
+   "ops": [
+    "Primária",
+    "Secundária",
+    "Quaternária",
+    "Terciária"
+   ],
+   "certa": 3,
+   "exp": "Reabilitação e redução de sequelas: prevenção terciária.",
+   "erradas": [
+    "Antes da doença.",
+    "Detecção precoce.",
+    "Evitar excesso de intervenção.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Dona Lúcia volta pela 3ª vez com dor no corpo, exames normais.",
+   "perg": "Primeiro passo?",
+   "ops": [
+    "Explorar a experiência da doença (SIFE)",
+    "Pedir mais exames",
+    "Encaminhar ao reumatologista"
+   ],
+   "certa": 0,
+   "fb": "Ideias, sentimentos, funcionamento e expectativas.",
+   "errado": [
+    "",
+    "Prevenção quaternária: evitar.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "texto": "Ela cuida sozinha do marido acamado.",
+   "perg": "Ferramenta para achar apoio externo?",
+   "ops": [
+    "Genograma",
+    "Ecomapa",
+    "APGAR"
+   ],
+   "certa": 1,
+   "fb": "Rede social e recursos.",
+   "errado": [
+    "Estrutura interna.",
+    "",
+    "Satisfação."
+   ]
+  },
+  {
+   "texto": "APGAR: 1, 1, 0, 1, 0.",
+   "perg": "Interpretação?",
+   "ops": [
+    "3: gravemente disfuncional",
+    "7: funcional",
+    "5: moderada"
+   ],
+   "certa": 0,
+   "fb": "0–3 = grave disfunção.",
+   "errado": [
+    "",
+    "Conta errada.",
+    "Conta errada."
+   ]
+  },
+  {
+   "texto": "O filho sugere 'ressonância de corpo inteiro'.",
+   "perg": "Conduta?",
+   "ops": [
+    "Pedir",
+    "Explicar que não há indicação (prevenção quaternária)",
+    "Encaminhar"
+   ],
+   "certa": 1,
+   "fb": "Evitar intervenção desnecessária.",
+   "errado": [
+    "Sem indicação.",
+    "",
+    "Sem indicação."
+   ]
+  },
+  {
+   "texto": "Plano decidido com ela: grupo de cuidadores e revezamento com os filhos.",
+   "perg": "Componente do MCCP?",
+   "ops": [
+    "Plano conjunto",
+    "Explorar a doença",
+    "Exame físico"
+   ],
+   "certa": 0,
+   "fb": "Decisão compartilhada.",
+   "errado": [
+    "",
+    "Etapa anterior.",
+    "Não é componente."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "mfc1",
+   "MCCP: componentes",
+   "Explorar saúde/doença/experiência; pessoa como um todo; plano conjunto; relação"
+  ],
+  [
+   "mfc2",
+   "SIFE",
+   "Sentimentos, ideias, funcionamento, expectativas"
+  ],
+  [
+   "mfc3",
+   "Genograma",
+   "≥ 3 gerações, relações e doenças"
+  ],
+  [
+   "mfc4",
+   "Ecomapa",
+   "Rede social e vínculos com a comunidade"
+  ],
+  [
+   "mfc5",
+   "APGAR familiar: itens",
+   "Adaptação, participação, crescimento, afeição, resolução"
+  ],
+  [
+   "mfc6",
+   "APGAR familiar: escore",
+   "7–10 funcional · 4–6 moderada · 0–3 grave"
+  ],
+  [
+   "mfc7",
+   "FIRO",
+   "Inclusão, controle, intimidade"
+  ],
+  [
+   "mfc8",
+   "PRACTICE",
+   "Casos complexos em reunião familiar"
+  ],
+  [
+   "mfc9",
+   "Ciclo de vida familiar",
+   "Crises nas transições entre estágios"
+  ],
+  [
+   "mfc10",
+   "Acolhimento",
+   "Toda a equipe; não é triagem"
+  ],
+  [
+   "mfc11",
+   "Atendimento imediato",
+   "Alto risco; médico obrigatório"
+  ],
+  [
+   "mfc12",
+   "Atendimento no dia",
+   "Baixo risco com vulnerabilidade"
+  ],
+  [
+   "mfc13",
+   "Prevenção primária",
+   "Promoção e proteção específica"
+  ],
+  [
+   "mfc14",
+   "Prevenção secundária",
+   "Diagnóstico precoce (rastreamento)"
+  ],
+  [
+   "mfc15",
+   "Prevenção terciária",
+   "Reabilitação, reduzir sequelas"
+  ],
+  [
+   "mfc16",
+   "Prevenção quaternária",
+   "Evitar excesso de intervenção (iatrogenia)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "APGAR funcional",
+    "7–10"
+   ],
+   [
+    "APGAR moderado",
+    "4–6"
+   ],
+   [
+    "APGAR grave",
+    "0–3"
+   ],
+   [
+    "Genograma",
+    "≥ 3 gerações"
+   ],
+   [
+    "MCCP",
+    "4 componentes"
+   ]
+  ],
+  "doses": [
+   [
+    "Dentro da família",
+    "genograma"
+   ],
+   [
+    "Fora da família",
+    "ecomapa"
+   ],
+   [
+    "Satisfação",
+    "APGAR"
+   ],
+   [
+    "Relações",
+    "FIRO"
+   ],
+   [
+    "Caso complexo",
+    "PRACTICE"
+   ]
+  ]
+ },
+ "fixe": {
+  "mfc-mccp": [
+   [
+    "MCCP tem 4 componentes.",
+    true,
+    "Formulação atual."
+   ],
+   [
+    "SIFE inclui exames.",
+    false,
+    "Sentimentos, ideias, funcionamento, expectativas."
+   ]
+  ],
+  "mfc-fam": [
+   [
+    "Ecomapa mostra a rede social.",
+    true,
+    "Vínculos externos."
+   ],
+   [
+    "APGAR 8 é disfuncional.",
+    false,
+    "Funcional."
+   ]
+  ],
+  "mfc-aco": [
+   [
+    "Acolhimento é de toda a equipe.",
+    true,
+    "CAB 28."
+   ],
+   [
+    "Atendimento imediato pode ser sem médico.",
+    false,
+    "Médico obrigatório."
+   ]
+  ],
+  "mfc-prev": [
+   [
+    "Quaternária evita excesso de intervenção.",
+    true,
+    "Jamoulle."
+   ],
+   [
+    "Rastreamento é prevenção primária.",
+    false,
+    "Secundária."
+   ]
+  ]
+ },
+ "mapa": {
+  "MCCP": "mfc-mccp",
+  "Família": "mfc-fam",
+  "Acolhimento": "mfc-aco",
+  "Prevenção": "mfc-prev"
+ },
+ "mudancas": [
+  "MCCP na formulação atual com 4 componentes (antes eram 6)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  MEDICINA DE FAMÍLIA          │\n└───────────────────────────────┘\nMCCP: explorar (SIFE) · pessoa toda\n · plano conjunto · relação\nSIFE: sentimentos·ideias·função·expect.\nGENOGRAMA: dentro, ≥3 gerações\nECOMAPA: fora, rede social\nAPGAR: 7–10 ok · 4–6 · 0–3\nFIRO: inclusão·controle·intimidade\nPRACTICE: caso complexo\nACOLHER: toda a equipe ≠ triagem\n imediato(médico)·prioritário·dia·agenda\nP1 antes · P2 cedo · P3 sequela\nP4 protege do excesso"
+}

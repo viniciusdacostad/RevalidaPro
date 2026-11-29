@@ -1,0 +1,506 @@
+{
+ "id": "trab",
+ "diretriz": "LDRT (Portarias GM/MS 1.999/2023 e 5.674/2024) · Lei 8.213/1991 · NR-7",
+ "revisado": "2026-11",
+ "referencias": [
+  "port1999",
+  "port5674",
+  "catambito",
+  "nr7"
+ ],
+ "questoes": [
+  {
+   "id": "trab1",
+   "tema": "trab",
+   "sub": "CAT",
+   "enun": "Ajudante de pedreiro com carteira assinada sofre queda de andaime numa sexta-feira e fratura o rádio. Segundo a Lei 8.213/1991, até quando a empresa deve emitir a Comunicação de Acidente de Trabalho?",
+   "ops": [
+    "Até o primeiro dia útil seguinte ao acidente",
+    "Em até 30 dias",
+    "Em até 15 dias",
+    "Somente se houver afastamento maior que 15 dias"
+   ],
+   "certa": 0,
+   "exp": "Art. 22: até o 1º dia útil seguinte; em caso de morte, de imediato.",
+   "erradas": [
+    "",
+    "Prazo inexistente.",
+    "Prazo inexistente.",
+    "Não depende do afastamento."
+   ]
+  },
+  {
+   "id": "trab2",
+   "tema": "trab",
+   "sub": "CAT",
+   "enun": "Soldador de 29 anos, com carteira assinada, sofre queimadura grave em acidente no trabalho e é atendido no pronto-socorro. O médico assistente fica sabendo que a empresa se recusa a emitir a Comunicação de Acidente de Trabalho. Além da empresa, quem pode emitir a CAT?",
+   "ops": [
+    "Ninguém; só a empresa",
+    "O próprio acidentado, dependentes, sindicato, o médico que o assistiu ou autoridade pública",
+    "Apenas o INSS",
+    "Apenas o juiz do trabalho"
+   ],
+   "certa": 1,
+   "exp": "Na falta da empresa, podem comunicar o acidentado, dependentes, sindicato, médico que o assistiu ou autoridade pública.",
+   "erradas": [
+    "Há outros legitimados.",
+    "",
+    "O INSS recebe, não emite.",
+    "Não é o fluxo."
+   ]
+  },
+  {
+   "id": "trab3",
+   "tema": "trab",
+   "sub": "CAT",
+   "enun": "Operário de 40 anos de uma construtora sofre queda de 12 metros durante o trabalho em uma obra e morre no local, antes da chegada do socorro. Segundo a Lei 8.213/1991, qual o prazo para a comunicação do acidente de trabalho?",
+   "ops": [
+    "Até o primeiro dia útil",
+    "Em 48 horas",
+    "De imediato",
+    "Em 7 dias"
+   ],
+   "certa": 2,
+   "exp": "Em caso de morte, a comunicação deve ser imediata.",
+   "erradas": [
+    "Prazo dos acidentes sem óbito.",
+    "Prazo inexistente.",
+    "",
+    "Prazo inexistente."
+   ]
+  },
+  {
+   "id": "trab4",
+   "tema": "trab",
+   "sub": "NR-7",
+   "enun": "Trabalhador ficou afastado por 40 dias após cirurgia de hérnia de disco e vai voltar às atividades. Segundo a NR-7, qual a conduta?",
+   "ops": [
+    "Nenhum exame é necessário",
+    "Exame demissional",
+    "Exame periódico no próximo ano",
+    "Exame de retorno ao trabalho antes de reassumir as funções"
+   ],
+   "certa": 3,
+   "exp": "Afastamento ≥ 30 dias por doença ou acidente exige exame de retorno antes de reassumir.",
+   "erradas": [
+    "Exigido.",
+    "Não é demissão.",
+    "O retorno é antes.",
+    ""
+   ]
+  },
+  {
+   "id": "trab5",
+   "tema": "trab",
+   "sub": "NR-7",
+   "enun": "Trabalhadora administrativa, sem exposição a riscos ocupacionais específicos e sem doenças crônicas, pergunta a cada quanto tempo deve fazer o exame periódico. Segundo a NR-7, qual a periodicidade?",
+   "ops": [
+    "A cada dois anos",
+    "A cada 6 meses",
+    "Anual obrigatoriamente",
+    "Somente na demissão"
+   ],
+   "certa": 0,
+   "exp": "Para quem não está exposto a riscos do PGR nem tem doença crônica que aumente a suscetibilidade, o exame é bienal.",
+   "erradas": [
+    "",
+    "Não previsto.",
+    "Anual é para expostos/crônicos.",
+    "Há periódico."
+   ]
+  },
+  {
+   "id": "trab6",
+   "tema": "trab",
+   "sub": "NR-7",
+   "enun": "Trabalhador exposto a ruído e a solventes, conforme o Programa de Gerenciamento de Riscos da empresa. Qual a periodicidade mínima do exame clínico periódico?",
+   "ops": [
+    "A cada 2 anos",
+    "Anual, ou em intervalo menor a critério do médico",
+    "A cada 5 anos",
+    "Somente na admissão"
+   ],
+   "certa": 1,
+   "exp": "Expostos a riscos identificados no PGR: anual ou menor, a critério do médico.",
+   "erradas": [
+    "Para não expostos.",
+    "",
+    "Não previsto.",
+    "Há periódico."
+   ]
+  },
+  {
+   "id": "trab7",
+   "tema": "trab",
+   "sub": "NR-7",
+   "enun": "Empresa de grau de risco 2 demite um funcionário cujo último exame clínico ocupacional foi feito há 100 dias. O exame demissional é obrigatório?",
+   "ops": [
+    "Sim, sempre",
+    "Sim, pois passaram mais de 90 dias",
+    "Não; pode ser dispensado, pois o último exame tem menos de 135 dias",
+    "Não existe exame demissional"
+   ],
+   "certa": 2,
+   "exp": "Graus 1 e 2: dispensável se o último exame tiver menos de 135 dias (graus 3 e 4: 90 dias).",
+   "erradas": [
+    "Há dispensa.",
+    "90 dias é para graus 3 e 4.",
+    "",
+    "Existe."
+   ]
+  },
+  {
+   "id": "trab8",
+   "tema": "trab",
+   "sub": "NR-7",
+   "enun": "Em aula sobre saúde ocupacional, o professor pede que o aluno liste os exames clínicos obrigatórios do Programa de Controle Médico de Saúde Ocupacional (PCMSO) previstos na Norma Regulamentadora nº 7. Quais exames estão previstos na NR-7?",
+   "ops": [
+    "Apenas admissional e demissional",
+    "Admissional, periódico e demissional",
+    "Somente periódico",
+    "Admissional, periódico, retorno ao trabalho, mudança de riscos ocupacionais e demissional"
+   ],
+   "certa": 3,
+   "exp": "Cinco exames: admissional, periódico, retorno, mudança de riscos e demissional.",
+   "erradas": [
+    "Incompleto.",
+    "Incompleto.",
+    "Incompleto.",
+    ""
+   ]
+  },
+  {
+   "id": "trab9",
+   "tema": "trab",
+   "sub": "LDRT",
+   "enun": "Digitadora de 38 anos com dor, parestesia noturna e formigamento nos três primeiros dedos da mão direita, com sinais de Tinel e Phalen positivos. Qual o diagnóstico e o fator relacionado ao trabalho?",
+   "ops": [
+    "Síndrome do túnel do carpo relacionada a movimentos repetitivos",
+    "Artrite reumatoide",
+    "Neuropatia por chumbo",
+    "Fibromialgia"
+   ],
+   "certa": 0,
+   "exp": "A LDRT relaciona movimentos articulares repetitivos (biomecânica) à síndrome do túnel do carpo.",
+   "erradas": [
+    "",
+    "Quadro não sugere.",
+    "Quadro e exposição não sugerem.",
+    "Quadro localizado e típico."
+   ]
+  },
+  {
+   "id": "trab10",
+   "tema": "trab",
+   "sub": "LDRT",
+   "enun": "Pintor industrial com 20 anos de exposição a solventes orgânicos apresenta episódios depressivos recorrentes, sem outra causa aparente. Como a LDRT pode ajudar?",
+   "ops": [
+    "Não há relação possível com o trabalho",
+    "Ela lista episódios depressivos entre os efeitos associados a solventes, orientando a investigação do nexo",
+    "Ela dispensa avaliação clínica do nexo",
+    "Ela só trata de acidentes"
+   ],
+   "certa": 1,
+   "exp": "A LDRT associa episódios depressivos a agentes como solventes e metais, mas não substitui a avaliação do nexo.",
+   "erradas": [
+    "A lista prevê.",
+    "",
+    "Não substitui a avaliação.",
+    "Inclui doenças."
+   ]
+  },
+  {
+   "id": "trab11",
+   "tema": "trab",
+   "sub": "LDRT",
+   "enun": "Em capacitação para médicos da atenção primária, a coordenação apresenta a Lista de Doenças Relacionadas ao Trabalho, atualizada pelas Portarias GM/MS nº 1.999/2023 e nº 5.674/2024. Sobre essa lista, assinale a alternativa correta.",
+   "ops": [
+    "Só inclui doenças infecciosas",
+    "Foi revogada em 2024",
+    "Organiza-se em Lista A (agentes e doenças) e Lista B (doenças e agentes) e inclui a COVID-19 relacionada ao trabalho",
+    "Substitui a avaliação científica do nexo causal"
+   ],
+   "certa": 2,
+   "exp": "Listas A e B; inclui COVID-19, neoplasias, transtornos mentais por agentes químicos, lesões por esforço repetitivo.",
+   "erradas": [
+    "Inclui várias categorias.",
+    "Foi atualizada, não revogada.",
+    "",
+    "Não substitui."
+   ]
+  },
+  {
+   "id": "trab12",
+   "tema": "trab",
+   "sub": "LDRT",
+   "enun": "Trabalhador de mineradora com 25 anos de exposição a poeira de sílica desenvolve silicose. Pela classificação de Schilling, essa doença pertence a qual grupo?",
+   "ops": [
+    "Grupo III: trabalho como agravante",
+    "Grupo II: trabalho como fator contributivo",
+    "Sem relação com o trabalho",
+    "Grupo I: trabalho como causa necessária"
+   ],
+   "certa": 3,
+   "exp": "Silicose só existe com exposição ocupacional à sílica: trabalho como causa necessária (Schilling I).",
+   "erradas": [
+    "Agravante de doença prévia.",
+    "Fator contributivo.",
+    "Há relação direta.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "João cai do andaime na sexta-feira.",
+   "perg": "Prazo da CAT?",
+   "ops": [
+    "Até o 1º dia útil seguinte (segunda-feira)",
+    "30 dias",
+    "Só se afastar > 15 dias"
+   ],
+   "certa": 0,
+   "fb": "Lei 8.213, art. 22.",
+   "errado": [
+    "",
+    "Inexistente.",
+    "Não depende."
+   ]
+  },
+  {
+   "texto": "A empresa se recusa.",
+   "perg": "O que o médico faz?",
+   "ops": [
+    "Nada",
+    "Emite a CAT ou orienta o trabalhador/sindicato a emitir",
+    "Liga para a polícia"
+   ],
+   "certa": 1,
+   "fb": "Médico que assistiu pode emitir.",
+   "errado": [
+    "Omissão.",
+    "",
+    "Não é o fluxo."
+   ]
+  },
+  {
+   "texto": "Ele fica afastado 50 dias.",
+   "perg": "Antes de voltar?",
+   "ops": [
+    "Exame de retorno ao trabalho",
+    "Nada",
+    "Demissional"
+   ],
+   "certa": 0,
+   "fb": "≥ 30 dias.",
+   "errado": [
+    "",
+    "Obrigatório.",
+    "Não é demissão."
+   ]
+  },
+  {
+   "texto": "Na volta, passa a trabalhar com solda (novo risco).",
+   "perg": "Qual exame?",
+   "ops": [
+    "Mudança de riscos, antes da mudança",
+    "Periódico em 2 anos",
+    "Nenhum"
+   ],
+   "certa": 0,
+   "fb": "NR-7.",
+   "errado": [
+    "",
+    "Antes da mudança.",
+    "Obrigatório."
+   ]
+  },
+  {
+   "texto": "Exposto a fumos metálicos.",
+   "perg": "Periódico?",
+   "ops": [
+    "Anual ou menor",
+    "Bienal",
+    "A cada 5 anos"
+   ],
+   "certa": 0,
+   "fb": "Expostos a riscos do PGR.",
+   "errado": [
+    "",
+    "Para não expostos.",
+    "Inexistente."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "trab1",
+   "CAT: prazo",
+   "1º dia útil seguinte; óbito, imediato"
+  ],
+  [
+   "trab2",
+   "CAT: quem emite",
+   "Empresa; na falta, acidentado, dependentes, sindicato, médico, autoridade pública"
+  ],
+  [
+   "trab3",
+   "CAT: base legal",
+   "Lei 8.213/1991, art. 22"
+  ],
+  [
+   "trab4",
+   "LDRT",
+   "Portaria 1.999/2023, atualizada pela 5.674/2024"
+  ],
+  [
+   "trab5",
+   "LDRT: estrutura",
+   "Lista A (agente → doença) e Lista B (doença → agente)"
+  ],
+  [
+   "trab6",
+   "LDRT e nexo",
+   "Orienta, não substitui a avaliação científica"
+  ],
+  [
+   "trab7",
+   "NR-7: exames",
+   "Admissional, periódico, retorno, mudança de risco, demissional"
+  ],
+  [
+   "trab8",
+   "Retorno ao trabalho",
+   "Afastamento ≥ 30 dias"
+  ],
+  [
+   "trab9",
+   "Periódico",
+   "Anual (expostos/crônicos) ou bienal"
+  ],
+  [
+   "trab10",
+   "Mudança de risco",
+   "Antes da mudança"
+  ],
+  [
+   "trab11",
+   "Demissional",
+   "Até 10 dias após o fim do contrato"
+  ],
+  [
+   "trab12",
+   "Dispensa do demissional",
+   "Último exame < 135 dias (grau 1–2) ou < 90 (grau 3–4)"
+  ],
+  [
+   "trab13",
+   "Schilling I",
+   "Causa necessária (silicose)"
+  ],
+  [
+   "trab14",
+   "Schilling II",
+   "Fator contributivo"
+  ],
+  [
+   "trab15",
+   "Schilling III",
+   "Agravante de doença preexistente"
+  ],
+  [
+   "trab16",
+   "Túnel do carpo",
+   "Movimentos repetitivos (LDRT)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "CAT",
+    "1º dia útil"
+   ],
+   [
+    "CAT óbito",
+    "imediato"
+   ],
+   [
+    "Retorno",
+    "≥ 30 dias"
+   ],
+   [
+    "Demissional",
+    "≤ 10 dias"
+   ],
+   [
+    "Dispensa grau 1–2",
+    "< 135 dias"
+   ],
+   [
+    "Dispensa grau 3–4",
+    "< 90 dias"
+   ]
+  ],
+  "doses": [
+   [
+    "Periódico exposto",
+    "anual"
+   ],
+   [
+    "Periódico demais",
+    "bienal"
+   ],
+   [
+    "Schilling I",
+    "causa necessária"
+   ]
+  ]
+ },
+ "fixe": {
+  "trab-nexo": [
+   [
+    "A LDRT tem Listas A e B.",
+    true,
+    "Agente e doença."
+   ],
+   [
+    "A LDRT substitui a avaliação do nexo.",
+    false,
+    "Orienta."
+   ]
+  ],
+  "trab-cat": [
+   [
+    "O médico pode emitir a CAT.",
+    true,
+    "Na falta da empresa."
+   ],
+   [
+    "Prazo da CAT é 30 dias.",
+    false,
+    "1º dia útil."
+   ]
+  ],
+  "trab-nr7": [
+   [
+    "Retorno exige exame após ≥ 30 dias de afastamento.",
+    true,
+    "NR-7."
+   ],
+   [
+    "Periódico é sempre anual.",
+    false,
+    "Bienal para não expostos."
+   ]
+  ]
+ },
+ "mapa": {
+  "CAT": "trab-cat",
+  "NR-7": "trab-nr7",
+  "LDRT": "trab-nexo"
+ },
+ "mudancas": [
+  "Portaria GM/MS 1.999/2023: nova Lista de Doenças Relacionadas ao Trabalho, atualizada pela Portaria 5.674/2024."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  SAÚDE DO TRABALHADOR         │\n└───────────────────────────────┘\n\"Em que você trabalha?\"\nLDRT: A agente→doença · B doença→agente\nCAT: 1º dia útil · óbito JÁ\n empresa; senão acidentado,\n família, sindicato, MÉDICO, autoridade\nNR-7: entra · revisa · volta(≥30 d)\n · muda (antes) · sai (≤10 d)\nperiódico: anual (exposto) · 2 anos\nSchilling: I necessária · II contribui\n · III agrava"
+}

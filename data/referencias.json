@@ -673,5 +673,90 @@
   "texto": "Manual MSD, edição para profissionais. Torção testicular.",
   "url": "https://www.msdmanuals.com/pt-br/profissional/dist%C3%BArbios-geniturin%C3%A1rios/doen%C3%A7as-penianas-e-escrotais/tor%C3%A7%C3%A3o-testicular",
   "conferida": true
+ },
+ "vigiepi": {
+  "texto": "Brasil. Ministério da Saúde, SVSA. VigiEpi: curso de vigilância epidemiológica – caderno teórico.",
+  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/formacao-continuada/vigiepi/caderno-teorico.pdf",
+  "conferida": true
+ },
+ "msnotif": {
+  "texto": "Brasil. Ministério da Saúde, SVSA. Notificação compulsória (página oficial).",
+  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/notificacao-compulsoria",
+  "conferida": true
+ },
+ "port10175": {
+  "texto": "Brasil. Ministério da Saúde. Portaria GM/MS nº 10.175, de 23 de janeiro de 2026: inclui as anomalias congênitas na Lista Nacional de Notificação Compulsória (Anexo V da Portaria de Consolidação nº 4/2017).",
+  "url": "https://prefeitura.sp.gov.br/documents/d/saude/portaria-gm-ms-n-10175-de-23-de-janeiro-de-2026_260126_071945-pdf-1",
+  "conferida": true
+ },
+ "lei8080": {
+  "texto": "Brasil. Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), art. 7º.",
+  "url": "https://www.legjur.com/legislacao/nivel/lei_00080801990/-capitulo-ii-dos-principios-e-diretrizes",
+  "conferida": true
+ },
+ "lei8142": {
+  "texto": "Brasil. Lei nº 8.142, de 28 de dezembro de 1990: participação da comunidade na gestão do SUS e transferências intergovernamentais.",
+  "url": "https://www.saude.sp.gov.br/resources/ces/homepage/siacs/lei_8.142.pdf",
+  "conferida": true
+ },
+ "pnab2017": {
+  "texto": "Brasil. Ministério da Saúde. Portaria nº 2.436, de 21 de setembro de 2017: Política Nacional de Atenção Básica.",
+  "url": "https://cdr.saude.sp.gov.br/wp-content/uploads/2022/09/PORTARIA-No-2.436-DE-21-DE-SETEMBRO-DE-2017.pdf",
+  "conferida": true
+ },
+ "port3493": {
+  "texto": "Brasil. Ministério da Saúde. Portaria GM/MS nº 3.493, de 10 de abril de 2024: nova metodologia de cofinanciamento federal da APS (resumo CONASS).",
+  "url": "https://www.conass.org.br/?p=42592",
+  "conferida": true
+ },
+ "cem2019": {
+  "texto": "Conselho Federal de Medicina. Código de Ética Médica: Resolução CFM nº 2.217, de 27 de setembro de 2018. Brasília: CFM; 2019.",
+  "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf",
+  "conferida": true
+ },
+ "cfmdo2023": {
+  "texto": "Conselho Federal de Medicina; Ministério da Saúde. Declaração de Óbito: manual de instruções para preenchimento (cartilha).",
+  "url": "https://portal.cfm.org.br/wp-content/uploads/2023/01/cartilha_declaracao_obito.pdf",
+  "conferida": true
+ },
+ "mccpnps": {
+  "texto": "Artigo de revisão: o método clínico centrado na pessoa e seus quatro componentes (revista NPS).",
+  "url": "https://revistanps.emnuvens.com.br/nps/article/download/644/486/2045",
+  "conferida": true
+ },
+ "nesconfam": {
+  "texto": "NESCON/UFMG. A família como foco da Atenção Básica à Saúde (módulo do Curso de Especialização em Atenção Básica em Saúde da Família).",
+  "url": "https://www.nescon.medicina.ufmg.br/biblioteca/imagem/fam%C3%ADlia-como-foco-atencao-basica-saude.pdf",
+  "conferida": true
+ },
+ "cab28": {
+  "texto": "Brasil. Ministério da Saúde. Acolhimento à demanda espontânea. Cadernos de Atenção Básica nº 28, v. 1. Brasília; 2013.",
+  "url": "https://cdr.saude.sp.gov.br/wp-content/uploads/2022/10/acolhimento_demanda_espontanea_cab28v1-1.pdf",
+  "conferida": true
+ },
+ "p4scielo": {
+  "texto": "Prevenção quaternária na atenção primária à saúde: uma necessidade do Sistema Único de Saúde. Cad Saúde Pública.",
+  "url": "https://www.scielo.br/j/csp/a/XcDF968JkS97DqmfD8RhqhF/?lang=pt",
+  "conferida": true
+ },
+ "port1999": {
+  "texto": "Brasil. Ministério da Saúde. Portaria GM/MS nº 1.999, de 27 de novembro de 2023: atualiza a Lista de Doenças Relacionadas ao Trabalho (resumo CONASS).",
+  "url": "https://www.conass.org.br/?p=40862",
+  "conferida": true
+ },
+ "port5674": {
+  "texto": "Brasil. Ministério da Saúde. Portaria GM/MS nº 5.674, de 2024: altera a Lista de Doenças Relacionadas ao Trabalho (Anexo LXXX da Portaria de Consolidação nº 5/2017).",
+  "url": "https://saude.campinas.sp.gov.br/lista_legislacoes/legis_2024/U_PT-MS-GM-5674_011124.pdf",
+  "conferida": true
+ },
+ "catambito": {
+  "texto": "Âmbito Jurídico. CAT: quem emite, prazo e como documentar o acidente (Lei 8.213/1991, art. 22).",
+  "url": "https://ambitojuridico.com.br/guia-acidentes/cat/",
+  "conferida": true
+ },
+ "nr7": {
+  "texto": "Brasil. Ministério do Trabalho. Norma Regulamentadora nº 7: Programa de Controle Médico de Saúde Ocupacional (PCMSO), texto atualizado 2022.",
+  "url": "https://sau.usp.br/wp-content/uploads/sites/646/2024/09/nr-07-atualizada-2022-1.pdf",
+  "conferida": true
  }
 }

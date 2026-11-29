@@ -243,31 +243,36 @@
    "id": "epi",
    "area": "PREV",
    "nome": "Epidemiologia e vigilância em saúde",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "sus",
    "area": "PREV",
    "nome": "SUS, atenção primária e políticas de saúde",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "etica",
    "area": "PREV",
    "nome": "Ética médica e documentos (declaração de óbito)",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "mfc",
    "area": "PREV",
    "nome": "Medicina de família e comunidade",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "trab",
    "area": "PREV",
    "nome": "Saúde do trabalhador",
-   "inc": "baixa"
+   "inc": "baixa",
+   "pronto": true
   }
  ],
  "INC_LABEL": {

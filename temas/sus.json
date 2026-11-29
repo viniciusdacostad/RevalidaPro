@@ -1,0 +1,520 @@
+{
+ "id": "sus",
+ "diretriz": "Lei 8.080/1990 · Lei 8.142/1990 · PNAB 2017 · Portaria GM/MS 3.493/2024",
+ "revisado": "2026-11",
+ "referencias": [
+  "lei8080",
+  "lei8142",
+  "pnab2017",
+  "port3493"
+ ],
+ "questoes": [
+  {
+   "id": "sus1",
+   "tema": "sus",
+   "sub": "Princípios",
+   "enun": "Segundo a Lei 8.080/1990, o \"conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis de complexidade do sistema\" corresponde a qual princípio?",
+   "ops": [
+    "Integralidade da assistência",
+    "Universalidade de acesso",
+    "Igualdade da assistência",
+    "Descentralização"
+   ],
+   "certa": 0,
+   "exp": "É a definição de integralidade no art. 7º, II, da Lei 8.080.",
+   "erradas": [
+    "",
+    "Acesso a todos.",
+    "Sem preconceitos ou privilégios.",
+    "Diretriz organizativa."
+   ]
+  },
+  {
+   "id": "sus2",
+   "tema": "sus",
+   "sub": "Princípios",
+   "enun": "Um município decide priorizar visitas domiciliares e agendamento para famílias em situação de maior vulnerabilidade social no território. Esse critério expressa qual princípio?",
+   "ops": [
+    "Universalidade",
+    "Equidade",
+    "Hierarquização",
+    "Descentralização"
+   ],
+   "certa": 1,
+   "exp": "Oferecer mais a quem tem mais necessidade é equidade (princípio da PNAB).",
+   "erradas": [
+    "Acesso a todos.",
+    "",
+    "Diretriz organizativa.",
+    "Diretriz organizativa."
+   ]
+  },
+  {
+   "id": "sus3",
+   "tema": "sus",
+   "sub": "Princípios",
+   "enun": "Em aula sobre a organização do SUS, o professor pede aos alunos que diferenciem princípios doutrinários de diretrizes organizativas. Entre as alternativas, qual é uma diretriz organizativa do SUS, e não um princípio doutrinário?",
+   "ops": [
+    "Universalidade",
+    "Integralidade",
+    "Regionalização e hierarquização",
+    "Equidade"
+   ],
+   "certa": 2,
+   "exp": "Regionalização e hierarquização, descentralização e participação são diretrizes organizativas.",
+   "erradas": [
+    "Princípio doutrinário.",
+    "Princípio doutrinário.",
+    "",
+    "Princípio doutrinário."
+   ]
+  },
+  {
+   "id": "sus4",
+   "tema": "sus",
+   "sub": "Participação",
+   "enun": "Durante uma reunião, um vereador afirma que a Conferência Municipal de Saúde deveria se reunir todo mês e que o Conselho só precisa existir a cada eleição. Segundo a Lei 8.142/1990, sobre as instâncias colegiadas do SUS, assinale a alternativa correta.",
+   "ops": [
+    "O Conselho de Saúde se reúne a cada quatro anos",
+    "A Conferência de Saúde é permanente e deliberativa",
+    "A representação dos usuários é de um terço",
+    "A Conferência se reúne a cada quatro anos e o Conselho é permanente e deliberativo, com representação paritária dos usuários"
+   ],
+   "certa": 3,
+   "exp": "Conferência a cada 4 anos; conselho permanente e deliberativo; usuários paritários.",
+   "erradas": [
+    "Invertido.",
+    "Invertido.",
+    "É paritária.",
+    ""
+   ]
+  },
+  {
+   "id": "sus5",
+   "tema": "sus",
+   "sub": "Participação",
+   "enun": "Um município de 15 mil habitantes deseja receber recursos federais do SUS de forma regular e automática. Segundo a Lei 8.142, qual é um requisito obrigatório?",
+   "ops": [
+    "Possuir Fundo de Saúde e Conselho de Saúde paritário",
+    "Ter hospital próprio",
+    "Ter mais de 50 mil habitantes",
+    "Ter cobertura de 100% da Estratégia Saúde da Família"
+   ],
+   "certa": 0,
+   "exp": "Art. 4º: fundo, conselho paritário, plano, relatórios de gestão, contrapartida e comissão de PCCS.",
+   "erradas": [
+    "",
+    "Não é requisito.",
+    "Não é requisito.",
+    "Não é requisito."
+   ]
+  },
+  {
+   "id": "sus6",
+   "tema": "sus",
+   "sub": "Participação",
+   "enun": "O Conselho Municipal de Saúde de uma cidade do interior está sendo recomposto e terá 24 membros titulares, entre representantes do governo, prestadores, trabalhadores da saúde e usuários. Respeitando a Lei 8.142/1990, quantos membros devem representar os usuários?",
+   "ops": [
+    "6",
+    "12",
+    "8",
+    "18"
+   ],
+   "certa": 1,
+   "exp": "Paridade: usuários são metade (12 de 24).",
+   "erradas": [
+    "Um quarto.",
+    "",
+    "Um terço.",
+    "Três quartos."
+   ]
+  },
+  {
+   "id": "sus7",
+   "tema": "sus",
+   "sub": "APS",
+   "enun": "Na UBS, o mesmo médico de família acompanha Seu Pedro há 10 anos, conhece sua história, sua família e suas doenças. Qual atributo essencial da APS isso representa?",
+   "ops": [
+    "Primeiro contato",
+    "Coordenação",
+    "Longitudinalidade",
+    "Orientação comunitária"
+   ],
+   "certa": 2,
+   "exp": "Longitudinalidade: relação de cuidado contínua ao longo do tempo.",
+   "erradas": [
+    "É o acesso/porta de entrada.",
+    "Integração com outros pontos.",
+    "",
+    "Atributo derivado."
+   ]
+  },
+  {
+   "id": "sus8",
+   "tema": "sus",
+   "sub": "APS",
+   "enun": "Paciente atendido na UBS é encaminhado ao cardiologista; a equipe recebe a contrarreferência, ajusta o tratamento e organiza o seguimento. Qual atributo da APS está em ação?",
+   "ops": [
+    "Primeiro contato",
+    "Competência cultural",
+    "Orientação familiar",
+    "Coordenação do cuidado"
+   ],
+   "certa": 3,
+   "exp": "Coordenação: integrar as informações e o cuidado de diferentes pontos da rede.",
+   "erradas": [
+    "Não se trata do acesso.",
+    "Atributo derivado.",
+    "Atributo derivado.",
+    ""
+   ]
+  },
+  {
+   "id": "sus9",
+   "tema": "sus",
+   "sub": "APS",
+   "enun": "A secretaria de um município planeja a expansão da Estratégia Saúde da Família e precisa definir quantas pessoas cada equipe vai acompanhar em áreas sem vulnerabilidade especial. Segundo a PNAB 2017, qual a população recomendada por equipe de Saúde da Família?",
+   "ops": [
+    "2.000 a 3.500 pessoas",
+    "4.000 a 5.000 pessoas",
+    "1.000 a 1.500 pessoas",
+    "Até 750 pessoas"
+   ],
+   "certa": 0,
+   "exp": "PNAB: 2.000 a 3.500 pessoas por equipe (ajustável pela vulnerabilidade).",
+   "erradas": [
+    "",
+    "Acima do recomendado.",
+    "Abaixo do recomendado.",
+    "Referência por ACS em área de risco."
+   ]
+  },
+  {
+   "id": "sus10",
+   "tema": "sus",
+   "sub": "APS",
+   "enun": "Um município vai implantar uma nova equipe de Saúde da Família e precisa contratar os profissionais da composição mínima exigida. Segundo a PNAB 2017, qual composição corresponde à equipe mínima de Saúde da Família?",
+   "ops": [
+    "Médico, enfermeiro e dentista",
+    "Médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde",
+    "Médico, psicólogo e assistente social",
+    "Enfermeiro e ACS"
+   ],
+   "certa": 1,
+   "exp": "Composição mínima: médico, enfermeiro, auxiliar/técnico de enfermagem e ACS; saúde bucal e ACE podem ser agregados.",
+   "erradas": [
+    "Dentista é opcional.",
+    "",
+    "Compõem equipes multiprofissionais.",
+    "Falta médico e técnico."
+   ]
+  },
+  {
+   "id": "sus11",
+   "tema": "sus",
+   "sub": "Financiamento",
+   "enun": "Sobre o cofinanciamento federal da Atenção Primária à Saúde vigente desde 2024 (Portaria GM/MS nº 3.493), assinale a correta.",
+   "ops": [
+    "Mantém a capitação ponderada do Previne Brasil como único critério",
+    "Extingue o componente de qualidade",
+    "Inclui componentes fixo, de vínculo e acompanhamento territorial e de qualidade, entre outros",
+    "Repassa recursos apenas por produção de procedimentos"
+   ],
+   "certa": 2,
+   "exp": "Seis componentes: fixo; vínculo e acompanhamento territorial; qualidade; programas e equipes; saúde bucal; per capita.",
+   "erradas": [
+    "Previne Brasil foi substituído.",
+    "Existe componente de qualidade.",
+    "",
+    "Não é por produção."
+   ]
+  },
+  {
+   "id": "sus12",
+   "tema": "sus",
+   "sub": "Princípios",
+   "enun": "Em debate na Câmara Municipal sobre quem responde pela gestão da saúde no município, um vereador cita a Lei 8.080. Segundo o art. 7º, inciso IX, dessa lei, a descentralização político-administrativa do SUS se dá com:",
+   "ops": [
+    "Direção compartilhada entre União e estados",
+    "Direção exclusiva da União",
+    "Direção exclusiva dos municípios",
+    "Direção única em cada esfera de governo"
+   ],
+   "certa": 3,
+   "exp": "Descentralização com direção única em cada esfera, ênfase na municipalização e na regionalização/hierarquização.",
+   "erradas": [
+    "Não é compartilhada.",
+    "Não é exclusiva.",
+    "Não é exclusiva.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "2 eSF para 9.000 cadastrados.",
+   "perg": "Está adequado?",
+   "ops": [
+    "Acima do recomendado (até 3.500 por equipe)",
+    "Adequado",
+    "Abaixo"
+   ],
+   "certa": 0,
+   "fb": "PNAB: 2.000–3.500 por equipe.",
+   "errado": [
+    "",
+    "4.500 por equipe excede.",
+    "Excede."
+   ]
+  },
+  {
+   "texto": "Área de alta vulnerabilidade.",
+   "perg": "Recomendação para ACS?",
+   "ops": [
+    "Cobertura de 100%, até 750 pessoas por ACS",
+    "Um ACS por equipe",
+    "Dispensável"
+   ],
+   "certa": 0,
+   "fb": "PNAB.",
+   "errado": [
+    "",
+    "Insuficiente.",
+    "ACS é da composição mínima."
+   ]
+  },
+  {
+   "texto": "Conselho municipal inativo.",
+   "perg": "Consequência?",
+   "ops": [
+    "Nenhuma",
+    "Compromete o recebimento regular de recursos (art. 4º da 8.142)",
+    "Só afeta a conferência"
+   ],
+   "certa": 1,
+   "fb": "Conselho paritário é requisito.",
+   "errado": [
+    "Há consequência.",
+    "",
+    "Afeta repasses."
+   ]
+  },
+  {
+   "texto": "Reativar o conselho.",
+   "perg": "Composição?",
+   "ops": [
+    "Usuários paritários (50%)",
+    "Só gestores",
+    "Usuários 1/4"
+   ],
+   "certa": 0,
+   "fb": "Paridade.",
+   "errado": [
+    "",
+    "Ilegal.",
+    "Não respeita paridade."
+   ]
+  },
+  {
+   "texto": "A secretária pergunta como ganhar mais recursos da APS.",
+   "perg": "O que pesa no modelo de 2024?",
+   "ops": [
+    "Só número de consultas",
+    "Equipes, vínculo/cadastro, qualidade, programas, saúde bucal e per capita",
+    "Somente população"
+   ],
+   "certa": 1,
+   "fb": "Portaria 3.493/2024.",
+   "errado": [
+    "Não é por produção.",
+    "",
+    "Há outros componentes."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "sus1",
+   "Princípios doutrinários",
+   "Universalidade, integralidade, equidade"
+  ],
+  [
+   "sus2",
+   "Diretrizes organizativas",
+   "Descentralização, regionalização/hierarquização, participação"
+  ],
+  [
+   "sus3",
+   "Integralidade",
+   "Ações preventivas e curativas, individuais e coletivas, em todos os níveis"
+  ],
+  [
+   "sus4",
+   "Igualdade × equidade",
+   "Lei 8.080: igualdade; PNAB: equidade"
+  ],
+  [
+   "sus5",
+   "Descentralização",
+   "Direção única em cada esfera de governo"
+  ],
+  [
+   "sus6",
+   "Conferência de Saúde",
+   "A cada 4 anos"
+  ],
+  [
+   "sus7",
+   "Conselho de Saúde",
+   "Permanente e deliberativo"
+  ],
+  [
+   "sus8",
+   "Usuários",
+   "Paridade nos conselhos e conferências"
+  ],
+  [
+   "sus9",
+   "Requisitos para repasses",
+   "Fundo, conselho, plano, relatório, contrapartida, PCCS"
+  ],
+  [
+   "sus10",
+   "eSF mínima",
+   "Médico, enfermeiro, auxiliar/técnico, ACS"
+  ],
+  [
+   "sus11",
+   "População por eSF",
+   "2.000–3.500"
+  ],
+  [
+   "sus12",
+   "ACS em área de risco",
+   "Até 750 pessoas, cobertura de 100%"
+  ],
+  [
+   "sus13",
+   "Atributos essenciais",
+   "1º contato, longitudinalidade, integralidade, coordenação"
+  ],
+  [
+   "sus14",
+   "Atributos derivados",
+   "Orientação familiar, comunitária, competência cultural"
+  ],
+  [
+   "sus15",
+   "Financiamento APS 2024",
+   "Portaria 3.493: fixo, vínculo, qualidade, programas, bucal, per capita"
+  ],
+  [
+   "sus16",
+   "Previne Brasil",
+   "Modelo de 2019, substituído em 2024"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Conferência",
+    "4 anos"
+   ],
+   [
+    "Usuários",
+    "paridade (50%)"
+   ],
+   [
+    "eSF",
+    "2.000–3.500"
+   ],
+   [
+    "ACS (risco)",
+    "até 750"
+   ],
+   [
+    "Carga horária",
+    "40 h"
+   ]
+  ],
+  "doses": [
+   [
+    "8.080",
+    "princípios e diretrizes"
+   ],
+   [
+    "8.142",
+    "participação e repasses"
+   ],
+   [
+    "2.436/2017",
+    "PNAB"
+   ],
+   [
+    "3.493/2024",
+    "cofinanciamento APS"
+   ]
+  ]
+ },
+ "fixe": {
+  "sus-princ": [
+   [
+    "Integralidade inclui ações preventivas e curativas.",
+    true,
+    "Art. 7º, II."
+   ],
+   [
+    "Hierarquização é princípio doutrinário.",
+    false,
+    "Diretriz organizativa."
+   ]
+  ],
+  "sus-part": [
+   [
+    "Conferência a cada 4 anos.",
+    true,
+    "Lei 8.142."
+   ],
+   [
+    "Conselho é consultivo.",
+    false,
+    "Deliberativo."
+   ]
+  ],
+  "sus-aps": [
+   [
+    "eSF: 2.000 a 3.500 pessoas.",
+    true,
+    "PNAB 2017."
+   ],
+   [
+    "Longitudinalidade é o primeiro contato.",
+    false,
+    "É o vínculo no tempo."
+   ]
+  ],
+  "sus-fin": [
+   [
+    "Portaria 3.493/2024 tem componente de qualidade.",
+    true,
+    "Indicadores por quadrimestre."
+   ],
+   [
+    "Previne Brasil continua vigente.",
+    false,
+    "Substituído."
+   ]
+  ]
+ },
+ "mapa": {
+  "Princípios": "sus-princ",
+  "Participação": "sus-part",
+  "APS": "sus-aps",
+  "Financiamento": "sus-fin"
+ },
+ "mudancas": [
+  "Portaria GM/MS nº 3.493/2024: novo cofinanciamento federal da APS, substituindo o Previne Brasil.",
+  "Equipes multiprofissionais (eMulti) no lugar do antigo NASF-AB no financiamento."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  SUS · APS                    │\n└───────────────────────────────┘\n8.080: UNIVERSAL · INTEGRAL · IGUAL\n descentraliza (direção única)\n regionaliza · hierarquiza · participa\n8.142: CONFERÊNCIA 4/4 anos\n CONSELHO permanente + deliberativo\n usuários = paridade\n $: fundo·conselho·plano·relatório\n    ·contrapartida·PCCS\nPNAB: eSF 2.000–3.500 · 40 h\n méd+enf+téc+ACS · ACS ≤750 (risco)\nAPS: porta · vínculo · tudo · coordena\n$ APS 2024: fixo·vínculo·qualidade\n ·programas·bucal·per capita"
+}

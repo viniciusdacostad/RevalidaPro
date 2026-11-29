@@ -1,0 +1,526 @@
+{
+ "id": "epi",
+ "diretriz": "Caderno teórico VigiEpi (SVSA/MS) · Lista Nacional de Notificação Compulsória (atualizada em 2026)",
+ "revisado": "2026-11",
+ "referencias": [
+  "vigiepi",
+  "msnotif",
+  "port10175"
+ ],
+ "questoes": [
+  {
+   "id": "epi1",
+   "tema": "epi",
+   "sub": "Frequência",
+   "enun": "Um novo antirretroviral aumentou muito a sobrevida de pessoas vivendo com HIV, sem curar a infecção. Mantida a incidência, o que se espera da prevalência da infecção nos próximos anos?",
+   "ops": [
+    "Aumento",
+    "Redução",
+    "Estabilidade",
+    "Redução, acompanhando a mortalidade"
+   ],
+   "certa": 0,
+   "exp": "Prevalência ≈ incidência × duração; prolongar a sobrevida sem curar aumenta a prevalência.",
+   "erradas": [
+    "",
+    "A duração aumentou.",
+    "A duração mudou.",
+    "Menos mortes aumentam a prevalência."
+   ]
+  },
+  {
+   "id": "epi2",
+   "tema": "epi",
+   "sub": "Frequência",
+   "enun": "Em um município, ocorreram 50 casos de uma doença em um ano, com 10 óbitos por ela. A população é de 100.000 habitantes. Qual a letalidade?",
+   "ops": [
+    "10 por 100.000",
+    "20%",
+    "50 por 100.000",
+    "0,01%"
+   ],
+   "certa": 1,
+   "exp": "Letalidade = óbitos ÷ doentes = 10/50 = 20%.",
+   "erradas": [
+    "É a mortalidade.",
+    "",
+    "É a incidência.",
+    "Cálculo errado."
+   ]
+  },
+  {
+   "id": "epi3",
+   "tema": "epi",
+   "sub": "Estudos",
+   "enun": "Pesquisadores identificam 150 mulheres com câncer de ovário e 300 sem a doença, da mesma região e idade, e investigam o uso prévio de anticoncepcional oral. Qual o desenho e a medida de associação adequada?",
+   "ops": [
+    "Coorte; risco relativo",
+    "Transversal; razão de prevalência",
+    "Caso-controle; odds ratio",
+    "Ensaio clínico; NNT"
+   ],
+   "certa": 2,
+   "exp": "Parte do desfecho (casos e controles) e investiga a exposição: caso-controle, com OR.",
+   "erradas": [
+    "A coorte parte da exposição.",
+    "Não é um corte no tempo.",
+    "",
+    "Não há intervenção."
+   ]
+  },
+  {
+   "id": "epi4",
+   "tema": "epi",
+   "sub": "Estudos",
+   "enun": "Uma coorte acompanhou trabalhadores expostos e não expostos a sílica por 10 anos. A incidência de tuberculose foi de 40 por 1.000 nos expostos e de 10 por 1.000 nos não expostos. Qual o risco relativo e sua interpretação?",
+   "ops": [
+    "0,25; fator de proteção",
+    "30; fator de risco",
+    "1; sem associação",
+    "4; expostos têm 4 vezes o risco"
+   ],
+   "certa": 3,
+   "exp": "RR = incidência nos expostos ÷ incidência nos não expostos = 40/10 = 4: os expostos à sílica têm 4 vezes o risco de tuberculose.",
+   "erradas": [
+    "Invertido.",
+    "É a diferença, não a razão.",
+    "Cálculo errado.",
+    ""
+   ]
+  },
+  {
+   "id": "epi5",
+   "tema": "epi",
+   "sub": "Estudos",
+   "enun": "Um estudo compara as taxas de mortalidade por câncer de estômago e o consumo médio de sal em 27 capitais brasileiras, encontrando correlação positiva. Qual o principal limite dessa conclusão?",
+   "ops": [
+    "Falácia ecológica: a associação entre grupos pode não valer para indivíduos",
+    "Viés de memória",
+    "Perda de seguimento",
+    "Ausência de randomização em ensaio clínico"
+   ],
+   "certa": 0,
+   "exp": "Estudo ecológico: a unidade é o grupo, e a associação não pode ser transferida para indivíduos.",
+   "erradas": [
+    "",
+    "Típico do caso-controle.",
+    "Típico da coorte.",
+    "Não é ensaio clínico."
+   ]
+  },
+  {
+   "id": "epi6",
+   "tema": "epi",
+   "sub": "Testes",
+   "enun": "Um teste foi aplicado a 1.000 pessoas: 90 verdadeiros positivos, 30 falsos positivos, 10 falsos negativos e 870 verdadeiros negativos. Qual a sensibilidade do teste?",
+   "ops": [
+    "75%",
+    "90%",
+    "96,7%",
+    "98,9%"
+   ],
+   "certa": 1,
+   "exp": "Sensibilidade = VP ÷ (VP + FN) = 90 ÷ (90 + 10) = 90%. A especificidade seria 870/900 e o VPP 90/120.",
+   "erradas": [
+    "É o VPP.",
+    "",
+    "É a especificidade.",
+    "É o VPN."
+   ]
+  },
+  {
+   "id": "epi7",
+   "tema": "epi",
+   "sub": "Testes",
+   "enun": "Um teste de triagem com sensibilidade e especificidade fixas é aplicado em duas populações: uma com prevalência de 1% e outra com prevalência de 20% da doença. O que acontece na população de maior prevalência?",
+   "ops": [
+    "Sensibilidade maior",
+    "Especificidade menor",
+    "Valor preditivo positivo maior",
+    "Valor preditivo negativo maior"
+   ],
+   "certa": 2,
+   "exp": "Com prevalência maior, o VPP aumenta e o VPN diminui; S e E não mudam.",
+   "erradas": [
+    "Não depende da prevalência.",
+    "Não depende da prevalência.",
+    "",
+    "O VPN diminui."
+   ]
+  },
+  {
+   "id": "epi8",
+   "tema": "epi",
+   "sub": "Testes",
+   "enun": "Uma secretaria municipal planeja um programa de rastreamento para uma doença grave, de evolução silenciosa, com tratamento eficaz quando detectada cedo. Na escolha do teste de triagem, em que não se pode deixar de identificar os doentes, qual característica deve ser priorizada?",
+   "ops": [
+    "Alta especificidade",
+    "Alto valor preditivo positivo",
+    "Baixo custo apenas",
+    "Alta sensibilidade"
+   ],
+   "certa": 3,
+   "exp": "Rastreamento prioriza sensibilidade (poucos falsos negativos); positivos são confirmados com teste específico.",
+   "erradas": [
+    "Prioridade da confirmação.",
+    "Depende da prevalência.",
+    "Não é o principal.",
+    ""
+   ]
+  },
+  {
+   "id": "epi9",
+   "tema": "epi",
+   "sub": "Vigilância",
+   "enun": "Criança de 4 anos atendida na UBS com febre alta, exantema maculopapular há 2 dias, tosse, coriza e conjuntivite. Não há registro de vacinação. Qual a conduta em relação à vigilância?",
+   "ops": [
+    "Notificar imediatamente o caso suspeito de sarampo, em até 24 horas",
+    "Aguardar a sorologia para notificar",
+    "Notificar semanalmente",
+    "Notificar apenas se houver outros casos"
+   ],
+   "certa": 0,
+   "exp": "Sarampo é de notificação imediata; notifica-se a suspeita, sem esperar confirmação.",
+   "erradas": [
+    "",
+    "Notifica-se a suspeita.",
+    "Sarampo é imediata.",
+    "Um caso suspeito já se notifica."
+   ]
+  },
+  {
+   "id": "epi10",
+   "tema": "epi",
+   "sub": "Vigilância",
+   "enun": "Em uma creche, 15 crianças apresentam diarreia aguda em 48 horas após um almoço comum, sem casos semelhantes no restante do bairro. Como se classifica o evento?",
+   "ops": [
+    "Endemia",
+    "Surto",
+    "Pandemia",
+    "Epidemia nacional"
+   ],
+   "certa": 1,
+   "exp": "Aumento súbito e localizado de casos: surto.",
+   "erradas": [
+    "Endemia é a ocorrência habitual.",
+    "",
+    "Escala mundial.",
+    "Várias regiões."
+   ]
+  },
+  {
+   "id": "epi11",
+   "tema": "epi",
+   "sub": "Vigilância",
+   "enun": "Médica de um consultório particular atende um caso suspeito de doença de notificação compulsória e pergunta à colega se precisa notificar, já que o serviço é privado e o diagnóstico não está confirmado. Sobre a notificação compulsória no Brasil, assinale a alternativa correta.",
+   "ops": [
+    "Só o médico assistente tem obrigação de notificar",
+    "Somente casos confirmados devem ser notificados",
+    "Médicos, profissionais de saúde e responsáveis por estabelecimentos públicos ou privados devem notificar, inclusive casos suspeitos",
+    "Serviços privados estão dispensados"
+   ],
+   "certa": 2,
+   "exp": "A obrigação é de médicos, outros profissionais de saúde e responsáveis pelos estabelecimentos, públicos ou privados, para casos suspeitos ou confirmados.",
+   "erradas": [
+    "Também outros profissionais.",
+    "Inclui suspeitos.",
+    "",
+    "Também privados."
+   ]
+  },
+  {
+   "id": "epi12",
+   "tema": "epi",
+   "sub": "Frequência",
+   "enun": "Num município de 10.000 habitantes, havia 200 diabéticos em 1º de janeiro. Durante o ano surgiram 50 novos casos. Qual a incidência anual aproximada de diabetes?",
+   "ops": [
+    "2,5%",
+    "2,0%",
+    "250 por 10.000",
+    "0,5% (50 novos ÷ ~9.800 sob risco)"
+   ],
+   "certa": 3,
+   "exp": "Incidência = casos novos ÷ população sob risco (exclui quem já tinha): 50/9.800 ≈ 0,5%.",
+   "erradas": [
+    "Soma prevalentes e novos.",
+    "É a prevalência inicial.",
+    "Soma prevalentes e novos.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Creche: 12 casos de diarreia em 3 dias, sem casos no bairro.",
+   "perg": "Classificação?",
+   "ops": [
+    "Surto",
+    "Endemia",
+    "Pandemia"
+   ],
+   "certa": 0,
+   "fb": "Aumento súbito e localizado.",
+   "errado": [
+    "",
+    "Endemia é habitual.",
+    "Escala mundial."
+   ]
+  },
+  {
+   "texto": "Taxa de ataque (incidência no período).",
+   "perg": "Valor?",
+   "ops": [
+    "12/80 = 15%",
+    "2/12",
+    "12/1.000"
+   ],
+   "certa": 0,
+   "fb": "Casos novos ÷ expostos.",
+   "errado": [
+    "",
+    "É a proporção de internação.",
+    "Denominador errado."
+   ]
+  },
+  {
+   "texto": "Letalidade.",
+   "perg": "Valor?",
+   "ops": [
+    "0%",
+    "15%",
+    "2,5%"
+   ],
+   "certa": 0,
+   "fb": "0 óbitos / 12 doentes.",
+   "errado": [
+    "",
+    "É a taxa de ataque.",
+    "Sem base."
+   ]
+  },
+  {
+   "texto": "A vigilância compara quem comeu e quem não comeu o frango.",
+   "perg": "Desenho e medida?",
+   "ops": [
+    "Coorte retrospectiva; RR",
+    "Ecológico",
+    "Transversal; RP"
+   ],
+   "certa": 0,
+   "fb": "Parte da exposição (comeu ou não) para o desfecho.",
+   "errado": [
+    "",
+    "Unidade é o indivíduo.",
+    "Há sequência temporal."
+   ]
+  },
+  {
+   "texto": "Quando notificar?",
+   "perg": "Momento?",
+   "ops": [
+    "Na suspeita do surto, imediatamente",
+    "Após os exames das fezes",
+    "No fim do mês"
+   ],
+   "certa": 0,
+   "fb": "Surtos são notificados na suspeita.",
+   "errado": [
+    "",
+    "Atrasa a investigação.",
+    "Atrasa."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "epi1",
+   "Incidência",
+   "Casos novos ÷ população sob risco"
+  ],
+  [
+   "epi2",
+   "Prevalência",
+   "Casos existentes ÷ população"
+  ],
+  [
+   "epi3",
+   "Relação I e P",
+   "P ≈ I × duração"
+  ],
+  [
+   "epi4",
+   "Letalidade",
+   "Óbitos ÷ doentes (gravidade)"
+  ],
+  [
+   "epi5",
+   "Mortalidade",
+   "Óbitos ÷ população"
+  ],
+  [
+   "epi6",
+   "Coorte",
+   "Exposição → desfecho; RR"
+  ],
+  [
+   "epi7",
+   "Caso-controle",
+   "Desfecho → exposição; OR; doenças raras"
+  ],
+  [
+   "epi8",
+   "Transversal",
+   "Exposição e doença ao mesmo tempo; prevalência"
+  ],
+  [
+   "epi9",
+   "Ecológico",
+   "Grupos; falácia ecológica"
+  ],
+  [
+   "epi10",
+   "Sensibilidade",
+   "a ÷ (a + c)"
+  ],
+  [
+   "epi11",
+   "Especificidade",
+   "d ÷ (b + d)"
+  ],
+  [
+   "epi12",
+   "VPP e prevalência",
+   "Prevalência ↑ → VPP ↑, VPN ↓"
+  ],
+  [
+   "epi13",
+   "Rastreio vs. confirmação",
+   "Sensível vs. específico"
+  ],
+  [
+   "epi14",
+   "Notificação imediata",
+   "Até 24 h"
+  ],
+  [
+   "epi15",
+   "Quem notifica",
+   "Médicos, profissionais e responsáveis por serviços"
+  ],
+  [
+   "epi16",
+   "Surto vs. endemia",
+   "Súbito e localizado vs. habitual"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Notificação imediata",
+    "24 h"
+   ],
+   [
+    "RR = 1",
+    "sem associação"
+   ],
+   [
+    "RR > 1",
+    "risco"
+   ],
+   [
+    "RR < 1",
+    "proteção"
+   ],
+   [
+    "P ≈",
+    "I × duração"
+   ],
+   [
+    "Prevalência ↑",
+    "VPP ↑, VPN ↓"
+   ]
+  ],
+  "doses": [
+   [
+    "S",
+    "a/(a+c)"
+   ],
+   [
+    "E",
+    "d/(b+d)"
+   ],
+   [
+    "VPP",
+    "a/(a+b)"
+   ],
+   [
+    "VPN",
+    "d/(c+d)"
+   ],
+   [
+    "OR",
+    "ad/bc"
+   ]
+  ]
+ },
+ "fixe": {
+  "epi-freq": [
+   [
+    "Prolongar a vida sem curar aumenta a prevalência.",
+    true,
+    "P ≈ I × D."
+   ],
+   [
+    "Letalidade usa a população como denominador.",
+    false,
+    "Usa os doentes."
+   ]
+  ],
+  "epi-est": [
+   [
+    "Caso-controle usa OR.",
+    true,
+    "Parte do desfecho."
+   ],
+   [
+    "Coorte parte do desfecho.",
+    false,
+    "Parte da exposição."
+   ]
+  ],
+  "epi-teste": [
+   [
+    "VPP aumenta com a prevalência.",
+    true,
+    "S e E não mudam."
+   ],
+   [
+    "Rastreio usa teste específico.",
+    false,
+    "Sensível."
+   ]
+  ],
+  "epi-vig": [
+   [
+    "Notifica-se o caso suspeito.",
+    true,
+    "Sem esperar confirmação."
+   ],
+   [
+    "Serviço privado não notifica.",
+    false,
+    "Também notifica."
+   ]
+  ]
+ },
+ "mapa": {
+  "Frequência": "epi-freq",
+  "Estudos": "epi-est",
+  "Testes": "epi-teste",
+  "Vigilância": "epi-vig"
+ },
+ "mudancas": [
+  "Portaria GM/MS nº 10.175/2026: anomalias congênitas incluídas na Lista Nacional de Notificação Compulsória."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  EPIDEMIOLOGIA                │\n└───────────────────────────────┘\nI = novos/sob risco · P = existentes\nP ≈ I × duração\nletalidade: ÷ doentes · mortal.: ÷ pop\nCOORTE: exp → doença · RR\nCASO-CONTROLE: doença → exp · OR\nTRANSVERSAL: foto · RP\n       D+   D−\n  T+   a    b   VPP=a/(a+b)\n  T−   c    d   VPN=d/(c+d)\n  S=a/(a+c)  E=d/(b+d)\nprev ↑ → VPP ↑\nNOTIFICA A SUSPEITA · imediata 24 h"
+}

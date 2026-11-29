@@ -1,0 +1,517 @@
+{
+ "id": "etica",
+ "diretriz": "Código de Ética Médica (Res. CFM 2.217/2018) · Declaração de Óbito (CFM/MS)",
+ "revisado": "2026-11",
+ "referencias": [
+  "cem2019",
+  "cfmdo2023"
+ ],
+ "questoes": [
+  {
+   "id": "etica1",
+   "tema": "etica",
+   "sub": "Autonomia",
+   "enun": "Homem de 58 anos, lúcido, com pneumonia comunitária moderada e sem sinais de choque, recusa a internação após receber todas as informações sobre riscos e benefícios. Qual a conduta eticamente adequada?",
+   "ops": [
+    "Respeitar a decisão, registrar o esclarecimento e a recusa no prontuário e oferecer a melhor alternativa possível",
+    "Internar compulsoriamente",
+    "Pedir autorização judicial imediata",
+    "Chamar a polícia"
+   ],
+   "certa": 0,
+   "exp": "Sem risco iminente de morte, o paciente capaz decide; a recusa esclarecida é registrada.",
+   "erradas": [
+    "",
+    "Só em risco iminente de morte.",
+    "Desnecessário.",
+    "Sem fundamento."
+   ]
+  },
+  {
+   "id": "etica2",
+   "tema": "etica",
+   "sub": "Autonomia",
+   "enun": "Mulher de 30 anos chega inconsciente, com hemorragia grave e choque após acidente. Não há familiares. Qual a conduta em relação ao consentimento para a cirurgia?",
+   "ops": [
+    "Aguardar familiar para assinar o termo",
+    "Proceder ao tratamento, pois há risco iminente de morte",
+    "Pedir autorização ao diretor clínico",
+    "Transferir para outro hospital"
+   ],
+   "certa": 1,
+   "exp": "O Código dispensa o consentimento em risco iminente de morte.",
+   "erradas": [
+    "Atraso fatal.",
+    "",
+    "Não é exigido.",
+    "Atraso fatal."
+   ]
+  },
+  {
+   "id": "etica3",
+   "tema": "etica",
+   "sub": "Autonomia",
+   "enun": "Paciente com câncer metastático, sem possibilidade de cura, em sofrimento, pede ao médico que \"acabe com isso\" com uma medicação letal. Qual a conduta conforme o Código de Ética Médica?",
+   "ops": [
+    "Atender ao pedido, se registrado por escrito",
+    "Atender se a família concordar",
+    "Não abreviar a vida e oferecer todos os cuidados paliativos disponíveis, evitando medidas fúteis",
+    "Transferir para a UTI e intubar"
+   ],
+   "certa": 2,
+   "exp": "Art. 41: vedado abreviar a vida, mesmo a pedido; em doença incurável e terminal, oferecer cuidados paliativos sem obstinação terapêutica.",
+   "erradas": [
+    "Vedado.",
+    "Vedado.",
+    "",
+    "Obstinação terapêutica."
+   ]
+  },
+  {
+   "id": "etica4",
+   "tema": "etica",
+   "sub": "Sigilo",
+   "enun": "Adolescente de 16 anos, com capacidade de discernimento, procura a UBS sozinha para iniciar anticoncepção e pede que a mãe não seja informada. Não há sinais de violência ou risco. Qual a conduta?",
+   "ops": [
+    "Informar a mãe, pois é menor de idade",
+    "Recusar o atendimento sem a presença dos pais",
+    "Exigir autorização judicial",
+    "Atender, prescrever o método adequado e manter o sigilo, inclusive em relação à mãe"
+   ],
+   "certa": 3,
+   "exp": "Art. 74: sigilo de adolescente com discernimento, inclusive aos pais, salvo quando a não revelação possa causar dano.",
+   "erradas": [
+    "Viola o art. 74.",
+    "Viola o direito de atendimento.",
+    "Desnecessário.",
+    ""
+   ]
+  },
+  {
+   "id": "etica5",
+   "tema": "etica",
+   "sub": "Sigilo",
+   "enun": "Médico atende criança de 4 anos com fraturas em diferentes estágios de consolidação e relato inconsistente dos pais, sugerindo maus-tratos. Qual a conduta?",
+   "ops": [
+    "Comunicar a suspeita ao Conselho Tutelar e notificar, pois é dever legal",
+    "Manter sigilo, pois os pais são os responsáveis",
+    "Comunicar apenas se os pais autorizarem",
+    "Aguardar confirmação policial"
+   ],
+   "certa": 0,
+   "exp": "Suspeita de violência contra criança é de comunicação obrigatória: dever legal, exceção ao sigilo.",
+   "erradas": [
+    "",
+    "Dever legal prevalece.",
+    "Não depende de autorização.",
+    "Comunica-se a suspeita."
+   ]
+  },
+  {
+   "id": "etica6",
+   "tema": "etica",
+   "sub": "Sigilo",
+   "enun": "A seguradora de vida de um paciente falecido solicita ao médico o diagnóstico que causou a morte, sem autorização legal ou judicial. Qual a conduta?",
+   "ops": [
+    "Fornecer, pois o paciente já morreu",
+    "Não fornecer: o sigilo permanece mesmo após a morte",
+    "Fornecer se a família pedir verbalmente",
+    "Fornecer apenas o CID"
+   ],
+   "certa": 1,
+   "exp": "Art. 73, parágrafo único: a proibição permanece mesmo que o paciente tenha falecido.",
+   "erradas": [
+    "O sigilo persiste.",
+    "",
+    "Exige justa causa ou dever legal.",
+    "CID também revela."
+   ]
+  },
+  {
+   "id": "etica7",
+   "tema": "etica",
+   "sub": "Documentos",
+   "enun": "Paciente que esteve internado solicita ao hospital cópia integral de seu prontuário. O diretor diz que o prontuário pertence à instituição. Qual a conduta correta?",
+   "ops": [
+    "Negar, pois pertence ao hospital",
+    "Entregar apenas um resumo de alta",
+    "Fornecer cópia ao paciente, pois é vedado negar-lhe acesso ao prontuário",
+    "Exigir ordem judicial"
+   ],
+   "certa": 2,
+   "exp": "Art. 88: vedado negar ao paciente acesso ao prontuário e cópia.",
+   "erradas": [
+    "Viola o art. 88.",
+    "Insuficiente.",
+    "",
+    "Desnecessário."
+   ]
+  },
+  {
+   "id": "etica8",
+   "tema": "etica",
+   "sub": "Documentos",
+   "enun": "Um conhecido encontra o médico no supermercado e pede um atestado de 3 dias de afastamento do trabalho, dizendo que está \"com virose\", sem ter sido examinado em nenhum momento. Segundo o Código de Ética Médica, qual a conduta?",
+   "ops": [
+    "Fornecer, pois é amigo",
+    "Fornecer com CID genérico",
+    "Fornecer para 1 dia apenas",
+    "Recusar: é vedado expedir documento sem ato profissional que o justifique"
+   ],
+   "certa": 3,
+   "exp": "Art. 80: vedado expedir documento médico sem ter praticado ato profissional que o justifique.",
+   "erradas": [
+    "Infração ética.",
+    "Infração ética.",
+    "Infração ética.",
+    ""
+   ]
+  },
+  {
+   "id": "etica9",
+   "tema": "etica",
+   "sub": "Declaração de óbito",
+   "enun": "Idoso de 85 anos, sem acompanhamento médico regular, é encontrado morto em casa pela família, sem sinais de violência, em cidade que dispõe de Serviço de Verificação de Óbito. Quem deve emitir a declaração de óbito?",
+   "ops": [
+    "Médico do SVO",
+    "Médico do IML",
+    "Qualquer parente pelo cartório",
+    "Médico da ESF que nunca o atendeu, sem examinar o corpo"
+   ],
+   "certa": 0,
+   "exp": "Morte natural sem assistência, em local com SVO: DO emitida pelo SVO.",
+   "erradas": [
+    "",
+    "IML é para causa externa.",
+    "Só onde não há médico.",
+    "Deve verificar pessoalmente; com SVO, cabe a ele."
+   ]
+  },
+  {
+   "id": "etica10",
+   "tema": "etica",
+   "sub": "Declaração de óbito",
+   "enun": "Homem de 76 anos, internado há 5 dias em enfermaria por pneumonia e em melhora clínica, cai do leito durante a noite, sofre traumatismo craniano grave e morre algumas horas depois no próprio hospital. Quem deve emitir a declaração de óbito?",
+   "ops": [
+    "Médico assistente",
+    "IML, pois a morte decorreu de causa externa",
+    "Plantonista da enfermaria",
+    "SVO"
+   ],
+   "certa": 1,
+   "exp": "Morte por causa externa (mesmo no hospital) é da competência do IML.",
+   "erradas": [
+    "Causa externa vai ao IML.",
+    "",
+    "Causa externa vai ao IML.",
+    "SVO é para morte natural sem assistência."
+   ]
+  },
+  {
+   "id": "etica11",
+   "tema": "etica",
+   "sub": "Declaração de óbito",
+   "enun": "Gestante tem óbito fetal intrauterino com 19 semanas; o feto pesa 520 g e mede 23 cm. Qual a orientação sobre a declaração de óbito?",
+   "ops": [
+    "Não é necessária, pois tem menos de 20 semanas",
+    "Só se medir 30 cm",
+    "É obrigatória, pois o peso é ≥ 500 g",
+    "Emite-se apenas a Declaração de Nascido Vivo"
+   ],
+   "certa": 2,
+   "exp": "Óbito fetal exige DO com ≥ 20 semanas OU ≥ 500 g OU ≥ 25 cm; basta um critério.",
+   "erradas": [
+    "Basta um critério.",
+    "Critério inexistente.",
+    "",
+    "Não nasceu vivo."
+   ]
+  },
+  {
+   "id": "etica12",
+   "tema": "etica",
+   "sub": "Declaração de óbito",
+   "enun": "Homem de 70 anos com fibrilação atrial sem anticoagulação sofreu acidente vascular cerebral isquêmico, ficou acamado e morreu de broncopneumonia aspirativa. Tinha também diabetes tipo 2. Na Parte I da declaração de óbito, qual deve ser a causa básica?",
+   "ops": [
+    "Broncopneumonia",
+    "Acidente vascular cerebral",
+    "Diabetes",
+    "Fibrilação atrial"
+   ],
+   "certa": 3,
+   "exp": "A causa básica inicia a cadeia: FA → AVC → broncopneumonia. Diabetes vai para a Parte II.",
+   "erradas": [
+    "É a causa terminal (linha a).",
+    "É causa intermediária.",
+    "Parte II (contribuinte).",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Seu Antônio, acompanhado pela ESF, morre em casa, sem violência.",
+   "perg": "Quem emite a DO?",
+   "ops": [
+    "Médico da ESF que o assistia",
+    "IML",
+    "SVO obrigatoriamente"
+   ],
+   "certa": 0,
+   "fb": "Morte natural com assistência: médico assistente.",
+   "errado": [
+    "",
+    "Sem causa externa.",
+    "Havia assistência."
+   ]
+  },
+  {
+   "texto": "O médico não pode ir hoje e sugere enviar a DO assinada.",
+   "perg": "Pode?",
+   "ops": [
+    "Sim",
+    "Não: deve verificar o óbito pessoalmente",
+    "Sim, se a família pedir"
+   ],
+   "certa": 1,
+   "fb": "Art. 83.",
+   "errado": [
+    "Vedado.",
+    "",
+    "Vedado."
+   ]
+  },
+  {
+   "texto": "A filha pede que não conste o câncer.",
+   "perg": "Conduta?",
+   "ops": [
+    "Omitir",
+    "Registrar a verdade e explicar com cuidado",
+    "Colocar 'parada cardíaca'"
+   ],
+   "certa": 1,
+   "fb": "A DO deve corresponder à verdade.",
+   "errado": [
+    "Documento falso.",
+    "",
+    "Causa vaga e incorreta."
+   ]
+  },
+  {
+   "texto": "Cadeia: câncer de próstata → metástases ósseas → caquexia.",
+   "perg": "Causa básica?",
+   "ops": [
+    "Caquexia",
+    "Câncer de próstata",
+    "Metástases"
+   ],
+   "certa": 1,
+   "fb": "A doença que iniciou a cadeia.",
+   "errado": [
+    "Terminal.",
+    "",
+    "Intermediária."
+   ]
+  },
+  {
+   "texto": "A família oferece pagamento pela visita e pela DO.",
+   "perg": "Aceita?",
+   "ops": [
+    "Sim",
+    "Não: vedado cobrar pela DO",
+    "Só pela DO"
+   ],
+   "certa": 1,
+   "fb": "Proibido cobrar.",
+   "errado": [
+    "Vedado.",
+    "",
+    "Vedado."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "etica1",
+   "Consentimento",
+   "Obrigatório, salvo risco iminente de morte (art. 22)"
+  ],
+  [
+   "etica2",
+   "Abreviar a vida",
+   "Vedado, mesmo a pedido (art. 41)"
+  ],
+  [
+   "etica3",
+   "Doença terminal",
+   "Cuidados paliativos, sem obstinação"
+  ],
+  [
+   "etica4",
+   "Exceções ao sigilo",
+   "Motivo justo, dever legal, consentimento escrito"
+  ],
+  [
+   "etica5",
+   "Sigilo após a morte",
+   "Persiste"
+  ],
+  [
+   "etica6",
+   "Adolescente com discernimento",
+   "Sigilo inclusive aos pais, salvo dano"
+  ],
+  [
+   "etica7",
+   "Notificação compulsória",
+   "Dever legal"
+  ],
+  [
+   "etica8",
+   "Prontuário",
+   "Vedado negar acesso ao paciente (art. 88)"
+  ],
+  [
+   "etica9",
+   "Atestado sem ato médico",
+   "Vedado (art. 80)"
+  ],
+  [
+   "etica10",
+   "Atestar óbito",
+   "Só verificado pessoalmente (art. 83)"
+  ],
+  [
+   "etica11",
+   "DO natural com assistência",
+   "Médico assistente/substituto"
+  ],
+  [
+   "etica12",
+   "DO natural sem assistência",
+   "SVO; sem SVO, médico local"
+  ],
+  [
+   "etica13",
+   "DO violenta/externa",
+   "IML"
+  ],
+  [
+   "etica14",
+   "Óbito fetal com DO",
+   "≥ 20 sem OU ≥ 500 g OU ≥ 25 cm"
+  ],
+  [
+   "etica15",
+   "Nascido vivo que morre",
+   "DNV + DO, sempre"
+  ],
+  [
+   "etica16",
+   "Causa básica",
+   "Última linha preenchida da Parte I"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Óbito fetal",
+    "≥ 20 sem"
+   ],
+   [
+    "Óbito fetal",
+    "≥ 500 g"
+   ],
+   [
+    "Óbito fetal",
+    "≥ 25 cm"
+   ],
+   [
+    "Nascido vivo",
+    "DO sempre"
+   ],
+   [
+    "Vias da DO",
+    "3 (branca, amarela, rosa)"
+   ]
+  ],
+  "doses": [
+   [
+    "Natural assistida",
+    "médico assistente"
+   ],
+   [
+    "Natural sem assistência",
+    "SVO"
+   ],
+   [
+    "Violenta",
+    "IML"
+   ],
+   [
+    "Sigilo",
+    "justo · legal · escrito"
+   ]
+  ]
+ },
+ "fixe": {
+  "etica-aut": [
+   [
+    "Risco iminente de morte dispensa consentimento.",
+    true,
+    "Art. 22."
+   ],
+   [
+    "Pode abreviar a vida a pedido do paciente.",
+    false,
+    "Vedado."
+   ]
+  ],
+  "etica-sig": [
+   [
+    "Sigilo persiste após a morte.",
+    true,
+    "Art. 73."
+   ],
+   [
+    "Pais sempre podem saber tudo do adolescente.",
+    false,
+    "Art. 74."
+   ]
+  ],
+  "etica-doc": [
+   [
+    "Paciente tem direito a cópia do prontuário.",
+    true,
+    "Art. 88."
+   ],
+   [
+    "Pode atestar óbito sem verificar.",
+    false,
+    "Art. 83."
+   ]
+  ],
+  "etica-do": [
+   [
+    "Morte violenta vai ao IML.",
+    true,
+    "Inclusive no hospital."
+   ],
+   [
+    "Óbito fetal exige DO só com 28 semanas.",
+    false,
+    "20 sem, 500 g ou 25 cm."
+   ]
+  ]
+ },
+ "mapa": {
+  "Autonomia": "etica-aut",
+  "Sigilo": "etica-sig",
+  "Documentos": "etica-doc",
+  "Declaração de óbito": "etica-do"
+ },
+ "mudancas": [
+  "Código de Ética Médica vigente: Resolução CFM nº 2.217/2018 (em vigor desde 2019)."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  ÉTICA · DO                   │\n└───────────────────────────────┘\nconsentimento: sempre,\n salvo RISCO IMINENTE de morte\nnão abrevia a vida · paliativo sim\nSIGILO: justo · legal · escrito\n persiste após a morte\n adolescente: nem aos pais (s/ risco)\nprontuário: do paciente\natestado: só com ato médico\nDO: natural+assist → assistente\n    natural s/ assist → SVO\n    violenta → IML\nfetal: 20 sem | 500 g | 25 cm\nnasceu vivo: DO SEMPRE\ncausa básica: última linha da Parte I"
+}
