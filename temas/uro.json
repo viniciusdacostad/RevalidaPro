@@ -1,0 +1,507 @@
+{
+ "id": "uro",
+ "diretriz": "EAU Urolitíase (2026) · MS/INCA rastreamento de próstata (2023)",
+ "revisado": "2026-11",
+ "referencias": [
+  "eaulit2026",
+  "incaprost2023",
+  "msdhpb",
+  "msdtorcao"
+ ],
+ "questoes": [
+  {
+   "id": "uro1",
+   "tema": "uro",
+   "sub": "Litíase",
+   "enun": "Homem de 35 anos com dor lombar direita em cólica há 3 horas, irradiada para a virilha, náuseas, sem febre. Função renal normal, sem uso de anticoagulantes ou doença cardiovascular. Qual a primeira escolha analgésica?",
+   "ops": [
+    "Anti-inflamatório não esteroide",
+    "Morfina",
+    "Escopolamina isolada",
+    "Paracetamol isolado obrigatório antes de qualquer outro"
+   ],
+   "certa": 0,
+   "exp": "A EAU recomenda AINE como primeira escolha na cólica renal; opioides ficam como segunda linha.",
+   "erradas": [
+    "",
+    "Segunda linha.",
+    "Não é a primeira escolha.",
+    "Não é a primeira escolha."
+   ]
+  },
+  {
+   "id": "uro2",
+   "tema": "uro",
+   "sub": "Litíase",
+   "enun": "Mulher de 42 anos com cólica renal esquerda, febre de 39 °C, calafrios e PA 92/60. Ultrassom: hidronefrose moderada com cálculo ureteral proximal de 8 mm. Qual a conduta?",
+   "ops": [
+    "Analgesia e alfabloqueador",
+    "Antibiótico e desobstrução urgente (duplo J ou nefrostomia)",
+    "Ureteroscopia com retirada do cálculo na urgência",
+    "Litotripsia extracorpórea"
+   ],
+   "certa": 1,
+   "exp": "Rim obstruído e infectado com sepse: drenagem urgente com antibiótico; tratamento definitivo após a sepse.",
+   "erradas": [
+    "Inadequado na sepse.",
+    "",
+    "O definitivo deve esperar a sepse.",
+    "Contraindicado na infecção."
+   ]
+  },
+  {
+   "id": "uro3",
+   "tema": "uro",
+   "sub": "Litíase",
+   "enun": "Homem de 40 anos com cólica renal controlada, sem febre, função renal normal. TC sem contraste: cálculo de 7 mm no ureter distal. Qual a conduta?",
+   "ops": [
+    "Ureteroscopia imediata",
+    "Nefrostomia",
+    "Observação com analgesia e alfabloqueador (terapia expulsiva)",
+    "Nefrolitotomia percutânea"
+   ],
+   "certa": 2,
+   "exp": "Cálculo ureteral distal > 5 mm sem complicação: alfabloqueador como terapia expulsiva.",
+   "erradas": [
+    "Não há indicação imediata.",
+    "Sem obstrução infectada.",
+    "",
+    "Para cálculos renais grandes."
+   ]
+  },
+  {
+   "id": "uro4",
+   "tema": "uro",
+   "sub": "Litíase",
+   "enun": "Gestante de 26 semanas, previamente hígida, chega ao pronto-socorro com dor lombar direita em cólica irradiada para o flanco, náuseas e hematúria microscópica no exame de urina. Está afebril e hemodinamicamente estável. Qual o exame de imagem inicial mais adequado?",
+   "ops": [
+    "Tomografia sem contraste",
+    "Urografia excretora",
+    "Tomografia com contraste",
+    "Ultrassonografia"
+   ],
+   "certa": 3,
+   "exp": "Na gestante, o ultrassom é o método de imagem preferido.",
+   "erradas": [
+    "Radiação.",
+    "Radiação e contraste.",
+    "Radiação e contraste.",
+    ""
+   ]
+  },
+  {
+   "id": "uro5",
+   "tema": "uro",
+   "sub": "Próstata",
+   "enun": "Homem de 56 anos, assintomático, sem história familiar, pede na UBS um exame de PSA \"para prevenir câncer\". Qual a orientação segundo o Ministério da Saúde?",
+   "ops": [
+    "Explicar riscos e benefícios do rastreamento e decidir de forma compartilhada, pois o rastreamento populacional não é recomendado",
+    "Solicitar PSA e toque retal anuais",
+    "Solicitar PSA a cada 2 anos",
+    "Encaminhar ao urologista para biópsia"
+   ],
+   "certa": 0,
+   "exp": "O MS não recomenda o rastreamento populacional; para quem pede, decisão compartilhada após discutir riscos e benefícios.",
+   "erradas": [
+    "",
+    "Não recomendado pelo MS.",
+    "Não recomendado pelo MS.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "uro6",
+   "tema": "uro",
+   "sub": "Próstata",
+   "enun": "Homem de 66 anos com jato fraco, noctúria 3 vezes e esvaziamento incompleto. Toque retal: próstata aumentada, lisa, fibroelástica. PSA e urina normais. IPSS moderado. Qual o tratamento inicial mais adequado?",
+   "ops": [
+    "Ressecção transuretral imediata",
+    "Alfabloqueador (tansulosina ou doxazosina)",
+    "Antibiótico por 4 semanas",
+    "Biópsia prostática"
+   ],
+   "certa": 1,
+   "exp": "HPB com sintomas moderados: alfabloqueador; inibidor da 5-alfa-redutase se próstata > 30 mL (combinação é superior).",
+   "erradas": [
+    "Reservada para falha ou complicações.",
+    "",
+    "Sem infecção.",
+    "Sem suspeita de câncer."
+   ]
+  },
+  {
+   "id": "uro7",
+   "tema": "uro",
+   "sub": "Próstata",
+   "enun": "Homem de 70 anos com HPB e próstata estimada em 60 mL, sintomas moderados persistentes com alfabloqueador. Qual medicamento acrescentar para reduzir o volume prostático?",
+   "ops": [
+    "Oxibutinina",
+    "Sildenafila",
+    "Finasterida",
+    "Furosemida"
+   ],
+   "certa": 2,
+   "exp": "Inibidores da 5-alfa-redutase reduzem o volume da próstata ao longo de meses; a combinação com alfabloqueador é superior.",
+   "erradas": [
+    "Antimuscarínico, não reduz próstata.",
+    "Não reduz próstata.",
+    "",
+    "Piora a noctúria."
+   ]
+  },
+  {
+   "id": "uro8",
+   "tema": "uro",
+   "sub": "Próstata",
+   "enun": "Homem de 72 anos com HPB em uso de doxazosina e finasterida apresenta infecções urinárias de repetição e cálculo vesical. Qual a conduta?",
+   "ops": [
+    "Aumentar a doxazosina",
+    "Antibiótico profilático contínuo",
+    "Trocar finasterida por dutasterida",
+    "Encaminhar para tratamento cirúrgico (ex.: ressecção transuretral)"
+   ],
+   "certa": 3,
+   "exp": "Complicações (ITU recorrente, cálculo) indicam tratamento cirúrgico.",
+   "erradas": [
+    "Não resolve.",
+    "Não resolve a causa.",
+    "Não resolve.",
+    ""
+   ]
+  },
+  {
+   "id": "uro9",
+   "tema": "uro",
+   "sub": "Torção",
+   "enun": "Adolescente de 14 anos acorda com dor súbita e intensa no testículo esquerdo, náuseas e vômitos há 2 horas. Testículo elevado e horizontalizado, reflexo cremastérico ausente. O Doppler só estará disponível em 4 horas. Qual a conduta?",
+   "ops": [
+    "Exploração cirúrgica imediata (podendo tentar distorção manual)",
+    "Aguardar o Doppler",
+    "Antibiótico para orquiepididimite",
+    "Analgesia e reavaliar em 6 horas"
+   ],
+   "certa": 0,
+   "exp": "Suspeita clínica forte de torção: não atrasar; a chance de salvamento cai após 6–8 horas.",
+   "erradas": [
+    "",
+    "Atraso compromete o testículo.",
+    "Quadro de torção, não de infecção.",
+    "Atraso perigoso."
+   ]
+  },
+  {
+   "id": "uro10",
+   "tema": "uro",
+   "sub": "Torção",
+   "enun": "Durante exploração por torção testicular direita, o testículo é distorcido e recupera a coloração. Qual o complemento necessário?",
+   "ops": [
+    "Nada mais",
+    "Fixação do testículo direito e também do esquerdo",
+    "Orquiectomia esquerda",
+    "Biópsia testicular bilateral"
+   ],
+   "certa": 1,
+   "exp": "O defeito de fixação costuma ser bilateral; fixa-se também o contralateral.",
+   "erradas": [
+    "Risco de torção contralateral.",
+    "",
+    "Sem indicação.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "uro11",
+   "tema": "uro",
+   "sub": "Torção",
+   "enun": "Homem de 28 anos, sexualmente ativo, com dor testicular direita há 3 dias, de início gradual, febre de 38 °C e disúria. Epidídimo aumentado e doloroso, reflexo cremastérico presente. Qual o diagnóstico mais provável?",
+   "ops": [
+    "Torção testicular",
+    "Torção do apêndice testicular",
+    "Orquiepididimite",
+    "Hérnia inguinal encarcerada"
+   ],
+   "certa": 2,
+   "exp": "Início gradual, febre, sintomas urinários e reflexo presente sugerem orquiepididimite.",
+   "erradas": [
+    "Início súbito e reflexo ausente.",
+    "Mais comum em crianças, sem febre.",
+    "",
+    "Não é o quadro."
+   ]
+  },
+  {
+   "id": "uro12",
+   "tema": "uro",
+   "sub": "Litíase",
+   "enun": "Homem de 50 anos com rim único funcional apresenta cálculo ureteral obstrutivo de 6 mm, sem febre, com creatinina subindo de 1,0 para 2,3 mg/dL em 24 horas. Qual a conduta?",
+   "ops": [
+    "Alfabloqueador e reavaliação em 2 semanas",
+    "Analgesia e alta",
+    "Hidratação vigorosa",
+    "Desobstrução/remoção ativa (duplo J ou ureteroscopia)"
+   ],
+   "certa": 3,
+   "exp": "Insuficiência renal (rim único) é indicação de remoção ativa ou desobstrução.",
+   "erradas": [
+    "Risco de perda renal.",
+    "Inadequado.",
+    "Não resolve a obstrução.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Carlos, cólica renal, sem febre, cálculo de 6 mm no ureter distal.",
+   "perg": "Analgesia?",
+   "ops": [
+    "AINE",
+    "Morfina como 1ª",
+    "Nenhuma até a TC"
+   ],
+   "certa": 0,
+   "fb": "AINE é primeira escolha.",
+   "errado": [
+    "",
+    "Segunda linha.",
+    "Analgesia não espera."
+   ]
+  },
+  {
+   "texto": "Dor controlada.",
+   "perg": "E o cálculo?",
+   "ops": [
+    "Ureteroscopia hoje",
+    "Alfabloqueador e observação",
+    "Nefrostomia"
+   ],
+   "certa": 1,
+   "fb": "Distal > 5 mm sem complicação: terapia expulsiva.",
+   "errado": [
+    "Sem indicação imediata.",
+    "",
+    "Sem obstrução infectada."
+   ]
+  },
+  {
+   "texto": "Orientação de alta.",
+   "perg": "Sinal para voltar já?",
+   "ops": [
+    "Febre ou calafrios",
+    "Urina escura",
+    "Dor leve"
+   ],
+   "certa": 0,
+   "fb": "Febre com cálculo = possível rim infectado obstruído.",
+   "errado": [
+    "",
+    "Menos relevante.",
+    "Esperado."
+   ]
+  },
+  {
+   "texto": "Ele volta 2 dias depois com 39 °C e PA 90/60.",
+   "perg": "Conduta?",
+   "ops": [
+    "Antibiótico oral",
+    "Antibiótico + drenagem urgente",
+    "Litotripsia"
+   ],
+   "certa": 1,
+   "fb": "Drenagem (duplo J/nefrostomia).",
+   "errado": [
+    "Insuficiente.",
+    "",
+    "Contraindicada."
+   ]
+  },
+  {
+   "texto": "O pai dele, 60 anos, pede PSA.",
+   "perg": "Conduta?",
+   "ops": [
+    "PSA anual",
+    "Decisão compartilhada após explicar riscos e benefícios",
+    "Recusar"
+   ],
+   "certa": 1,
+   "fb": "Orientação do MS.",
+   "errado": [
+    "Não é rotina.",
+    "",
+    "Ele tem direito à informação e à decisão."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "uro1",
+   "Cólica renal: 1ª escolha",
+   "AINE"
+  ],
+  [
+   "uro2",
+   "Cólica renal: 2ª linha",
+   "Opioide ou cetamina"
+  ],
+  [
+   "uro3",
+   "Imagem",
+   "USG inicial; TC sem contraste confirma"
+  ],
+  [
+   "uro4",
+   "Gestante",
+   "USG"
+  ],
+  [
+   "uro5",
+   "Terapia expulsiva",
+   "Alfabloqueador se ureteral distal > 5 mm"
+  ],
+  [
+   "uro6",
+   "Obstrução + infecção",
+   "Drenagem urgente (duplo J ou nefrostomia) + ATB"
+  ],
+  [
+   "uro7",
+   "Remoção ativa",
+   "Dor persistente, obstrução persistente, insuficiência renal, baixa chance de eliminar"
+  ],
+  [
+   "uro8",
+   "Ureteral > 10 mm",
+   "Ureteroscopia"
+  ],
+  [
+   "uro9",
+   "Rastreio de câncer de próstata (MS)",
+   "Não recomendado na população; decisão compartilhada"
+  ],
+  [
+   "uro10",
+   "HPB: avaliação",
+   "Toque, IPSS, urina, PSA"
+  ],
+  [
+   "uro11",
+   "HPB: alfabloqueador",
+   "Tansulosina, doxazosina"
+  ],
+  [
+   "uro12",
+   "HPB: 5-ARI",
+   "Finasterida/dutasterida, > 30 mL, efeito em meses"
+  ],
+  [
+   "uro13",
+   "HPB: cirurgia",
+   "Falha clínica ou complicações (ITU, cálculo, disfunção vesical)"
+  ],
+  [
+   "uro14",
+   "Torção: quadro",
+   "Dor súbita, testículo alto/horizontal, sem cremastérico"
+  ],
+  [
+   "uro15",
+   "Torção: tempo",
+   "Salvamento cai após 6–8 h"
+  ],
+  [
+   "uro16",
+   "Torção: cirurgia",
+   "Exploração + fixação bilateral"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Terapia expulsiva",
+    "> 5 mm distal"
+   ],
+   [
+    "Ureteroscopia",
+    "> 10 mm"
+   ],
+   [
+    "HPB: 5-ARI",
+    "> 30 mL"
+   ],
+   [
+    "Torção",
+    "6–8 h"
+   ],
+   [
+    "Torção: idade",
+    "12–18 anos"
+   ]
+  ],
+  "doses": [
+   [
+    "Cólica",
+    "AINE"
+   ],
+   [
+    "Expulsiva",
+    "tansulosina"
+   ],
+   [
+    "Sepse + cálculo",
+    "duplo J/nefrostomia"
+   ],
+   [
+    "HPB",
+    "alfabloqueador ± finasterida"
+   ]
+  ]
+ },
+ "fixe": {
+  "uro-lit": [
+   [
+    "AINE é a primeira escolha na cólica renal.",
+    true,
+    "EAU."
+   ],
+   [
+    "Cálculo com febre: alfabloqueador e alta.",
+    false,
+    "Drenar."
+   ]
+  ],
+  "uro-prost": [
+   [
+    "MS não recomenda rastrear câncer de próstata na população.",
+    true,
+    "Decisão compartilhada."
+   ],
+   [
+    "Finasterida age em dias.",
+    false,
+    "Meses."
+   ]
+  ],
+  "uro-tor": [
+   [
+    "Torção tem reflexo cremastérico ausente.",
+    true,
+    "Sinal clássico."
+   ],
+   [
+    "Na torção, espera-se o Doppler antes de operar.",
+    false,
+    "Não atrasar."
+   ]
+  ]
+ },
+ "mapa": {
+  "Litíase": "uro-lit",
+  "Próstata": "uro-prost",
+  "Torção": "uro-tor"
+ },
+ "mudancas": [
+  "MS/INCA 2023: não recomenda rastreamento populacional do câncer de próstata.",
+  "EAU: ultrassom como imagem inicial; TC sem contraste para confirmar."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  UROLOGIA                     │\n└───────────────────────────────┘\nCÓLICA: AINE · USG/TC s/ contraste\n gestante: USG\n distal >5 mm: tansulosina\n >10 mm: ureteroscopia\n FEBRE + OBSTRUÇÃO → DRENA JÁ\nPSA: MS não rastreia · conversa\nHPB: alfa (rápido) + finasterida\n (>30 mL, meses)\nTORÇÃO: súbita · alto/horizontal\n sem cremastérico · 6–8 h\n cirurgia + fixa os dois"
+}

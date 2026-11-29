@@ -1,0 +1,516 @@
+{
+ "id": "hernia",
+ "diretriz": "HerniaSurge (2018) · EHS/AHS umbilical e epigástrica (2020)",
+ "revisado": "2026-11",
+ "referencias": [
+  "herniasurge2018",
+  "herniasurgehl",
+  "ehsumb2020",
+  "ehsespec"
+ ],
+ "questoes": [
+  {
+   "id": "hernia1",
+   "tema": "hernia",
+   "sub": "Anatomia",
+   "enun": "Durante hernioplastia inguinal por via aberta, o cirurgião identifica o saco herniário emergindo lateralmente aos vasos epigástricos inferiores, pelo anel inguinal interno, junto ao funículo espermático. Qual a classificação dessa hérnia?",
+   "ops": [
+    "Inguinal indireta",
+    "Inguinal direta",
+    "Femoral",
+    "Spiegel"
+   ],
+   "certa": 0,
+   "exp": "Saco lateral aos vasos epigástricos inferiores, pelo anel interno: hérnia indireta.",
+   "erradas": [
+    "",
+    "A direta é medial (Hesselbach).",
+    "A femoral é abaixo do ligamento inguinal.",
+    "Spiegel é na linha semilunar."
+   ]
+  },
+  {
+   "id": "hernia2",
+   "tema": "hernia",
+   "sub": "Anatomia",
+   "enun": "Homem de 70 anos, tabagista e com tosse crônica, tem abaulamento inguinal arredondado que surge ao esforço. Na cirurgia, o saco herniário está medial aos vasos epigástricos inferiores. Por qual região a hérnia se exterioriza?",
+   "ops": [
+    "Anel inguinal interno",
+    "Triângulo de Hesselbach",
+    "Canal femoral",
+    "Linha alba"
+   ],
+   "certa": 1,
+   "exp": "A hérnia direta protrui pela parede posterior no triângulo de Hesselbach, medial aos epigástricos.",
+   "erradas": [
+    "Via da indireta.",
+    "",
+    "Via da femoral.",
+    "Via da epigástrica."
+   ]
+  },
+  {
+   "id": "hernia3",
+   "tema": "hernia",
+   "sub": "Anatomia",
+   "enun": "Mulher de 74 anos, magra, apresenta abaulamento doloroso logo abaixo do ligamento inguinal direito, medial à veia femoral. Qual o tipo de hérnia e a conduta?",
+   "ops": [
+    "Inguinal direta; observar",
+    "Inguinal indireta; observar",
+    "Femoral; correção cirúrgica, pelo alto risco de encarceramento",
+    "Lipoma; USG anual"
+   ],
+   "certa": 2,
+   "exp": "Abaixo do ligamento inguinal, medial à veia femoral: hérnia femoral, com alto risco de complicação; operar com tela.",
+   "erradas": [
+    "Topografia errada.",
+    "Topografia errada.",
+    "",
+    "Quadro típico de hérnia femoral."
+   ]
+  },
+  {
+   "id": "hernia4",
+   "tema": "hernia",
+   "sub": "Eletiva",
+   "enun": "Homem de 60 anos com hérnia inguinal direita redutível, praticamente assintomática, descoberta em exame de rotina. Prefere não operar. Qual a conduta adequada?",
+   "ops": [
+    "Cirurgia imediata obrigatória",
+    "Tomografia para confirmar",
+    "Funda (cinta) permanente",
+    "Conduta expectante com orientação sobre sinais de alarme"
+   ],
+   "certa": 3,
+   "exp": "Em homens assintomáticos ou pouco sintomáticos, a conduta expectante é segura.",
+   "erradas": [
+    "Não obrigatória.",
+    "Diagnóstico é clínico.",
+    "Não é tratamento recomendado.",
+    ""
+   ]
+  },
+  {
+   "id": "hernia5",
+   "tema": "hernia",
+   "sub": "Eletiva",
+   "enun": "Homem de 52 anos com hérnia inguinal unilateral sintomática será operado por via aberta. Qual técnica é recomendada pelas diretrizes internacionais?",
+   "ops": [
+    "Lichtenstein (reparo com tela)",
+    "Bassini",
+    "McVay",
+    "Plug-and-patch"
+   ],
+   "certa": 0,
+   "exp": "O reparo com tela é a primeira escolha e, na via aberta, recomenda-se Lichtenstein.",
+   "erradas": [
+    "",
+    "Sem tela, maior recidiva.",
+    "Sem tela, maior recidiva.",
+    "Não recomendado."
+   ]
+  },
+  {
+   "id": "hernia6",
+   "tema": "hernia",
+   "sub": "Eletiva",
+   "enun": "Homem de 45 anos com hérnias inguinais bilaterais sintomáticas, em serviço com experiência em videolaparoscopia. Qual a abordagem preferida?",
+   "ops": [
+    "Lichtenstein bilateral em dois tempos",
+    "Laparoendoscópica (TAPP ou TEP)",
+    "Shouldice bilateral",
+    "Observação"
+   ],
+   "certa": 1,
+   "exp": "Hérnias bilaterais primárias devem ser tratadas por via laparoendoscópica se houver experiência.",
+   "erradas": [
+    "Possível, mas não preferida.",
+    "",
+    "Sem tela.",
+    "Sintomáticas."
+   ]
+  },
+  {
+   "id": "hernia7",
+   "tema": "hernia",
+   "sub": "Eletiva",
+   "enun": "Homem de 38 anos com hérnia inguinal indireta sintomática será operado em hospital de pequeno porte que, no momento, não dispõe de tela. Qual técnica de reparo sem tela apresenta a menor taxa de recidiva?",
+   "ops": [
+    "Bassini",
+    "McVay",
+    "Shouldice",
+    "Marcy"
+   ],
+   "certa": 2,
+   "exp": "Entre os reparos sem tela, Shouldice tem a menor recidiva.",
+   "erradas": [
+    "Maior recidiva.",
+    "Maior recidiva.",
+    "",
+    "Só para anel interno em crianças/jovens."
+   ]
+  },
+  {
+   "id": "hernia8",
+   "tema": "hernia",
+   "sub": "Urgência",
+   "enun": "Homem de 68 anos com hérnia inguinal conhecida apresenta há 10 horas massa irredutível, dolorosa, com pele quente e eritematosa, febre de 38,5 °C, vômitos e distensão abdominal. Qual a conduta?",
+   "ops": [
+    "Redução manual sob sedação",
+    "Analgesia e observação",
+    "Antibiótico e reavaliação em 24 h",
+    "Cirurgia de urgência, sem tentar redução"
+   ],
+   "certa": 3,
+   "exp": "Sinais de estrangulamento: não reduzir; cirurgia de urgência com avaliação da viabilidade da alça.",
+   "erradas": [
+    "Risco de reduzir alça necrosada.",
+    "Atraso perigoso.",
+    "Atraso perigoso.",
+    ""
+   ]
+  },
+  {
+   "id": "hernia9",
+   "tema": "hernia",
+   "sub": "Urgência",
+   "enun": "Homem de 55 anos com hérnia inguinal que não reduz há 2 horas após esforço, dor moderada, sem eritema, sem febre, sem vômitos. Qual a conduta inicial?",
+   "ops": [
+    "Tentativa de redução manual com analgesia e programação da cirurgia",
+    "Laparotomia de urgência",
+    "Tomografia antes de qualquer manobra",
+    "Alta com analgésico"
+   ],
+   "certa": 0,
+   "exp": "Hérnia encarcerada recente sem sinais de estrangulamento: tentar redução manual e programar cirurgia.",
+   "erradas": [
+    "",
+    "Sem sinais de sofrimento.",
+    "Diagnóstico clínico.",
+    "Inseguro sem reduzir."
+   ]
+  },
+  {
+   "id": "hernia10",
+   "tema": "hernia",
+   "sub": "Umbilical",
+   "enun": "Homem de 48 anos, motorista, IMC 27, sem comorbidades, apresenta hérnia umbilical sintomática e redutível, com defeito de 2,5 cm à ultrassonografia. Deseja correção eletiva. Qual o tratamento recomendado pelas diretrizes atuais?",
+   "ops": [
+    "Sutura simples (herniorrafia)",
+    "Correção com tela, por via aberta com tela pré-peritoneal",
+    "Observação até encarcerar",
+    "Cinta abdominal"
+   ],
+   "certa": 1,
+   "exp": "EHS/AHS: tela para reduzir recidiva; a maioria por via aberta com tela plana pré-peritoneal.",
+   "erradas": [
+    "Maior recidiva.",
+    "",
+    "Sintomática.",
+    "Não trata."
+   ]
+  },
+  {
+   "id": "hernia11",
+   "tema": "hernia",
+   "sub": "Umbilical",
+   "enun": "Mulher de 29 anos com hérnia umbilical pequena, redutível, pouco sintomática, que planeja engravidar nos próximos 2 anos. Qual a orientação?",
+   "ops": [
+    "Correção imediata com tela",
+    "Correção imediata com sutura",
+    "Adiar a correção eletiva até após a última gestação planejada, se possível",
+    "Contraindicar gestação"
+   ],
+   "certa": 2,
+   "exp": "A diretriz recomenda postergar a correção eletiva até após a última gestação planejada.",
+   "erradas": [
+    "Pode ser postergada.",
+    "Maior recidiva.",
+    "",
+    "Sem fundamento."
+   ]
+  },
+  {
+   "id": "hernia12",
+   "tema": "hernia",
+   "sub": "Umbilical",
+   "enun": "Homem de 58 anos, cirrótico Child B com MELD 13, ascite controlada com diurético, tem hérnia umbilical sintomática redutível. Qual a orientação?",
+   "ops": [
+    "Nunca operar cirróticos",
+    "Aguardar encarceramento",
+    "Cirurgia de urgência imediata",
+    "Correção eletiva após otimização hepática, com avaliação do hepatologista"
+   ],
+   "certa": 3,
+   "exp": "Com MELD < 15, oferecer correção eletiva após otimização; a urgência tem alta mortalidade.",
+   "erradas": [
+    "Pode operar eletivamente.",
+    "Urgência é muito pior.",
+    "Sem indicação de urgência.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Dona Maria, 72 anos: massa dolorosa abaixo do ligamento inguinal, febre, vômitos.",
+   "perg": "Tipo de hérnia?",
+   "ops": [
+    "Femoral",
+    "Inguinal direta",
+    "Umbilical"
+   ],
+   "certa": 0,
+   "fb": "Abaixo do ligamento inguinal, típica de mulher idosa e magra.",
+   "errado": [
+    "",
+    "Seria acima do ligamento.",
+    "Topografia errada."
+   ]
+  },
+  {
+   "texto": "Pele avermelhada, febre, FC 112, distensão.",
+   "perg": "Encarcerada ou estrangulada?",
+   "ops": [
+    "Encarcerada simples",
+    "Estrangulada",
+    "Redutível"
+   ],
+   "certa": 1,
+   "fb": "Sinais sistêmicos e locais de sofrimento.",
+   "errado": [
+    "Há sinais de isquemia.",
+    "",
+    "Não reduz."
+   ]
+  },
+  {
+   "texto": "O residente quer tentar reduzir.",
+   "perg": "Conduta?",
+   "ops": [
+    "Reduzir com sedação",
+    "Não reduzir; cirurgia de urgência",
+    "Esperar 6 h"
+   ],
+   "certa": 1,
+   "fb": "Estrangulada não se reduz.",
+   "errado": [
+    "Risco de redução em massa.",
+    "",
+    "Atraso perigoso."
+   ]
+  },
+  {
+   "texto": "Na cirurgia, alça viável após aquecimento, campo limpo.",
+   "perg": "Pode usar tela?",
+   "ops": [
+    "Sim, polipropileno macroporo",
+    "Nunca na urgência",
+    "Só biológica"
+   ],
+   "certa": 0,
+   "fb": "Campo limpo/potencialmente contaminado permite tela.",
+   "errado": [
+    "",
+    "Diretriz permite.",
+    "Não obrigatório."
+   ]
+  },
+  {
+   "texto": "Um mês depois, a filha (40 anos) tem hérnia inguinal pouco sintomática e pergunta qual cirurgia.",
+   "perg": "Na mulher, se operar?",
+   "ops": [
+    "Lichtenstein obrigatório",
+    "Videolaparoscopia com tela pré-peritoneal",
+    "Shouldice"
+   ],
+   "certa": 1,
+   "fb": "Na mulher, laparoendoscópica é preferida (detecta femoral oculta).",
+   "errado": [
+    "Não é a preferida.",
+    "",
+    "Sem tela."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "hernia1",
+   "Indireta",
+   "Lateral aos vasos epigástricos inferiores, anel interno"
+  ],
+  [
+   "hernia2",
+   "Direta",
+   "Medial, triângulo de Hesselbach"
+  ],
+  [
+   "hernia3",
+   "Femoral",
+   "Abaixo do ligamento inguinal, medial à veia femoral"
+  ],
+  [
+   "hernia4",
+   "Hérnia mais comum na mulher",
+   "Inguinal indireta"
+  ],
+  [
+   "hernia5",
+   "Hérnia que mais encarcera",
+   "Femoral"
+  ],
+  [
+   "hernia6",
+   "Diagnóstico",
+   "Clínico; USG/TC se dúvida"
+  ],
+  [
+   "hernia7",
+   "Homem pouco sintomático",
+   "Conduta expectante segura"
+  ],
+  [
+   "hernia8",
+   "Técnica aberta com tela",
+   "Lichtenstein"
+  ],
+  [
+   "hernia9",
+   "Bilateral ou mulher",
+   "Laparoendoscópica (TAPP/TEP)"
+  ],
+  [
+   "hernia10",
+   "Melhor reparo sem tela",
+   "Shouldice"
+  ],
+  [
+   "hernia11",
+   "Profilaxia antibiótica",
+   "Não é rotina em risco baixo/médio"
+  ],
+  [
+   "hernia12",
+   "Encarcerada",
+   "Não reduz; sem isquemia → tentar reduzir"
+  ],
+  [
+   "hernia13",
+   "Estrangulada",
+   "Isquemia: cirurgia de urgência, sem reduzir"
+  ],
+  [
+   "hernia14",
+   "Umbilical do adulto",
+   "Tela, aberta pré-peritoneal"
+  ],
+  [
+   "hernia15",
+   "Umbilical e gestação futura",
+   "Adiar até a última gestação"
+  ],
+  [
+   "hernia16",
+   "Cirrótico com hérnia",
+   "Eletiva após compensação (MELD < 15)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Indireta",
+    "lateral aos epigástricos"
+   ],
+   [
+    "Direta",
+    "medial (Hesselbach)"
+   ],
+   [
+    "Femoral",
+    "abaixo do ligamento"
+   ],
+   [
+    "Cirrose",
+    "MELD < 15 para eletiva"
+   ],
+   [
+    "Encarcerada recente",
+    "tentar reduzir"
+   ],
+   [
+    "Umbilical + gestação",
+    "adiar"
+   ]
+  ],
+  "doses": [
+   [
+    "Aberta",
+    "Lichtenstein"
+   ],
+   [
+    "Bilateral/mulher",
+    "TAPP/TEP"
+   ],
+   [
+    "Sem tela",
+    "Shouldice"
+   ],
+   [
+    "Umbilical adulto",
+    "tela pré-peritoneal"
+   ],
+   [
+    "Estrangulada",
+    "cirurgia de urgência"
+   ]
+  ]
+ },
+ "fixe": {
+  "hernia-ing": [
+   [
+    "Indireta é lateral aos epigástricos.",
+    true,
+    "Anel interno."
+   ],
+   [
+    "Femoral pode ser observada.",
+    false,
+    "Operar."
+   ]
+  ],
+  "hernia-urg": [
+   [
+    "Estrangulada não deve ser reduzida.",
+    true,
+    "Cirurgia de urgência."
+   ],
+   [
+    "Encarcerada é sinônimo de estrangulada.",
+    false,
+    "Estrangulada tem isquemia."
+   ]
+  ],
+  "hernia-umb": [
+   [
+    "Tela reduz recidiva na umbilical do adulto.",
+    true,
+    "EHS/AHS."
+   ],
+   [
+    "Gestante com hérnia redutível deve operar já.",
+    false,
+    "Observar."
+   ]
+  ]
+ },
+ "mapa": {
+  "Anatomia": "hernia-ing",
+  "Eletiva": "hernia-ing",
+  "Urgência": "hernia-urg",
+  "Umbilical": "hernia-umb"
+ },
+ "mudancas": [
+  "HerniaSurge 2018: tela como primeira escolha; Lichtenstein na via aberta; conduta expectante em homens pouco sintomáticos.",
+  "EHS/AHS 2020: tela na umbilical e epigástrica do adulto."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  HÉRNIAS                      │\n└───────────────────────────────┘\nepigástricos = régua\n LATERAL → INDIRETA (anel interno)\n MEDIAL → DIRETA (Hesselbach)\n abaixo do lig. → FEMORAL (opera!)\nhomem pouco sintomático: pode esperar\ntela 1ª escolha · aberta: Lichtenstein\nbilateral/mulher: TAPP/TEP\nsem tela: Shouldice\nENCARCERADA: tenta reduzir\nESTRANGULADA: cirurgia, não reduz\numbilical adulto: tela pré-peritoneal"
+}

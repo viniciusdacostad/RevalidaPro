@@ -1,0 +1,517 @@
+{
+ "id": "cirped",
+ "diretriz": "Protocolos HC-UFMG/EBSERH e Manual MSD (edição profissional)",
+ "revisado": "2026-11",
+ "referencias": [
+  "msdehp",
+  "msdintus",
+  "msdmalrot",
+  "msdhirsch",
+  "msdneoemerg",
+  "msdumbcr",
+  "hcufmgcripto"
+ ],
+ "questoes": [
+  {
+   "id": "cirped1",
+   "tema": "cirped",
+   "sub": "Piloro",
+   "enun": "Lactente masculino de 4 semanas, primogênito, com vômitos em jato não biliosos após as mamadas há 5 dias, ávido para mamar depois. Palpa-se massa endurecida no epigástrio. Qual distúrbio laboratorial é esperado?",
+   "ops": [
+    "Alcalose metabólica hipoclorêmica e hipocalêmica",
+    "Acidose metabólica hiperclorêmica",
+    "Acidose metabólica com ânion gap aumentado",
+    "Alcalose respiratória"
+   ],
+   "certa": 0,
+   "exp": "Estenose hipertrófica de piloro: perda de suco gástrico causa alcalose metabólica hipoclorêmica e hipocalêmica.",
+   "erradas": [
+    "",
+    "Típica de diarreia.",
+    "Não é o padrão.",
+    "Não é o padrão."
+   ]
+  },
+  {
+   "id": "cirped2",
+   "tema": "cirped",
+   "sub": "Piloro",
+   "enun": "Lactente de 5 semanas com estenose hipertrófica de piloro confirmada por ultrassom, desidratado, com K 2,9 mEq/L e bicarbonato 34 mEq/L. Qual a conduta?",
+   "ops": [
+    "Piloromiotomia de emergência",
+    "Hidratação venosa e correção dos eletrólitos, depois piloromiotomia",
+    "Dilatação endoscópica",
+    "Tratamento clínico com atropina"
+   ],
+   "certa": 1,
+   "exp": "A correção hidroeletrolítica vem antes; a piloromiotomia não é emergência.",
+   "erradas": [
+    "Alcalose aumenta risco anestésico.",
+    "",
+    "Não é o tratamento padrão.",
+    "Não é o padrão."
+   ]
+  },
+  {
+   "id": "cirped3",
+   "tema": "cirped",
+   "sub": "Volvo",
+   "enun": "Recém-nascido de 4 dias, que vinha mamando bem, inicia vômitos esverdeados repetidos e irritabilidade. Abdome pouco distendido. Qual a conduta mais adequada?",
+   "ops": [
+    "Trocar a fórmula e observar",
+    "Ultrassom de piloro eletivo",
+    "Tratar como emergência: investigar má rotação com volvo (seriografia) e avaliação cirúrgica imediata",
+    "Prescrever procinético"
+   ],
+   "certa": 2,
+   "exp": "Vômito bilioso no RN é emergência; a primeira hipótese é má rotação com volvo do intestino médio.",
+   "erradas": [
+    "Atraso pode causar necrose do intestino médio.",
+    "Piloro dá vômito não bilioso.",
+    "",
+    "Contraindicado."
+   ]
+  },
+  {
+   "id": "cirped4",
+   "tema": "cirped",
+   "sub": "Invaginação",
+   "enun": "Lactente de 9 meses com crises de choro intenso e flexão das pernas a cada 15 minutos, bem entre as crises, com dois vômitos. Ainda sem sangue nas fezes. Qual o exame de escolha?",
+   "ops": [
+    "Radiografia simples de abdome",
+    "Tomografia de abdome",
+    "Enema baritado",
+    "Ultrassom de abdome"
+   ],
+   "certa": 3,
+   "exp": "Ultrassom é o exame de escolha na invaginação (sinal do alvo); não se espera o sangue nas fezes.",
+   "erradas": [
+    "Pouco sensível.",
+    "Desnecessária.",
+    "Risco de peritonite se perfuração.",
+    ""
+   ]
+  },
+  {
+   "id": "cirped5",
+   "tema": "cirped",
+   "sub": "Invaginação",
+   "enun": "Criança de 14 meses levada ao pronto-socorro por crises de dor abdominal há 8 horas. O ultrassom confirma invaginação ileocólica. Está estável, hidratada, sem sinais de peritonite e sem pneumoperitônio na radiografia. Qual o tratamento de primeira linha?",
+   "ops": [
+    "Redução por enema com ar",
+    "Laparotomia",
+    "Observação por 24 h",
+    "Antibiótico e jejum"
+   ],
+   "certa": 0,
+   "exp": "Redução por enema com ar é a primeira linha (sucesso > 80%).",
+   "erradas": [
+    "",
+    "Para falha ou perfuração.",
+    "Atraso aumenta risco.",
+    "Não reduz."
+   ]
+  },
+  {
+   "id": "cirped6",
+   "tema": "cirped",
+   "sub": "Invaginação",
+   "enun": "Criança de 2 anos com invaginação diagnosticada após 48 horas de sintomas, com distensão abdominal, febre e pneumoperitônio na radiografia. Qual a conduta?",
+   "ops": [
+    "Enema com ar",
+    "Ressuscitação, antibiótico e cirurgia",
+    "Enema com contraste hidrossolúvel",
+    "Observação com sonda gástrica"
+   ],
+   "certa": 1,
+   "exp": "Perfuração indica cirurgia; ressuscitação e antibiótico antes.",
+   "erradas": [
+    "Contraindicado na perfuração.",
+    "",
+    "Contraindicado.",
+    "Atraso perigoso."
+   ]
+  },
+  {
+   "id": "cirped7",
+   "tema": "cirped",
+   "sub": "Hirschsprung",
+   "enun": "Recém-nascido a termo sem eliminação de mecônio após 48 horas de vida, com distensão abdominal e vômitos. Ao toque retal, há saída explosiva de fezes e gases. Qual exame confirma o diagnóstico mais provável?",
+   "ops": [
+    "Enema opaco",
+    "Manometria anorretal",
+    "Biópsia retal mostrando ausência de células ganglionares",
+    "Ultrassom de abdome"
+   ],
+   "certa": 2,
+   "exp": "Doença de Hirschsprung: diagnóstico definitivo por biópsia retal.",
+   "erradas": [
+    "Sugere (zona de transição), não confirma.",
+    "Sugere, não confirma.",
+    "",
+    "Não confirma."
+   ]
+  },
+  {
+   "id": "cirped8",
+   "tema": "cirped",
+   "sub": "Hirschsprung",
+   "enun": "Lactente de 2 meses com doença de Hirschsprung aguardando cirurgia apresenta febre, distensão abdominal e diarreia explosiva com odor fétido. Qual a complicação provável?",
+   "ops": [
+    "Invaginação",
+    "Volvo",
+    "Apendicite",
+    "Enterocolite associada ao Hirschsprung"
+   ],
+   "certa": 3,
+   "exp": "Enterocolite é a complicação grave: descompressão, hidratação e antibiótico de amplo espectro.",
+   "erradas": [
+    "Não é o quadro.",
+    "Não é o quadro.",
+    "Rara nessa idade.",
+    ""
+   ]
+  },
+  {
+   "id": "cirped9",
+   "tema": "cirped",
+   "sub": "Hérnias",
+   "enun": "Lactente de 2 meses, nascido prematuro com 32 semanas, apresenta abaulamento inguinal direito que aumenta ao chorar e reduz espontaneamente. Qual a conduta?",
+   "ops": [
+    "Correção cirúrgica logo após o diagnóstico",
+    "Aguardar fechamento espontâneo até 1 ano",
+    "Aguardar até 2 anos",
+    "Usar funda inguinal"
+   ],
+   "certa": 0,
+   "exp": "A hérnia inguinal da criança não fecha sozinha e pode encarcerar, sobretudo em prematuros: corrigir logo.",
+   "erradas": [
+    "",
+    "Não fecha sozinha.",
+    "Risco de encarceramento.",
+    "Não é tratamento."
+   ]
+  },
+  {
+   "id": "cirped10",
+   "tema": "cirped",
+   "sub": "Hérnias",
+   "enun": "Menina de 2 anos, saudável, com hérnia umbilical de 1 cm de anel, assintomática e redutível, notada desde o nascimento. A mãe está preocupada e pede encaminhamento para cirurgia. Qual a orientação?",
+   "ops": [
+    "Cirurgia imediata",
+    "Observação: a maioria fecha espontaneamente até cerca de 5 anos",
+    "Faixa compressiva com moeda",
+    "Cirurgia com tela"
+   ],
+   "certa": 1,
+   "exp": "A hérnia umbilical da criança costuma fechar até os 5 anos; complicações são raras.",
+   "erradas": [
+    "Não indicada.",
+    "",
+    "Não ajuda e pode lesar a pele.",
+    "Não indicada."
+   ]
+  },
+  {
+   "id": "cirped11",
+   "tema": "cirped",
+   "sub": "Criptorquidia",
+   "enun": "Menino de 8 meses com testículo esquerdo não palpável na bolsa, palpável no canal inguinal e não descendo à manobra. Testículo direito normal. Qual a conduta?",
+   "ops": [
+    "Ultrassom e hCG",
+    "Aguardar descida até 2 anos",
+    "Orquidopexia, idealmente antes dos 18 meses",
+    "Tratamento com GnRH nasal"
+   ],
+   "certa": 2,
+   "exp": "Criptorquidia: orquidopexia entre 6 e 12 meses (até 18); imagem e hormônio não são indicados.",
+   "erradas": [
+    "Não indicados.",
+    "A descida espontânea após 6 meses é improvável.",
+    "",
+    "Não indicado."
+   ]
+  },
+  {
+   "id": "cirped12",
+   "tema": "cirped",
+   "sub": "Criptorquidia",
+   "enun": "Recém-nascido a termo, 1 dia de vida, apresenta ambos os testículos impalpáveis na bolsa escrotal e no canal inguinal, falo pequeno e bolsa escrotal pouco desenvolvida e hiperpigmentada. Mãe sem intercorrências no pré-natal. Qual a prioridade na condução?",
+   "ops": [
+    "Orquidopexia aos 6 meses",
+    "Laparoscopia neonatal",
+    "Ultrassom e aguardar",
+    "Investigar distúrbio da diferenciação sexual (cariótipo, hiperplasia adrenal congênita)"
+   ],
+   "certa": 3,
+   "exp": "Criptorquidia bilateral impalpável exige investigar DDS, em especial HAC.",
+   "erradas": [
+    "Antes, investigar DDS.",
+    "Antes, investigar DDS.",
+    "Imagem não resolve.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Pedro, 10 meses, cólica a cada 15–20 min, sonolento entre as crises, vômitos.",
+   "perg": "Hipótese?",
+   "ops": [
+    "Invaginação intestinal",
+    "Gastroenterite",
+    "Cólica do lactente"
+   ],
+   "certa": 0,
+   "fb": "Idade e padrão de dor típicos.",
+   "errado": [
+    "",
+    "Padrão de dor em crises não é típico.",
+    "Termina por volta de 3–4 meses."
+   ]
+  },
+  {
+   "texto": "Ainda sem sangue nas fezes.",
+   "perg": "Espera o sangue?",
+   "ops": [
+    "Sim",
+    "Não; geleia é achado tardio",
+    "Só com massa palpável"
+   ],
+   "certa": 1,
+   "fb": "Não esperar a tríade.",
+   "errado": [
+    "Atrasa o diagnóstico.",
+    "",
+    "Massa nem sempre é palpável."
+   ]
+  },
+  {
+   "texto": "Exame inicial.",
+   "perg": "Qual?",
+   "ops": [
+    "Radiografia",
+    "Ultrassom de abdome",
+    "Tomografia"
+   ],
+   "certa": 1,
+   "fb": "Sinal do alvo.",
+   "errado": [
+    "Pouco sensível.",
+    "",
+    "Desnecessária."
+   ]
+  },
+  {
+   "texto": "USG: invaginação ileocólica, sem líquido livre, criança estável.",
+   "perg": "Tratamento?",
+   "ops": [
+    "Enema com ar",
+    "Laparotomia",
+    "Observar"
+   ],
+   "certa": 0,
+   "fb": "Primeira linha, > 80% de sucesso.",
+   "errado": [
+    "",
+    "Só se falha/perfuração.",
+    "Atraso."
+   ]
+  },
+  {
+   "texto": "Redução bem-sucedida.",
+   "perg": "Orientação à família?",
+   "ops": [
+    "Nunca mais acontece",
+    "Pode recorrer (até ~13%): voltar se as crises voltarem",
+    "Cirurgia eletiva obrigatória"
+   ],
+   "certa": 1,
+   "fb": "Recorrência possível.",
+   "errado": [
+    "Falso.",
+    "",
+    "Não indicada."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "cirped1",
+   "Estenose de piloro: idade",
+   "3–6 semanas"
+  ],
+  [
+   "cirped2",
+   "Piloro: vômito",
+   "Em jato, não bilioso"
+  ],
+  [
+   "cirped3",
+   "Piloro: laboratório",
+   "Alcalose metabólica hipoclorêmica e hipocalêmica"
+  ],
+  [
+   "cirped4",
+   "Piloro: exame e tratamento",
+   "USG; corrigir eletrólitos → piloromiotomia"
+  ],
+  [
+   "cirped5",
+   "Vômito bilioso no RN",
+   "Emergência: má rotação com volvo"
+  ],
+  [
+   "cirped6",
+   "Má rotação: exame e cirurgia",
+   "Seriografia; procedimento de Ladd"
+  ],
+  [
+   "cirped7",
+   "Invaginação: idade",
+   "6 meses – 3 anos"
+  ],
+  [
+   "cirped8",
+   "Invaginação: USG",
+   "Sinal do alvo"
+  ],
+  [
+   "cirped9",
+   "Invaginação: tratamento",
+   "Enema com ar (> 80%); falha/perfuração → cirurgia"
+  ],
+  [
+   "cirped10",
+   "Geleia de groselha",
+   "Achado tardio"
+  ],
+  [
+   "cirped11",
+   "Hirschsprung: suspeita",
+   "Sem mecônio em 48 h, sinal da explosão"
+  ],
+  [
+   "cirped12",
+   "Hirschsprung: diagnóstico",
+   "Biópsia retal (sem células ganglionares)"
+  ],
+  [
+   "cirped13",
+   "Hérnia inguinal na criança",
+   "Operar logo após o diagnóstico"
+  ],
+  [
+   "cirped14",
+   "Hérnia umbilical na criança",
+   "Fecha até ~5 anos; observar"
+  ],
+  [
+   "cirped15",
+   "Orquidopexia",
+   "6–12 meses, até 18 meses; sem hormônio, sem USG"
+  ],
+  [
+   "cirped16",
+   "Criptorquidia bilateral impalpável",
+   "Investigar DDS (cariótipo, HAC)"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Piloro",
+    "3–6 sem"
+   ],
+   [
+    "Piloro USG",
+    "parede ≥ 3 mm"
+   ],
+   [
+    "Invaginação",
+    "6 m – 3 a"
+   ],
+   [
+    "Hirschsprung",
+    "mecônio > 48 h"
+   ],
+   [
+    "Umbilical",
+    "fecha até ~5 a"
+   ],
+   [
+    "Orquidopexia",
+    "6–12 m (até 18)"
+   ]
+  ],
+  "doses": [
+   [
+    "Piloro",
+    "hidratar → piloromiotomia"
+   ],
+   [
+    "Volvo",
+    "Ladd imediato"
+   ],
+   [
+    "Invaginação",
+    "enema com ar"
+   ],
+   [
+    "Hirschsprung",
+    "biópsia retal"
+   ]
+  ]
+ },
+ "fixe": {
+  "cirped-vom": [
+   [
+    "Piloro causa alcalose hipoclorêmica.",
+    true,
+    "Perda de HCl."
+   ],
+   [
+    "Vômito bilioso no RN pode esperar.",
+    false,
+    "Emergência."
+   ]
+  ],
+  "cirped-dor": [
+   [
+    "Enema com ar é primeira linha na invaginação.",
+    true,
+    "> 80%."
+   ],
+   [
+    "Hirschsprung é confirmado por enema opaco.",
+    false,
+    "Biópsia retal."
+   ]
+  ],
+  "cirped-elet": [
+   [
+    "Hérnia inguinal infantil é operada ao diagnóstico.",
+    true,
+    "Risco de encarceramento."
+   ],
+   [
+    "Criptorquidia: tratar com hCG antes.",
+    false,
+    "Hormônio não indicado."
+   ]
+  ]
+ },
+ "mapa": {
+  "Piloro": "cirped-vom",
+  "Volvo": "cirped-vom",
+  "Invaginação": "cirped-dor",
+  "Hirschsprung": "cirped-dor",
+  "Hérnias": "cirped-elet",
+  "Criptorquidia": "cirped-elet"
+ },
+ "mudancas": [
+  "Invaginação: enema com ar substituiu o bário como primeira linha.",
+  "Criptorquidia: sem tratamento hormonal e sem imagem de rotina."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  CIRURGIA PEDIÁTRICA          │\n└───────────────────────────────┘\n3–6 sem, jato NÃO bilioso → PILORO\n alcalose hipoCl hipoK · USG\n hidrata → piloromiotomia\nRN vômito BILIOSO → VOLVO\n seriografia · Ladd JÁ\n6 m–3 a, cólica → INVAGINAÇÃO\n USG alvo · enema com AR\n geleia = tardio\nsem mecônio 48 h → HIRSCHSPRUNG\n biópsia retal\ninguinal: opera · umbigo: espera (5 a)\ntestículo: 6–18 m · sem hCG/USG"
+}

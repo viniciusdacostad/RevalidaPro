@@ -578,5 +578,100 @@
   "texto": "Portal de Boas Práticas IFF/Fiocruz. Hepatite C na gestação (baseado no PCDT de Transmissão Vertical do MS).",
   "url": "https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2021/07/hepatitecgestacao.pdf",
   "conferida": true
+ },
+ "sbc2024periop": {
+  "texto": "Sociedade Brasileira de Cardiologia. Diretriz de Avaliação Cardiovascular Perioperatória da SBC – 2024. Arq Bras Cardiol. 2024;121(9):e20240590.",
+  "url": "https://abccardiol.org/wp-content/uploads/articles_xml/0066-782X-abc-121-09-e20240590/0066-782X-abc-121-09-e20240590.x66747.pdf",
+  "conferida": true
+ },
+ "telessaudeperiop": {
+  "texto": "TelessaúdeRS-UFRGS. Como realizar a avaliação cardiológica dos pacientes que serão submetidos a cirurgias não cardíacas eletivas?",
+  "url": "https://www.ufrgs.br/telessauders/perguntas/como-realizar-avaliacao-cardiologica-dos-pacientes-que-serao-submetidos-cirurgias-nao-cardiacas-eletivas/",
+  "conferida": true
+ },
+ "anvisa2017isc": {
+  "texto": "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde (Série Segurança do Paciente, Caderno 4). Brasília: ANVISA; 2017. Cap. Infecção de sítio cirúrgico.",
+  "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/2017/02/2017-anvisa-caderno-4-medidas-de-prevencao-de-infeccao-relacionada-a-assistencia-a-saude-d12.pdf",
+  "conferida": true
+ },
+ "asajejum": {
+  "texto": "NYSORA. Jejum pré-operatório (resume as diretrizes de jejum da American Society of Anesthesiologists, 2023).",
+  "url": "https://www.nysora.com/pt/anestesia/jejum-pr%C3%A9-operat%C3%B3rio/",
+  "conferida": true
+ },
+ "herniasurge2018": {
+  "texto": "HerniaSurge Group. International guidelines for groin hernia management. Hernia. 2018;22(1):1-165.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29330835/",
+  "conferida": true
+ },
+ "herniasurgehl": {
+  "texto": "Highlights from the International Guidelines for Groin Hernia Management. Ann Laparosc Endosc Surg.",
+  "url": "https://ales.amegroups.org/article/view/4219/html",
+  "conferida": true
+ },
+ "ehsumb2020": {
+  "texto": "Henriksen NA, et al. Guidelines for treatment of umbilical and epigastric hernias from the European Hernia Society and Americas Hernia Society. Br J Surg. 2020;107(3):171-190.",
+  "url": "https://lup.lub.lu.se/record/da332d5f-8f55-4f74-abb2-2ee7fc1c7e57",
+  "conferida": true
+ },
+ "ehsespec": {
+  "texto": "Henriksen NA, et al. EHS and AHS guidelines for treatment of primary ventral hernias in rare locations or special circumstances. BJS Open. 2020.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7093793",
+  "conferida": true
+ },
+ "msdehp": {
+  "texto": "Manual MSD, edição para profissionais (pediatria). Estenose hipertrófica do piloro.",
+  "url": "https://www.msdmanuals.com/pt-br/profissional/pediatria/dist%C3%BArbios-gastrointestinais-em-neonatos-e-beb%C3%AAs/estenose-hipertr%C3%B3fica-do-piloro",
+  "conferida": true
+ },
+ "msdintus": {
+  "texto": "Manual MSD, edição para profissionais (pediatria). Intussuscepção.",
+  "url": "https://www.msdmanuals.com/pt/profissional/pediatria/dist%C3%BArbios-gastrointestinais-em-neonatos-e-lactentes/intussuscep%C3%A7%C3%A3o",
+  "conferida": true
+ },
+ "msdmalrot": {
+  "texto": "Manual MSD, edição para profissionais (pediatria). Má rotação do intestino.",
+  "url": "https://www.msdmanuals.com/pt/profissional/pediatria/anomalias-gastrointestinais-cong%C3%AAnitas/m%C3%A1-rota%C3%A7%C3%A3o-do-intestino",
+  "conferida": true
+ },
+ "msdhirsch": {
+  "texto": "Manual MSD, edição para profissionais (pediatria). Doença de Hirschsprung.",
+  "url": "https://www.msdmanuals.com/pt/profissional/pediatria/anomalias-gastrointestinais-cong%C3%AAnitas/doen%C3%A7a-de-hirschsprung",
+  "conferida": true
+ },
+ "msdneoemerg": {
+  "texto": "Manual MSD, edição para profissionais (pediatria). Miscelânea de emergências cirúrgicas em neonatos (hérnia inguinal).",
+  "url": "https://www.msdmanuals.com/pt/profissional/pediatria/dist%C3%BArbios-gastrointestinais-em-neonatos-e-lactentes/miscel%C3%A2nea-de-emerg%C3%AAncias-cir%C3%BArgicas-em-neonatos",
+  "conferida": true
+ },
+ "msdumbcr": {
+  "texto": "Manual MSD, versão para a família. Hérnia umbilical em crianças.",
+  "url": "https://www.msdmanuals.com/pt/casa/problemas-de-sa%C3%BAde-infantil/dist%C3%BArbios-gastrointestinais-em-crian%C3%A7as/h%C3%A9rnia-umbilical-em-crian%C3%A7as",
+  "conferida": true
+ },
+ "hcufmgcripto": {
+  "texto": "HC-UFMG/EBSERH. Protocolo PR-118: diagnóstico e tratamento da criptorquidia (baseado nas diretrizes AUA e ESPU 2014).",
+  "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufmg/saude/protocolos-assistenciais-hc-ufmg-ebserh/PR_118_Diagnostico_tratamento_criptorquidia_V01.pdf",
+  "conferida": true
+ },
+ "eaulit2026": {
+  "texto": "European Association of Urology. EAU Pocket Guidelines on Urolithiasis. 2026.",
+  "url": "https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Urolithiasis-2026.pdf",
+  "conferida": true
+ },
+ "incaprost2023": {
+  "texto": "Instituto Nacional de Câncer. Ministério da Saúde recomenda o não rastreamento populacional do câncer de próstata (nota técnica, 2023).",
+  "url": "https://www.gov.br/inca/pt-br/assuntos/noticias/2023/ministerio-da-saude-recomenda-o-nao-rastreamento-populacional-do-cancer-de-proposta",
+  "conferida": true
+ },
+ "msdhpb": {
+  "texto": "Manual MSD, edição para profissionais. Hiperplasia prostática benigna.",
+  "url": "https://www.msdmanuals.com/pt-br/profissional/dist%C3%BArbios-geniturin%C3%A1rios/doen%C3%A7a-prost%C3%A1tica-benigna/hiperplasia-prost%C3%A1tica-benigna",
+  "conferida": true
+ },
+ "msdtorcao": {
+  "texto": "Manual MSD, edição para profissionais. Torção testicular.",
+  "url": "https://www.msdmanuals.com/pt-br/profissional/dist%C3%BArbios-geniturin%C3%A1rios/doen%C3%A7as-penianas-e-escrotais/tor%C3%A7%C3%A3o-testicular",
+  "conferida": true
  }
 }

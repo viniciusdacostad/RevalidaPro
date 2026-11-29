@@ -3500,5 +3500,37 @@
   ],
   "sec": "infgest-sif",
   "sus": true
+ },
+ "lee": {
+  "tipo": "Escore",
+  "nome": "Índice de Lee (RCRI)",
+  "resumo": "Estima o risco de complicação cardíaca maior em cirurgia não cardíaca.",
+  "campos": [
+   [
+    "Itens (1 ponto cada)",
+    "Doença cerebrovascular, IC, creatinina > 2 mg/dL, doença coronariana, cirurgia de alto risco, DM com insulina"
+   ],
+   [
+    "0 ponto",
+    "0,4%"
+   ],
+   [
+    "1 ponto",
+    "0,9%"
+   ],
+   [
+    "2 pontos",
+    "6,6%"
+   ],
+   [
+    "≥ 3 pontos",
+    "> 10%"
+   ],
+   [
+    "Conduta",
+    "≥ 2: risco intermediário/alto, estratificar"
+   ]
+  ],
+  "sec": "periop-aval"
  }
 }

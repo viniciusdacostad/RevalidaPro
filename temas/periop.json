@@ -1,0 +1,520 @@
+{
+ "id": "periop",
+ "diretriz": "Diretriz de Avaliação Cardiovascular Perioperatória (SBC 2024) · ANVISA (ISC)",
+ "revisado": "2026-11",
+ "referencias": [
+  "sbc2024periop",
+  "telessaudeperiop",
+  "anvisa2017isc",
+  "asajejum"
+ ],
+ "questoes": [
+  {
+   "id": "periop1",
+   "tema": "periop",
+   "sub": "Avaliação",
+   "enun": "Homem de 58 anos, hipertenso controlado, sem sintomas cardiovasculares, será submetido a colecistectomia videolaparoscópica eletiva. Sobe dois lances de escada sem sintomas. Qual a conduta em relação à avaliação cardiológica?",
+   "ops": [
+    "Proceder à cirurgia sem exames cardiológicos adicionais",
+    "Teste ergométrico",
+    "Ecocardiograma",
+    "Cintilografia miocárdica"
+   ],
+   "certa": 0,
+   "exp": "Sem condição instável e com capacidade funcional ≥ 4 METs, não há indicação de exames adicionais.",
+   "erradas": [
+    "",
+    "Não muda conduta.",
+    "Não indicado.",
+    "Não indicado."
+   ]
+  },
+  {
+   "id": "periop2",
+   "tema": "periop",
+   "sub": "Avaliação",
+   "enun": "Mulher de 64 anos com angina aos mínimos esforços iniciada há 10 dias, com indicação de hernioplastia inguinal eletiva. Qual a conduta?",
+   "ops": [
+    "Operar com monitorização",
+    "Adiar a cirurgia eletiva e investigar/compensar a angina instável",
+    "Operar sob anestesia local",
+    "Solicitar apenas ECG e operar"
+   ],
+   "certa": 1,
+   "exp": "Condição cardiovascular instável (angina instável) contraindica a cirurgia eletiva até estabilização.",
+   "erradas": [
+    "Risco inaceitável.",
+    "",
+    "Não muda o risco cardíaco.",
+    "Insuficiente."
+   ]
+  },
+  {
+   "id": "periop3",
+   "tema": "periop",
+   "sub": "Avaliação",
+   "enun": "Homem de 70 anos, diabético em uso de insulina, com IC compensada e creatinina 2,4 mg/dL, será submetido a cirurgia de risco intermediário. Capacidade funcional menor que 4 METs. Quantos pontos tem no índice de Lee (RCRI)?",
+   "ops": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "certa": 2,
+   "exp": "DM com insulina (1) + IC (1) + creatinina > 2 (1) = 3; a cirurgia de risco intermediário não pontua (só a de alto risco).",
+   "erradas": [
+    "Subestima.",
+    "Subestima.",
+    "",
+    "A cirurgia intermediária não pontua."
+   ]
+  },
+  {
+   "id": "periop4",
+   "tema": "periop",
+   "sub": "Avaliação",
+   "enun": "Homem de 62 anos fez angioplastia com stent farmacológico por infarto agudo do miocárdio há 4 meses, em uso de dupla antiagregação. Tem indicação de colecistectomia eletiva por litíase sintomática leve. Qual a orientação segundo a SBC 2024?",
+   "ops": [
+    "Operar agora, suspendendo os antiagregantes",
+    "Operar agora sem suspender nada",
+    "Proceder após 30 dias",
+    "Adiar a cirurgia eletiva, idealmente até 12 meses após a angioplastia na SCA"
+   ],
+   "certa": 3,
+   "exp": "Após angioplastia na síndrome coronariana aguda, o ideal é ≥ 12 meses; < 30 dias é contraindicado.",
+   "erradas": [
+    "Risco de trombose do stent.",
+    "Risco hemorrágico e trombótico.",
+    "Ainda abaixo do ideal.",
+    ""
+   ]
+  },
+  {
+   "id": "periop5",
+   "tema": "periop",
+   "sub": "Preparo",
+   "enun": "Paciente de 45 anos, ASA I, tem cirurgia eletiva sob anestesia geral marcada para as 10 h. Pergunta até que horas pode tomar líquidos claros (água, chá, suco sem polpa). Qual a orientação?",
+   "ops": [
+    "Até as 8 h (2 horas antes)",
+    "Jejum absoluto desde a meia-noite",
+    "Até as 4 h (6 horas antes)",
+    "Até as 2 h (8 horas antes)"
+   ],
+   "certa": 0,
+   "exp": "Líquidos claros são permitidos até 2 horas antes (inclusive com carboidrato em adultos saudáveis); sólidos até 6 horas.",
+   "erradas": [
+    "",
+    "Desnecessário.",
+    "Prazo dos sólidos.",
+    "Excessivo."
+   ]
+  },
+  {
+   "id": "periop6",
+   "tema": "periop",
+   "sub": "Preparo",
+   "enun": "Paciente de 60 anos será submetido a artroplastia total de joelho eletiva, com indicação de profilaxia antibiótica com cefazolina. A enfermeira pergunta quando a primeira dose deve ser administrada. Qual a resposta correta?",
+   "ops": [
+    "Na noite anterior",
+    "De 0 a 60 minutos antes da incisão",
+    "Ao final da cirurgia",
+    "2 horas antes da incisão"
+   ],
+   "certa": 1,
+   "exp": "A ANVISA recomenda dose efetiva de 0 a 60 minutos antes da incisão (vancomicina e ciprofloxacino, 1–2 h antes).",
+   "erradas": [
+    "Nível inadequado na incisão.",
+    "",
+    "Não previne contaminação intraoperatória.",
+    "Fora da janela para cefazolina."
+   ]
+  },
+  {
+   "id": "periop7",
+   "tema": "periop",
+   "sub": "Preparo",
+   "enun": "Paciente de 72 anos submetido a artroplastia de quadril eletiva recebeu cefazolina 2 g IV na indução anestésica. A cirurgia durou 90 minutos, sem intercorrências. Qual a duração recomendada da profilaxia antibiótica?",
+   "ops": [
+    "7 dias",
+    "Até retirar o dreno",
+    "No máximo 24 horas",
+    "Até retirar os pontos"
+   ],
+   "certa": 2,
+   "exp": "A profilaxia não deve ser estendida por mais de 24 horas.",
+   "erradas": [
+    "Sem benefício, mais resistência.",
+    "Sem benefício.",
+    "",
+    "Sem benefício."
+   ]
+  },
+  {
+   "id": "periop8",
+   "tema": "periop",
+   "sub": "Preparo",
+   "enun": "Na véspera de uma cirurgia abdominal, a equipe de enfermagem pergunta como fazer a tricotomia. Qual a orientação da ANVISA?",
+   "ops": [
+    "Com lâmina na véspera",
+    "Com lâmina no centro cirúrgico",
+    "Sempre com creme depilatório 48 h antes",
+    "Somente se necessária, imediatamente antes da cirurgia e sem lâmina (tricotomizador elétrico)"
+   ],
+   "certa": 3,
+   "exp": "A tricotomia só é feita quando necessária, logo antes da cirurgia, sem lâminas.",
+   "erradas": [
+    "Lâmina e antecedência aumentam ISC.",
+    "Lâmina é contraindicada.",
+    "Não é a recomendação.",
+    ""
+   ]
+  },
+  {
+   "id": "periop9",
+   "tema": "periop",
+   "sub": "Complicações",
+   "enun": "Paciente no 1º dia pós-operatório de colectomia eletiva apresenta temperatura de 38,1 °C. Está estável, ferida limpa, murmúrio vesicular discretamente diminuído nas bases. Qual a conduta mais adequada?",
+   "ops": [
+    "Fisioterapia respiratória, deambulação e observação clínica",
+    "Iniciar antibiótico de amplo espectro",
+    "Tomografia de abdome imediata",
+    "Reabordagem cirúrgica"
+   ],
+   "certa": 0,
+   "exp": "Febre nas primeiras 48 h costuma ser resposta inflamatória; atelectasia associada responde a fisioterapia e deambulação.",
+   "erradas": [
+    "",
+    "Sem foco infeccioso.",
+    "Não indicada sem sinais.",
+    "Sem indicação."
+   ]
+  },
+  {
+   "id": "periop10",
+   "tema": "periop",
+   "sub": "Complicações",
+   "enun": "Paciente no 6º dia pós-operatório de laparotomia apresenta saída abundante de líquido serossanguinolento pela ferida operatória, sem febre. Qual a principal hipótese?",
+   "ops": [
+    "Seroma simples",
+    "Deiscência de aponeurose",
+    "Infecção urinária",
+    "Hematoma de parede"
+   ],
+   "certa": 1,
+   "exp": "Secreção serossanguinolenta abundante por volta do 5º–8º dia é o sinal clássico de deiscência de aponeurose.",
+   "erradas": [
+    "Não explica o quadro.",
+    "",
+    "Não relacionado.",
+    "Seria sangue/coágulo."
+   ]
+  },
+  {
+   "id": "periop11",
+   "tema": "periop",
+   "sub": "Complicações",
+   "enun": "Paciente no 6º dia pós-operatório de colectomia com anastomose primária apresenta febre de 39 °C, taquicardia, dor abdominal difusa e descompressão dolorosa. Qual a hipótese principal?",
+   "ops": [
+    "Atelectasia",
+    "Infecção urinária",
+    "Fístula (deiscência) de anastomose",
+    "Flebite"
+   ],
+   "certa": 2,
+   "exp": "Entre o 5º e o 7º dia, febre com peritonite após anastomose sugere fístula anastomótica.",
+   "erradas": [
+    "Não causa peritonite.",
+    "Não causa peritonite.",
+    "",
+    "Não causa peritonite."
+   ]
+  },
+  {
+   "id": "periop12",
+   "tema": "periop",
+   "sub": "Complicações",
+   "enun": "Paciente no 10º dia pós-operatório de cirurgia ortopédica, acamado, apresenta febre baixa, dor e edema assimétrico de panturrilha esquerda. Qual a principal hipótese?",
+   "ops": [
+    "Atelectasia",
+    "Infecção urinária",
+    "Resposta inflamatória ao trauma",
+    "Trombose venosa profunda"
+   ],
+   "certa": 3,
+   "exp": "Após 7 dias, febre com edema assimétrico de membro sugere TVP.",
+   "erradas": [
+    "Típica das primeiras 48 h.",
+    "Sem sintomas urinários.",
+    "Típica das primeiras 48 h.",
+    ""
+   ]
+  }
+ ],
+ "caso": [
+  {
+   "texto": "Sr. José: DM com insulina, Cr 1,4, angina estável, colectomia (risco intermediário), < 4 METs.",
+   "perg": "Lee?",
+   "ops": [
+    "2 pontos (DAC + DM insulina)",
+    "3 pontos",
+    "1 ponto"
+   ],
+   "certa": 0,
+   "fb": "Cr ≤ 2 e cirurgia intermediária não pontuam.",
+   "errado": [
+    "",
+    "Cr não passa de 2.",
+    "Subestima."
+   ]
+  },
+  {
+   "texto": "Lee 2 e capacidade < 4 METs.",
+   "perg": "Próximo passo?",
+   "ops": [
+    "Cancelar a cirurgia",
+    "Estratificar: troponina e ECG; teste só se mudar conduta",
+    "Coronariografia de rotina"
+   ],
+   "certa": 1,
+   "fb": "Risco intermediário-alto: estratificar sem atrasar a oncológica.",
+   "errado": [
+    "Cirurgia oncológica é tempo-sensível.",
+    "",
+    "Não é rotina."
+   ]
+  },
+  {
+   "texto": "Ele usa atenolol.",
+   "perg": "E o betabloqueador?",
+   "ops": [
+    "Suspender 3 dias antes",
+    "Manter no perioperatório",
+    "Trocar por nitrato"
+   ],
+   "certa": 1,
+   "fb": "Betabloqueador crônico é mantido.",
+   "errado": [
+    "Suspensão aumenta risco.",
+    "",
+    "Sem indicação."
+   ]
+  },
+  {
+   "texto": "Antibiótico profilático.",
+   "perg": "Quando e por quanto tempo?",
+   "ops": [
+    "0–60 min antes, até 24 h",
+    "Na véspera, 7 dias",
+    "Ao final, 3 dias"
+   ],
+   "certa": 0,
+   "fb": "Janela de 60 min, máximo 24 h.",
+   "errado": [
+    "",
+    "Fora das regras.",
+    "Fora das regras."
+   ]
+  },
+  {
+   "texto": "6º PO: febre, peritonite.",
+   "perg": "Hipótese?",
+   "ops": [
+    "Atelectasia",
+    "Fístula de anastomose",
+    "Flebite"
+   ],
+   "certa": 1,
+   "fb": "5º–7º dia com peritonite após anastomose.",
+   "errado": [
+    "Janela de 48 h, sem peritonite.",
+    "",
+    "Sem peritonite."
+   ]
+  }
+ ],
+ "flashcards": [
+  [
+   "periop1",
+   "Condição cardíaca instável",
+   "Adiar a eletiva e compensar"
+  ],
+  [
+   "periop2",
+   "Capacidade funcional adequada",
+   "≥ 4 METs (2 lances de escada)"
+  ],
+  [
+   "periop3",
+   "Índice de Lee (RCRI)",
+   "AVC, IC, Cr > 2, DAC, cirurgia de alto risco, DM com insulina"
+  ],
+  [
+   "periop4",
+   "Lee ≥ 2",
+   "Risco intermediário/alto: estratificar"
+  ],
+  [
+   "periop5",
+   "ECG pré-operatório",
+   "Só com suspeita de cardiopatia e cirurgia ≥ intermediária"
+  ],
+  [
+   "periop6",
+   "Betabloqueador crônico",
+   "Manter"
+  ],
+  [
+   "periop7",
+   "Angioplastia eletiva / SCA",
+   "Esperar ≥ 6 m / ≥ 12 m; < 30 dias contraindicado"
+  ],
+  [
+   "periop8",
+   "Jejum",
+   "Líquidos claros 2 h; sólidos 6 h"
+  ],
+  [
+   "periop9",
+   "Antibiótico profilático",
+   "0–60 min antes da incisão"
+  ],
+  [
+   "periop10",
+   "Duração da profilaxia",
+   "≤ 24 h"
+  ],
+  [
+   "periop11",
+   "Repique",
+   "Após 2 meias-vidas"
+  ],
+  [
+   "periop12",
+   "Tricotomia",
+   "Só se necessário, sem lâmina, logo antes"
+  ],
+  [
+   "periop13",
+   "Glicemia e temperatura",
+   "< 180 mg/dL; ≥ 35,5 °C"
+  ],
+  [
+   "periop14",
+   "Febre 0–48 h",
+   "Resposta inflamatória (atelectasia associada)"
+  ],
+  [
+   "periop15",
+   "Febre 5º–7º dia",
+   "Ferida, fístula de anastomose"
+  ],
+  [
+   "periop16",
+   "Secreção serossanguinolenta",
+   "Deiscência de aponeurose"
+  ]
+ ],
+ "vespera": {
+  "cortes": [
+   [
+    "Capacidade funcional",
+    "4 METs"
+   ],
+   [
+    "Lee: creatinina",
+    "> 2 mg/dL"
+   ],
+   [
+    "Angioplastia eletiva",
+    "≥ 6 meses"
+   ],
+   [
+    "Angioplastia na SCA",
+    "≥ 12 meses"
+   ],
+   [
+    "Líquidos claros",
+    "2 h"
+   ],
+   [
+    "Sólidos",
+    "6 h"
+   ],
+   [
+    "Glicemia",
+    "< 180"
+   ],
+   [
+    "Temperatura",
+    "≥ 35,5 °C"
+   ]
+  ],
+  "doses": [
+   [
+    "Cefazolina",
+    "2 g IV na indução"
+   ],
+   [
+    "Janela",
+    "0–60 min"
+   ],
+   [
+    "Vancomicina/cipro",
+    "1–2 h antes"
+   ],
+   [
+    "Duração",
+    "≤ 24 h"
+   ]
+  ]
+ },
+ "fixe": {
+  "periop-aval": [
+   [
+    "≥ 4 METs dispensa testes adicionais.",
+    true,
+    "Vai à cirurgia."
+   ],
+   [
+    "ECG é rotina acima de 40 anos.",
+    false,
+    "Só se suspeita de cardiopatia."
+   ]
+  ],
+  "periop-prep": [
+   [
+    "Profilaxia até 24 h.",
+    true,
+    "ANVISA."
+   ],
+   [
+    "Tricotomia com lâmina na véspera.",
+    false,
+    "Sem lâmina, logo antes."
+   ]
+  ],
+  "periop-comp": [
+   [
+    "Febre nas primeiras 48 h costuma ser inflamatória.",
+    true,
+    "Examinar antes de tratar."
+   ],
+   [
+    "Fístula de anastomose é típica do 1º dia.",
+    false,
+    "5º–7º dia."
+   ]
+  ]
+ },
+ "mapa": {
+  "Avaliação": "periop-aval",
+  "Preparo": "periop-prep",
+  "Complicações": "periop-comp"
+ },
+ "mudancas": [
+  "SBC 2024: aceita RCRI (Lee) ou AUB-HAS2; troponina e ECG basais e pós-operatórios no risco intermediário/alto.",
+  "SBC 2024: prazos após angioplastia eletiva (6 m) e na SCA (12 m).",
+  "ASA 2023: líquidos claros com carboidrato até 2 h antes em adultos saudáveis."
+ ],
+ "postit": "┌───────────────────────────────┐\n│  PERIOPERATÓRIO               │\n└───────────────────────────────┘\ninstável → ADIAR\nbaixo risco ou ≥4 METs → OPERAR\nLee ≥2: AVC·IC·Cr>2·DAC·alto risco·insulina\n  → troponina/ECG; teste se muda\nstent: eletiva 6 m · SCA 12 m\njejum: claros 2 h · sólidos 6 h\nATB: 0–60 min · ≤24 h · cefazolina 2 g\nsem lâmina · glic <180 · T ≥35,5\nFEBRE: 0–48h inflamação\n 3–5 pulmão/urina/cateter\n 5–7 ferida/fístula · >7 TEV/abscesso"
+}

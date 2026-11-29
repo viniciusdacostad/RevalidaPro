@@ -124,25 +124,29 @@
    "id": "periop",
    "area": "CIR",
    "nome": "Pré e pós-operatório e complicações",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "hernia",
    "area": "CIR",
    "nome": "Hérnias da parede abdominal",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "cirped",
    "area": "CIR",
    "nome": "Cirurgia pediátrica",
-   "inc": "alta"
+   "inc": "alta",
+   "pronto": true
   },
   {
    "id": "uro",
    "area": "CIR",
    "nome": "Urologia",
-   "inc": "media"
+   "inc": "media",
+   "pronto": true
   },
   {
    "id": "pe",
