@@ -39,7 +39,8 @@
    "sulfato de magnésio",
    "Zuspan",
    "Pritchard"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "hidralazina": {
   "tipo": "Bulário",
@@ -71,7 +72,8 @@
   "sus": true,
   "alias": [
    "hidralazina"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "nifedipino": {
   "tipo": "Bulário",
@@ -99,7 +101,8 @@
   "sus": true,
   "alias": [
    "nifedipino"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "metildopa": {
   "tipo": "Bulário",
@@ -127,7 +130,8 @@
   "sus": true,
   "alias": [
    "metildopa"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "aas": {
   "tipo": "Bulário",
@@ -159,7 +163,8 @@
   "alias": [
    "ácido acetilsalicílico",
    "AAS"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "beta": {
   "tipo": "Bulário",
@@ -186,7 +191,8 @@
   "sec": "conduta",
   "alias": [
    "betametasona"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "hellp": {
   "tipo": "Verbete",
@@ -1119,7 +1125,8 @@
    "enalapril",
    "captopril",
    "IECA"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "bra": {
   "tipo": "Bulário",
@@ -1152,7 +1159,8 @@
   "alias": [
    "losartana",
    "BRA"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "anlodipino": {
   "tipo": "Bulário",
@@ -1184,7 +1192,8 @@
   "sus": true,
   "alias": [
    "anlodipino"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "tiazidico": {
   "tipo": "Bulário",
@@ -1217,7 +1226,8 @@
    ]
   ],
   "sec": "has-farmaco",
-  "sus": true
+  "sus": true,
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "espironolactona": {
   "tipo": "Bulário",
@@ -1253,7 +1263,8 @@
   "sus": true,
   "alias": [
    "espironolactona"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "nitroprussiato": {
   "tipo": "Bulário",
@@ -1284,7 +1295,8 @@
   "sec": "has-crise",
   "alias": [
    "nitroprussiato"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "clonidina": {
   "tipo": "Bulário",
@@ -1311,7 +1323,8 @@
   "sec": "has-crise",
   "alias": [
    "clonidina"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "findrisc": {
   "tipo": "Escore",
@@ -1527,7 +1540,8 @@
   "sus": true,
   "alias": [
    "metformina"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "isglt2": {
   "tipo": "Bulário",
@@ -1565,7 +1579,8 @@
    "dapagliflozina",
    "empagliflozina",
    "iSGLT2"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "aglp1": {
   "tipo": "Bulário",
@@ -1599,7 +1614,8 @@
    "liraglutida",
    "agonista de GLP-1",
    "agonistas de GLP-1"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "sulfonilureia": {
   "tipo": "Bulário",
@@ -1634,7 +1650,8 @@
    "glibenclamida",
    "sulfonilureia",
    "sulfonilureias"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "nph": {
   "tipo": "Bulário",
@@ -1667,7 +1684,8 @@
   "alias": [
    "insulina NPH",
    "NPH"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "glucagon": {
   "tipo": "Bulário",
@@ -1698,7 +1716,8 @@
   "sec": "dm-hipo",
   "alias": [
    "glucagon"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "cadgrav": {
   "tipo": "Classificação",
@@ -1874,7 +1893,8 @@
   "sus": true,
   "alias": [
    "RHZE"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "hp3": {
   "tipo": "Bulário",
@@ -1911,7 +1931,8 @@
   "alias": [
    "3HP",
    "rifapentina"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "tarv": {
   "tipo": "Bulário",
@@ -1948,7 +1969,8 @@
   "alias": [
    "dolutegravir",
    "tenofovir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "smxtmp": {
   "tipo": "Bulário",
@@ -1986,7 +2008,8 @@
    "sulfametoxazol-trimetoprima",
    "sulfametoxazol",
    "SMX-TMP"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "prep": {
   "tipo": "Bulário",
@@ -2022,7 +2045,8 @@
   "sus": true,
   "alias": [
    "PrEP"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "apri": {
   "tipo": "Fórmula",
@@ -2078,7 +2102,8 @@
   "alias": [
    "IGHAHB",
    "imunoglobulina anti-hepatite B"
-  ]
+  ],
+  "grupo": "Vacinas e imunobiológicos"
  },
  "tg18col": {
   "tipo": "Classificação",
@@ -2555,7 +2580,8 @@
   "sec": "trauma-choque",
   "alias": [
    "ácido tranexâmico"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "beck": {
   "tipo": "Critério",
@@ -2680,7 +2706,8 @@
    ]
   ],
   "sec": "vacinas-esp",
-  "sus": true
+  "sus": true,
+  "grupo": "Vacinas e imunobiológicos"
  },
  "vacvivas": {
   "tipo": "Tabela",
@@ -2748,7 +2775,8 @@
   "sus": true,
   "alias": [
    "sulfato ferroso"
-  ]
+  ],
+  "grupo": "Vitaminas e suplementos"
  },
  "coracaozinho": {
   "tipo": "Exame",
@@ -2817,7 +2845,8 @@
   "sus": "com critérios",
   "alias": [
    "nirsevimabe"
-  ]
+  ],
+  "grupo": "Vacinas e imunobiológicos"
  },
  "salbutamol": {
   "tipo": "Bulário",
@@ -2853,7 +2882,8 @@
   "sus": true,
   "alias": [
    "salbutamol"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "zinco": {
   "tipo": "Bulário",
@@ -2881,7 +2911,8 @@
   "sus": true,
   "alias": [
    "zinco"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "holliday": {
   "tipo": "Fórmula",
@@ -2977,7 +3008,8 @@
   "sus": true,
   "alias": [
    "aciclovir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "curb65": {
   "tipo": "Escore",
@@ -3133,7 +3165,8 @@
   "sus": true,
   "alias": [
    "oseltamivir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "cha2ds2va": {
   "tipo": "Escore",
@@ -3306,7 +3339,8 @@
   "sus": true,
   "alias": [
    "adenosina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "levotiroxina": {
   "tipo": "Bulário",
@@ -3342,7 +3376,8 @@
   "sus": true,
   "alias": [
    "levotiroxina"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "tirads": {
   "tipo": "Classificação",
@@ -3414,7 +3449,8 @@
   "alias": [
    "lítio",
    "carbonato de lítio"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "calciogest": {
   "tipo": "Bulário",
@@ -3446,7 +3482,8 @@
   "sus": true,
   "alias": [
    "carbonato de cálcio"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "totg": {
   "tipo": "Exame",
@@ -3564,7 +3601,8 @@
   "alias": [
    "anticoncepcional combinado",
    "pílula combinada"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "implante": {
   "tipo": "Bulário",
@@ -3592,7 +3630,8 @@
   "sus": true,
   "alias": [
    "implante de etonogestrel"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "contraemerg": {
   "tipo": "Bulário",
@@ -3625,7 +3664,8 @@
   "alias": [
    "levonorgestrel",
    "contracepção de emergência"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "metotrexato": {
   "tipo": "Bulário",
@@ -3653,7 +3693,8 @@
   "sus": true,
   "alias": [
    "metotrexato"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "benzatina": {
   "tipo": "Bulário",
@@ -3687,7 +3728,8 @@
    "benzatina",
    "benzilpenicilina benzatina",
    "penicilina benzatina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "lee": {
   "tipo": "Escore",
@@ -3758,7 +3800,8 @@
   "sus": true,
   "alias": [
    "hidroclorotiazida"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "clortalidona": {
   "tipo": "Bulário",
@@ -3790,7 +3833,8 @@
   "sus": false,
   "alias": [
    "clortalidona"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "furosemida": {
   "tipo": "Bulário",
@@ -3826,7 +3870,8 @@
   "sus": true,
   "alias": [
    "furosemida"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "atenolol": {
   "tipo": "Bulário",
@@ -3862,7 +3907,8 @@
   "sus": true,
   "alias": [
    "atenolol"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "metoprolol": {
   "tipo": "Bulário",
@@ -3894,7 +3940,8 @@
   "sus": true,
   "alias": [
    "metoprolol"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "propranolol": {
   "tipo": "Bulário",
@@ -3926,7 +3973,8 @@
   "sus": true,
   "alias": [
    "propranolol"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "verapamil": {
   "tipo": "Bulário",
@@ -3958,7 +4006,8 @@
   "sus": true,
   "alias": [
    "verapamil"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "diltiazem": {
   "tipo": "Bulário",
@@ -3986,7 +4035,8 @@
   "sus": false,
   "alias": [
    "diltiazem"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "nitroglicerina": {
   "tipo": "Bulário",
@@ -4014,7 +4064,8 @@
   "sus": false,
   "alias": [
    "nitroglicerina"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "doxazosina": {
   "tipo": "Bulário",
@@ -4046,7 +4097,8 @@
   "sus": true,
   "alias": [
    "doxazosina"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "dexametasona": {
   "tipo": "Bulário",
@@ -4078,7 +4130,8 @@
   "sus": true,
   "alias": [
    "dexametasona"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "morfina": {
   "tipo": "Bulário",
@@ -4114,7 +4167,8 @@
   "sus": false,
   "alias": [
    "morfina"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "adrenalina": {
   "tipo": "Bulário",
@@ -4147,7 +4201,8 @@
   "alias": [
    "adrenalina",
    "epinefrina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "atropina": {
   "tipo": "Bulário",
@@ -4179,7 +4234,8 @@
   "sus": true,
   "alias": [
    "atropina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "amiodarona": {
   "tipo": "Bulário",
@@ -4215,7 +4271,8 @@
   "sus": true,
   "alias": [
    "amiodarona"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "lidocaina": {
   "tipo": "Bulário",
@@ -4243,7 +4300,8 @@
   "sus": true,
   "alias": [
    "lidocaína"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "vasopressina": {
   "tipo": "Bulário",
@@ -4271,7 +4329,8 @@
   "sus": false,
   "alias": [
    "vasopressina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "bicarbonato": {
   "tipo": "Bulário",
@@ -4304,7 +4363,8 @@
   "alias": [
    "bicarbonato de sódio",
    "bicarbonato"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "digoxina": {
   "tipo": "Bulário",
@@ -4340,7 +4400,8 @@
   "sus": true,
   "alias": [
    "digoxina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "dopamina": {
   "tipo": "Bulário",
@@ -4372,7 +4433,8 @@
   "sus": true,
   "alias": [
    "dopamina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "varfarina": {
   "tipo": "Bulário",
@@ -4409,7 +4471,8 @@
   "alias": [
    "varfarina",
    "warfarina"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "apixabana": {
   "tipo": "Bulário",
@@ -4441,7 +4504,8 @@
   "sus": false,
   "alias": [
    "apixabana"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "dabigatrana": {
   "tipo": "Bulário",
@@ -4477,7 +4541,8 @@
   "sus": false,
   "alias": [
    "dabigatrana"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "noradrenalina": {
   "tipo": "Bulário",
@@ -4510,7 +4575,8 @@
   "alias": [
    "noradrenalina",
    "norepinefrina"
-  ]
+  ],
+  "grupo": "Antiarrítmicos, PCR e drogas vasoativas"
  },
  "insulinareg": {
   "tipo": "Bulário",
@@ -4546,7 +4612,8 @@
   "sus": true,
   "alias": [
    "insulina regular"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "manitol": {
   "tipo": "Bulário",
@@ -4578,7 +4645,8 @@
   "sus": false,
   "alias": [
    "manitol"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "amoxicilina": {
   "tipo": "Bulário",
@@ -4614,7 +4682,8 @@
   "sus": true,
   "alias": [
    "amoxicilina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "amoxclav": {
   "tipo": "Bulário",
@@ -4648,7 +4717,8 @@
    "amoxicilina-clavulanato",
    "amoxicilina + clavulanato",
    "amoxicilina com clavulanato"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "ceftriaxona": {
   "tipo": "Bulário",
@@ -4684,7 +4754,8 @@
   "sus": true,
   "alias": [
    "ceftriaxona"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "metronidazol": {
   "tipo": "Bulário",
@@ -4720,7 +4791,8 @@
   "sus": true,
   "alias": [
    "metronidazol"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "ciprofloxacino": {
   "tipo": "Bulário",
@@ -4756,7 +4828,8 @@
   "sus": true,
   "alias": [
    "ciprofloxacino"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "azitromicina": {
   "tipo": "Bulário",
@@ -4788,7 +4861,8 @@
   "sus": true,
   "alias": [
    "azitromicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "claritromicina": {
   "tipo": "Bulário",
@@ -4824,7 +4898,8 @@
   "sus": true,
   "alias": [
    "claritromicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "levofloxacino": {
   "tipo": "Bulário",
@@ -4860,7 +4935,8 @@
   "sus": true,
   "alias": [
    "levofloxacino"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "moxifloxacino": {
   "tipo": "Bulário",
@@ -4888,7 +4964,8 @@
   "sus": true,
   "alias": [
    "moxifloxacino"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "pipetazo": {
   "tipo": "Bulário",
@@ -4921,7 +4998,8 @@
   "alias": [
    "piperacilina",
    "piperacilina-tazobactam"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "meropenem": {
   "tipo": "Bulário",
@@ -4958,7 +5036,8 @@
   "alias": [
    "meropenem",
    "meropeném"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "vancomicina": {
   "tipo": "Bulário",
@@ -4994,7 +5073,8 @@
   "sus": false,
   "alias": [
    "vancomicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "ampicilina": {
   "tipo": "Bulário",
@@ -5026,7 +5106,8 @@
   "sus": false,
   "alias": [
    "ampicilina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "gentamicina": {
   "tipo": "Bulário",
@@ -5062,7 +5143,8 @@
   "sus": true,
   "alias": [
    "gentamicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "pencristalina": {
   "tipo": "Bulário",
@@ -5090,7 +5172,8 @@
   "sus": true,
   "alias": [
    "penicilina cristalina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "fluconazol": {
   "tipo": "Bulário",
@@ -5126,7 +5209,8 @@
   "sus": true,
   "alias": [
    "fluconazol"
-  ]
+  ],
+  "grupo": "Antifúngicos e antiparasitários"
  },
  "anfotericina": {
   "tipo": "Bulário",
@@ -5158,7 +5242,8 @@
   "sus": true,
   "alias": [
    "anfotericina"
-  ]
+  ],
+  "grupo": "Antifúngicos e antiparasitários"
  },
  "rifampicina": {
   "tipo": "Bulário",
@@ -5190,7 +5275,8 @@
   "sus": true,
   "alias": [
    "rifampicina"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "pirazinamida": {
   "tipo": "Bulário",
@@ -5222,7 +5308,8 @@
   "sus": true,
   "alias": [
    "pirazinamida"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "etambutol": {
   "tipo": "Bulário",
@@ -5254,7 +5341,8 @@
   "sus": true,
   "alias": [
    "etambutol"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "lamivudina": {
   "tipo": "Bulário",
@@ -5291,7 +5379,8 @@
   "alias": [
    "lamivudina",
    "3tc"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "efavirenz": {
   "tipo": "Bulário",
@@ -5323,7 +5412,8 @@
   "sus": true,
   "alias": [
    "efavirenz"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "sulfadiazina": {
   "tipo": "Bulário",
@@ -5355,7 +5445,8 @@
   "sus": true,
   "alias": [
    "sulfadiazina"
-  ]
+  ],
+  "grupo": "Antifúngicos e antiparasitários"
  },
  "pirimetamina": {
   "tipo": "Bulário",
@@ -5391,7 +5482,8 @@
   "sus": true,
   "alias": [
    "pirimetamina"
-  ]
+  ],
+  "grupo": "Antifúngicos e antiparasitários"
  },
  "acfolinico": {
   "tipo": "Bulário",
@@ -5420,7 +5512,8 @@
   "alias": [
    "ácido folínico",
    "folinato de cálcio"
-  ]
+  ],
+  "grupo": "Antifúngicos e antiparasitários"
  },
  "entecavir": {
   "tipo": "Bulário",
@@ -5452,7 +5545,8 @@
   "sus": true,
   "alias": [
    "entecavir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "sofosbuvir": {
   "tipo": "Bulário",
@@ -5484,7 +5578,8 @@
   "sus": true,
   "alias": [
    "sofosbuvir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "daclatasvir": {
   "tipo": "Bulário",
@@ -5508,7 +5603,8 @@
   "sus": true,
   "alias": [
    "daclatasvir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "velpatasvir": {
   "tipo": "Bulário",
@@ -5532,7 +5628,8 @@
   "sus": true,
   "alias": [
    "velpatasvir"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "interferon": {
   "tipo": "Bulário",
@@ -5561,7 +5658,8 @@
   "alias": [
    "interferon",
    "peginterferon"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "metimazol": {
   "tipo": "Bulário",
@@ -5594,7 +5692,8 @@
   "alias": [
    "metimazol",
    "tiamazol"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "ptu": {
   "tipo": "Bulário",
@@ -5623,7 +5722,8 @@
   "alias": [
    "propiltiouracil",
    "propiltiouracila"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "iodo131": {
   "tipo": "Bulário",
@@ -5647,7 +5747,8 @@
   "sus": false,
   "alias": [
    "iodo radioativo"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "omeprazol": {
   "tipo": "Bulário",
@@ -5679,7 +5780,8 @@
   "sus": true,
   "alias": [
    "omeprazol"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "fluoxetina": {
   "tipo": "Bulário",
@@ -5715,7 +5817,8 @@
   "sus": true,
   "alias": [
    "fluoxetina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "sertralina": {
   "tipo": "Bulário",
@@ -5747,7 +5850,8 @@
   "sus": false,
   "alias": [
    "sertralina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "amitriptilina": {
   "tipo": "Bulário",
@@ -5779,7 +5883,8 @@
   "sus": true,
   "alias": [
    "amitriptilina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "nortriptilina": {
   "tipo": "Bulário",
@@ -5807,7 +5912,8 @@
   "sus": true,
   "alias": [
    "nortriptilina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "valproato": {
   "tipo": "Bulário",
@@ -5845,7 +5951,8 @@
    "ácido valproico",
    "valproato",
    "divalproato"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "carbamazepina": {
   "tipo": "Bulário",
@@ -5881,7 +5988,8 @@
   "sus": true,
   "alias": [
    "carbamazepina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "lamotrigina": {
   "tipo": "Bulário",
@@ -5913,7 +6021,8 @@
   "sus": true,
   "alias": [
    "lamotrigina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "quetiapina": {
   "tipo": "Bulário",
@@ -5941,7 +6050,8 @@
   "sus": true,
   "alias": [
    "quetiapina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "olanzapina": {
   "tipo": "Bulário",
@@ -5969,7 +6079,8 @@
   "sus": true,
   "alias": [
    "olanzapina"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "risperidona": {
   "tipo": "Bulário",
@@ -5997,7 +6108,8 @@
   "sus": true,
   "alias": [
    "risperidona"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "haloperidol": {
   "tipo": "Bulário",
@@ -6025,7 +6137,8 @@
   "sus": true,
   "alias": [
    "haloperidol"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "clonazepam": {
   "tipo": "Bulário",
@@ -6061,7 +6174,8 @@
   "sus": true,
   "alias": [
    "clonazepam"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "ibuprofeno": {
   "tipo": "Bulário",
@@ -6101,7 +6215,8 @@
   "sus": true,
   "alias": [
    "ibuprofeno"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "sf09": {
   "tipo": "Bulário",
@@ -6130,7 +6245,8 @@
   "alias": [
    "soro fisiológico",
    "SF 0,9%"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "ringer": {
   "tipo": "Bulário",
@@ -6160,7 +6276,8 @@
    "ringer",
    "ringer lactato",
    "ringer com lactato"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "glicose": {
   "tipo": "Bulário",
@@ -6194,7 +6311,8 @@
    "glicose hipertônica",
    "glicose a 50%",
    "glicose 50%"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "sro": {
   "tipo": "Bulário",
@@ -6228,7 +6346,8 @@
    "SRO",
    "sais de reidratação oral",
    "soro de reidratação oral"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "ondansetrona": {
   "tipo": "Bulário",
@@ -6260,7 +6379,8 @@
   "sus": true,
   "alias": [
    "ondansetrona"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "loperamida": {
   "tipo": "Bulário",
@@ -6288,7 +6408,8 @@
   "sus": false,
   "alias": [
    "loperamida"
-  ]
+  ],
+  "grupo": "Gastrointestinal e hidratação"
  },
  "prednisolona": {
   "tipo": "Bulário",
@@ -6320,7 +6441,8 @@
   "sus": true,
   "alias": [
    "prednisolona"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "prednisona": {
   "tipo": "Bulário",
@@ -6352,7 +6474,8 @@
   "sus": true,
   "alias": [
    "prednisona"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "budesonida": {
   "tipo": "Bulário",
@@ -6380,7 +6503,8 @@
   "sus": true,
   "alias": [
    "budesonida"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "beclometasona": {
   "tipo": "Bulário",
@@ -6408,7 +6532,8 @@
   "sus": true,
   "alias": [
    "beclometasona"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "formoterol": {
   "tipo": "Bulário",
@@ -6440,7 +6565,8 @@
   "sus": true,
   "alias": [
    "formoterol"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "ipratropio": {
   "tipo": "Bulário",
@@ -6473,7 +6599,8 @@
   "alias": [
    "ipratrópio",
    "brometo de ipratrópio"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "fenoterol": {
   "tipo": "Bulário",
@@ -6501,7 +6628,8 @@
   "sus": false,
   "alias": [
    "fenoterol"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "montelucaste": {
   "tipo": "Bulário",
@@ -6529,7 +6657,8 @@
   "sus": false,
   "alias": [
    "montelucaste"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "aminofilina": {
   "tipo": "Bulário",
@@ -6557,7 +6686,8 @@
   "sus": false,
   "alias": [
    "aminofilina"
-  ]
+  ],
+  "grupo": "Corticoides e respiratório"
  },
  "palivizumabe": {
   "tipo": "Bulário",
@@ -6585,7 +6715,8 @@
   "sus": true,
   "alias": [
    "palivizumabe"
-  ]
+  ],
+  "grupo": "Vacinas e imunobiológicos"
  },
  "eritromicina": {
   "tipo": "Bulário",
@@ -6617,7 +6748,8 @@
   "sus": true,
   "alias": [
    "eritromicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "naloxona": {
   "tipo": "Bulário",
@@ -6649,7 +6781,8 @@
   "sus": true,
   "alias": [
    "naloxona"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "vitk": {
   "tipo": "Bulário",
@@ -6678,7 +6811,8 @@
   "alias": [
    "vitamina k",
    "fitomenadiona"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "vitd": {
   "tipo": "Bulário",
@@ -6707,7 +6841,8 @@
   "alias": [
    "vitamina d",
    "colecalciferol"
-  ]
+  ],
+  "grupo": "Vitaminas e suplementos"
  },
  "vita": {
   "tipo": "Bulário",
@@ -6736,7 +6871,8 @@
   "alias": [
    "vitamina a",
    "retinol"
-  ]
+  ],
+  "grupo": "Vitaminas e suplementos"
  },
  "paracetamol": {
   "tipo": "Bulário",
@@ -6768,7 +6904,8 @@
   "sus": true,
   "alias": [
    "paracetamol"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "ocitocina": {
   "tipo": "Bulário",
@@ -6796,7 +6933,8 @@
   "sus": false,
   "alias": [
    "ocitocina"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "misoprostol": {
   "tipo": "Bulário",
@@ -6828,7 +6966,8 @@
   "sus": true,
   "alias": [
    "misoprostol"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "metilergo": {
   "tipo": "Bulário",
@@ -6857,7 +6996,8 @@
   "alias": [
    "metilergometrina",
    "ergometrina"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "carbetocina": {
   "tipo": "Bulário",
@@ -6885,7 +7025,8 @@
   "sus": false,
   "alias": [
    "carbetocina"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "acfolico": {
   "tipo": "Bulário",
@@ -6909,7 +7050,8 @@
   "sus": true,
   "alias": [
    "ácido fólico"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "antid": {
   "tipo": "Bulário",
@@ -6939,7 +7081,8 @@
    "imunoglobulina anti-d",
    "imunoglobulina anti-rh",
    "anti-d"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "gluccalcio": {
   "tipo": "Bulário",
@@ -6971,7 +7114,8 @@
   "sus": false,
   "alias": [
    "gluconato de cálcio"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "carvedilol": {
   "tipo": "Bulário",
@@ -6999,7 +7143,8 @@
   "sus": true,
   "alias": [
    "carvedilol"
-  ]
+  ],
+  "grupo": "Anti-hipertensivos e cardiovasculares"
  },
  "heparina": {
   "tipo": "Bulário",
@@ -7036,7 +7181,8 @@
   "alias": [
    "heparina não fracionada",
    "heparina"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "enoxaparina": {
   "tipo": "Bulário",
@@ -7072,7 +7218,8 @@
   "sus": true,
   "alias": [
    "enoxaparina"
-  ]
+  ],
+  "grupo": "Anticoagulantes, antiagregantes e hemostáticos"
  },
  "diazepam": {
   "tipo": "Bulário",
@@ -7108,7 +7255,8 @@
   "sus": true,
   "alias": [
    "diazepam"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "fenitoina": {
   "tipo": "Bulário",
@@ -7144,7 +7292,8 @@
   "sus": true,
   "alias": [
    "fenitoína"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "midazolam": {
   "tipo": "Bulário",
@@ -7176,7 +7325,8 @@
   "sus": true,
   "alias": [
    "midazolam"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "fenobarbital": {
   "tipo": "Bulário",
@@ -7208,7 +7358,8 @@
   "sus": true,
   "alias": [
    "fenobarbital"
-  ]
+  ],
+  "grupo": "Psiquiatria e neurologia"
  },
  "clindamicina": {
   "tipo": "Bulário",
@@ -7240,7 +7391,8 @@
   "sus": true,
   "alias": [
    "clindamicina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "actinomicina": {
   "tipo": "Bulário",
@@ -7268,7 +7420,8 @@
   "sus": false,
   "alias": [
    "actinomicina"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "cabergolina": {
   "tipo": "Bulário",
@@ -7296,7 +7449,8 @@
   "sus": true,
   "alias": [
    "cabergolina"
-  ]
+  ],
+  "grupo": "Diabetes e endocrinologia"
  },
  "azt": {
   "tipo": "Bulário",
@@ -7329,7 +7483,8 @@
   "alias": [
    "AZT",
    "zidovudina"
-  ]
+  ],
+  "grupo": "Antirretrovirais e antivirais"
  },
  "estriol": {
   "tipo": "Bulário",
@@ -7357,7 +7512,8 @@
   "sus": true,
   "alias": [
    "estriol"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "imiquimode": {
   "tipo": "Bulário",
@@ -7385,7 +7541,8 @@
   "sus": true,
   "alias": [
    "imiquimode"
-  ]
+  ],
+  "grupo": "Obstetrícia e saúde da mulher"
  },
  "cefazolina": {
   "tipo": "Bulário",
@@ -7417,7 +7574,8 @@
   "sus": false,
   "alias": [
    "cefazolina"
-  ]
+  ],
+  "grupo": "Antibacterianos"
  },
  "dipirona": {
   "tipo": "Bulário",
@@ -7450,7 +7608,8 @@
   "alias": [
    "dipirona",
    "metamizol"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "diclofenaco": {
   "tipo": "Bulário",
@@ -7482,7 +7641,8 @@
   "sus": false,
   "alias": [
    "diclofenaco"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "cetoprofeno": {
   "tipo": "Bulário",
@@ -7510,7 +7670,8 @@
   "sus": false,
   "alias": [
    "cetoprofeno"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "cetamina": {
   "tipo": "Bulário",
@@ -7538,7 +7699,8 @@
   "sus": false,
   "alias": [
    "cetamina"
-  ]
+  ],
+  "grupo": "Analgésicos, anti-inflamatórios e anestésicos"
  },
  "tansulosina": {
   "tipo": "Bulário",
@@ -7566,7 +7728,8 @@
   "sus": false,
   "alias": [
    "tansulosina"
-  ]
+  ],
+  "grupo": "Urologia"
  },
  "finasterida": {
   "tipo": "Bulário",
@@ -7598,7 +7761,8 @@
   "sus": true,
   "alias": [
    "finasterida"
-  ]
+  ],
+  "grupo": "Urologia"
  },
  "dutasterida": {
   "tipo": "Bulário",
@@ -7626,7 +7790,8 @@
   "sus": false,
   "alias": [
    "dutasterida"
-  ]
+  ],
+  "grupo": "Urologia"
  },
  "tadalafila": {
   "tipo": "Bulário",
@@ -7654,7 +7819,8 @@
   "sus": false,
   "alias": [
    "tadalafila"
-  ]
+  ],
+  "grupo": "Urologia"
  },
  "oxibutinina": {
   "tipo": "Bulário",
@@ -7686,7 +7852,8 @@
   "sus": false,
   "alias": [
    "oxibutinina"
-  ]
+  ],
+  "grupo": "Urologia"
  },
  "tiamina": {
   "tipo": "Bulário",
@@ -7710,7 +7877,8 @@
   "sus": true,
   "alias": [
    "tiamina"
-  ]
+  ],
+  "grupo": "Vitaminas e suplementos"
  },
  "isoniazida": {
   "tipo": "Bulário",
@@ -7746,7 +7914,8 @@
   "sus": true,
   "alias": [
    "isoniazida"
-  ]
+  ],
+  "grupo": "Antituberculosos"
  },
  "apgarfam": {
   "tipo": "Escore",
