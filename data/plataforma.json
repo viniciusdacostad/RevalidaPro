@@ -273,6 +273,412 @@
    "nome": "Saúde do trabalhador",
    "inc": "baixa",
    "pronto": true
+  },
+  {
+   "id": "arbo",
+   "area": "CM",
+   "nome": "Dengue, chikungunya e zika",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "meningite",
+   "area": "CM",
+   "nome": "Meningites e encefalites",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "sepse",
+   "area": "CM",
+   "nome": "Sepse e choque séptico",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "ic",
+   "area": "CM",
+   "nome": "Insuficiência cardíaca",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "sca",
+   "area": "CM",
+   "nome": "Síndrome coronariana aguda",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "avc",
+   "area": "CM",
+   "nome": "AVC e ataque isquêmico transitório",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "hda",
+   "area": "CM",
+   "nome": "Úlcera péptica, H. pylori e hemorragia digestiva",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "cirrose",
+   "area": "CM",
+   "nome": "Cirrose e suas complicações",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "itu",
+   "area": "CM",
+   "nome": "Infecção urinária",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "glomerulo",
+   "area": "CM",
+   "nome": "Glomerulopatias (nefrítica e nefrótica)",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "drc",
+   "area": "CM",
+   "nome": "Lesão renal aguda e doença renal crônica",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "hidroel",
+   "area": "CM",
+   "nome": "Distúrbios do sódio, potássio e acidobásicos",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "anemias",
+   "area": "CM",
+   "nome": "Anemias",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "falciforme",
+   "area": "CM",
+   "nome": "Doença falciforme e hemoglobinopatias",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "linfleuc",
+   "area": "CM",
+   "nome": "Linfomas e leucemias",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "dpoc",
+   "area": "CM",
+   "nome": "DPOC",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "tep",
+   "area": "CM",
+   "nome": "Tromboembolismo venoso (TVP e TEP)",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "ansiedade",
+   "area": "CM",
+   "nome": "Transtornos de ansiedade",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "alcool",
+   "area": "CM",
+   "nome": "Álcool, tabaco e outras drogas",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "psicose",
+   "area": "CM",
+   "nome": "Esquizofrenia e psicoses",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "cefaleia",
+   "area": "CM",
+   "nome": "Cefaleias e epilepsia",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "demencia",
+   "area": "CM",
+   "nome": "Demências e delirium",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "lupus",
+   "area": "CM",
+   "nome": "Lúpus e doenças do tecido conjuntivo",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "artrites",
+   "area": "CM",
+   "nome": "Artrite reumatoide, gota e artrite séptica",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "hansen",
+   "area": "CM",
+   "nome": "Hanseníase",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "endemias",
+   "area": "CM",
+   "nome": "Leishmanioses, malária e doença de Chagas",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "ist",
+   "area": "CM",
+   "nome": "IST e úlceras genitais",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "lipides",
+   "area": "CM",
+   "nome": "Dislipidemia e obesidade",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "suprarrenal",
+   "area": "CM",
+   "nome": "Suprarrenal e osteoporose",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "pele",
+   "area": "CM",
+   "nome": "Dermatologia essencial e câncer de pele",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "obstr",
+   "area": "CIR",
+   "nome": "Abdome agudo obstrutivo e perfurativo",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "tgi",
+   "area": "CIR",
+   "nome": "Tumores do trato digestivo (estômago e colorretal)",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "queim",
+   "area": "CIR",
+   "nome": "Queimaduras",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "vascular",
+   "area": "CIR",
+   "nome": "Doença arterial periférica e aneurisma de aorta",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "procto",
+   "area": "CIR",
+   "nome": "Doenças anorretais",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "orto",
+   "area": "CIR",
+   "nome": "Ortopedia e fraturas",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "otorrino",
+   "area": "CIR",
+   "nome": "Otorrino: otites, sinusites e epistaxe",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "oftalmo",
+   "area": "CIR",
+   "nome": "Oftalmo: olho vermelho e urgências",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "sua",
+   "area": "GO",
+   "nome": "Sangramento uterino anormal, miomas e endometriose",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "mama",
+   "area": "GO",
+   "nome": "Câncer de mama e doenças benignas da mama",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "clinges",
+   "area": "GO",
+   "nome": "Intercorrências clínicas na gestação (ITU, tireoide, anemia)",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "vulvo",
+   "area": "GO",
+   "nome": "Vulvovaginites e DIP",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "climat",
+   "area": "GO",
+   "nome": "Climatério e menopausa",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "amenor",
+   "area": "GO",
+   "nome": "Amenorreias, SOP e infertilidade",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "tpp",
+   "area": "GO",
+   "nome": "Prematuridade e rotura prematura de membranas",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "infpuerp",
+   "area": "GO",
+   "nome": "Infecção puerperal e mastite",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "vitfetal",
+   "area": "GO",
+   "nome": "Vitalidade fetal e gestação prolongada",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "ivas",
+   "area": "PED",
+   "nome": "IVAS na criança: otite, faringite e sinusite",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "aleit",
+   "area": "PED",
+   "nome": "Aleitamento, alimentação e desnutrição",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "congen",
+   "area": "PED",
+   "nome": "Infecções congênitas (TORCH e sífilis congênita)",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "emerped",
+   "area": "PED",
+   "nome": "Emergências pediátricas e sepse na criança",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "febre",
+   "area": "PED",
+   "nome": "Febre sem sinais localizatórios",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "ituped",
+   "area": "PED",
+   "nome": "Infecção urinária na criança",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "adolesc",
+   "area": "PED",
+   "nome": "Adolescência, puberdade e baixa estatura",
+   "inc": "baixa",
+   "pronto": false
+  },
+  {
+   "id": "maltrato",
+   "area": "PED",
+   "nome": "Violência contra criança e adolescente",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "indic",
+   "area": "PREV",
+   "nome": "Indicadores de saúde e transição demográfica",
+   "inc": "alta",
+   "pronto": false
+  },
+  {
+   "id": "mbe",
+   "area": "PREV",
+   "nome": "Medicina baseada em evidências e rastreamento",
+   "inc": "media",
+   "pronto": false
+  },
+  {
+   "id": "raps",
+   "area": "PREV",
+   "nome": "Saúde mental na APS e RAPS",
+   "inc": "baixa",
+   "pronto": false
   }
  ],
  "INC_LABEL": {
